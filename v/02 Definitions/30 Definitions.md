@@ -31,3 +31,33 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Network analysis
+Systematic methods for finding voltages and currents in circuits that cannot be simplified by series/parallel rules.
+
+### Branch current method
+Writing KCL and KVL equations with one unknown current per branch.
+
+### Mesh current
+A hypothetical current circulating around one loop (mesh) of a planar circuit.
+
+### Node voltage method
+Solving for node voltages relative to a reference node using KCL.
+
+### Millman's theorem
+The common voltage across parallel source-resistor branches equals Σ(E/R)/Σ(1/R).
+
+### Superposition theorem
+In a linear network, the total response equals the sum of responses to each source acting alone.
+
+### Thévenin's theorem
+A linear two-terminal network is equivalent to a voltage source in series with a resistance.
+
+### Norton's theorem
+A linear two-terminal network is equivalent to a current source in parallel with a resistance.
+
+### Maximum power transfer
+A load receives maximum power when its resistance equals the source's Thévenin resistance.
+
+### Delta–Y conversion
+Transformation between triangle (Δ) and star (Y) resistor networks with identical terminal behaviour.

@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 27
 page: "paper"
 paper: "ER27"
-marks: 50
+marks: 70
 type: "paper"
 markscheme: "27 Mark Scheme"
 chapters: [27]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/27 Series-parallel Comb
 
 > [!paper] ER27 · EngRev practice paper
 > **Chapter 27: Series-parallel Combination Circuits**
-> Time allowed: **1 h 10 min** · Total: **50 marks**
+> Time allowed: **1 h 35 min** · Total: **70 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,21 +40,151 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/27 Series-parallel Comb
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/27 Series-parallel Combination Circuits/27 Exam Paper.md", "code": "ER27", "mins": 70, "qs": [[1, 6], [2, 6], [3, 6], [4, 6], [5, 6], [6, 6], [7, 6], [8, 6], [9, 2]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/27 Series-parallel Combination Circuits/27 Exam Paper.md", "code": "ER27", "mins": 95, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 8], [14, 6], [15, 6], [16, 6], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 2]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/27 Series-parallel Combination Circuits/27 Exam Paper.md", "ms": "01 Chapters/27 Series-parallel Combination Circuits/27 Mark Scheme.md", "code": "ER27", "marks": 50})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/27 Series-parallel Combination Circuits/27 Exam Paper.md", "ms": "01 Chapters/27 Series-parallel Combination Circuits/27 Mark Scheme.md", "code": "ER27", "marks": 70})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
+<span class="xq">1</span> A 50 Ω resistor is in series with two 100 Ω resistors in parallel. The total is:
+
+> [!mcq|c2]
+> - **A** 250 Ω
+> - **B** 100 Ω
+> - **C** 150 Ω
+> - **D** 33 Ω
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> Two 6 Ω resistors in series are connected in parallel with a 12 Ω resistor. The total is:
+
+> [!mcq|c2]
+> - **A** 24 Ω
+> - **B** 12 Ω
+> - **C** 6 Ω
+> - **D** 4 Ω
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> (3 Ω ∥ 6 Ω) in series with (4 Ω ∥ 4 Ω) equals:
+
+> [!mcq|c2]
+> - **A** 17 Ω
+> - **B** 4 Ω
+> - **C** 6 Ω
+> - **D** 2 Ω
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> A 12 V supply feeds 2 Ω in series with (6 Ω ∥ 3 Ω). The current from the supply is:
+
+> [!mcq|c2]
+> - **A** 1.33 A
+> - **B** 3 A
+> - **C** 6 A
+> - **D** 1.09 A
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> In the previous circuit (12 V, 2 Ω + 6∥3), the voltage across the parallel pair is:
+
+> [!mcq|c2]
+> - **A** 3 V
+> - **B** 6 V
+> - **C** 9 V
+> - **D** 12 V
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">6</span> In the same circuit, the current in the 6 Ω branch is:
+
+> [!mcq|c2]
+> - **A** 0.5 A
+> - **B** 1 A
+> - **C** 2 A
+> - **D** 3 A
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">7</span> Two resistors are in series only if:
+
+> [!mcq|c2]
+> - **A** they are drawn next to each other
+> - **B** they have the same value
+> - **C** the same current must flow through both
+> - **D** they touch the supply
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">8</span> In a series-parallel circuit, one resistor in a parallel group fails open. The supply current:
+
+> [!mcq|c2]
+> - **A** rises
+> - **B** falls
+> - **C** stays the same
+> - **D** becomes zero
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">9</span> A resistor in series with a parallel group fails short. The voltage across the parallel group:
+
+> [!mcq|c2]
+> - **A** falls
+> - **B** rises
+> - **C** stays the same
+> - **D** becomes zero
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">10</span> After reducing a network to R_T, the next step is to:
+
+> [!mcq|c2]
+> - **A** add all the voltages
+> - **B** find the total current, then work back out
+> - **C** measure the resistors
+> - **D** redraw the circuit as series
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">11</span> Components connected between the same two nodes are:
+
+> [!mcq|c2]
+> - **A** in series
+> - **B** in parallel
+> - **C** shorted
+> - **D** open
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">12</span> Four 8 Ω resistors: two in series, and that pair in parallel with the other two in series. Total:
+
+> [!mcq|c2]
+> - **A** 32 Ω
+> - **B** 16 Ω
+> - **C** 8 Ω
+> - **D** 4 Ω
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
 ## Section B
 
-<span class="xq">1</span> Answer all parts.
+<span class="xq">13</span> Answer all parts.
+
+<span class="xp">(a)</span> A 24 V supply feeds R1 = 4 Ω in series with a parallel group of R2 = 12 Ω and R3 = 6 Ω. Calculate the supply current, the voltage across R1 and the current in R2. <span class="xm">[4]</span>
+> [!answerlines|3]
+>
+
+<span class="xp">(b)</span> Describe the step-by-step method for analysing a series-parallel resistor network. <span class="xm">[4]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">14</span> Answer all parts.
 
 <span class="xp">(a)</span> 1.2 kΩ, 100 Ω in series across 24 V. Current in mA? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -68,7 +198,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">2</span> Answer all parts.
+<span class="xq">15</span> Answer all parts.
 
 <span class="xp">(a)</span> Total resistance of 270 Ω, 82 Ω, 68 Ω, 27 Ω in series? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -82,7 +212,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">3</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
 
 <span class="xp">(a)</span> Total resistance of 27 Ω, 68 kΩ, 39 kΩ, 820 Ω in series? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -96,7 +226,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">4</span> Answer all parts.
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> 3.3 kΩ, 680 Ω, 12 kΩ in series across 5 V. Current in mA? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -110,7 +240,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">5</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> Equivalent resistance of 1.2 kΩ, 470 Ω in parallel? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -124,7 +254,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">6</span> Answer all parts.
+<span class="xq">19</span> Answer all parts.
 
 <span class="xp">(a)</span> Equivalent resistance of 220 Ω, 1.8 kΩ in parallel? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -138,7 +268,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">7</span> Answer all parts.
+<span class="xq">20</span> Answer all parts.
 
 <span class="xp">(a)</span> Equivalent resistance of 470 Ω, 120 Ω in parallel? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -152,7 +282,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">8</span> Answer all parts.
+<span class="xq">21</span> Answer all parts.
 
 <span class="xp">(a)</span> Equivalent resistance of 68 kΩ, 4.7 kΩ, 330 Ω in parallel? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -166,7 +296,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">9</span> Answer all parts.
+<span class="xq">22</span> Answer all parts.
 
 <span class="xp">(a)</span> Find V~out~.
 <svg class="fig" viewBox="0 0 300 190" width="300" height="190" font-family="Inter,sans-serif" font-size="12">

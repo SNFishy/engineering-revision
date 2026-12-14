@@ -32,4 +32,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Multiplying and dividing powers of ten
+$$(a\times10^m)(b\times10^n) = ab\times10^{m+n} \qquad \frac{a\times10^m}{b\times10^n} = \frac{a}{b}\times10^{m-n}$$
+where $a, b$ coefficients, $m, n$ exponents.
+Use for quick estimates and checking calculator answers.

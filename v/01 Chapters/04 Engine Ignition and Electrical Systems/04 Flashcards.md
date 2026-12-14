@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 4 · Engine Ignition and Electrical Systems · Flashcards
 
 > [!lede]
-> 47 flashcards for chapter 4. Rate each card and it comes back when it is due.
+> 43 flashcards for chapter 4. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -37,7 +37,6 @@ What is meant by “Capacitor” (FAA glossary)?::An electrical component, forme
 What is meant by “Carbon track” (FAA glossary)?::A trail of carbon deposited by an arc across a high-voltage component such as a distributor block. Carbon tracks have a relatively low resistance to the high voltage and can cause misfiring and loss of engine power.
 What is meant by “Ceramic” (FAA glossary)?::Any of several hard, brittle, heat-resistant, noncorrosive materials made by shaping and then firing a mineral, such as clay, at a high temperature.
 What is meant by “Cigarette” (FAA glossary)?::A commonly used name for a spark plug terminal connector used with a shielded spark plug.
-What is meant by “Commutator” (FAA glossary)?::A mechanical rectifier mounted on the armature shaft of a DC generator or motor. It consists of a cylindrical arrangement of insulated copper bars connected to the armature coils. Carbon brushes ride on the copper bars to carry current into or out of the commutator, providing a unidirectional current from a generator or a reversal of current in the motor coils.
 What is meant by “Condenser” (FAA glossary)?::See capacitor.
 What is meant by “Distributor” (FAA glossary)?::A high-voltage selector switch that is geardriven from the shaft of the rotating magnet in a magneto. The distributor rotor picks up the high voltage from the secondary winding of the coil and directs it to high-voltage terminals. From here, it is carried by high-tension ignition leads to the spark plugs.
 What is meant by “E-gap angle” (FAA glossary)?::The position of the rotating magnet in a magneto when the breaker points are timed to open. The E-gap (efficiency gap) angle is several degrees of magnet rotation beyond the magnet’s neutral position. At this point, the magnetic field stress is the greatest, and the change in flux is the greatest, inducing the maximum voltage in the secondary winding.
@@ -57,7 +56,6 @@ What is meant by “Joule” (FAA glossary)?::A measure of energy. In terms of e
 What is meant by “Magnetic field” (FAA glossary)?::The invisible, but measurable, force surrounding a permanent magnet or current-carrying conductor. This field is produced when the orbital axes of the electrons of the atoms in the material are all in alignment.
 What is meant by “Magnetic flux” (FAA glossary)?::Lines of magnetic force that are assumed to leave a magnet at its north end and return to its south end. Lines of flux tend to be as short as possible and cannot cross each other.
 What is meant by “Microprocessor” (FAA glossary)?::A single silicon chip that contains the arithmetic and logic functions of a computer.
-What is meant by “Motor. (verb)” (FAA glossary)?::The act of rotating a turbine engine using the starter, with the ignition system deactivated. An engine is motored to force air through it to purge fuel fumes.
 What is meant by “Neutral position” (FAA glossary)?::The position of the magnet in a magneto when its poles are between the pole shoes and no lines of flux are flowing through the magnetic circuit.
 What is meant by “Permanent magnet” (FAA glossary)?::A piece of hardened steel that has been exposed to a strong magnetizing force which has aligned the spin axes of the electrons surrounding its atoms. The high retentivity of the material causes the electrons to retain their magnetic orientation.
 What is meant by “Pole shoe” (FAA glossary)?::Inward extensions from the field frame of a generator around which the field coils are wound.
@@ -71,12 +69,10 @@ What is meant by “Run in” (FAA glossary)?::A time of controlled operation of
 What is meant by “Secondary winding” (FAA glossary)?::The winding in a magneto or ignition coil that connects to the distributor rotor. The secondary winding is normally made of very small diameter wire and has a large number of turns, typically about 20,000.
 What is meant by “Shielding” (FAA glossary)?::The electrically conductive covering placed around an electrical component to intercept and conduct to ground any electromagnetic energy radiated from the device.
 What is meant by “Short circuit” (FAA glossary)?::A low-resistance connection between two points in an electric circuit.
-What is meant by “Slip ring” (FAA glossary)?::A smooth, continuous ring of brass or copper mounted on the rotor shaft of an electrical generator or alternator. Brushes riding on the smooth surface of the slip ring carry current into and out of the rotor coil.
 What is meant by “Staggered timing” (FAA glossary)?::Ignition timing that causes the spark plug nearest the exhaust valve to fire a few degrees of crankshaft rotation before the spark plug nearest the intake valve.
 What is meant by “Thermal shock” (FAA glossary)?::The sudden change in engine operating temperature that occurs when engine power is suddenly reduced at the same time the airspeed, thus the cooling, is increased. Thermal shock occurs when an aircraft is required to rapidly descend to a lower altitude.
 What is meant by “Timing light” (FAA glossary)?::An indicator light used when timing magnetos to an engine to indicate when the breaker points open. Some timing lights incorporate an oscillator or buzzer that changes its pitch when the points open.
 What is meant by “Toggle” (FAA glossary)?::A T-shaped handle fitted onto the end of a cable used to engage a simple starter with an overrunning clutch.
-What is meant by “Track” (FAA glossary)?::The path followed by a blade segment of a propeller or helicopter rotor in one rotation.
 What is meant by “Transformer” (FAA glossary)?::An electrical component used to change the voltage and current in an AC circuit.
 
 > [!pagefoot]

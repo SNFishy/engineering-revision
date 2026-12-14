@@ -50,9 +50,6 @@ Any of several hard, brittle, heat-resistant, noncorrosive materials made by sha
 ### Cigarette
 A commonly used name for a spark plug terminal connector used with a shielded spark plug.
 
-### Commutator
-A mechanical rectifier mounted on the armature shaft of a DC generator or motor. It consists of a cylindrical arrangement of insulated copper bars connected to the armature coils. Carbon brushes ride on the copper bars to carry current into or out of the commutator, providing a unidirectional current from a generator or a reversal of current in the motor coils.
-
 ### Condenser
 See capacitor.
 
@@ -110,9 +107,6 @@ Lines of magnetic force that are assumed to leave a magnet at its north end and 
 ### Microprocessor
 A single silicon chip that contains the arithmetic and logic functions of a computer.
 
-### Motor. (verb)
-The act of rotating a turbine engine using the starter, with the ignition system deactivated. An engine is motored to force air through it to purge fuel fumes.
-
 ### Neutral position
 The position of the magnet in a magneto when its poles are between the pole shoes and no lines of flux are flowing through the magnetic circuit.
 
@@ -152,9 +146,6 @@ The electrically conductive covering placed around an electrical component to in
 ### Short circuit
 A low-resistance connection between two points in an electric circuit.
 
-### Slip ring
-A smooth, continuous ring of brass or copper mounted on the rotor shaft of an electrical generator or alternator. Brushes riding on the smooth surface of the slip ring carry current into and out of the rotor coil.
-
 ### Staggered timing
 Ignition timing that causes the spark plug nearest the exhaust valve to fire a few degrees of crankshaft rotation before the spark plug nearest the intake valve.
 
@@ -166,9 +157,6 @@ An indicator light used when timing magnetos to an engine to indicate when the b
 
 ### Toggle
 A T-shaped handle fitted onto the end of a cable used to engage a simple starter with an overrunning clutch.
-
-### Track
-The path followed by a blade segment of a propeller or helicopter rotor in one rotation.
 
 ### Transformer
 An electrical component used to change the voltage and current in an AC circuit.

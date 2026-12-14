@@ -32,4 +32,17 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Resistance from resistivity
+$$R = \frac{\rho L}{A}$$
+where $\rho$ resistivity (Ω·m), $L$ length (m), $A$ area (m²).
+Use to find wire resistance; 1 mm² = 10⁻⁶ m².
+
+### Temperature coefficient
+$$R_T = R_{ref}\left[1 + \alpha\,(T - T_{ref})\right]$$
+where $\alpha$ per °C.
+Use to correct resistance for temperature.
+
+### Breakdown voltage
+$$V_{bd} = E_{bd}\times d$$
+where $E_{bd}$ dielectric strength (kV/mm), $d$ thickness (mm).
+Use to estimate insulation limits.

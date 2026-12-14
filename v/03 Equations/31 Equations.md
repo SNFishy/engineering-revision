@@ -32,4 +32,17 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Terminal voltage
+$$V = E - Ir$$
+where $E$ open-circuit EMF, $I$ load current, $r$ internal resistance.
+Use to find voltage under load.
+
+### Capacity and run time
+$$t \approx \frac{C_{Ah}}{I}$$
+where $C_{Ah}$ capacity (A·h), $I$ current (A).
+Use for a rough run-time estimate (less at high currents).
+
+### Stored energy
+$$W = V\times C_{Ah}$$
+where $W$ in W·h.
+Use to compare batteries.

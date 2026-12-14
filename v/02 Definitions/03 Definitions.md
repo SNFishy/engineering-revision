@@ -41,9 +41,6 @@ A component in the exhaust system of a turbojet or turbofan engine used to incre
 ### Augmentor tube
 A long, specially shaped stainless steel tube mounted around the exhaust tail pipe of a reciprocating engine. As exhaust gases flow through the augmentor tube, they produce a low pressure in the engine compartment that draws in cooling air through the cylinder fins.
 
-### Baffle
-A thin sheet metal shroud or bulkhead used to direct the flow of cooling air between and around the cylinder fins of an air-cooled reciprocating engine.
-
 ### Boost
 A term for manifold pressure that has been increased above the ambient atmospheric pressure by a supercharger.
 
@@ -59,9 +56,6 @@ The solid carbon residue left when all volatile parts of a mineral oil have been
 ### Collector ring
 A ring made of thin corrosion-resistant steel tubing that encircles a radial engine and collects exhaust gases from each cylinder. The ring ends with a connection to the exhaust tail pipe.
 
-### Cowling
-The removable cover that encloses an aircraft engine.
-
 ### Critical altitude
 The altitude above which a reciprocating engine will no longer produce its rated horsepower with its throttle wide open.
 
@@ -73,9 +67,6 @@ The opening at the rear of the exhaust pipe.
 
 ### Mach number
 The ratio of the speed of an object through the air to the speed of sound under the same atmospheric conditions. An object traveling at the speed of sound is traveling at Mach one (M1.0).
-
-### Nacelle
-An enclosed compartment, normally in the leading edge of the wing, in which an aircraft engine is mounted.
 
 ### Overboost
 A condition of excessive manifold pressure in a reciprocating engine. Overboosting occurs when the supercharger is operated at too high a speed.

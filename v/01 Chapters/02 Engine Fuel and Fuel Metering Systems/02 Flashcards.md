@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 2 · Engine Fuel and Fuel Metering Systems · Flashcards
 
 > [!lede]
-> 44 flashcards for chapter 2. Rate each card and it comes back when it is due.
+> 40 flashcards for chapter 2. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -52,12 +52,10 @@ What is meant by “Flameout” (FAA glossary)?::A condition of turbine engine o
 What is meant by “Float carburetor” (FAA glossary)?::A fuel metering device that uses a floatactuated needle valve to maintain fuel level slightly below the edge of the discharge nozzle.
 What is meant by “Flow divider (reciprocating engine)” (FAA glossary)?::The valve in an RSA fuel injection system that divides the fuel from the fuel control unit and distributes it to all of the cylinders. It compares with the manifold valve in a Teledyne-Continental fuel injection system.
 What is meant by “Flow divider (turbine engine)” (FAA glossary)?::A component in a turbine engine fuel system that routes all of the fuel to the primary nozzles or primary orifices when starting the engine or when the rpm is low. When the engine speed builds up, the flow divider shifts and opens a passage to send the majority of the fuel to the secondary nozzles or orifices.
-What is meant by “Governor” (FAA glossary)?::A control used to automatically change the pitch of a constant speed propeller to maintain a constant engine rpm as air loads vary in flight.
 What is meant by “Hydromechanical” (FAA glossary)?::Any device that combines fluid pressures with mechanical actions to achieve a desired result. In a hydromechanical fuel control used for a turbine engine, hydraulic servos are used in conjunction with the mechanical linkages.
 What is meant by “Lean mixture” (FAA glossary)?::A air/fuel mixture that contains more than 15 parts of air to 1 part of fuel, by weight.
 What is meant by “Manifold valve” (FAA glossary)?::See flow divider (reciprocating engine).
 What is meant by “Micron” (FAA glossary)?::A measurement used to identify the size of particles trapped by filters. One micron is a micro meter, or one millionth of a meter. It is 0.000039 inch.
-What is meant by “N1” (FAA glossary)?::A symbol representing the rotational speed of the lowpressure compressor in a dual-spool gas turbine engine.
 What is meant by “Poppet valve” (FAA glossary)?::A T-shaped valve with a circular head. Poppet valves are used to cover the intake and exhaust openings in the cylinder head of a reciprocating engine. The valves are held closed by one or more coil springs and are opened by a cam lobe or a rocker arm pushing on the end of the valve stem.
 What is meant by “Positive-displacement pump” (FAA glossary)?::A fluid pump that moves a specific volume of fluid each time it rotates. Spur-gear pumps, gerotor pumps, and vane pumps are all positivedisplacement pumps.
 What is meant by “Pressure” (FAA glossary)?::A measure of force applied uniformly over a given unit of surface area.
@@ -67,12 +65,10 @@ What is meant by “Rich blowout” (FAA glossary)?::A condition in which the fi
 What is meant by “Rich mixture” (FAA glossary)?::A air/fuel mixture that contains less than 15 parts of air to 1 part of fuel, by weight.
 What is meant by “Springback” (FAA glossary)?::A condition in the rigging of an aircraft engine control in which the stop at the engine is reached before the stop in the flight deck. The flight deck control moves slightly after the stop in the engine is reached, and when it is released, it springs back slightly.
 What is meant by “Stoichiometric mixture” (FAA glossary)?::The air/fuel mixture ratio that, when burned, leaves no uncombined oxygen nor any free carbon. It releases the maximum amount of heat, and therefore produces the highest exhaust gas temperature. A stoichiometric mixture of gasoline and air contains 15 pounds of air for 1 pound of gasoline.
-What is meant by “Surge” (FAA glossary)?::A condition of unstable airflow, through the compressor of a gas turbine engine, in which the compressor blades have an excessive angle of attack. Surge usually affects an entire stage of compression.
 What is meant by “Throttle” (FAA glossary)?::The control in an aircraft that regulates the power or thrust the pilot wants the engine to produce.
 What is meant by “Updraft carburetor” (FAA glossary)?::A carburetor that mounts on the bottom of a reciprocating engine. Air entering the engine flows upward through the carburetor.
 What is meant by “Vapor lock” (FAA glossary)?::A condition of fuel starvation that can occur in a reciprocating engine fuel system. If the fuel in the line between the tank and carburetor is heated enough for the fuel to vaporize, a bubble will form in the line. If the vapor pressure of the bubble is high enough, it will block the fuel and keep it from flowing to the engine.
 What is meant by “Vaporize” (FAA glossary)?::The changing of a liquid into a vapor.
-What is meant by “Viscosity” (FAA glossary)?::The resistance of a fluid to flow. Viscosity is the stiffness of the fluid, or its internal friction.
 What is meant by “Volatile memory” (FAA glossary)?::Computer memory that is lost when the power to the computer is turned off.
 What is meant by “Volatility” (FAA glossary)?::The characteristic of a liquid that relates to its ability to vaporize or change into a gas.
 

@@ -37,8 +37,38 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 36})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[36 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> When a capacitor or inductor is switched, voltages and currents change exponentially with a time constant τ = RC or τ = L/R: after one τ the change is 63.2% complete and after five τ it is effectively finished.
+
+## Electrical transients (16.1)
+- A [[36 Definitions#Transient|transient]] is the short period after a switch operates while a reactive component charges or discharges.
+
+## Capacitor transient (16.2)
+- Charging through R: capacitor voltage rises from 0 towards the supply, fast at first then slower; current starts at $E/R$ and falls to zero.
+- A discharged capacitor at the instant of switching acts like a **short**; a fully charged one acts like an **open** circuit.
+
+## Inductor transient (16.3)
+- Current through an inductor rises towards $E/R$ exponentially; the inductor voltage starts at the full supply and falls to zero.
+- At the instant of switching an inductor acts like an **open** (no current yet); after five τ it acts like a **short** (just wire).
+
+## Voltage and current calculations (16.4)
+- [[36 Definitions#Time constant|Time constant]] $\tau = RC$ (capacitors) or $\tau = L/R$ (inductors), in seconds.
+- Universal formula: $\text{Change} = (\text{Final} - \text{Start})\left(1 - e^{-t/\tau}\right)$, and value = Start + Change.
+- After 1τ: 63.2%; 2τ: 86.5%; 3τ: 95%; 4τ: 98.2%; 5τ: 99.3%.
+
+## Why L/R and not LR? (16.5)
+- More resistance makes an RC circuit slower (less current to charge C) but an RL circuit **faster** (the final current $E/R$ is smaller, so it is reached sooner). Hence $\tau = L/R$.
+
+## Complex circuits (16.6–16.7)
+- For a network, find the [[36 Definitions#Thévenin resistance|Thévenin resistance]] seen by the C or L and use that R in τ. Start and final values come from the circuit before switching and after a long time.
+
+## Solving for unknown time (16.8)
+- Rearrange: $t = -\tau\ln\left(1 - \dfrac{\text{Change}}{\text{Final} - \text{Start}}\right)$, or $t = \tau \ln\dfrac{\text{Final}-\text{Start}}{\text{Final}-\text{value}}$.
+
+> [!mistake] Common mistakes
+> - Using $\tau = LR$. It is $L/R$.
+> - Using the wrong R: it must be the resistance seen by the capacitor or inductor (Thévenin).
+> - Forgetting the start value when the capacitor is not initially empty.
 
 > [!pagefoot]
 > [[36 Source Notes|← Source notes]] [[36 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

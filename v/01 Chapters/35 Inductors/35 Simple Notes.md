@@ -37,8 +37,33 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 35})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[35 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> An inductor stores energy in its magnetic field and opposes changes in current, with voltage $v = L\,di/dt$; its inductance depends on turns, core material, area and length, and inductors combine like resistors.
+
+## Magnetic fields and inductance (15.1)
+- A coil's own changing current changes its flux, which induces a voltage that opposes the change ([[35 Definitions#Self-inductance|self-inductance]]). That opposing voltage is the "back EMF".
+- [[35 Definitions#Inductance|Inductance]] L is measured in henries (H). Energy stored $W = \tfrac12 LI^2$.
+- Opening a switch on an inductor forces the current to collapse quickly, so a huge voltage spike appears (the basis of ignition coils, and why relays need flyback diodes).
+
+## Inductors and calculus (15.2)
+- $v = L\dfrac{di}{dt}$: voltage appears only while current is **changing**. Steady DC → no voltage across an ideal inductor (it acts as a wire).
+- The current through an inductor cannot change instantly.
+
+## Factors affecting inductance (15.3)
+- $L = \dfrac{N^2\mu A}{l}$: inductance rises with the **square** of turns, with core permeability and area, and falls with coil length.
+- Iron cores raise L but can saturate; air cores are linear.
+
+## Series and parallel inductors (15.4)
+- With no mutual coupling, series inductors **add** and parallel inductors combine with reciprocals, exactly like resistors.
+
+## Practical considerations (15.5)
+- Real inductors have winding resistance, capacitance between turns, saturation current ratings and losses in the core.
+- Inductors are often called chokes when used to block AC or smooth current.
+
+> [!mistake] Common mistakes
+> - Expecting a voltage across an inductor with steady current.
+> - Forgetting the N² in the inductance formula (doubling turns gives four times L).
+> - Breaking inductive current without a path, which causes destructive spikes.
 
 > [!pagefoot]
 > [[35 Source Notes|← Source notes]] [[35 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

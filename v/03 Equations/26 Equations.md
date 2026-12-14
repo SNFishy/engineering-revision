@@ -32,4 +32,17 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Voltage divider
+$$E_n = E_T\,\frac{R_n}{R_T}$$
+where $E_n$ voltage across $R_n$, $R_T$ total series resistance.
+Use for unloaded series resistor chains.
+
+### Current divider
+$$I_n = I_T\,\frac{R_T}{R_n} \qquad I_1 = I_T\,\frac{R_2}{R_1+R_2}$$
+where $R_T$ total parallel resistance.
+Use to split a known total current between parallel branches.
+
+### Kirchhoff's laws
+$$\sum_{\text{loop}} E = 0 \qquad \sum_{\text{node}} I = 0$$
+where signs follow a chosen direction.
+Use to write equations for any circuit.

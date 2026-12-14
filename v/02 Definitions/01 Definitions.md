@@ -44,9 +44,6 @@ Active clearance control. A system for controlling the clearance between tips of
 ### Accessory end
 The end of a reciprocating engine on which many of the accessories are mounted. Also, called the antipropeller end.
 
-### Accumulator
-A hydraulic component that stores a non-compressible fluid, such as oil, under pressure. An accumulator has two compartments separated by a flexible or movable partition with one compartment containing compressed air. When oil is pumped into the other compartment, the partition moves over, further compressing the air which holds pressure on the oil.
-
 ### AD (ashless dispersant) oil
 A mineral-based lubricating oil used in reciprocating engines. This oil does not contain any metallic ash-forming additives, but has additives that disperse the contaminants and hold them in suspension until they can be removed by filters.
 
@@ -89,12 +86,6 @@ Aircraft built by individuals as a hobby rather than by factories as commercial 
 ### Analog indicator
 An indicator that shows the value of the parameter being measured by a number marked on a graduated dial aligned with a movable pointer.
 
-### Angle of attack
-The acute angle between the chordline of a propeller blade and the relative wind. The angle of attack is affected by both the engine rpm and the forward speed of the aircraft.
-
-### Annual inspection
-A complete inspection of the airframe and powerplant required for FAA-certificated aircraft operating under 14 CFR part 91 General Operating and Flight Rules, and not on one of the authorized special inspection programs. An annual inspection must be conducted every 12 calendar months, and it must be conducted by an aviation maintenance technician who holds an Airframe and Powerplant rating and an Inspection Authorization. The scope of an annual inspection is the same as that of a 100-hour inspection.
-
 ### Annular duct
 A duct, or passage, that surrounds an object. The annular fan-discharge duct surrounds the core engine.
 
@@ -103,9 +94,6 @@ A ring-shaped orifice, normally one that surrounds another orifice.
 
 ### Annunciator panel
 A panel of warning lights visible to the flight crew. The lights are identified by the name of the system they represent and are often covered with colored lenses. Red lights indicate a dangerous condition and green indicate a safe condition.
-
-### Anti-icing
-Prevention of the formation of ice on a surface.
 
 ### Anti-propeller end
 The end of a reciprocating engine that does not attach to the propeller. Also called the accessory end.
@@ -191,9 +179,6 @@ A flat, spiral-wound spring made of two strips of metal laid side-by-side and we
 ### Bimetallic strip
 A metal strip made of two different types of metal fastened together side by side. When heated, the two metals expand different amounts and the strip warps or bends.
 
-### Blade
-The component of a propeller that converts the rotation of the propeller shaft into thrust. The blade of a propeller corresponds to the wing of an airplane.
-
 ### Blisk
 A turbine wheel machined from a single slab of steel. The disc and blades are an integral unit.
 
@@ -205,9 +190,6 @@ Brake mean effective pressure. The average pressure inside the cylinder of a rec
 
 ### Borescope
 An inspection tool for viewing the inside of a turbine engine without disassembling it. The instrument consists of a light, mirror, and magnifying lens mounted inside a small-diameter tube that is inserted into a turbine engine through borescope inspection ports.
-
-### Bourdon tube
-The major component in a gage-pressure measuring instrument. It is a thin-wall metal tube that has an elliptical cross section and is formed into a curve. One end of the tube is sealed and connected to an arm that moves the pointer across the instrument dial, and the open end is anchored to the instrument case. The pressure to be measured is directed into the open end, which causes the elliptical cross section to become more circular. As the cross section changes, the curve straightens and moves the pointer over the dial by an amount proportional to the amount of pressure.
 
 ### Brayton cycle
 The constant-pressure cycle of energy transformation used by gas turbine engines. Fuel is sprayed into the air passing through the engine and burned. Heat from the burning air/fuel mixture expands the air and accelerates it as it moves through the engine. The Brayton cycle is an open cycle in that the intake, compression, combustion, expansion, and exhaust events all take place at the same time, but in different locations within the engine.
@@ -230,9 +212,6 @@ See combustor.
 ### Bypass ratio
 The ratio of the mass of air moved by the fan to the mass of air moved by the core engine.
 
-### Calendar month
-The measurement of time used by the FAA for inspection and certification purposes. One calendar month from a given date extends from that date until midnight of the last day of that month.
-
 ### Cam
 An eccentric, or lobe, on a rotating shaft that changes rotary motion into linear motion. A cam is mounted on the magnet shaft in a magneto to push upward on the insulated breaker point to separate, or open, the points when the magnet is in a particular location.
 
@@ -248,14 +227,8 @@ A type of combustor used in some large turbojet and turbofan engines. It consist
 ### Capacitance afterfiring
 The continuation of the spark across the gap in a shielded spark plug after the air/fuel mixture in the cylinder is ignited. Afterfiring is caused by the return of electrical energy stored in the capacitance of the shielded ignition leads. Capacitance afterfiring is eliminated by the use of a resistor in the spark plug.
 
-### Capillary tube
-A glass or metal tube with a tiny inside diameter. Capillary action causes the fluid to move within the tube.
-
 ### Carbon pile voltage regulator
 A voltage regulator for a high output DC generator that uses a stack of pure carbon discs for the variable resistance element. A spring holds pressure on the stack to reduce its resistance when the generator output voltage is low. This allows maximum field current to flow. The field from an electro-magnet, whose strength varies directly with the generator voltage, opposes the spring to loosen the stack and increase its resistance when the generator voltage needs to be decreased. The increased resistance decreases the field current and reduces the output voltage.
-
-### Cartridge starter
-A self-contained starter used on some military aircraft. A cartridge similar in size to a shotgun shell is ignited in the starter breech. The expanding gases drive a piston attached to a helical spline that converts the linear movement of the piston into rotary motion to rotate the crankshaft.
 
 ### Cascade effect
 The cumulative effect that occurs when the output of one series of components serves as the input to the next series.
@@ -281,9 +254,6 @@ Reciprocating engine cylinders with hard chromium-plated walls. The surface of t
 ### Cheek (crankshaft)
 The offset portion of a crankshaft that connects the crankpin to the main bearing journals.
 
-### Chip detector
-A component in a lubrication system that attracts and holds ferrous metal chips circulating with the engine oil. Some chip detectors are part of an electrical circuit. When metal particles short across the two contacts in the detector, the circuit is completed, and an annunciator light is turned on to inform the flight crew that metal particles are loose in the lubrication system.
-
 ### Choke of a cylinder
 The difference in the bore diameter of a reciprocating engine cylinder in the area of the head and in the center of the barrel.
 
@@ -292,9 +262,6 @@ A cylinder of a reciprocating engine that is ground so that its diameter at the 
 
 ### Choke nozzle
 A nozzle in a gas turbine engine that limits the speed of gases flowing through it. The gases accelerate until they reach the speed of sound, and a normal shock wave forms that prevents further acceleration.
-
-### Chordline
-An imaginary line, passing through a propeller blade, joining the leading and trailing edges.
 
 ### Circular magnetism
 A method of magnetizing a part for magnetic particle inspection. Current is passed through the part, and the lines of magnetic flux surround it. Circular magnetism makes it possible to detect faults that extend lengthwise through the part.
@@ -419,14 +386,8 @@ The performance specifications of a turbine engine observed and recorded by the 
 ### DC. Direct current
 Electrical current in which the electrons always flow in the same direction.
 
-### Deaerator
-A component in a turbine engine lubrication system that removes air from the scavenged oil before it is returned to the tank.
-
 ### DeHaviland DH-4
 An English designed observation airplane built in large quantities in the united States during World War I. After the war, surplus DH-4s were used for carrying the U.S. Mail.
-
-### Deicing
-The removal of ice that has formed on a surface.
 
 ### Density altitude
 The altitude in standard air at which the density is the same as that of the existing air.
@@ -455,9 +416,6 @@ Differential pressure.
 ### Droop
 A progressive decrease in RPOM with load in a gas turbine engine whose speed is governed with a fly-weighttype governor in the fuel control. As the load increases, the pilot valve drops down to meter more fuel. The lower position of the valve decreases the compression of the speeder spring and allows the flyweights to assume an on-speed position at a lower rpm.
 
-### Dry-sump engine
-An engine that carries its lubricating oil supply in a tank external to the engine.
-
 ### Dual-spool gas turbine engine
 An axial-flow turbine engine that has two compressors, each driven by its own stage or stages of turbines.
 
@@ -478,9 +436,6 @@ A chamber in a turbine engine into which the scavenged oil is returned. Entraine
 
 ### Dynamometer
 A device used to measure the amount of torque being produced by an engine. The drive shaft of the engine is loaded with either an electric generator or a fluid pump, and the output of the generator or pump is measured and converted into units of torque. Torque at a specific rpm can be converted into brake horsepower.
-
-### Effective pitch
-The actual distance a propeller advances in one revolution through the air.
 
 ### Electrical potential
 The electrical force caused by a deficiency of electrons in one location and an excess of electrons in another. Electrical potential is measured in volts.
@@ -545,9 +500,6 @@ A covering of fire-resistant fabric used to protect flexible fluid lines that ar
 ### Flame tubes
 Small-diameter metal tubes that connect cantype combustors in a turbine engine to carry the ignition flame to all of the combustion chambers. The British call combustion liners flame tubes.
 
-### Flash point
-The temperature to which a liquid must be raised for it to ignite, but not continue to burn when a flame is passed above it.
-
 ### Flashing the field
 A maintenance procedure for a DC generator that restores residual magnetism to the field frame, A pulse of current from a battery is sent through the field coils in the direction in which current normally flows. The magnetic field produced by this current magnetizes the steel frame of the generator.
 
@@ -590,14 +542,8 @@ While these documents are no longer published, they are still available at www.f
 ### General aviation
 A term used to describe the total field of aviation operation except the military and airlines.
 
-### Geometric pitch
-The distance a propeller would advance in one revolution if it were rotating in a solid.
-
 ### Geopotential of the tropopause
 The point in the standard atmosphere where the temperature stops dropping and becomes constant. This is the tropopause, or the dividing line between the troposphere and the stratosphere.
-
-### Gerotor pump
-A form of constant-displacement pump that uses an external-tooth drive gear that meshes with and drives an internal-tooth gear that has one more space for a tooth than there are teeth on the drive gear. Both gears turn inside a close-tolerance housing. As the gears rotate, fluid flows between the teeth that are beginning to un-mesh, and is carried around the pump as the space continues to open up. On the discharge side of the pump, the teeth becomes smaller, fluid is forced out of the pump.
 
 ### Glass flight deck
 An aircraft instrument system that uses a few color cathode-ray-tube displays to replace a large number of mechanically actuated instruments.
@@ -662,9 +608,6 @@ A turbine engine lubricating system in which the oil cooler is located in the pr
 ### HRD fire extinguisher
 A fire extinguisher that carries the extinguishing agent in a sealed sphere or cylinder. When the agent-discharged switch is closed, an ignited powder charge drives a cutter through a frangible disc which releases the agent. The entire contents of the container is emptied in much less than a second.
 
-### Hub (propeller component)
-The high-strength component inside a propeller that attaches the blades to the engine propeller shaft.
-
 ### Hybrid compressor engine
 A gas turbine engine that has both centrifugal and axial-flow compressors.
 
@@ -689,23 +632,11 @@ A reciprocating engine with all of the cylinders arranged in a straight line.
 ### Inductive reactance
 An opposition to the flow of AC or changing DC caused by inductance in the circuit. Inductive reactance, whose symbol is XL, causes a voltage drop, but it does not use power nor produce heat.
 
-### Inertia
-The tendency of a body to resist acceleration. A body at rest will remain at rest or a body in motion will stay in motion in a straight line unless acted on by an outside force.
-
-### Inertia starter
-A starter for a large reciprocating engine that uses energy stored in a rapidly spinning flywheel to turn the crankshaft.
-
 ### Inlet guide vanes
 A set of stator vanes in front of the first stage of compression in a gas turbine engine. The inlet guide vanes deflect the air entering the compressor in the correct direction for optimum operation. Inlet guide vanes may be fixed, or their angle may be controlled hydraulically by fuel from the fuel control.
 
 ### Integral fuel tank
 An aircraft fuel tank made by sealing off part of the structure so fuel can be carried in the structure itself.
-
-### Internal-combustion engine
-A form of heat engine in which the fuel and air mixture is burned inside the engine to heat and expand the air so it can perform useful work.
-
-### Interpole
-A field pole in a compound-wound DC generator used to minimize armature reaction. Interpoles are located between each of the regular field poles, and their coils are in series with the armature winding so all of the armature current flows through them. The magnetic field produced by the interpole coils cancels the distortion caused by the armature field and allows the brushed to remain in the neutral plane where there is no potential difference between the commutator segments. Keeping the brushes in the neutral plane minimizes sparking.
 
 ### Inverted engine
 An inline or V-engine in which the cylinders are mounted below the crankshaft.
@@ -739,9 +670,6 @@ A type of air and/or seal used around the main –shaft bearings in a gas turbin
 
 ### Laser tachometer
 A highly accurate tachometer that shines a laser beam on a rotating element that has reflective tape or a contrasting mark. The reflected laser beam is converted into electrical pulses which are counted and displayed on a monitoring instrument.
-
-### Last-chance oil filter
-A small filter installed in the oil line to the bearing jet in a gas turbine engine. This filter traps any contaminants that have passed the main filter and holds them until the engine is disassembled for overhaul.
 
 ### LCD
 Liquid crystal display. A digital display that consists of two sheets of glass separated by a sealed-in, normally transparent liquid crystal material. The outer surface of each glass sheet has a transparent conductive coating with the viewing side etched into character-forming segments with leads going to the edges of the display. A voltage applied between the front and back coatings disrupts the orderly arrangement of molecules and causes the liquid to darken so that light cannot pass through it. The segment to which the voltage is applied appears as black against a reflected background.
@@ -779,9 +707,6 @@ A small postcardlike form (FAA Form 8330) used by repair stations, maintenance s
 ### Magnesyn system
 The registered trade name of a remote indicating instrument system. A Magnesyn system uses a permanent magnet as its rotor and a toroidal coil excited by 400-hertz AC as its stator. A small magnet in the center of the indicator coil follows the movement of a larger magnet in the transmitter coil.
 
-### Mandrel
-A precision steel bar on which a propeller is mounted for balancing. The mandrel is placed across two perfectly level knife-edge plates, and the propeller is allowed to rotate until it stops with its heavy point at the bottom.
-
 ### MAP. Manifold absolute pressure
 The absolute pressure that exists within the induction system of a reciprocating engine. It is the MAP that forces air into the cylinders of the engine. MAP is commonly called manifold pressure.
 
@@ -793,9 +718,6 @@ The material that bonds the fibers together in an advanced composite structure. 
 
 ### Medium-bypass ratio engine
 A turbofan engine whose bypass ratio is between 2:1 and 4:1.
-
-### MEK
-Methul ethyl ketone. A volatile, water soluble, organic chemical compound that is used as a solvent to remove oily contaminants from ignition system components.
 
 ### Methanol
 Alcohol made from wood.
@@ -812,17 +734,11 @@ An instrument that measures electrical current in units of thousandths of an amp
 ### Millibar
 A unit of pressure in the metric system. One bar is a pressure of 14.5 psi, or 29.52 in. Hg. One millibar is one thousandth of a bar, or 0.01469 psi, or 0.02952 in. Hg.
 
-### Minor alteration
-Any alteration that does not fit the definition of a major repair. See major repair.
-
 ### Momentum
 A force caused by the inertia of a moving body as it tries to keep the object moving in the same direction, at the same speed.
 
 ### Multiple-can combustor
 A combustor used in a gas turbine engine that consists of a series of individual burner cans, each made of an inner liner and an outer case. The individual cans are arranged around the periphery of a centrifugal compressor. Hot gases flow directly from the cans into the turbine.
-
-### N2
-A symbol representing the rotational speed of the highpressure compressor in a dual-spool gas turbine engine.
 
 ### NACA
 National Advisory Committee for Aeronautics. This organization, dedicated to the technical development of aviation, has been superseded by NASA.
@@ -872,9 +788,6 @@ The portion of an automobile speedometer that indicates the distance traveled.
 ### Offset throw (crankshaft design)
 Crank arms on a reciprocating engine crankshaft. The arms, or throws, to which the connecting rods and pistons are attached are offset from the center of the crankshaft to move the pistons in and out of the cylinder. The amount of the offset determines the stroke of the engine.
 
-### Oil analysis
-A method of measuring the contents in parts per million of various chemical elements in oil. A sample of the oil is burned in an electric arc, and the resulting light is analyzed with a spectroscope which identifies the chemical elements in the oil and gives an indication of the amount of each element. This type of oil analysis is called a spectrometric oil analysis program, or SOAP.
-
 ### Oil dilution
 A method of temporarily decreasing the viscosity of the lubricating oil to make it possible to start a reciprocating engine when the temperature is very low. Before shutting the engine down, enough gasoline from the fuel system is mixed with the lubricating oil in the engine to dilute it so the starter can turn the engine over when the oil is cold and viscous. When the engine starts and the oil warms up, the gasoline evaporates.
 
@@ -883,9 +796,6 @@ A type of roller bearing installation in a gas turbine engine in which the outer
 
 ### On-condition maintenance
 A maintenance program that closely monitors the operating condition of an engine and allows major repairs or replacements to be made when engine performance deteriorates to a specific level.
-
-### On-speed condition
-The speed condition in which the engine is turning at the rpm for which the propeller governor is set.
 
 ### One-hundred-hour inspection
 An inspection required by 14 CFR part 91, section 91.409 for FAA-certificated aircraft operated for hire or used for flight instruction for hire. A 100-hour inspection is identical in content to an annual inspection, but can be conducted by an aviation maintenance technician who holds an Airframe and Powerplant rating, but does not have an Inspection Authorization. See 14 CFR part 43, Appendix D for list of the items that must be included in an annual or 100-hour inspection.
@@ -898,12 +808,6 @@ An electronic device that produces, modulates, or senses electromagnetic radiati
 
 ### Otto cycle
 The constant-volume cycle of energy transformation used by reciprocating engines. A mixture of fuel and air is drawn into the cylinder as the piston moves to the bottom of its stroke. The mixture is compressed as the piston moves upward in the cylinder, and when the piston is near the top of its stroke, the mixture is electrically ignited and burns. The burning mixture heats and expands the air inside the cylinder and forces the piston down, performing useful work. The piston then moves back up, forcing the burned gases out of the cylinder.
-
-### Overrunning clutch
-A type of clutch that couples an input shaft with an output shaft. When the input shaft is driven, the output shaft rotates with it. When the output shaft is driven, the output shaft rotates with it. But when the output shaft is driven, the input shaft does not turn.
-
-### P-lead
-Primary lead. The wire that connects the primary winding of a magneto to the ignition switch. The magneto is turned off by grounding its P-lead.
 
 ### Pascal
 The unit of pressure produced when one newton of force acts uniformly over an area of one square meter. One pascal is equal to 14.503 ∙ 10-5 (0.00014503) psi. The kilopascal (kPa) is easier to manipulate. 1 kPa = 1,000 Pa = 0.14503 psi.
@@ -932,20 +836,8 @@ The sequence with which the output phases of a three-phase generator are connect
 ### Pi (π) filter
 An electronic filter used to prevent radio frequency energy produced in the ignition exciter from feeding back into the aircraft electrical system. The filter is made of an inductor with a capacitor on its input and output. The name is derived from the resemblance of the three components on a schematic diagram to the Greek letter pi (π).
 
-### Pinion
-A small gear that meshes with and drives a larger gear.
-
 ### Piston (reciprocating engine component)
 The movable plug inside the cylinder of a reciprocating engine. The piston moves in and out to compress the air/fuel mixture and to transmit the force from the expanding gas in the cylinder to the crankshaft.
-
-### Pitch angle
-The angle between the chordline of a propeller blade and the plane of rotation. See blade angle.
-
-### Pitch distribution
-The gradual change in pitch angle of a propeller blade from the root to the tip.
-
-### Plane of rotation
-The plane in which a propeller blade rotates. The plane of rotation is perpendicular to the propeller shaft.
 
 ### Planetary gears
 A type of large-ratio reduction gearing. A series of small planetary gears are mounted on a spider attached to the output shaft. The planetary gears rotate between a fixed sun gear and a driven ring gear.
@@ -977,9 +869,6 @@ A precision measuring instrument used to measure the depth of the hone marks in 
 ### Prony brake
 An instrument used to measure the amount of horsepower an engine is delivering to its output shaft. The engine is operated at a specific rpm, and a brake is applied to its output shaft. The amount of torque applied to the brake is measured, and this, with the rpm, is converted into brake horsepower.
 
-### Propeller
-A device for propelling an aircraft that has blades on an engine-driven shaft and that, when rotated, produces by its action on the air, a thrust approximately perpendicular to its plane of rotation. It includes control components normally supplied by its manufacturer, but does not include main and auxiliary rotors or rotating airfoils of engines.
-
 ### PropFan engine
 The registered trade name by Hamilton Standard of an ultra-high-bypass turbine engine. See UHB engine.
 
@@ -995,9 +884,6 @@ A type of air-breathing reaction engine used during World War II to power jet-pr
 ### Pusher engine
 An engine installed with the propeller facing the rear of the aircraft. Thrust produced by the propeller mounted on a pusher engine pushes rather than pulls the aircraft.
 
-### Pusher propeller
-A propeller installed on an aircraft engine so that it faces the rear of the aircraft. Thrust from the propeller pushes rather than pulls the aircraft.
-
 ### PV diagram
 A diagram showing the relationship between the volume of a cylinder and the pressure during a cycle of engine operation.
 
@@ -1012,9 +898,6 @@ A form of reciprocating engine in which the cylinders radiate out from a small c
 
 ### Radial-inflow turbine
 A turbine, similar in appearance to a centrifugal compressor rotor. Radial-inflow turbines are used to drive the compressor in reciprocating engine turbochargers and some of the smaller APU turbine engines. Hot gases flow into the turbine from its outside rim, then radially inward through the vanes and out of the turbine at its center.
-
-### Ram air
-Air whose pressure has been increased by the forward motion of the aircraft. Ram air pressure is the same as pitot pressure.
 
 ### Ram drag
 The loss of thrust produced by a turbojet or turbofan engine caused by the increase of velocity of air entering the engine. Ram drag is the difference between gross thrust and net thrust.
@@ -1091,12 +974,6 @@ A form of reciprocating engine used in some early aircraft. The crankshaft is ri
 ### Rotating combustion (RC) engine
 A form of internal combustion engine in which a rounded, triangular-shaped rotor with sliding seals at the apexes forms the combustion space inside an hourglass-shaped chamber. Expanding gases from the burning air/fuel mixture push the rotor around and turn a geared drive shaft in its center. The RC engine was conceived in Germany by Felix Wankel in 1955.
 
-### Run up
-A procedure in which an aircraft engine is operated on the ground to determine its condition and performance.
-
-### SAE
-Society of Automotive Engineers. A professional organization that has formulated standards for the automotive and aviation industries.
-
 ### Safety gap
 A location in a magneto that allows a spark to jump to ground from the secondary circuit before the voltage rises high enough to damage the secondary insulation.
 
@@ -1118,14 +995,8 @@ Supersonic combustion ramjet. A special type of ramjet engine whose fuel can be 
 ### Sea-level boosted engine
 A reciprocating engine that has had its sea-level rated horsepower increased by supercharging. This is the same as a ground-boosted engine.
 
-### Self-accelerating speed
-The speed attained by a gas turbine engine during start-up that allows it to accelerate to its normal idling speed without assistance from the starter.
-
 ### Semiconductor transducer
 A piezoelectric crystal that converts input energy of one form, such as pressure, into output energy of another, such as an electrical signal.
-
-### Series-wound motor
-An electric motor with field coils connected in series with the armature.
 
 ### Servo system
 A type of automatic control system in which part of the output is fed back into the input.
@@ -1145,9 +1016,6 @@ A type of axial-flowcompressor gas turbine engine that has only one rotating ele
 ### Skin radiator
 A type of radiator used on some early liquidcooled racing airplanes. The radiator was made of two thin sheets of brass, slightly separated so the heated coolant could flow between them. Skin radiators were mounted on the surface of the wing, on the sides of the fuselage, or on the floats of seaplanes. Air flowing over the smooth surface of the radiator removed heat from the coolant.
 
-### Slip (propeller specification)
-The difference between the geometric and effective pitch of a propeller.
-
 ### Slow-blow fuse
 A special type of electrical circuit protection device that allows a momentary flow of excess current, but opens the circuit if the excessive flow is sustained.
 
@@ -1157,17 +1025,11 @@ Spool-shaped sheet metal plugs installed in the hollow throws of some engine cra
 ### Sound suppressor
 The airframe component that replaces the turbine engine tail pipe. It reduces the distance the sounds made by the exhaust gases propagate by converting lowfrequency vibrations.
 
-### Specific gravity
-The ratio of the density of a material to the density of pure water.
-
 ### Specific weight
 The ratio of the weight of an aircraft engine to the brake horsepower it develops.
 
 ### Spline
 Parallel slots cut in the periphery of a shaft, parallel to its length. Matching slots, cut into the hub or wheel that fits on the shaft, lock the shaft into the device to transmit torque.
-
-### Sprag clutch
-A freewheeling, nonreversible clutch that allows torque to be applied to a driven unit in one direction only.
 
 ### Spur-gear pump
 A form of constant-displacement fluid pump that uses two meshing spur-gears mounted in a close fitting housing. Fluid is taken into the housing where it fills the space between the teeth of the gears and is carried around the housing as the gears rotate. On the discharge side of the pump, the teeth of the two gears mesh, and the fluid is forced out of the pump.
@@ -1192,9 +1054,6 @@ Conditions that have been decided upon by the ICAO for comparing all aircraft an
 
 ### Standard J-1
 A World War I training airplane powered by a Curtiss OX-5 engine.
-
-### Standpipe
-A pipe which protrudes upward from the base of an oil tank and through which oil used for normal engine lubrication is drawn. In the event of a catastrophic leak when all oil available to the engine-driven pump is lost overboard, enough oil is available from an outlet below the standpipe to feather the propeller.
 
 ### Starter-generator
 A single-component starter and generator used on many smaller gas-turbine engines. It is used to start the engine, and when the engine is running, its circuitry is shifted so that it acts as a generator.
@@ -1223,23 +1082,11 @@ A tachometer used to measure the speed of any rotating device without physical c
 ### Stroke
 The distance the piston moves inside the cylinder.
 
-### Sump (aircraft engine component)
-A low point in an aircraft engine in which lubricating oil collects and is stored or transferred to an external oil tank. A removable sump attached to the bottom of the crankcase of a reciprocating engine is often called an oil pan.
-
-### Sump (fuel tank component)
-A low point in an aircraft fuel tank in which water and other contaminants collect and are held until they can be drained out.
-
 ### Surface roughness
 The condition of the surface of a reciprocating engine cylinder wall that has been honed to make it hold lubricating oil. Surface roughness is measured in micro-inches rms.
 
-### Synthetic oil
-Oil made by chemical synthesis of a mineral, animal, or vegetable base. Synthetic oils have appropriate additives that give them such characteristics as low volatility, low pour point, high viscosity index, good lubricating qualities, low coke and lacquer formation, and low foaming.
-
 ### TAI
 Thermal anti-ice. A system used to prevent the formation of ice on an aircraft by flowing heated air inside the structure.
-
-### Tail pipe
-The portion of the exhaust system of a gas turbine engine through which the gases leave. The tail pipe is often called the exhaust duct, or exhaust pipe.
 
 ### TDC
 Top dead center. The position of a piston in a reciprocating engine when the piston is at the top of its stroke and the wrist pin, crankpin, and center of the crankshaft are all in line.
@@ -1255,9 +1102,6 @@ A number that relates to the change in the physical dimensions of a material as 
 
 ### Thermosetting resin
 A plastic resin that, once it has been hardened by heat, cannot be softened by heating again.
-
-### Thermostatic valve
-A temperature-sensitive valve that controls the temperature of oil in an aircraft engine. When the oil is cold, the valve shifts and directs the oil through the oil cooler.
 
 ### Thermoswitch
 An electrical switch that closes a circuit when it is exposed to a specified high temperature.
@@ -1334,9 +1178,6 @@ Un-ducted Fan™. The trade name registered by General Electric for a type of ul
 ### UHB (ultra-high-bypass) engine
 A turbine that drives a pair of ducted or un-ducted contrarotating propellers which have eight to 12 variable-pitch blades. These blades are very thin, have wide chords, and are swept back with a scimitar shape that allows them to power airplanes flying in the speed range of Mach 0.8. The blades are made of advanced composites for high strength and light weight. USH engines may be of either the tractor or pusher type, and have a bypass ratio in excess of 30:1.
 
-### Underspeed condition
-A speed condition in which the engine is turning at an RPM lower than that for which the propeller governor is set.
-
 ### Unidirectional fibers
 Fibers in a piece of composite material arranged so that they sustain loads in only one direction.
 
@@ -1373,12 +1214,6 @@ A loop in a rigid fluid line used to prevent vibration from concentrating stress
 ### VIFF
 Vectoring in forward flight. A method of enhancing the maneuverability of an airplane by vectoring the exhaust gases and/or fan-discharge air to produce thrust components not parallel to the longitudinal axis of the aircraft.
 
-### Viscosimeter
-An instrument used to measure the viscosity of a liquid. The time required for a given volume of liquid at a specified temperature to flow through a calibrated orifice is used to indicate the viscosity of the liquid.
-
-### Viscosity index (VI)
-A measure of change in viscosity of an oil as it changes temperature. The higher the viscosity index, the less the viscosity changes.
-
 ### Viscosity index improver
 An additive used to produce a multi-viscosity lubricating oil. The polymer additive expands as temperature increases and contracts as temperature decreases. VI improvers cause viscosity to increase as oil heats and decrease as it cools.
 
@@ -1403,12 +1238,6 @@ See rotating combustion (RC) engine.
 ### Watt
 The basic unit of power in the metric system. One watt is the amount of power needed to do one joule (0.7376 footpound of work) in one second. One watt is 1 ⁄ 746 horsepower.
 
-### Wet-sump engine
-An engine that carries its lubricating oil supply in a reservoir that is part of the engine itself.
-
-### Wet-sump lubrication system
-A lubrication system in which the oil supply is carried within the engine itself. Return oil drains into the oil reservoir by gravity.
-
 ### Whittle, Sir Frank
 The British Royal Air Force flying officer who in 1929 filed a patent application for a turbojet engine. Whittle’s engine first flew in a Gloster E.28 on May 15, 1941. The first jet flight in America was made on October 2, 1942, in a Bell XP-59A that was powered by two Whittletype General Electric I-A engines.
 
@@ -1417,9 +1246,6 @@ A propeller that is rotated by air flowing over the blades rather than powered b
 
 ### Work
 The product of a force times the distance the force is moved.
-
-### Worm gear
-A helical gear mounted on a shaft. The worm meshes with a spur gear whose teeth are cut at an angle to its face. A worm gear is an irreversible mechanism. The rotation of the shaft, on which the worm gear locks the spur gear so its shaft cannot be rotated.
 
 ### Yaw
 Rotation of an aircraft about its vertical axis.

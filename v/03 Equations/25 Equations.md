@@ -32,4 +32,17 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Series resistance
+$$R_T = R_1 + R_2 + \cdots + R_n$$
+where $R_T$ total resistance (Ω).
+Use for components in one path; the current is common.
+
+### Parallel resistance
+$$\frac{1}{R_T} = \frac{1}{R_1} + \frac{1}{R_2} + \cdots \qquad R_T = \frac{R_1R_2}{R_1+R_2}$$
+where branches share one voltage.
+Use for branches across the same two points.
+
+### Conductance
+$$G = \frac{1}{R} \qquad G_T = G_1 + G_2 + \cdots \text{ (parallel)}$$
+where $G$ in siemens.
+Use to simplify parallel calculations.

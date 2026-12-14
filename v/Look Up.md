@@ -21,7 +21,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], [null, "Look
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/cards", {"items": [["Spec Checklist", "✅", "Every book section, red/yellow/green"], ["Formula and Data Sheet", "📋", "Every formula on one page"], ["Data Book Home", "📊", "Tables of properties and constants"], ["Compare Tables", "⚖️", "Side-by-side comparisons"], ["Glossary", "🔤", "683 terms A–Z"], ["Units and Conversions", "📏", "SI, imperial, prefixes"], ["Command Words", "📝", "What each one asks"], ["Engine Systems", "✈️", "Powerplant systems at a glance"], ["Circuit Laws", "⚡", "Ohm, Kirchhoff, Thévenin"], ["Structural Formulas", "🏗️", "Beams, trusses, columns"], ["Robot Kinematics", "🤖", "Frames, FK, IK, Jacobians"], ["SOLIDWORKS Commands", "📐", "Every tool the book uses"], ["Sources", "📚", "The five textbooks"]]})
+await dv.view("_Scripts/cards", {"items": [["Spec Checklist", "✅", "Every book section, red/yellow/green"], ["Formula and Data Sheet", "📋", "Every formula on one page"], ["Data Book Home", "📊", "Tables of properties and constants"], ["Compare Tables", "⚖️", "Side-by-side comparisons"], ["Glossary", "🔤", "785 terms A–Z"], ["Units and Conversions", "📏", "SI, imperial, prefixes"], ["Command Words", "📝", "What each one asks"], ["Engine Systems", "✈️", "Powerplant systems at a glance"], ["Circuit Laws", "⚡", "Ohm, Kirchhoff, Thévenin"], ["Structural Formulas", "🏗️", "Beams, trusses, columns"], ["Robot Kinematics", "🤖", "Frames, FK, IK, Jacobians"], ["SOLIDWORKS Commands", "📐", "Every tool the book uses"], ["Sources", "📚", "The five textbooks"]]})
 ```
 
 > [!pagefoot]

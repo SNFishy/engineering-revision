@@ -32,4 +32,17 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Magnetic circuit
+$$\mathcal{F} = NI \qquad \Phi = \frac{\mathcal{F}}{\mathcal{R}} \qquad B = \frac{\Phi}{A} \qquad H = \frac{NI}{l}$$
+where $N$ turns, $l$ path length (m), $A$ area (m²).
+Use like Ohm's law for magnetic circuits.
+
+### Permeability
+$$\mu = \frac{B}{H} = \mu_0\mu_r$$
+where $\mu_0 = 4\pi\times10^{-7}$ H/m.
+Use to relate field intensity and flux density.
+
+### Faraday's law
+$$v = N\,\frac{d\Phi}{dt}$$
+where $v$ induced voltage (V).
+Use for induced voltage from changing flux.

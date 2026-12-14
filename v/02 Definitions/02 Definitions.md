@@ -95,9 +95,6 @@ The valve in an RSA fuel injection system that divides the fuel from the fuel co
 ### Flow divider (turbine engine)
 A component in a turbine engine fuel system that routes all of the fuel to the primary nozzles or primary orifices when starting the engine or when the rpm is low. When the engine speed builds up, the flow divider shifts and opens a passage to send the majority of the fuel to the secondary nozzles or orifices.
 
-### Governor
-A control used to automatically change the pitch of a constant speed propeller to maintain a constant engine rpm as air loads vary in flight.
-
 ### Hydromechanical
 Any device that combines fluid pressures with mechanical actions to achieve a desired result. In a hydromechanical fuel control used for a turbine engine, hydraulic servos are used in conjunction with the mechanical linkages.
 
@@ -109,9 +106,6 @@ See flow divider (reciprocating engine).
 
 ### Micron
 A measurement used to identify the size of particles trapped by filters. One micron is a micro meter, or one millionth of a meter. It is 0.000039 inch.
-
-### N1
-A symbol representing the rotational speed of the lowpressure compressor in a dual-spool gas turbine engine.
 
 ### Poppet valve
 A T-shaped valve with a circular head. Poppet valves are used to cover the intake and exhaust openings in the cylinder head of a reciprocating engine. The valves are held closed by one or more coil springs and are opened by a cam lobe or a rocker arm pushing on the end of the valve stem.
@@ -140,9 +134,6 @@ A condition in the rigging of an aircraft engine control in which the stop at th
 ### Stoichiometric mixture
 The air/fuel mixture ratio that, when burned, leaves no uncombined oxygen nor any free carbon. It releases the maximum amount of heat, and therefore produces the highest exhaust gas temperature. A stoichiometric mixture of gasoline and air contains 15 pounds of air for 1 pound of gasoline.
 
-### Surge
-A condition of unstable airflow, through the compressor of a gas turbine engine, in which the compressor blades have an excessive angle of attack. Surge usually affects an entire stage of compression.
-
 ### Throttle
 The control in an aircraft that regulates the power or thrust the pilot wants the engine to produce.
 
@@ -154,9 +145,6 @@ A condition of fuel starvation that can occur in a reciprocating engine fuel sys
 
 ### Vaporize
 The changing of a liquid into a vapor.
-
-### Viscosity
-The resistance of a fluid to flow. Viscosity is the stiffness of the fluid, or its internal friction.
 
 ### Volatile memory
 Computer memory that is lost when the power to the computer is turned off.

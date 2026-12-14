@@ -35,9 +35,6 @@ await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ### APU
 Auxiliary power unit. A small turbineor reciprocatingengine-powered generator, hydraulic pump, and air pump. APUs are installed in the aircraft and are used to supply electrical power, air, and hydraulic pressure when the main engines are not running.
 
-### CRT
-Cathode ray tube. An electronic display tube in which a stream of electrons is attracted to the charged inner surface of the tube face. Acceleration grids and inner surface of the tube face. Acceleration grids and focusing grids speed the movement of the electrons and shape the beam to a pinpoint size. Electrostatic or electromagnetic forces caused by deflection plates or coils move the beam over the face of the tube. The inside of the tube face is treated with a phosphor material that emits light when the electrons strike it.
-
 ### Eutectic
 An alloy or solution that has the lowest possible constant melting point.
 
@@ -52,9 +49,6 @@ The registered trade name for an alloy of chromium, iron, and nickel. Inconel is
 
 ### Radiation
 See electromagnetic radiation.
-
-### Slug
-The unit of mass equal to that which experiences an acceleration of one foot per second, per second when a force of one pound acts on it. It is equal to 32.174 pounds, or 14.5939 kilograms, of mass. Also called a G-pound.
 
 ### Thermistor
 A semiconductor material whose electrical resistance varies with its temperature.

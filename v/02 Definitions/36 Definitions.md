@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Transient
+The temporary response of a circuit between one steady state and another after switching.
+
+### Time constant
+The time for an exponential change to complete 63.2%: RC or L/R.
+
+### Universal time constant formula
+Change = (Final − Start)(1 − e^(−t/τ)).
+
+### Steady state
+The condition reached after transients have died away (about five time constants).
+
+### Thévenin resistance
+The equivalent resistance seen by a component looking back into the network with sources killed.

@@ -32,4 +32,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Body current
+$$I_{body} = \frac{E}{R_{body}}$$
+where $E$ contact voltage (V), $R_{body}$ body plus contact resistance (Ω).
+Use to estimate shock current; wet skin can make $R$ very small.

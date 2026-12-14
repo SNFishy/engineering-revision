@@ -31,3 +31,39 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Magnetic flux
+The total magnetic field passing through an area, in webers.
+
+### Flux density
+Magnetic flux per unit area, B = Φ/A, in teslas.
+
+### Magnetomotive force
+The magnetising "push" of a coil, NI, in ampere-turns.
+
+### Field intensity
+Magnetomotive force per unit length of magnetic path, H = NI/l.
+
+### Reluctance
+The opposition of a magnetic circuit to flux, F/Φ.
+
+### Permeability
+The ratio B/H, describing how easily a material supports flux.
+
+### Saturation
+The condition in which a magnetic material can carry little more flux despite more magnetising force.
+
+### Hysteresis
+The lag of flux density behind magnetising force, causing energy loss in cyclic magnetisation.
+
+### Retentivity
+The ability of a material to retain magnetism after the magnetising force is removed.
+
+### Solenoid
+A helical coil that acts as an electromagnet when carrying current.
+
+### Electromagnetic induction
+The production of a voltage by a changing magnetic flux.
+
+### Transformer
+Two or more coils coupled by mutual inductance, used to change AC voltage levels.

@@ -37,8 +37,35 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 24})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[24 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Engineers write very large and very small numbers as a number times a power of ten, and use metric prefixes (k, M, m, µ, n, p…) that each stand for a power of ten in steps of a thousand.
+
+## Scientific notation (4.1)
+- [[24 Definitions#Scientific notation|Scientific notation]] writes a number as $a \times 10^n$ with $1 \le a < 10$: e.g. 47 000 = $4.7\times10^4$, 0.000 22 = $2.2\times10^{-4}$.
+- Move the decimal point left and the exponent goes up; move it right and it goes down.
+
+## Arithmetic with scientific notation (4.2)
+- Multiply: multiply the numbers, **add** the exponents. Divide: divide the numbers, **subtract** the exponents.
+- Add or subtract: first make the exponents the same, then add the numbers.
+- Powers: raise the number and **multiply** the exponent: $(3\times10^4)^2 = 9\times10^8$.
+
+## Metric notation (4.3)
+- [[24 Definitions#Metric prefix|Metric prefixes]] step by powers of 1000: pico p $10^{-12}$, nano n $10^{-9}$, micro µ $10^{-6}$, milli m $10^{-3}$, kilo k $10^{3}$, mega M $10^{6}$, giga G $10^{9}$, tera T $10^{12}$.
+- [[24 Definitions#Engineering notation|Engineering notation]] keeps the exponent a multiple of 3 so it matches a prefix: 47 000 Ω = 47 kΩ = $47\times10^3$ Ω.
+- Case matters: m (milli) ≠ M (mega).
+
+## Prefix conversions (4.4)
+- To go to a smaller unit (k → base → m), the number gets bigger: 2.2 kΩ = 2200 Ω; 0.035 A = 35 mA.
+- Each step of one prefix is ×1000 or ÷1000.
+
+## Calculators and SPICE (4.5–4.6)
+- Use the EXP/EE key, not "× 10 ^", to enter exponents.
+- SPICE uses letters: f, p, n, u, m, k, meg, g, t. Careful: in SPICE **m = milli** and **meg = mega** (M is read as milli too).
+
+> [!mistake] Common mistakes
+> - Writing 4.7 kΩ as 4700 kΩ when converting.
+> - Typing 10 × EXP 3 (gives 10 000) when you meant $10^3$.
+> - Using "M" for mega in SPICE, which it reads as milli.
 
 > [!pagefoot]
 > [[24 Source Notes|← Source notes]] [[24 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

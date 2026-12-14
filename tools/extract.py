@@ -134,6 +134,12 @@ def page_items(pno):
     # cluster graphics
     gap = CFG.get("gap", 10)
     regions = []
+    if len(graphics) > 300:  # pages with thousands of vector strokes: pre-merge on a coarse grid
+        cells = {}
+        for g in graphics:
+            k = (int((g.x0 + g.x1) / 2 // 30), int((g.y0 + g.y1) / 2 // 30))
+            cells[k] = cells[k] | g if k in cells else fitz.Rect(g)
+        graphics = list(cells.values())
     for g in graphics:
         regions.append(fitz.Rect(g))
     changed = True

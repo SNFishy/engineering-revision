@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Series circuit
+A circuit in which components are connected end to end so there is only one path for current.
+
+### Parallel circuit
+A circuit in which components are connected across the same two points, giving several current paths.
+
+### Conductance
+The reciprocal of resistance, G = 1/R, measured in siemens.
+
+### Siemens
+The unit of conductance (formerly the mho).
+
+### Equivalent resistance
+A single resistance that would draw the same current from the supply as the whole network.

@@ -32,4 +32,17 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Time constants
+$$\tau_{RC} = RC \qquad \tau_{RL} = \frac{L}{R}$$
+where $\tau$ seconds.
+Use to find how fast a transient happens.
+
+### Universal time constant formula
+$$x(t) = x_{start} + (x_{final} - x_{start})\left(1 - e^{-t/\tau}\right)$$
+where $x$ any voltage or current.
+Use for any first-order RC or RL transient.
+
+### Solving for time
+$$t = \tau\,\ln\frac{x_{final} - x_{start}}{x_{final} - x(t)}$$
+where the logarithm is natural.
+Use to find when a value is reached.

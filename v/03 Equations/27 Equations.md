@@ -32,4 +32,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Reduction steps
+$$R_{s} = R_a + R_b \qquad R_{p} = \frac{R_aR_b}{R_a+R_b}$$
+where groups are collapsed one at a time.
+Use repeatedly until one equivalent resistance remains.

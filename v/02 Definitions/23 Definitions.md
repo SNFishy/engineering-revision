@@ -31,3 +31,24 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Electric shock
+The physiological effect of current passing through the body.
+
+### Ventricular fibrillation
+Uncoordinated twitching of the heart's ventricles so it stops pumping; can be caused by about 100 mA through the chest.
+
+### Let-go current
+The highest current at which a person can still release a gripped conductor (about 10–20 mA AC).
+
+### Lock-out/tag-out
+Procedure of isolating, locking and labelling energy sources before work so they cannot be re-energised.
+
+### Earthing (grounding)
+Connecting exposed metal or one side of a supply to the earth so faults flow safely to ground.
+
+### RCD (GFCI)
+Residual current device / ground fault circuit interrupter: trips when live and neutral currents differ by a few milliamps.
+
+### Double insulation
+Construction with two independent layers of insulation so the user cannot touch metal that could become live.

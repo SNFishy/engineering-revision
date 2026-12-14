@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 26
 page: "paper"
 paper: "ER26"
-marks: 50
+marks: 72
 type: "paper"
 markscheme: "26 Mark Scheme"
 chapters: [26]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/26 Divider Circuits and
 
 > [!paper] ER26 · EngRev practice paper
 > **Chapter 26: Divider Circuits and Kirchhoff's Laws**
-> Time allowed: **1 h 10 min** · Total: **50 marks**
+> Time allowed: **1 h 35 min** · Total: **72 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,21 +40,155 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/26 Divider Circuits and
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/26 Divider Circuits and Kirchhoff's Laws/26 Exam Paper.md", "code": "ER26", "mins": 70, "qs": [[1, 6], [2, 6], [3, 6], [4, 6], [5, 6], [6, 6], [7, 6], [8, 6], [9, 2]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/26 Divider Circuits and Kirchhoff's Laws/26 Exam Paper.md", "code": "ER26", "mins": 95, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 10], [14, 6], [15, 6], [16, 6], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 2]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/26 Divider Circuits and Kirchhoff's Laws/26 Exam Paper.md", "ms": "01 Chapters/26 Divider Circuits and Kirchhoff's Laws/26 Mark Scheme.md", "code": "ER26", "marks": 50})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/26 Divider Circuits and Kirchhoff's Laws/26 Exam Paper.md", "ms": "01 Chapters/26 Divider Circuits and Kirchhoff's Laws/26 Mark Scheme.md", "code": "ER26", "marks": 72})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
+<span class="xq">1</span> A 12 V supply is across 2 kΩ and 4 kΩ in series. The voltage across the 4 kΩ is:
+
+> [!mcq|c2]
+> - **A** 4 V
+> - **B** 6 V
+> - **C** 8 V
+> - **D** 12 V
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> A divider of two 10 kΩ resistors across 10 V gives 5 V. A 10 kΩ load is connected across the lower resistor. The output becomes:
+
+> [!mcq|c2]
+> - **A** 5 V
+> - **B** 3.33 V
+> - **C** 6.67 V
+> - **D** 2.5 V
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> Kirchhoff's voltage law is a consequence of conservation of:
+
+> [!mcq|c2]
+> - **A** charge
+> - **B** energy
+> - **C** momentum
+> - **D** mass
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> Kirchhoff's current law is a consequence of conservation of:
+
+> [!mcq|c2]
+> - **A** energy
+> - **B** charge
+> - **C** power
+> - **D** resistance
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> Currents of 5 A and 3 A enter a node. One wire leaves carrying 6 A. The other wire carries:
+
+> [!mcq|c2]
+> - **A** 2 A leaving
+> - **B** 2 A entering
+> - **C** 14 A leaving
+> - **D** 8 A entering
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">6</span> A total of 9 A divides between 3 Ω and 6 Ω in parallel. The current in the 3 Ω resistor is:
+
+> [!mcq|c2]
+> - **A** 3 A
+> - **B** 4.5 A
+> - **C** 6 A
+> - **D** 9 A
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">7</span> In the two-branch current divider formula for I1, the resistor in the numerator is:
+
+> [!mcq|c2]
+> - **A** R1
+> - **B** R2
+> - **C** R1 + R2
+> - **D** R_T
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">8</span> Around a loop there is a 20 V source and drops of 8 V and 5 V on two resistors. The drop on the third resistor is:
+
+> [!mcq|c2]
+> - **A** 3 V
+> - **B** 7 V
+> - **C** 13 V
+> - **D** 33 V
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">9</span> A potentiometer's wiper is set three quarters of the way up a 1 kΩ track across 8 V. The output (from the bottom) is:
+
+> [!mcq|c2]
+> - **A** 2 V
+> - **B** 4 V
+> - **C** 6 V
+> - **D** 8 V
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">10</span> A 1 mA meter has resistance 50 Ω. What shunt lets it read 100 mA full scale?
+
+> [!mcq|c2]
+> - **A** 0.505 Ω
+> - **B** 5 Ω
+> - **C** 50 Ω
+> - **D** 4950 Ω
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">11</span> Which change raises the output of a resistive divider taken across the lower resistor?
+
+> [!mcq|c2]
+> - **A** Increase the upper resistor
+> - **B** Increase the lower resistor
+> - **C** Add a load across the output
+> - **D** Reduce the supply voltage
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">12</span> KVL can be applied to:
+
+> [!mcq|c2]
+> - **A** only loops with one source
+> - **B** only series circuits
+> - **C** any closed loop of points
+> - **D** only AC circuits
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
 ## Section B
 
-<span class="xq">1</span> Answer all parts.
+<span class="xq">13</span> Answer all parts.
+
+<span class="xp">(a)</span> Design a voltage divider to give 3.3 V from a 5 V supply using a 10 kΩ upper resistor. Calculate the lower resistor. <span class="xm">[3]</span>
+> [!answerlines|3]
+>
+
+<span class="xp">(b)</span> A current of 30 mA enters three parallel resistors of 1 kΩ, 2 kΩ and 2 kΩ. Calculate the current in the 1 kΩ resistor. <span class="xm">[3]</span>
+> [!answerlines|3]
+>
+
+<span class="xp">(c)</span> State Kirchhoff's two laws and the conservation principle behind each. <span class="xm">[4]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">14</span> Answer all parts.
 
 <span class="xp">(a)</span> Find V~out~.
 <svg class="fig" viewBox="0 0 300 190" width="300" height="190" font-family="Inter,sans-serif" font-size="12">
@@ -76,7 +210,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">2</span> Answer all parts.
+<span class="xq">15</span> Answer all parts.
 
 <span class="xp">(a)</span> A 9 V loop has three loads. Two drop 1.4 V and 2.9 V. Drop across the third? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -90,7 +224,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">3</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
 
 <span class="xp">(a)</span> A 12 V loop has three loads. Two drop 1.1 V and 1.6 V. Drop across the third? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -104,7 +238,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">4</span> Answer all parts.
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> A 9 V loop has three loads. Two drop 3.1 V and 3.5 V. Drop across the third? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -118,7 +252,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">5</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> A 9 V loop has three loads. Two drop 1.6 V and 1.8 V. Drop across the third? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -132,7 +266,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">6</span> Answer all parts.
+<span class="xq">19</span> Answer all parts.
 
 <span class="xp">(a)</span> A Wheatstone bridge balances with R1 = 390 Ω, R2 = 270 Ω and R3 = 5.6 kΩ (R1/R2 = R3/Rx). Unknown Rx? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -146,7 +280,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">7</span> Answer all parts.
+<span class="xq">20</span> Answer all parts.
 
 <span class="xp">(a)</span> A Wheatstone bridge balances with R1 = 180 Ω, R2 = 1.8 kΩ and R3 = 2.2 kΩ (R1/R2 = R3/Rx). Unknown Rx? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -160,7 +294,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">8</span> Answer all parts.
+<span class="xq">21</span> Answer all parts.
 
 <span class="xp">(a)</span> A Wheatstone bridge balances with R1 = 180 Ω, R2 = 120 Ω and R3 = 4.7 kΩ (R1/R2 = R3/Rx). Unknown Rx? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -174,7 +308,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">9</span> Answer all parts.
+<span class="xq">22</span> Answer all parts.
 
 <span class="xp">(a)</span> A Wheatstone bridge balances with R1 = 390 Ω, R2 = 120 Ω and R3 = 820 Ω (R1/R2 = R3/Rx). Unknown Rx? <span class="xm">[2]</span>
 > [!answerlines|3]

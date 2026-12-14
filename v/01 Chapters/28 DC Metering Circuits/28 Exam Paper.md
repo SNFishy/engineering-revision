@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 28
 page: "paper"
 paper: "ER28"
-marks: 26
+marks: 46
 type: "paper"
 markscheme: "28 Mark Scheme"
 chapters: [28]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/28 DC Metering Circuits
 
 > [!paper] ER28 · EngRev practice paper
 > **Chapter 28: DC Metering Circuits**
-> Time allowed: **35 min** · Total: **26 marks**
+> Time allowed: **1 h 0 min** · Total: **46 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,21 +40,155 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/28 DC Metering Circuits
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/28 DC Metering Circuits/28 Exam Paper.md", "code": "ER28", "mins": 35, "qs": [[1, 6], [2, 6], [3, 6], [4, 6], [5, 2]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/28 DC Metering Circuits/28 Exam Paper.md", "code": "ER28", "mins": 60, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 8], [14, 6], [15, 6], [16, 6], [17, 6], [18, 2]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/28 DC Metering Circuits/28 Exam Paper.md", "ms": "01 Chapters/28 DC Metering Circuits/28 Mark Scheme.md", "code": "ER28", "marks": 26})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/28 DC Metering Circuits/28 Exam Paper.md", "ms": "01 Chapters/28 DC Metering Circuits/28 Mark Scheme.md", "code": "ER28", "marks": 46})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
+<span class="xq">1</span> To convert a meter movement into a voltmeter you add:
+
+> [!mcq|c2]
+> - **A** a low resistance in parallel
+> - **B** a high resistance in series
+> - **C** a capacitor in series
+> - **D** a battery in series
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> To convert a movement into an ammeter you add:
+
+> [!mcq|c2]
+> - **A** a high resistance in series
+> - **B** a low resistance in parallel
+> - **C** an inductor
+> - **D** a diode
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> A 1 mA, 100 Ω movement is to read 10 V full scale. The multiplier is:
+
+> [!mcq|c2]
+> - **A** 900 Ω
+> - **B** 9.9 kΩ
+> - **C** 10 kΩ
+> - **D** 100 kΩ
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> A 1 mA, 100 Ω movement is to read 1 A full scale. The shunt is about:
+
+> [!mcq|c2]
+> - **A** 0.1 Ω
+> - **B** 1 Ω
+> - **C** 10 Ω
+> - **D** 100 Ω
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> A 50 µA movement gives a voltmeter sensitivity of:
+
+> [!mcq|c2]
+> - **A** 2 kΩ/V
+> - **B** 20 kΩ/V
+> - **C** 50 kΩ/V
+> - **D** 200 kΩ/V
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">6</span> Measuring across a 1 MΩ resistor with a low-sensitivity analogue voltmeter gives a reading that is:
+
+> [!mcq|c2]
+> - **A** higher than the true voltage
+> - **B** lower than the true voltage
+> - **C** exactly correct
+> - **D** zero
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">7</span> On an analogue ohmmeter scale, zero ohms is at:
+
+> [!mcq|c2]
+> - **A** the left (no deflection)
+> - **B** the right (full deflection)
+> - **C** the centre
+> - **D** off the scale
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">8</span> A Wheatstone bridge is balanced with R1 = 1 kΩ, R2 = 2 kΩ, R3 = 500 Ω. Rx is:
+
+> [!mcq|c2]
+> - **A** 250 Ω
+> - **B** 1 kΩ
+> - **C** 4 kΩ
+> - **D** 2.5 kΩ
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">9</span> 4-wire (Kelvin) measurement is used mainly to:
+
+> [!mcq|c2]
+> - **A** measure very high resistances
+> - **B** remove the effect of lead resistance on low-resistance measurements
+> - **C** measure AC power
+> - **D** test insulation
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">10</span> An ohmmeter should be used on a circuit that is:
+
+> [!mcq|c2]
+> - **A** live
+> - **B** de-energised
+> - **C** carrying AC
+> - **D** carrying DC
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">11</span> A wattmeter's current coil is connected:
+
+> [!mcq|c2]
+> - **A** in parallel with the load
+> - **B** in series with the load
+> - **C** across the supply only
+> - **D** to earth
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">12</span> An ideal ammeter has:
+
+> [!mcq|c2]
+> - **A** infinite resistance
+> - **B** zero resistance
+> - **C** 10 MΩ resistance
+> - **D** a resistance equal to the load
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
 ## Section B
 
-<span class="xq">1</span> Answer all parts.
+<span class="xq">13</span> Answer all parts.
+
+<span class="xp">(a)</span> Two 100 kΩ resistors form a divider across 20 V. A voltmeter with 100 kΩ resistance is connected across the lower resistor. Calculate the true voltage and the reading. <span class="xm">[3]</span>
+> [!answerlines|3]
+>
+
+<span class="xp">(b)</span> Design a shunt to make a 100 µA, 1 kΩ movement read 10 mA full scale. <span class="xm">[3]</span>
+> [!answerlines|3]
+>
+
+<span class="xp">(c)</span> Explain why a Wheatstone bridge can measure resistance more accurately than an ohmmeter. <span class="xm">[2]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">14</span> Answer all parts.
 
 <span class="xp">(a)</span> Find V~out~.
 <svg class="fig" viewBox="0 0 300 190" width="300" height="190" font-family="Inter,sans-serif" font-size="12">
@@ -76,7 +210,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">2</span> Answer all parts.
+<span class="xq">15</span> Answer all parts.
 
 <span class="xp">(a)</span> A Wheatstone bridge balances with R1 = 820 Ω, R2 = 820 Ω and R3 = 120 Ω (R1/R2 = R3/Rx). Unknown Rx? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -90,7 +224,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">3</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
 
 <span class="xp">(a)</span> A Wheatstone bridge balances with R1 = 1.8 kΩ, R2 = 100 Ω and R3 = 2.7 kΩ (R1/R2 = R3/Rx). Unknown Rx? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -104,7 +238,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">4</span> Answer all parts.
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> A Wheatstone bridge balances with R1 = 1.2 kΩ, R2 = 6.8 kΩ and R3 = 6.8 kΩ (R1/R2 = R3/Rx). Unknown Rx? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -118,7 +252,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">5</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> A Wheatstone bridge balances with R1 = 5.6 kΩ, R2 = 120 Ω and R3 = 150 Ω (R1/R2 = R3/Rx). Unknown Rx? <span class="xm">[2]</span>
 > [!answerlines|3]

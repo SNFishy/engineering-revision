@@ -32,4 +32,17 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Voltmeter multiplier
+$$R_{mult} = \frac{E_{FS}}{I_{FSD}} - R_{coil}$$
+where $E_{FS}$ full-scale voltage, $I_{FSD}$ movement full-scale current, $R_{coil}$ coil resistance.
+Use to design a voltmeter range.
+
+### Ammeter shunt
+$$R_{shunt} = \frac{I_{FSD}R_{coil}}{I_{FS} - I_{FSD}}$$
+where $I_{FS}$ desired full-scale current.
+Use to design an ammeter range.
+
+### Wheatstone bridge balance
+$$\frac{R_1}{R_2} = \frac{R_3}{R_x} \;\Rightarrow\; R_x = \frac{R_2R_3}{R_1}$$
+where the null detector reads zero.
+Use to find an unknown resistance precisely.

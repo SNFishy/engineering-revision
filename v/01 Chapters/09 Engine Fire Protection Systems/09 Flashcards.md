@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 9 · Engine Fire Protection Systems · Flashcards
 
 > [!lede]
-> 9 flashcards for chapter 9. Rate each card and it comes back when it is due.
+> 7 flashcards for chapter 9. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -32,13 +32,11 @@ await dv.view("_Scripts/fcards")
 ## Glossary (FAA handbook)
 #flashcards/oc/ch09/glossary-faa-handbook
 What is meant by “APU” (FAA glossary)?::Auxiliary power unit. A small turbineor reciprocatingengine-powered generator, hydraulic pump, and air pump. APUs are installed in the aircraft and are used to supply electrical power, air, and hydraulic pressure when the main engines are not running.
-What is meant by “CRT” (FAA glossary)?::Cathode ray tube. An electronic display tube in which a stream of electrons is attracted to the charged inner surface of the tube face. Acceleration grids and inner surface of the tube face. Acceleration grids and focusing grids speed the movement of the electrons and shape the beam to a pinpoint size. Electrostatic or electromagnetic forces caused by deflection plates or coils move the beam over the face of the tube. The inside of the tube face is treated with a phosphor material that emits light when the electrons strike it.
 What is meant by “Eutectic” (FAA glossary)?::An alloy or solution that has the lowest possible constant melting point.
 What is meant by “Frangible” (FAA glossary)?::Capable of being broken.
 What is meant by “Hermetically sealed” (FAA glossary)?::A complete seal, especially against the escape or entry of air.
 What is meant by “Inconel” (FAA glossary)?::The registered trade name for an alloy of chromium, iron, and nickel. Inconel is similar to stainless steel, but cannot be hardened by heat treatment.
 What is meant by “Radiation” (FAA glossary)?::See electromagnetic radiation.
-What is meant by “Slug” (FAA glossary)?::The unit of mass equal to that which experiences an acceleration of one foot per second, per second when a force of one pound acts on it. It is equal to 32.174 pounds, or 14.5939 kilograms, of mass. Also called a G-pound.
 What is meant by “Thermistor” (FAA glossary)?::A semiconductor material whose electrical resistance varies with its temperature.
 
 > [!pagefoot]

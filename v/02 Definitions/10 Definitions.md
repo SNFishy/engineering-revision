@@ -53,9 +53,6 @@ A condition in the installation of a propeller on a splined shaft when either th
 ### Burnish
 To smooth the surface of a metal part that has been damaged by a deep scratch or gouge. Metal piled at the edge of the damage is pushed back into the damage with a smooth, hard steel burnishing tool.
 
-### Cold section
-The portion of a gas turbine engine ahead of the combustion section. The cold section includes the inlet, compressor, and diffuser.
-
 ### Cylinder
 The component of a reciprocating engine which houses the piston, valves, and spark plugs and forms the combustion chamber.
 
@@ -98,32 +95,17 @@ A type of fit used when assembling certain mechanical devices. The hole is made 
 ### Kerosene
 A light, almost colorless, hydrocarbon liquid obtained from crude oil through the fractional distillation process. Kerosene is the base for turbine engine fuel.
 
-### Land (piston)
-The portion of a piston between the ring grooves.
-
-### Land (splined shaft)
-The portion of a splined shaft between the grooves.
-
-### Leading edge
-The thick edge at the front of a propeller blade.
-
 ### Magnetic particle inspection
 A method of non-destructive inspection for ferrous metal components. The part being inspected is magnetized and then flooded with a solution of iron oxide suspended in a light oil, much like kerosene. Any flaw, either on the surface or just below the surface, forms a north and south pole, and the iron oxide attracted to these poles helps locate the flaw. The iron oxide is normally treated with a fluorescent dye, and the inspection is conducted in a darkened booth. When an ultraviolet light (black light) is shone on the part, the treated iron oxide shows up as a brilliant line.
 
 ### Major overhaul
 The disassembly, cleaning, and inspection of an engine and the repair and replacement of all parts that do not meet the manufacturer’s specification.
 
-### Major repair
-A repair to a component that if improperly done might appreciably affect weight, balance, structural strength, performance, powerplant operation, flight characteristics, or other qualities affecting airworthiness; a repair not done according to accepted practices, or one that cannot be done by elementary operations.
-
 ### Manifold pressure
 The absolute pressure of the air inside the induction system of a reciprocating engine.
 
 ### Matter
 Something that has mass, takes up space, and exists as a solid, liquid, or gas.
-
-### Overspeed condition
-A speed condition in which the engine is turning at an rpm higher than that for which the propeller governor is set.
 
 ### Piston pin
 See wrist pin.
@@ -158,9 +140,6 @@ Limits included in a reciprocating engine overhaul manual. If a part measures ou
 ### Sludge
 A heavy contaminant that forms in an aircraft engine lubricating oil because of oxidation and chemical decomposition of the oil.
 
-### SOAP
-Spectrometric oil analysis program. An oil analysis program in which a sample of oil is burned in an electric arc and an analysis is made of the wavelength composition of the resulting light. Each chemical element in the oil, when burned, produces light containing a unique band of frequencies. A computer analyzes the amount of each band of frequencies and prints out the number of parts of the element per million parts of the entire sample. SOAP can predict engine problems by warning the engine operator of an uncharacteristic increase of any elements in the oil.
-
 ### Stress
 A force within an object that tries to prevent an outside force from changing its shape.
 
@@ -169,9 +148,6 @@ An instrument that measures the rotational speed of an object.
 
 ### TBO
 Time between overhauls. A time period specified by the manufacturer of an aircraft engine as the maximum length of time an engine should be operated between overhauls without normal wear causing parts of the engine to be worn beyond safe limits. TBO depends upon proper operation and maintenance in accordance with the engine manufacturer’s recommendations. The overhaul of an engine when it reaches its TBO hours is not mandatory, except for certain commercial operators that have the requirement written into their operations manual.
-
-### Test club
-A wide-blade, short-diameter propeller used on a reciprocating engine when it is run in a test cell. A test club applies a specific load to the engine and forces the maximum amount of air through the engine cooling fins.
 
 ### Thermocouple
 A device used to generate an electrical current. A thermocouple is made of two dissimilar metal wires whose ends are welded together to form a loop. A voltage exists in the loop proportional to the difference in temperature of the junctions at which the wires are joined. The amount of current flowing in the loop is determined by the types of metals used for the wires, the temperature difference between the junctions, and the resistance of the wires.

@@ -35,23 +35,14 @@ await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ### AC
 Alternating current. Electrical current in which the electrons continually change their rate of flow and periodically reverse their direction.
 
-### Air cooling
-The removal of unwanted heat from an aircraft engine by transferring the heat directly into the air flowing over the engine components.
-
 ### Core engine
 The gas generator portion of a turboshaft, turboprop, or turbofan engine. The core engine consists of the portion of the compressor used to supply air for the engine operation, diffuser, combustors, and turbine(s) used to drive the compressor. The core engine provides the high-velocity gas to drive the fan and/or any free turbines that provide power for propellers, rotors, pumps, or generators.
-
-### Dipstick
-A gage, in the form of a thin metal rod, used to measure the level of liquid in a reservoir. The dipstick is pushed into the reservoir until it contacts a built-in stop; then it is removed and visually inspected. The level of liquid in the reservoir is indicated by the amount of the dipstick wet by the liquid.
 
 ### Dual ignition
 An ignition system of an aircraft reciprocating engine that has two of every critical unit, including two spark plugs in each cylinder. Dual ignition provides safety in the event of one system malfunctioning, but more important, igniting the air/fuel mixture inside the cylinder at two locations provides more efficient combustion of the air/fuel mixture in the cylinder.
 
 ### Dyne
 The unit of force that imparts an acceleration of one centimeter per second, per second to a mass of one gram. One dyne is equal to 2.248 ∙ 10-6 pounds.
-
-### Feathering propeller
-A controllable-pitch propeller whose blades can be moved into a high pitch angle of approximately 90º. Feathering the propeller of an inoperative engine prevents it from wind-milling and greatly decreases drag.
 
 ### Intercooler
 An air-to-air heat exchanger installed between a turbosupercharger and the carburetor. Intercoolers decrease the temperature of compressed air to prevent detonation.
@@ -70,6 +61,3 @@ An enclosed chamber in which air can be held at a pressure slightly higher than 
 
 ### Propeller end
 The end of a reciprocating engine to which the propeller is attached.
-
-### Wrist pin
-The hardened steel pin that attaches a piston to the small end of a connecting rod.

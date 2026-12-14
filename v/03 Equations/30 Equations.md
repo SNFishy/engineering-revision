@@ -32,4 +32,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Millman's theorem
+$$V = \frac{\sum E_n/R_n}{\sum 1/R_n}$$
+where each branch has source $E_n$ in series with $R_n$.
+Use for parallel source branches.
+
+### Thévenin and Norton
+$$I_L = \frac{E_{Th}}{R_{Th}+R_L} \qquad E_{Th} = I_N R_N \qquad R_N = R_{Th}$$
+where $R_L$ load resistance.
+Use to find load current for any load quickly.
+
+### Maximum power transfer
+$$P_{max} = \frac{E_{Th}^2}{4R_{Th}} \quad\text{when } R_L = R_{Th}$$
+where $P_{max}$ largest load power.
+Use to size a load for maximum power.
+
+### Delta to star
+$$R_a = \frac{R_{ab}R_{ac}}{R_{ab}+R_{bc}+R_{ca}}$$
+where $R_a$ is the star arm at terminal a.
+Use to simplify bridge networks.

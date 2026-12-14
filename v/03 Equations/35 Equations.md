@@ -32,4 +32,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Inductor voltage
+$$v = L\,\frac{di}{dt}$$
+where $L$ inductance (H), $di/dt$ rate of change of current (A/s).
+Use for the voltage across a coil.
+
+### Inductance of a coil
+$$L = \frac{N^2\mu A}{l}$$
+where $N$ turns, $\mu$ permeability, $A$ area, $l$ length.
+Use to see what sets inductance.
+
+### Stored energy
+$$W = \tfrac12 L I^2$$
+where $W$ energy (J).
+Use for energy in an inductor.
+
+### Series and parallel inductors
+$$L_{ser} = L_1 + L_2 \qquad \frac{1}{L_{par}} = \frac{1}{L_1} + \frac{1}{L_2}$$
+where there is no mutual coupling.
+Use to combine inductors.

@@ -37,8 +37,31 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 26})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[26 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Series resistors divide voltage in proportion to resistance and parallel resistors divide current in inverse proportion; Kirchhoff's laws (voltages round a loop sum to zero, currents into a node sum to zero) are the rules underneath both.
+
+## Voltage dividers (6.1)
+- In series, each resistor's share of the voltage is its fraction of the total resistance: $E_n = E_T \dfrac{R_n}{R_T}$ (the [[26 Definitions#Voltage divider|voltage divider]] formula).
+- A [[26 Definitions#Potentiometer|potentiometer]] is an adjustable divider: the wiper picks off any fraction of the voltage.
+- Loading a divider (connecting something across one resistor) puts a resistance in parallel and pulls the output down.
+
+## Kirchhoff's voltage law (6.2)
+- [[26 Definitions#Kirchhoff's Voltage Law (KVL)|KVL]]: the algebraic sum of all voltages around any closed loop is zero.
+- Walk round the loop, writing each voltage with the sign of the terminal you reach first (or use + for rises and − for drops). It works for any loop, even ones that do not follow a single current path.
+
+## Current dividers (6.3)
+- In parallel, each branch's current is inversely proportional to its resistance: $I_n = I_T \dfrac{R_T}{R_n}$.
+- For two branches: $I_1 = I_T \dfrac{R_2}{R_1+R_2}$ (note the **other** resistor on top).
+- Ammeter shunts use this idea to divert most of the current around a sensitive meter.
+
+## Kirchhoff's current law (6.4)
+- [[26 Definitions#Kirchhoff's Current Law (KCL)|KCL]]: the algebraic sum of currents entering and leaving a node is zero; what goes in must come out.
+- Charge cannot pile up at a junction.
+
+> [!mistake] Common mistakes
+> - Putting the same resistor on top in the two-branch current divider (it is the opposite one).
+> - Losing signs in KVL. Choose a direction and a sign convention and stick to it.
+> - Forgetting that a load across a divider changes its output.
 
 > [!pagefoot]
 > [[26 Source Notes|← Source notes]] [[26 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

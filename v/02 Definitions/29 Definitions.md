@@ -31,3 +31,36 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Analog signal
+A signal that varies continuously in proportion to the measured quantity.
+
+### Digital signal
+A signal that takes discrete levels, usually representing binary values.
+
+### 4–20 mA loop
+A current-loop signal standard where 4 mA is 0% and 20 mA is 100% of the range.
+
+### Live zero
+A non-zero signal value for 0% of range so that faults (zero signal) can be detected.
+
+### Tachogenerator
+A generator used as a speed sensor, producing voltage proportional to shaft speed.
+
+### Thermocouple
+A temperature sensor made of two dissimilar metals that produces a small voltage.
+
+### Seebeck effect
+Generation of a voltage at the junction of dissimilar metals depending on temperature.
+
+### Cold-junction compensation
+Correcting a thermocouple reading for the temperature of the reference junction.
+
+### Strain gauge
+A sensor whose electrical resistance changes with mechanical strain.
+
+### Gauge factor
+The ratio of fractional resistance change to strain for a strain gauge.
+
+### Wheatstone bridge
+A four-resistor bridge used to convert small resistance changes into a voltage.

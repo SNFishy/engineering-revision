@@ -31,3 +31,24 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Voltage divider
+A series string of resistors that splits a voltage in proportion to the resistances.
+
+### Current divider
+Parallel branches that split a current in inverse proportion to their resistances.
+
+### Kirchhoff's Voltage Law (KVL)
+The algebraic sum of all voltages around any closed loop equals zero.
+
+### Kirchhoff's Current Law (KCL)
+The algebraic sum of all currents entering and leaving a node equals zero.
+
+### Node
+A point in a circuit where two or more components join.
+
+### Potentiometer
+A three-terminal variable resistor used as an adjustable voltage divider.
+
+### Loading
+The effect of connecting a load that draws current and changes a circuit's voltages.

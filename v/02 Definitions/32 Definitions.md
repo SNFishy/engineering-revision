@@ -31,3 +31,27 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Ampacity
+The maximum current a conductor can carry continuously without exceeding its insulation temperature rating.
+
+### American Wire Gauge (AWG)
+A wire size system in which larger numbers mean thinner wires.
+
+### Fuse
+A protective device with a conductor that melts to break a circuit when current exceeds its rating.
+
+### Circuit breaker
+A resettable switch that opens automatically on overcurrent.
+
+### Resistivity
+A material's specific resistance, ρ, in ohm-metres, used in R = ρL/A.
+
+### Temperature coefficient of resistance
+The fractional change in resistance per degree of temperature change, α.
+
+### Superconductivity
+The property of zero resistance below a critical temperature.
+
+### Dielectric strength
+The maximum electric field an insulator withstands before breakdown.

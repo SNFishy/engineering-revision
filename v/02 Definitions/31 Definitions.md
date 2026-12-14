@@ -31,3 +31,24 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Cell
+A single electrochemical unit with two electrodes in an electrolyte that produces a voltage.
+
+### Battery
+A group of cells connected together to give more voltage or capacity.
+
+### Primary cell
+A cell whose chemical reaction cannot practically be reversed, so it cannot be recharged.
+
+### Secondary cell
+A rechargeable cell whose chemical reaction can be reversed by charging.
+
+### Amp-hour
+Battery capacity unit: the charge delivered by 1 A for 1 hour.
+
+### Internal resistance
+The resistance within a source that causes its terminal voltage to fall as current increases.
+
+### Electrolyte
+The conducting liquid or paste between a cell's electrodes.

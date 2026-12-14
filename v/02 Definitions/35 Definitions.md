@@ -31,3 +31,24 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Inductor
+A component, usually a coil, that stores energy in a magnetic field and opposes changes in current.
+
+### Inductance
+The property relating induced voltage to rate of change of current, v = L di/dt, measured in henries.
+
+### Henry
+The unit of inductance: one volt per ampere per second.
+
+### Self-inductance
+The induction of a voltage in a coil by its own changing current.
+
+### Back EMF
+The voltage induced in an inductor that opposes the change in current.
+
+### Choke
+An inductor used to block high-frequency AC or smooth current.
+
+### Flyback diode
+A diode placed across an inductive load to give its current a safe path when switched off.

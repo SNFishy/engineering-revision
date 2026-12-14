@@ -31,3 +31,24 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Capacitor
+A component of two conductors separated by a dielectric that stores energy in an electric field.
+
+### Capacitance
+The ratio of stored charge to voltage, C = Q/V, measured in farads.
+
+### Farad
+The unit of capacitance: one coulomb per volt.
+
+### Dielectric
+The insulating material between a capacitor's plates.
+
+### Dielectric constant
+The factor by which a dielectric increases capacitance compared with vacuum (εr).
+
+### Working voltage
+The maximum continuous voltage a capacitor is rated to withstand.
+
+### Electrolytic capacitor
+A polarised capacitor with a very thin oxide dielectric giving high capacitance.

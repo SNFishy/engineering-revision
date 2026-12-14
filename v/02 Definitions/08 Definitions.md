@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### N1
+A symbol representing the rotational speed of the lowpressure compressor in a dual-spool gas turbine engine.
+
+### N2
+A symbol representing the rotational speed of the highpressure compressor in a dual-spool gas turbine engine.
+
+### Nacelle
+An enclosed compartment, normally in the leading edge of the wing, in which an aircraft engine is mounted.
+
+### Oil analysis
+A method of measuring the contents in parts per million of various chemical elements in oil. A sample of the oil is burned in an electric arc, and the resulting light is analyzed with a spectroscope which identifies the chemical elements in the oil and gives an indication of the amount of each element. This type of oil analysis is called a spectrometric oil analysis program, or SOAP.
+
+### P-lead
+Primary lead. The wire that connects the primary winding of a magneto to the ignition switch. The magneto is turned off by grounding its P-lead.
+
+### Run up
+A procedure in which an aircraft engine is operated on the ground to determine its condition and performance.

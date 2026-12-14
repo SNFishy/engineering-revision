@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Scientific notation
+Writing a number as a coefficient between 1 and 10 multiplied by a power of ten.
+
+### Engineering notation
+Scientific notation with the exponent restricted to multiples of three so it matches a metric prefix.
+
+### Metric prefix
+A letter placed before a unit to multiply it by a power of ten, e.g. k = 10^3.
+
+### Exponent
+The power to which ten is raised.

@@ -32,4 +32,17 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### 4–20 mA scaling
+$$\% = \frac{I - 4}{16}\times100 \qquad I = 4 + 16\,\frac{\%}{100}$$
+where $I$ loop current (mA).
+Use to convert between loop current and percentage of range.
+
+### Strain gauge
+$$\frac{\Delta R}{R} = GF\cdot\varepsilon$$
+where $GF$ gauge factor (≈ 2), $\varepsilon$ strain.
+Use to find resistance change from strain.
+
+### pH electrode
+$$E \approx 59\text{ mV}\times(7 - \text{pH}) \text{ at } 25^\circ\text{C}$$
+where $E$ electrode voltage.
+Use to estimate probe output.

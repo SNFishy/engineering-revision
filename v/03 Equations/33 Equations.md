@@ -32,4 +32,27 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Capacitance
+$$C = \frac{Q}{V}$$
+where $Q$ charge (C), $V$ voltage (V).
+Use to relate charge and voltage.
+
+### Capacitor current
+$$i = C\,\frac{dv}{dt}$$
+where $dv/dt$ rate of change of voltage (V/s).
+Use for current with a changing voltage.
+
+### Parallel-plate capacitance
+$$C = \frac{\varepsilon_0\varepsilon_r A}{d}$$
+where $A$ plate area (m²), $d$ gap (m).
+Use to see what sets capacitance.
+
+### Stored energy
+$$W = \tfrac12 CV^2$$
+where $W$ energy (J).
+Use for energy in a charged capacitor.
+
+### Series and parallel
+$$C_{par} = C_1 + C_2 \qquad \frac{1}{C_{ser}} = \frac{1}{C_1} + \frac{1}{C_2}$$
+where combinations reverse the resistor rules.
+Use to combine capacitors.

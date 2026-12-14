@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Series-parallel circuit
+A network containing both series and parallel connections.
+
+### Equivalent resistance
+A single resistance that could replace a group without changing the rest of the circuit.
+
+### Network reduction
+Repeatedly replacing series and parallel groups with equivalents to find the total resistance.

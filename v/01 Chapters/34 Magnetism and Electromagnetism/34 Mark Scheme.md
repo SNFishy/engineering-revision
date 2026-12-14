@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-ms"]
 chapter: 34
 page: "ms"
 paper: "ER34"
-marks: 72
+marks: 92
 type: "ms"
 tags: ["oc/ms", "oc/ch34"]
 ---
@@ -25,97 +25,115 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/34 Magnetism and Electr
 ```
 
 > [!ms] ER34 Mark Scheme · Chapter 34: Magnetism and Electromagnetism
-> Maximum mark **72**. AO1 = knowledge and understanding, AO2 = application, AO3 = analysis and evaluation.
+> Maximum mark **92**. AO1 = knowledge and understanding, AO2 = application, AO3 = analysis and evaluation.
 > **ALLOW** = accept this alternative · **DO NOT ALLOW** = reject · **IGNORE** = neither credit nor penalise · **ecf** = error carried forward · **/** = alternative wording.
 
 ## Section A
 
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-
+| 1 | B | 1 | AO1.1 | B in teslas (Wb/m²). |
+| 2 | B | 1 | AO1.1 | F = NI. |
+| 3 | B | 1 | AO1.1 | 500 × 0.4 = 200 At. |
+| 4 | C | 1 | AO1.1 | 100 × 0.02/0.1 = 20 V. |
+| 5 | B | 1 | AO1.1 | Only changing flux induces voltage. |
+| 6 | B | 1 | AO1.1 | A consequence of energy conservation. |
+| 7 | B | 1 | AO1.1 | B levels off so B/H drops. |
+| 8 | B | 1 | AO1.1 | Easy to magnetise and demagnetise with little loss. |
+| 9 | B | 1 | AO1.1 | Thumb = current, fingers = field. |
+| 10 | B | 1 | AO1.1 | 0.6e-3 / 4e-4 = 1.5 T. |
+| 11 | B | 1 | AO1.1 | 400/2e5 = 2e-3 Wb. |
+| 12 | B | 1 | AO1.1 | Coupled coils share flux. |
 
 ## Section B
 
-### Question 1
+### Question 13
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 1 (a) | correct method / substitution ✓ <br> 11610 V ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 1 (b) | correct method / substitution ✓ <br> 725.6 V ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 1 (c) | correct method / substitution ✓ <br> 4.203 V ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 13 (a) | H = NI/l = 1000 × 0.5/0.2 = 2500 A/m ✓ <br> B = μ0 μr H = 4π × 10^-7 × 800 × 2500 ✓ <br> = 2.51 T (in practice the core would saturate near 1.5–2 T) ✓ | 3 | AO2.8 |  |
+| 13 (b) | ΔΦ = 8 mWb ✓ <br> v = 250 × 0.008/0.01 = 200 V ✓ | 2 | AO2.8 |  |
+| 13 (c) | B lags behind H; magnetising and demagnetising follow different curves (a loop) ✓ <br> Each AC cycle goes round the loop and the loop area is energy lost as heat ✓ <br> So cores use soft magnetic materials with narrow loops to reduce losses ✓ | 3 | AO1.2 |  |
 
-### Question 2
+### Question 14
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 2 (a) | correct method / substitution ✓ <br> 7.68 V ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 2 (b) | correct method / substitution ✓ <br> 48.47 A ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 2 (c) | correct method / substitution ✓ <br> 2950 V ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 14 (a) | correct method / substitution ✓ <br> 11610 V ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 14 (b) | correct method / substitution ✓ <br> 725.6 V ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 14 (c) | correct method / substitution ✓ <br> 4.203 V ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
 
-### Question 3
+### Question 15
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 3 (a) | correct method / substitution ✓ <br> 17.6 A ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 3 (b) | correct method / substitution ✓ <br> 28.86 V ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 3 (c) | correct method / substitution ✓ <br> 6500 V ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 15 (a) | correct method / substitution ✓ <br> 7.68 V ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 15 (b) | correct method / substitution ✓ <br> 48.47 A ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 15 (c) | correct method / substitution ✓ <br> 2950 V ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
 
-### Question 4
+### Question 16
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 4 (a) | correct method / substitution ✓ <br> 0.3113 A ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 4 (b) | correct method / substitution ✓ <br> 194.7 V ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 4 (c) | correct method / substitution ✓ <br> 3.469 A ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 16 (a) | correct method / substitution ✓ <br> 17.6 A ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 16 (b) | correct method / substitution ✓ <br> 28.86 V ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 16 (c) | correct method / substitution ✓ <br> 6500 V ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
 
-### Question 5
+### Question 17
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 5 (a) | correct method / substitution ✓ <br> 3600 rpm ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 5 (b) | correct method / substitution ✓ <br> 1800 rpm ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 5 (c) | correct method / substitution ✓ <br> 4.778 % ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 17 (a) | correct method / substitution ✓ <br> 0.3113 A ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 17 (b) | correct method / substitution ✓ <br> 194.7 V ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 17 (c) | correct method / substitution ✓ <br> 3.469 A ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
 
-### Question 6
+### Question 18
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 6 (a) | correct method / substitution ✓ <br> 2 % ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 6 (b) | correct method / substitution ✓ <br> 2.111 % ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 6 (c) | correct method / substitution ✓ <br> 2.4 % ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 18 (a) | correct method / substitution ✓ <br> 3600 rpm ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 18 (b) | correct method / substitution ✓ <br> 1800 rpm ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 18 (c) | correct method / substitution ✓ <br> 4.778 % ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
 
-### Question 7
+### Question 19
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 7 (a) | correct method / substitution ✓ <br> 1000 rpm ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 7 (b) | correct method / substitution ✓ <br> 6 % ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 7 (c) | correct method / substitution ✓ <br> 3.867 % ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 19 (a) | correct method / substitution ✓ <br> 2 % ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 19 (b) | correct method / substitution ✓ <br> 2.111 % ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 19 (c) | correct method / substitution ✓ <br> 2.4 % ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
 
-### Question 8
+### Question 20
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 8 (a) | correct method / substitution ✓ <br> 900 rpm ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 8 (b) | correct method / substitution ✓ <br> 3000 rpm ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 8 (c) | correct method / substitution ✓ <br> 1500 rpm ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 20 (a) | correct method / substitution ✓ <br> 1000 rpm ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 20 (b) | correct method / substitution ✓ <br> 6 % ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 20 (c) | correct method / substitution ✓ <br> 3.867 % ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
 
-### Question 9
+### Question 21
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 9 (a) | correct method / substitution ✓ <br> 35.38 kW ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 9 (b) | correct method / substitution ✓ <br> 3.412 kW ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 9 (c) | correct method / substitution ✓ <br> 45.41 A ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 21 (a) | correct method / substitution ✓ <br> 900 rpm ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 21 (b) | correct method / substitution ✓ <br> 3000 rpm ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 21 (c) | correct method / substitution ✓ <br> 1500 rpm ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
 
-### Question 10
+### Question 22
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 10 (a) | correct method / substitution ✓ <br> 28.28 kW ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 10 (b) | correct method / substitution ✓ <br> 233.8 A ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 10 (c) | correct method / substitution ✓ <br> 1 kW ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 22 (a) | correct method / substitution ✓ <br> 35.38 kW ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 22 (b) | correct method / substitution ✓ <br> 3.412 kW ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 22 (c) | correct method / substitution ✓ <br> 45.41 A ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
 
-### Question 11
+### Question 23
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 11 (a) | correct method / substitution ✓ <br> 178.5 A ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 11 (b) | correct method / substitution ✓ <br> 53.73 kW ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 11 (c) | correct method / substitution ✓ <br> 40.56 A ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 23 (a) | correct method / substitution ✓ <br> 28.28 kW ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 23 (b) | correct method / substitution ✓ <br> 233.8 A ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 23 (c) | correct method / substitution ✓ <br> 1 kW ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
 
-### Question 12
+### Question 24
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 12 (a) | correct method / substitution ✓ <br> 26.59 kW ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 12 (b) | correct method / substitution ✓ <br> 132.8 A ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 12 (c) | correct method / substitution ✓ <br> 2.4 kW ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 24 (a) | correct method / substitution ✓ <br> 178.5 A ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 24 (b) | correct method / substitution ✓ <br> 53.73 kW ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 24 (c) | correct method / substitution ✓ <br> 40.56 A ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+
+### Question 25
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 25 (a) | correct method / substitution ✓ <br> 26.59 kW ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 25 (b) | correct method / substitution ✓ <br> 132.8 A ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 25 (c) | correct method / substitution ✓ <br> 2.4 kW ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |

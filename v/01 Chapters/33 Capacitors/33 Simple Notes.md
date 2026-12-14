@@ -37,8 +37,34 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 33})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[33 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A capacitor stores energy in the electric field between two plates; it opposes changes in voltage, its current is $i = C\,dv/dt$, and its capacitance depends on plate area, gap and the dielectric.
+
+## Electric fields and capacitance (13.1)
+- Two conductors separated by an insulator ([[33 Definitions#Dielectric|dielectric]]) form a [[33 Definitions#Capacitor|capacitor]]. Applying a voltage moves charge onto one plate and off the other, building an electric field.
+- [[33 Definitions#Capacitance|Capacitance]] $C = Q/V$, in farads (F). Practical values are µF, nF and pF.
+- Energy stored $W = \tfrac12 CV^2$. A charged capacitor can stay charged after the supply is removed: discharge it before handling.
+
+## Capacitors and calculus (13.2)
+- $i = C\dfrac{dv}{dt}$: current flows only while the voltage is **changing**. Constant voltage → zero current (DC is blocked once charged).
+- Capacitors resist sudden voltage change; the voltage across one cannot jump instantly.
+
+## Factors affecting capacitance (13.3)
+- $C = \dfrac{\varepsilon_0\varepsilon_r A}{d}$: more plate area, a smaller gap or a dielectric with a higher [[33 Definitions#Dielectric constant|dielectric constant]] all increase C. $\varepsilon_0 = 8.85\times10^{-12}$ F/m.
+
+## Series and parallel (13.4)
+- Parallel capacitors **add** (more plate area): $C_T = C_1 + C_2$.
+- Series capacitors combine like parallel resistors (bigger gap): $1/C_T = 1/C_1 + 1/C_2$. The total is smaller than the smallest.
+
+## Practical considerations (13.5)
+- [[33 Definitions#Working voltage|Working voltage]] must not be exceeded or the dielectric breaks down.
+- [[33 Definitions#Electrolytic capacitor|Electrolytic]] capacitors give large C in a small case but are **polarised**: reversed connection can make them fail violently.
+- Real capacitors have leakage, equivalent series resistance and tolerance. Types: ceramic, film, mica, electrolytic, variable.
+
+> [!mistake] Common mistakes
+> - Combining capacitors with the resistor rules the right way round. Parallel adds; series uses reciprocals.
+> - Thinking a capacitor passes steady DC. Only changing voltage gives current.
+> - Ignoring polarity on electrolytics.
 
 > [!pagefoot]
 > [[33 Source Notes|← Source notes]] [[33 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]
