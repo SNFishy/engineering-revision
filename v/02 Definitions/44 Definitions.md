@@ -31,3 +31,24 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Lagrangian
+Kinetic energy minus potential energy.
+
+### Mass matrix
+Configuration-dependent inertia matrix M(θ) in the dynamics equations.
+
+### Coriolis terms
+Velocity-product terms arising from moving reference frames.
+
+### Inverse dynamics
+Computing joint torques for a given motion.
+
+### Forward dynamics
+Computing joint accelerations for given torques.
+
+### Recursive Newton–Euler
+An O(n) inverse dynamics algorithm using outward and inward passes.
+
+### Reflected inertia
+Rotor inertia seen at the joint, multiplied by the gear ratio squared.

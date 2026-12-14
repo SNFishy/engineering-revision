@@ -20,10 +20,10 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 17 · Matrix Structural Analysis and the Finite Element Method · Practice Questions
 
 > [!lede]
-> 30 questions with worked solutions
+> 33 questions with worked solutions
 
 > [!about]- How this page works
-> 0 written problems and 30 calculation problems built from the chapter's formulae. Type your answer and press **Mark my answer**: it is auto-marked against the worked solution, and you can change the mark or mark it yourself. The filter calls written problems *In-text* and calculations *End of chapter*.
+> 3 written problems and 30 calculation problems built from the chapter's formulae. Type your answer and press **Mark my answer**: it is auto-marked against the worked solution, and you can change the mark or mark it yourself. The filter calls written problems *In-text* and calculations *End of chapter*.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }

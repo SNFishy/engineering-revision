@@ -31,3 +31,24 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Structure
+An assembly of members that transfers loads safely to the supports.
+
+### Truss
+A structure of straight, pin-connected members loaded at the joints, carrying axial forces.
+
+### Beam
+A member that carries transverse loads by bending and shear.
+
+### Frame
+A structure with rigidly connected members that resist axial force, shear and bending.
+
+### Mathematical model
+An idealised representation of a structure used for analysis.
+
+### Limit state design
+Design checking that ultimate and serviceability limit states are not exceeded, using partial factors.
+
+### Serviceability
+The ability of a structure to perform its function without excessive deflection, vibration or cracking.

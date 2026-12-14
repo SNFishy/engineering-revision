@@ -37,8 +37,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 48})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[48 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Contacts allow rolling, sliding or separating; Coulomb friction limits forces to a cone, and a grasp is secure if it has form closure (geometry alone) or force closure (with friction).
+
+## Contact kinematics (12.1)
+- Normal relative velocity ≥ 0. Modes: rolling R, sliding S, breaking B.
+- [[48 Definitions#Form closure|Form closure]]: planar ≥ 4, spatial ≥ 7 frictionless contacts.
+
+## Friction (12.2)
+- [[48 Definitions#Coulomb friction|Coulomb]]: $|f_t| \le \mu f_n$. [[48 Definitions#Friction cone|Friction cone]] half-angle $\tan^{-1}\mu$.
+- [[48 Definitions#Force closure|Force closure]]: resist any wrench. Planar two-finger: line joining contacts inside both cones.
+
+## Manipulation (12.3)
+- Pushing, pivoting, throwing; [[48 Definitions#Quasistatic|quasistatic]] analysis; peg-in-hole jamming.
+
+> [!mistake] Common mistakes
+> - Treating force closure as needing no friction (that is form closure).
+> - Using friction cone half-angle μ instead of tan⁻¹μ.
 
 > [!pagefoot]
 > [[48 Source Notes|← Source notes]] [[48 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

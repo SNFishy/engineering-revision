@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 44
 page: "paper"
 paper: "ER44"
-marks: 96
+marks: 101
 type: "paper"
 markscheme: "44 Mark Scheme"
 chapters: [44]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/44 Dynamics of Open Cha
 
 > [!paper] ER44 · EngRev practice paper
 > **Chapter 44: Dynamics of Open Chains**
-> Time allowed: **2 h 10 min** · Total: **96 marks**
+> Time allowed: **2 h 15 min** · Total: **101 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,21 +40,101 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/44 Dynamics of Open Cha
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/44 Dynamics of Open Chains/44 Exam Paper.md", "code": "ER44", "mins": 130, "qs": [[1, 6], [2, 6], [3, 6], [4, 6], [5, 6], [6, 6], [7, 6], [8, 6], [9, 6], [10, 6], [11, 6], [12, 6], [13, 6], [14, 6], [15, 6], [16, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/44 Dynamics of Open Chains/44 Exam Paper.md", "code": "ER44", "mins": 135, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 4], [9, 6], [10, 6], [11, 6], [12, 6], [13, 6], [14, 6], [15, 6], [16, 6], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 6], [23, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/44 Dynamics of Open Chains/44 Exam Paper.md", "ms": "01 Chapters/44 Dynamics of Open Chains/44 Mark Scheme.md", "code": "ER44", "marks": 96})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/44 Dynamics of Open Chains/44 Exam Paper.md", "ms": "01 Chapters/44 Dynamics of Open Chains/44 Mark Scheme.md", "code": "ER44", "marks": 101})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
+<span class="xq">1</span> The Lagrangian is:
+
+> [!mcq|c2]
+> - **A** K + P
+> - **B** K − P
+> - **C** P − K
+> - **D** K × P
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> The mass matrix M(θ) is:
+
+> [!mcq|c2]
+> - **A** constant
+> - **B** symmetric positive definite
+> - **C** skew-symmetric
+> - **D** singular
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> Coriolis and centripetal terms depend on:
+
+> [!mcq|c2]
+> - **A** joint torques
+> - **B** products of joint velocities
+> - **C** gravity only
+> - **D** accelerations only
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> Computing joint torques for a desired trajectory is:
+
+> [!mcq|c2]
+> - **A** forward dynamics
+> - **B** inverse dynamics
+> - **C** kinematics
+> - **D** planning
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> Recursive Newton–Euler has computational cost:
+
+> [!mcq|c2]
+> - **A** O(n)
+> - **B** O(n²)
+> - **C** O(n³)
+> - **D** O(2ⁿ)
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">6</span> A 100:1 gearbox multiplies rotor inertia seen at the joint by:
+
+> [!mcq|c2]
+> - **A** 100
+> - **B** 10
+> - **C** 10 000
+> - **D** 1
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">7</span> A pendulum (θ from vertical) has gravity torque:
+
+> [!mcq|c2]
+> - **A** mgL cos θ
+> - **B** mgL sin θ
+> - **C** mgL
+> - **D** zero always
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
 ## Section B
 
-<span class="xq">1</span> Answer all parts.
+<span class="xq">8</span> Answer all parts.
+
+<span class="xp">(a)</span> A 2 kg point mass on a 0.5 m massless link is held at 30° from vertical. Find the holding torque (g = 9.81). <span class="xm">[2]</span>
+> [!answerlines|3]
+>
+
+<span class="xp">(b)</span> The same pendulum must accelerate at 4 rad/s² at θ = 30°. Find the motor torque. <span class="xm">[2]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">9</span> Answer all parts.
 
 <span class="xp">(a)</span> A single link of length 0.43 m and mass 3.9 kg (uniform) holds a 0.6 kg payload at its tip, at 45° above horizontal. Shoulder holding torque? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -68,7 +148,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">2</span> Answer all parts.
+<span class="xq">10</span> Answer all parts.
 
 <span class="xp">(a)</span> A single link of length 0.23 m and mass 1.7 kg (uniform) holds a 3.5 kg payload at its tip, at 0° above horizontal. Shoulder holding torque? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -82,7 +162,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">3</span> Answer all parts.
+<span class="xq">11</span> Answer all parts.
 
 <span class="xp">(a)</span> A single link of length 0.74 m and mass 3.2 kg (uniform) holds a 2.4 kg payload at its tip, at 0° above horizontal. Shoulder holding torque? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -96,7 +176,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">4</span> Answer all parts.
+<span class="xq">12</span> Answer all parts.
 
 <span class="xp">(a)</span> A single link of length 0.68 m and mass 2.7 kg (uniform) holds a 3.8 kg payload at its tip, at 60° above horizontal. Shoulder holding torque? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -110,7 +190,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">5</span> Answer all parts.
+<span class="xq">13</span> Answer all parts.
 
 <span class="xp">(a)</span> A 7500 rpm motor drives a 298:1 gearbox. Output speed? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -124,7 +204,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">6</span> Answer all parts.
+<span class="xq">14</span> Answer all parts.
 
 <span class="xp">(a)</span> Mechanical output power of a motor giving 0.39 N·m at 6000 rpm? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -138,7 +218,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">7</span> Answer all parts.
+<span class="xq">15</span> Answer all parts.
 
 <span class="xp">(a)</span> A 5500 rpm motor drives a 150:1 gearbox. Output speed? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -152,7 +232,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">8</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
 
 <span class="xp">(a)</span> Mechanical output power of a motor giving 0.36 N·m at 10500 rpm? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -166,7 +246,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">9</span> Answer all parts.
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> A 1.8° stepper (1/8 microstepping) drives a lead screw with 8 mm lead. Linear resolution per microstep? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -180,7 +260,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">10</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> A 15° stepper at 1/1 microstepping gets 4900 step pulses per second. Speed? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -194,7 +274,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">11</span> Answer all parts.
+<span class="xq">19</span> Answer all parts.
 
 <span class="xp">(a)</span> A 7.5° stepper with 1/16 microstepping. Microsteps per revolution? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -208,7 +288,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">12</span> Answer all parts.
+<span class="xq">20</span> Answer all parts.
 
 <span class="xp">(a)</span> A 7.5° stepper at 1/1 microstepping gets 16700 step pulses per second. Speed? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -222,7 +302,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">13</span> Answer all parts.
+<span class="xq">21</span> Answer all parts.
 
 <span class="xp">(a)</span> A lead screw has 4 mm pitch and 2 starts. Lead? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -236,7 +316,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">14</span> Answer all parts.
+<span class="xq">22</span> Answer all parts.
 
 <span class="xp">(a)</span> A lead screw has 1 mm pitch and 1 start. Lead? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -250,7 +330,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">15</span> Answer all parts.
+<span class="xq">23</span> Answer all parts.
 
 <span class="xp">(a)</span> A lead screw has 1 mm pitch and 4 starts. Lead? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -261,19 +341,5 @@ You should spend a maximum of 20 minutes on this section.
 >
 
 <span class="xp">(c)</span> A 20 mm lead screw (efficiency 90%) gets 0.16 N·m of torque. Thrust? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xq">16</span> Answer all parts.
-
-<span class="xp">(a)</span> A 16 mm lead screw (efficiency 30%) gets 0.67 N·m of torque. Thrust? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(b)</span> A 2 mm lead screw (efficiency 30%) gets 0.61 N·m of torque. Thrust? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(c)</span> A 8 mm lead screw (efficiency 90%) gets 1.75 N·m of torque. Thrust? <span class="xm">[2]</span>
 > [!answerlines|3]
 >

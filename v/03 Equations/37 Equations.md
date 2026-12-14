@@ -32,4 +32,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Joint freedoms
+$$f_R = f_P = f_H = 1,\quad f_C = f_U = 2,\quad f_S = 3$$
+where R revolute, P prismatic, H helical, C cylindrical, U universal, S spherical.
+Use in Grübler's formula.

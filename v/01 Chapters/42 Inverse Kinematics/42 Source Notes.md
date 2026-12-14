@@ -42,5 +42,34 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 42})
 ```
 
+## Contents
+[[#6.1 Analytic inverse kinematics|6.1]] · [[#6.2 Numerical inverse kinematics|6.2]] · [[#6.3 Inverse velocity kinematics|6.3]] · [[#6.4 A note on closed loops|6.4]]
+
+## 6.1 Analytic inverse kinematics
+
+> [!sec]- Read 6.1
+> Lynch and Park solve for joint angles that reach a given pose. (PDF pp. 237–244)
+> - **Inverse kinematics (IK)**: given T, find θ with T(θ) = T. There may be zero, one, several or infinitely many solutions.
+> - **Planar 2R**: with target (x, y), $\cos\theta_2 = \dfrac{x^2 + y^2 - L_1^2 - L_2^2}{2L_1L_2}$ (law of cosines), giving elbow-up and elbow-down solutions; then $\theta_1 = \text{atan2}(y,x) - \text{atan2}(L_2\sin\theta_2,\; L_1 + L_2\cos\theta_2)$.
+> - **6R PUMA-type arms**: decouple position (first three joints place the wrist centre) and orientation (spherical wrist sets orientation). Up to 8 solutions (shoulder left/right, elbow up/down, wrist flip).
+> - **Stanford-type** (RRPRRR) arms are solved similarly.
+> - Always use **atan2** for correct quadrants.
+
+## 6.2 Numerical inverse kinematics
+
+> [!sec]- Read 6.2
+> - **Newton–Raphson**: iterate $\theta^{k+1} = \theta^k + J^\dagger(\theta^k)\,\mathcal V_b$, where $\mathcal V_b$ is the body twist that takes the current pose to the target (from the matrix log of $T_{sb}^{-1}T_{sd}$), until errors are within tolerance. (pp. 244–250)
+> - The **pseudoinverse** $J^\dagger$ handles non-square J: for redundant robots $J^\dagger = J^T(JJ^T)^{-1}$ gives the minimum-norm joint speeds. A good initial guess matters; convergence goes to one nearby solution.
+
+## 6.3 Inverse velocity kinematics
+
+> [!sec]- Read 6.3
+> - To follow a desired twist: $\dot\theta = J^\dagger\mathcal V_d$. Weighted pseudoinverses can minimise kinetic energy instead. (pp. 250–252)
+
+## 6.4 A note on closed loops
+
+> [!sec]- Read 6.4
+> - In IK of closed loops and redundant arms, extra conditions choose among solutions. (pp. 252–253)
+
 > [!pagefoot]
 > [[42 Simple Notes|Simple notes →]] [[00 Home|⌂ Home]]

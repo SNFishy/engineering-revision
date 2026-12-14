@@ -37,8 +37,29 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 38})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[38 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Degrees of freedom count the numbers needed to describe a configuration, found with Grübler's formula, and the C-space's shape (topology) and constraints decide what motions are possible.
+
+## Rigid-body dof (2.1)
+- Planar body 3 dof; spatial body 6 dof. dof = freedoms − independent constraints.
+
+## Grübler (2.2)
+- $\text{dof} = m(N-1-J) + \sum f_i$, m = 3 planar, 6 spatial. N counts ground.
+- Four-bar: 3(4−1−4)+4 = 1.
+
+## Topology (2.3)
+- [[38 Definitions#Topology|Topology]]: ℝ, S¹, T², S². 2R arm C-space = torus.
+- Explicit (minimal coordinates) vs implicit (constrained embedding).
+
+## Constraints (2.4)
+- [[38 Definitions#Holonomic constraint|Holonomic]]: reduce C-space dimension. [[38 Definitions#Nonholonomic constraint|Nonholonomic]]: restrict velocities only (car, rolling disk).
+
+## Task space and workspace (2.5)
+- [[38 Definitions#Workspace|Workspace]] = reachable end-effector configurations.
+
+> [!mistake] Common mistakes
+> - Forgetting to count the ground as a link in N.
+> - Assuming Grübler's count is always exact — redundant constraints can raise dof.
 
 > [!pagefoot]
 > [[38 Source Notes|← Source notes]] [[38 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

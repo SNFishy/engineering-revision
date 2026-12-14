@@ -32,4 +32,27 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Rotation matrix properties
+$$R^TR = I,\quad \det R = 1,\quad R^{-1} = R^T$$
+where $R \in SO(3)$.
+Use to check and invert orientations.
+
+### Rodrigues' formula
+$$e^{[\hat\omega]\theta} = I + \sin\theta[\hat\omega] + (1-\cos\theta)[\hat\omega]^2$$
+where $\hat\omega$ unit axis.
+Use to build rotations from axis-angle.
+
+### Transform inverse
+$$T = \begin{bmatrix}R&p\\0&1\end{bmatrix},\quad T^{-1} = \begin{bmatrix}R^T&-R^Tp\\0&1\end{bmatrix}$$
+where $T \in SE(3)$.
+Use to change reference frames.
+
+### Twist adjoint
+$$\mathcal V_a = [\mathrm{Ad}_{T_{ab}}]\mathcal V_b,\quad [\mathrm{Ad}_T] = \begin{bmatrix}R&0\\ [p]R & R\end{bmatrix}$$
+where $[p]$ skew matrix of p.
+Use to change twist frames.
+
+### Power
+$$P = \mathcal V^T\mathcal F$$
+where twist and wrench in the same frame.
+Use for statics and wrench transforms.

@@ -1,80 +1,457 @@
 {
-"1": ["m-plank","m-bhp","m-displacement","m-cr","m-otto","m-carnot","m-gaslaw","m-energy","m-shaftpower","m-units","m-torsion"],
-"2": ["m-afr","m-sfc","m-venturi","m-bernoulli","m-continuity","m-pressure","m-reynolds"],
-"3": ["m-gaslaw","m-mach","m-continuity","m-thermal"],
-"4": ["m-sparks","e-ohm","e-transformer"],
-"5": ["m-gears","m-rotdyn","m-momentum","m-shaftpower"],
-"6": ["m-heat","m-thermal","m-pressure"],
-"7": ["m-geopitch","m-prop","m-lift","m-loadfactor","m-wingload","m-mach","m-resolve"],
-"8": ["m-moment","m-cg","m-resolve","m-friction"],
-"9": ["m-firequiz"],
-"10": ["m-fatigue","m-stress","m-strain","m-fos","m-bending","m-secmom","m-natfreq","m-suvat"],
-"11": ["m-cg","m-wingload","m-otto","m-displacement","m-energy"],
-"12": ["c-ulsload","c-udl","c-selfweight","c-wind","c-lrfd","c-bimquiz"],
-"13": ["c-reactions","c-pointreact","c-determinacy","c-overhang","c-joint","c-section","c-zeroforce","c-sfpoint","c-bmat","c-mmax","c-cantilever","c-contraflexure"],
-"14": ["c-euler","c-slender","c-steelbend","c-bearing","m-stress","m-strain","m-bending","m-secmom"],
-"15": ["c-deflect","c-defpoint","c-cantdef","c-unitload","c-span-depth"],
-"16": ["c-slopedef","c-contraflexure","c-cantilever"],
-"17": ["c-trussk","c-slopedef","k-fea"],
-"18": ["c-bimquiz","c-determinacy","c-udl","c-coords","c-levelling"],
-"19": ["c-span-depth","c-footing","c-effstress","c-rankine","c-manning","c-rational","c-gradient","c-superelev","c-stopping"],
-"20": ["c-lrfd","c-ulsload","c-rcbeam","c-cover","c-steelbend","c-euler","c-footing"],
-"21": ["e-ohm","e-power","e-symbols","e-energycost"],
-"22": ["e-ohm","e-power","e-colour","e-energycost","e-led"],
-"23": ["e-shock"],
-"24": ["e-colour","e-ohm","e-power"],
-"25": ["e-series","e-parallel"],
-"26": ["e-divider","e-kcl","e-wheatstone"],
-"27": ["e-series","e-parallel","e-divider"],
-"28": ["e-wheatstone","e-divider"],
-"29": ["e-420","e-adc","e-binary","e-hex","e-twos","e-gates","e-boolean","e-opamp"],
-"30": ["e-thevenin","e-kcl"],
-"31": ["e-batteries","e-energycost","e-3phase","e-transformer","e-rms","e-pf","e-syncspeed","e-motorpower"],
-"32": ["e-resistivity","e-awg","e-cabledrop","e-trace","e-pcbquiz","e-rectifier","e-zener","e-bjt"],
-"33": ["e-capseries","e-capenergy","e-reactance"],
-"34": ["e-transformer","e-syncspeed","e-motorpower"],
-"35": ["e-reactance","e-impedance","e-resonance","e-rlc"],
-"36": ["e-rc","e-rlc","e-filter","e-impedance"],
-"37": ["r-dofquiz","r-protoquiz","r-print","r-printtime","r-filament","r-lasercut","r-clearance"],
-"38": ["r-grubler","r-dofquiz","r-workspace","r-holonomic"],
-"39": ["r-rot2d","r-homog","r-rotcompose"],
-"40": ["r-fk2","r-fk3","r-homog"],
-"41": ["r-jacobian","r-statics","r-manip","r-reach"],
-"42": ["r-ik2","r-reach","r-workspace"],
-"43": ["r-grubler","r-dofquiz"],
-"44": ["r-torque","r-gearmotor","r-stepper","r-leadscrew"],
-"45": ["r-timescale","r-motionprofile"],
-"46": ["r-workspace","r-ultrasonic","r-sensorquiz"],
-"47": ["r-pid","r-pwm","r-encoder","r-adcsensor"],
-"48": ["r-friccone"],
-"49": ["r-diffdrive","r-odometry","r-wheel","r-battery","r-holonomic"],
-"50": ["k-swui","k-units","k-modeltype","k-format"],
-"51": ["k-sketchdof","k-constraint","k-extrude"],
-"52": ["k-featurepick","k-extrude","k-circlegeom"],
-"53": ["k-fit","k-limits","k-revolve"],
-"54": ["k-revolve","k-circlegeom"],
-"55": ["k-revolve","k-thread","k-fit"],
-"56": ["k-revolve","k-mass"],
-"57": ["k-thread","k-circlegeom"],
-"58": ["k-draft","k-featurepick","k-mass"],
-"59": ["k-modeltype","k-intentquiz"],
-"60": ["k-printprep","k-intentquiz"],
-"61": ["k-printprep","k-format"],
-"62": ["k-format","k-fieldtool"],
-"63": ["k-shell","k-draft"],
-"64": ["k-equation","k-pattern"],
-"65": ["k-modeltype","k-featurepick"],
-"66": ["k-mass","k-fea"],
-"67": ["k-sketchdof","k-constraint"],
-"68": ["k-matedof","k-matepick","k-interference"],
-"69": ["k-matepick","k-matedof"],
-"70": ["k-matedof","k-stackup","k-interference"],
-"71": ["k-thread","k-format"],
-"72": ["k-equation","k-intentquiz"],
-"73": ["k-drawquiz","k-projection","k-scale"],
-"74": ["k-linetype","k-projection","k-gdt","k-limits"],
-"75": ["k-matedof","k-fea"],
-"76": ["k-sketchdof","k-swworkflow"],
-"77": ["k-modeltype","k-shell"],
-"78": ["k-pattern","k-equation","k-swworkflow"]
+"1": [
+"m-plank",
+"m-bhp",
+"m-displacement",
+"m-cr",
+"m-otto",
+"m-carnot",
+"m-gaslaw",
+"m-energy",
+"m-shaftpower",
+"m-units",
+"m-torsion"
+],
+"2": [
+"m-afr",
+"m-sfc",
+"m-venturi",
+"m-bernoulli",
+"m-continuity",
+"m-pressure",
+"m-reynolds"
+],
+"3": [
+"m-gaslaw",
+"m-mach",
+"m-continuity",
+"m-thermal"
+],
+"4": [
+"m-sparks",
+"e-ohm",
+"e-transformer"
+],
+"5": [
+"m-gears",
+"m-rotdyn",
+"m-momentum",
+"m-shaftpower"
+],
+"6": [
+"m-heat",
+"m-thermal",
+"m-pressure"
+],
+"7": [
+"m-geopitch",
+"m-prop",
+"m-lift",
+"m-loadfactor",
+"m-wingload",
+"m-mach",
+"m-resolve"
+],
+"8": [
+"m-moment",
+"m-cg",
+"m-resolve",
+"m-friction"
+],
+"9": [
+"m-firequiz"
+],
+"10": [
+"m-fatigue",
+"m-stress",
+"m-strain",
+"m-fos",
+"m-bending",
+"m-secmom",
+"m-natfreq",
+"m-suvat"
+],
+"11": [
+"m-cg",
+"m-wingload",
+"m-otto",
+"m-displacement",
+"m-energy"
+],
+"12": [
+"c-ulsload",
+"c-udl",
+"c-selfweight",
+"c-wind",
+"c-lrfd",
+"c-bimquiz"
+],
+"13": [
+"c-reactions",
+"c-pointreact",
+"c-determinacy",
+"c-overhang",
+"c-joint",
+"c-section",
+"c-zeroforce",
+"c-sfpoint",
+"c-bmat",
+"c-mmax",
+"c-cantilever",
+"c-contraflexure"
+],
+"14": [
+"c-ulsload",
+"c-wind",
+"c-lrfd",
+"c-euler",
+"c-slender",
+"c-steelbend",
+"c-bearing",
+"c-rcbeam",
+"c-cover",
+"m-stress",
+"m-strain",
+"m-bending",
+"m-secmom"
+],
+"15": [
+"c-deflect",
+"c-defpoint",
+"c-cantdef",
+"c-unitload",
+"c-span-depth"
+],
+"16": [
+"c-slopedef",
+"c-contraflexure",
+"c-cantilever"
+],
+"17": [
+"c-trussk",
+"c-slopedef",
+"k-fea"
+],
+"18": [
+"c-bimquiz",
+"c-determinacy",
+"c-udl",
+"c-coords",
+"c-levelling"
+],
+"19": [
+"c-span-depth",
+"c-footing",
+"c-effstress",
+"c-rankine",
+"c-manning",
+"c-rational",
+"c-gradient",
+"c-superelev",
+"c-stopping",
+"c-steelbend",
+"c-rcbeam"
+],
+"20": [
+"c-trussk",
+"c-slopedef",
+"k-fea",
+"c-joint",
+"c-unitload"
+],
+"21": [
+"e-ohm",
+"e-power",
+"e-symbols",
+"e-energycost"
+],
+"22": [
+"e-ohm",
+"e-power",
+"e-colour",
+"e-energycost",
+"e-led"
+],
+"23": [
+"e-shock"
+],
+"24": [
+"e-colour",
+"e-ohm",
+"e-power"
+],
+"25": [
+"e-series",
+"e-parallel"
+],
+"26": [
+"e-divider",
+"e-kcl",
+"e-wheatstone"
+],
+"27": [
+"e-series",
+"e-parallel",
+"e-divider"
+],
+"28": [
+"e-wheatstone",
+"e-divider"
+],
+"29": [
+"e-420",
+"e-adc",
+"e-binary",
+"e-hex",
+"e-twos",
+"e-gates",
+"e-boolean",
+"e-opamp"
+],
+"30": [
+"e-thevenin",
+"e-kcl"
+],
+"31": [
+"e-batteries",
+"e-energycost",
+"e-3phase",
+"e-transformer",
+"e-rms",
+"e-pf",
+"e-syncspeed",
+"e-motorpower"
+],
+"32": [
+"e-resistivity",
+"e-awg",
+"e-cabledrop",
+"e-trace",
+"e-pcbquiz",
+"e-rectifier",
+"e-zener",
+"e-bjt"
+],
+"33": [
+"e-capseries",
+"e-capenergy",
+"e-reactance"
+],
+"34": [
+"e-transformer",
+"e-syncspeed",
+"e-motorpower"
+],
+"35": [
+"e-reactance",
+"e-impedance",
+"e-resonance",
+"e-rlc"
+],
+"36": [
+"e-rc",
+"e-rlc",
+"e-filter",
+"e-impedance"
+],
+"37": [
+"r-dofquiz",
+"r-protoquiz",
+"r-print",
+"r-printtime",
+"r-filament",
+"r-lasercut",
+"r-clearance"
+],
+"38": [
+"r-grubler",
+"r-dofquiz",
+"r-workspace",
+"r-holonomic"
+],
+"39": [
+"r-rot2d",
+"r-homog",
+"r-rotcompose"
+],
+"40": [
+"r-fk2",
+"r-fk3",
+"r-homog"
+],
+"41": [
+"r-jacobian",
+"r-statics",
+"r-manip",
+"r-reach"
+],
+"42": [
+"r-ik2",
+"r-reach",
+"r-workspace"
+],
+"43": [
+"r-grubler",
+"r-dofquiz"
+],
+"44": [
+"r-torque",
+"r-gearmotor",
+"r-stepper",
+"r-leadscrew"
+],
+"45": [
+"r-timescale",
+"r-motionprofile"
+],
+"46": [
+"r-workspace",
+"r-ultrasonic",
+"r-sensorquiz"
+],
+"47": [
+"r-pid",
+"r-pwm",
+"r-encoder",
+"r-adcsensor"
+],
+"48": [
+"r-friccone"
+],
+"49": [
+"r-diffdrive",
+"r-odometry",
+"r-wheel",
+"r-battery",
+"r-holonomic"
+],
+"50": [
+"k-swui",
+"k-units",
+"k-modeltype",
+"k-format"
+],
+"51": [
+"k-sketchdof",
+"k-constraint",
+"k-extrude"
+],
+"52": [
+"k-featurepick",
+"k-extrude",
+"k-circlegeom"
+],
+"53": [
+"k-fit",
+"k-limits",
+"k-revolve"
+],
+"54": [
+"k-revolve",
+"k-circlegeom"
+],
+"55": [
+"k-revolve",
+"k-thread",
+"k-fit"
+],
+"56": [
+"k-revolve",
+"k-mass"
+],
+"57": [
+"k-thread",
+"k-circlegeom"
+],
+"58": [
+"k-draft",
+"k-featurepick",
+"k-mass"
+],
+"59": [
+"k-modeltype",
+"k-intentquiz"
+],
+"60": [
+"k-printprep",
+"k-intentquiz"
+],
+"61": [
+"k-printprep",
+"k-format"
+],
+"62": [
+"k-format",
+"k-fieldtool"
+],
+"63": [
+"k-shell",
+"k-draft"
+],
+"64": [
+"k-equation",
+"k-pattern"
+],
+"65": [
+"k-modeltype",
+"k-featurepick"
+],
+"66": [
+"k-mass",
+"k-fea"
+],
+"67": [
+"k-sketchdof",
+"k-constraint"
+],
+"68": [
+"k-matedof",
+"k-matepick",
+"k-interference"
+],
+"69": [
+"k-matepick",
+"k-matedof"
+],
+"70": [
+"k-matedof",
+"k-stackup",
+"k-interference"
+],
+"71": [
+"k-thread",
+"k-format"
+],
+"72": [
+"k-equation",
+"k-intentquiz"
+],
+"73": [
+"k-drawquiz",
+"k-projection",
+"k-scale"
+],
+"74": [
+"k-linetype",
+"k-projection",
+"k-gdt",
+"k-limits"
+],
+"75": [
+"k-matedof",
+"k-fea"
+],
+"76": [
+"k-sketchdof",
+"k-swworkflow"
+],
+"77": [
+"k-modeltype",
+"k-shell"
+],
+"78": [
+"k-pattern",
+"k-equation",
+"k-swworkflow"
+]
 }

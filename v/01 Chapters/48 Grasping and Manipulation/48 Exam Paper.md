@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 48
 page: "paper"
 paper: "ER48"
-marks: 22
+marks: 30
 type: "paper"
 markscheme: "48 Mark Scheme"
 chapters: [48]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/48 Grasping and Manipul
 
 > [!paper] ER48 · EngRev practice paper
 > **Chapter 48: Grasping and Manipulation**
-> Time allowed: **30 min** · Total: **22 marks**
+> Time allowed: **40 min** · Total: **30 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,19 +40,79 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/48 Grasping and Manipul
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/48 Grasping and Manipulation/48 Exam Paper.md", "code": "ER48", "mins": 30, "qs": [[1, 1], [2, 1], [3, 6], [4, 6], [5, 6], [6, 2]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/48 Grasping and Manipulation/48 Exam Paper.md", "code": "ER48", "mins": 40, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 2], [10, 6], [11, 6], [12, 6], [13, 2]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/48 Grasping and Manipulation/48 Exam Paper.md", "ms": "01 Chapters/48 Grasping and Manipulation/48 Mark Scheme.md", "code": "ER48", "marks": 22})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/48 Grasping and Manipulation/48 Exam Paper.md", "ms": "01 Chapters/48 Grasping and Manipulation/48 Mark Scheme.md", "code": "ER48", "marks": 30})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Two fingers squeeze an object. The line between the contacts makes 11° with each contact normal. With μ = 1.19, can the grasp hold by friction (force closure)?
+<span class="xq">1</span> Coulomb friction states that:
+
+> [!mcq|c2]
+> - **A** f_t = μ f_n always
+> - **B** |f_t| ≤ μ f_n
+> - **C** f_t ≥ μ f_n
+> - **D** f_t = 0
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> For μ = 1, the friction cone half-angle is:
+
+> [!mcq|c2]
+> - **A** 30°
+> - **B** 45°
+> - **C** 60°
+> - **D** 90°
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> Planar form closure needs at least:
+
+> [!mcq|c2]
+> - **A** 2 contacts
+> - **B** 3 contacts
+> - **C** 4 contacts
+> - **D** 7 contacts
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> Spatial form closure needs at least:
+
+> [!mcq|c2]
+> - **A** 4
+> - **B** 6
+> - **C** 7
+> - **D** 12
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> Form closure:
+
+> [!mcq|c2]
+> - **A** needs friction
+> - **B** does not rely on friction
+> - **C** needs two fingers only
+> - **D** is weaker than force closure
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">6</span> A contact where the bodies separate is:
+
+> [!mcq|c2]
+> - **A** rolling
+> - **B** sliding
+> - **C** breaking
+> - **D** sticking
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">7</span> Two fingers squeeze an object. The line between the contacts makes 11° with each contact normal. With μ = 1.19, can the grasp hold by friction (force closure)?
 
 > [!mcq|c2]
 > - **A** Yes
@@ -60,7 +120,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Two fingers squeeze an object. The line between the contacts makes 44° with each contact normal. With μ = 0.65, can the grasp hold by friction (force closure)?
+<span class="xq">8</span> Two fingers squeeze an object. The line between the contacts makes 44° with each contact normal. With μ = 0.65, can the grasp hold by friction (force closure)?
 
 > [!mcq|c2]
 > - **A** Yes
@@ -70,7 +130,13 @@ You should spend a maximum of 20 minutes on this section.
 
 ## Section B
 
-<span class="xq">3</span> Answer all parts.
+<span class="xq">9</span> Answer all parts.
+
+<span class="xp">(a)</span> A gripper squeezes a 1 kg block from both sides with μ = 0.4. Find the minimum squeeze force (g = 9.81). <span class="xm">[2]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">10</span> Answer all parts.
 
 <span class="xp">(a)</span> A contact has friction coefficient μ = 0.36. Friction cone half-angle? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -84,7 +150,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">4</span> Answer all parts.
+<span class="xq">11</span> Answer all parts.
 
 <span class="xp">(a)</span> A contact has friction coefficient μ = 0.75. Friction cone half-angle? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -98,7 +164,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">5</span> Answer all parts.
+<span class="xq">12</span> Answer all parts.
 
 <span class="xp">(a)</span> A contact has friction coefficient μ = 0.89. Friction cone half-angle? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -112,7 +178,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">6</span> Answer all parts.
+<span class="xq">13</span> Answer all parts.
 
 <span class="xp">(a)</span> A contact has friction coefficient μ = 0.93. Friction cone half-angle? <span class="xm">[2]</span>
 > [!answerlines|3]

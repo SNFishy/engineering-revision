@@ -42,5 +42,40 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 17})
 ```
 
+## Contents
+[[#6.1 Fundamentals of matrix algebra|6.1]] · [[#6.2 Direct stiffness method|6.2]] · [[#6.3 Theorem of minimum potential energy|6.3]] · [[#6.4 Finite element method|6.4]] · [[#6.5 Advanced topics|6.5]]
+
+## 6.1 Fundamentals of matrix algebra
+
+> [!sec]- Read 6.1
+> Rajan reviews the matrix tools needed for computer analysis. (PDF pp. 375–390)
+> - **Definitions**: matrix, vector, square, symmetric ($A = A^T$), diagonal, identity, banded matrices.
+> - **Operations**: addition, multiplication (rows × columns, not commutative), transpose $(AB)^T = B^TA^T$, inverse $AA^{-1} = I$, determinant. Linear systems $[K]\{D\} = \{F\}$ are solved by Gaussian elimination rather than explicit inversion.
+
+## 6.2 Direct stiffness method
+
+> [!sec]- Read 6.2
+> - **Overview**: unknowns are joint displacements (degrees of freedom). Each element has a stiffness matrix relating end forces to end displacements; these are assembled into the structure stiffness matrix. (pp. 390–430)
+> - **Truss element** (axial only): local stiffness $\dfrac{AE}{L}\begin{bmatrix}1&-1\\-1&1\end{bmatrix}$; in global coordinates with $c = \cos\theta$, $s = \sin\theta$ it becomes a 4×4 matrix $\dfrac{AE}{L}\begin{bmatrix} c^2 & cs & -c^2 & -cs\\ cs & s^2 & -cs & -s^2 \\ -c^2 & -cs & c^2 & cs \\ -cs & -s^2 & cs & s^2\end{bmatrix}$.
+> - **Assembly**: add each element's entries into the global matrix at rows/columns given by its degree-of-freedom numbers.
+> - **Boundary conditions**: delete (or penalise) rows and columns of restrained DOFs, solve the reduced system for free displacements, then find reactions and member forces: $N = \frac{AE}{L}[-c\;-s\;c\;s]\{d\}$.
+> - **Frame element**: 6 DOFs (u, v, θ at each end) combining axial terms AE/L with bending terms 12EI/L³, 6EI/L², 4EI/L, 2EI/L.
+
+## 6.3 Theorem of minimum potential energy
+
+> [!sec]- Read 6.3
+> - Total potential energy Π = strain energy U − work of loads. Among all compatible displacement fields, the true one makes Π stationary (a minimum for stable systems). Setting ∂Π/∂D = 0 gives $[K]\{D\} = \{F\}$. (pp. 430–440)
+
+## 6.4 Finite element method
+
+> [!sec]- Read 6.4
+> - The FEM approximates displacements inside each element with **shape functions** and derives element matrices from minimum potential energy. For truss and frame elements it reproduces the direct stiffness results. (pp. 440–470)
+> - Distributed loads on frame elements become **equivalent nodal loads** (for a UDL: wL/2 forces and ±wL²/12 moments).
+
+## 6.5 Advanced topics
+
+> [!sec]- Read 6.5
+> - **Internal hinge**: release the rotational DOF at that end (or use separate rotation DOFs). **Skew supports**: transform the support DOFs to an inclined axis. **Support settlements**: prescribe the known displacement. **Typical connection** modelling (rigid offsets, semi-rigid springs). **Thermal loads**: equivalent nodal forces $\pm AE\alpha\Delta T$. (pp. 470–483)
+
 > [!pagefoot]
 > [[17 Simple Notes|Simple notes →]] [[00 Home|⌂ Home]]

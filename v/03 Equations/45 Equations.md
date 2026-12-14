@@ -32,4 +32,17 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Cubic time scaling
+$$s(t) = 3\left(\frac{t}{T}\right)^2 - 2\left(\frac{t}{T}\right)^3,\quad \dot s_{max} = \frac{3}{2T},\quad \ddot s_{max} = \frac{6}{T^2}$$
+where rest to rest.
+Use for simple point-to-point moves.
+
+### Quintic time scaling
+$$s(t) = 10\tau^3 - 15\tau^4 + 6\tau^5,\quad \tau = t/T$$
+where zero end velocity and acceleration.
+Use for smooth moves.
+
+### Trapezoidal profile
+$$T = \frac{a + v^2}{va}$$
+where s from 0 to 1, requires $v^2/a \le 1$.
+Use for industrial motion.

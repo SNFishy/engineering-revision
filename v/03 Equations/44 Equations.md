@@ -32,4 +32,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Euler–Lagrange
+$$\tau_i = \frac{d}{dt}\frac{\partial\mathcal L}{\partial\dot\theta_i} - \frac{\partial\mathcal L}{\partial\theta_i}$$
+where $\mathcal L = K - P$.
+Use to derive equations of motion.
+
+### Robot dynamics
+$$\tau = M(\theta)\ddot\theta + c(\theta,\dot\theta) + g(\theta)$$
+where $M$ mass matrix.
+Use for control and simulation.
+
+### Euler's rotation equation
+$$m = \mathcal I\dot\omega + \omega\times\mathcal I\omega$$
+where body frame at CoM.
+Use for single rigid bodies.
+
+### Gearing
+$$\tau_{out} = G\tau_m,\quad \omega_{out} = \omega_m/G,\quad I_{refl} = G^2I_{rotor}$$
+where $G$ gear ratio.
+Use for actuator sizing.

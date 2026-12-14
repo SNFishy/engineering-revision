@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Omniwheel
+A wheel with free rollers around its rim allowing sideways sliding.
+
+### Mecanum wheel
+A wheel with rollers at 45° enabling omnidirectional motion.
+
+### Unicycle model
+Simplest nonholonomic kinematic model with forward and angular velocity inputs.
+
+### Differential drive
+Two independently driven wheels on a common axis.
+
+### Odometry
+Pose estimation from integrated wheel motion.
+
+### Mobile manipulation
+Using a manipulator mounted on a mobile base.

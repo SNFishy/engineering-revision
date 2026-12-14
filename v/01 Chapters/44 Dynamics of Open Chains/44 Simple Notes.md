@@ -37,8 +37,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 44})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[44 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Robot dynamics τ = M(θ)θ̈ + c(θ,θ̇) + g(θ) comes from the Lagrangian (energy) or recursive Newton–Euler (forces), and is used both to compute torques and to simulate motion.
+
+## Lagrangian (8.1)
+- [[44 Definitions#Lagrangian|ℒ = K − P]]; $\tau = \frac{d}{dt}\frac{\partial\mathcal L}{\partial\dot\theta} - \frac{\partial\mathcal L}{\partial\theta}$.
+- [[44 Definitions#Mass matrix|M(θ)]] symmetric positive definite; c = Coriolis/centripetal; g = gravity.
+
+## Rigid body (8.2)
+- Newton: $f = ma$; Euler: $m = I\dot\omega + \omega\times I\omega$. Parallel axis: $I = I_c + md^2$.
+
+## Newton–Euler (8.3)
+- [[44 Definitions#Recursive Newton–Euler|RNE]]: outward velocities/accelerations, inward forces. O(n).
+
+## Forward dynamics and actuation (8.4–8.9)
+- [[44 Definitions#Forward dynamics|Forward]]: $\ddot\theta = M^{-1}(\tau - h)$.
+- Gear ratio G: torque ×G, speed ÷G, reflected inertia $G^2I_{rotor}$.
+
+> [!mistake] Common mistakes
+> - Confusing inverse dynamics (torque from motion) with forward dynamics (motion from torque).
+> - Forgetting reflected rotor inertia with high gear ratios.
 
 > [!pagefoot]
 > [[44 Source Notes|← Source notes]] [[44 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

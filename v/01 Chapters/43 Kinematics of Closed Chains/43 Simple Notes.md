@@ -37,8 +37,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 43})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[43 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Closed-chain (parallel) robots satisfy loop-closure constraints; their IK is easy (e.g. leg lengths of a Stewart platform) but FK is hard, and they have extra singularity types.
+
+## Kinematics (7.1)
+- [[43 Definitions#Loop-closure equation|Loop closure]] links actuated and [[43 Definitions#Passive joint|passive]] joints.
+- [[43 Definitions#Stewart platform|Stewart]] IK: $l_i = \|p + Rb_i - a_i\|$. FK: up to 40 solutions.
+
+## Differential kinematics (7.2)
+- Differentiate loop equations; statics $\mathcal F = J^{-T}\tau$.
+
+## Singularities (7.3)
+- [[43 Definitions#Actuator singularity|Actuator]], C-space, end-effector singularities.
+- Parallel: stiff, accurate, fast; small workspace.
+
+> [!mistake] Common mistakes
+> - Assuming FK of a parallel robot is as easy as for a serial arm.
+> - Ignoring passive joints when counting dof.
 
 > [!pagefoot]
 > [[43 Source Notes|← Source notes]] [[43 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

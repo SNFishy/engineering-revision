@@ -37,8 +37,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 49})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[49 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Omnidirectional bases can move any way at once, nonholonomic bases (diff-drive, car) cannot slide sideways but can still reach any pose, and odometry integrates wheel motion to estimate position.
+
+## Types (13.1–13.2)
+- [[49 Definitions#Omniwheel|Omni]]/[[49 Definitions#Mecanum wheel|mecanum]]: 3 velocity dof. $u = H(\phi)\mathcal V_b$.
+
+## Nonholonomic (13.3)
+- [[49 Definitions#Unicycle model|Unicycle]]: $\dot x = v\cos\phi$, $\dot y = v\sin\phi$, $\dot\phi = \omega$.
+- [[49 Definitions#Differential drive|Diff-drive]]: $v = \frac r2(u_R+u_L)$, $\omega = \frac{r}{2d}(u_R-u_L)$.
+- Car-like: min turning radius; Dubins/Reeds–Shepp paths.
+
+## Odometry (13.4)
+- [[49 Definitions#Odometry|Odometry]] integrates encoder increments; drift accumulates.
+
+## Mobile manipulation (13.5)
+- Base + arm Jacobian → redundancy.
+
+> [!mistake] Common mistakes
+> - Using wheel separation 2d where the formula needs d (or vice versa).
+> - Believing nonholonomic robots cannot reach sideways positions.
 
 > [!pagefoot]
 > [[49 Source Notes|← Source notes]] [[49 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

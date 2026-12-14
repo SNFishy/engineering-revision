@@ -17,10 +17,10 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!tabs]
 > [[20 Source Notes|Source]] [[20 Simple Notes|Simple]] [[20 Trainers|Trainers]] [[20 Flashcards|Flashcards]] [[20 Practice Questions|Questions]] [[20 Exam Paper|Paper]] [[20 Definitions|Defs]] **Eqns** [[19 Equations|◀ 19]] [[21 Equations|21 ▶]]
 
-# 20 · Code-Based Design of Steel and Concrete · Equations
+# 20 · Programming the Finite Element Method · Equations
 
 > [!lede]
-> Chapter 20: Code-Based Design of Steel and Concrete
+> Chapter 20: Programming the Finite Element Method
 
 > [!about]- How this page works
 > All chapters together: [[All Equations]].
@@ -32,4 +32,12 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Element length and cosines
+$$L = \sqrt{(x_j-x_i)^2 + (y_j-y_i)^2},\quad c = \frac{x_j-x_i}{L},\quad s = \frac{y_j-y_i}{L}$$
+where nodes i and j.
+Use for each element.
+
+### Semi-bandwidth (2 DOF/node)
+$$b = 2\,(\max|n_j - n_i| + 1)$$
+where $n$ node numbers.
+Use to judge node numbering.

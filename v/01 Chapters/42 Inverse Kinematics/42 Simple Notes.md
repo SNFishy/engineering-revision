@@ -37,8 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 42})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[42 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Inverse kinematics finds the joint angles for a desired pose, analytically (law of cosines, atan2, wrist decoupling) or numerically (Newton–Raphson with the Jacobian pseudoinverse).
+
+## Analytic (6.1)
+- 2R: $\cos\theta_2 = \frac{x^2+y^2-L_1^2-L_2^2}{2L_1L_2}$ → two solutions ([[42 Definitions#Elbow-up/elbow-down|elbow up/down]]).
+- $\theta_1 = \text{atan2}(y,x) - \text{atan2}(L_2s_2, L_1+L_2c_2)$.
+- 6R with spherical wrist: [[42 Definitions#Kinematic decoupling|decouple]] position and orientation; up to 8 solutions.
+
+## Numerical (6.2–6.3)
+- [[42 Definitions#Newton–Raphson IK|Newton–Raphson]]: $\theta \leftarrow \theta + J^\dagger\mathcal V_b$.
+- [[42 Definitions#Pseudoinverse|Pseudoinverse]] $J^\dagger = J^T(JJ^T)^{-1}$ for redundant arms.
+
+> [!mistake] Common mistakes
+> - Using atan instead of atan2 (wrong quadrant).
+> - Forgetting that |cos θ₂| > 1 means the target is unreachable.
 
 > [!pagefoot]
 > [[42 Source Notes|← Source notes]] [[42 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

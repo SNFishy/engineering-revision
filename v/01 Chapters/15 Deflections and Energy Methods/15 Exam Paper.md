@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 15
 page: "paper"
 paper: "ER15"
-marks: 102
+marks: 104
 type: "paper"
 markscheme: "15 Mark Scheme"
 chapters: [15]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/15 Deflections and Ener
 
 > [!paper] ER15 · EngRev practice paper
 > **Chapter 15: Deflections and Energy Methods**
-> Time allowed: **2 h 20 min** · Total: **102 marks**
+> Time allowed: **2 h 20 min** · Total: **104 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,21 +40,155 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/15 Deflections and Ener
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/15 Deflections and Energy Methods/15 Exam Paper.md", "code": "ER15", "mins": 140, "qs": [[1, 6], [2, 6], [3, 6], [4, 6], [5, 6], [6, 6], [7, 6], [8, 6], [9, 6], [10, 6], [11, 6], [12, 6], [13, 6], [14, 6], [15, 6], [16, 6], [17, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/15 Deflections and Energy Methods/15 Exam Paper.md", "code": "ER15", "mins": 140, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 8], [14, 6], [15, 6], [16, 6], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 6], [23, 6], [24, 6], [25, 6], [26, 6], [27, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/15 Deflections and Energy Methods/15 Exam Paper.md", "ms": "01 Chapters/15 Deflections and Energy Methods/15 Mark Scheme.md", "code": "ER15", "marks": 102})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/15 Deflections and Energy Methods/15 Exam Paper.md", "ms": "01 Chapters/15 Deflections and Energy Methods/15 Mark Scheme.md", "code": "ER15", "marks": 104})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
+<span class="xq">1</span> The moment–curvature equation is:
+
+> [!mcq|c2]
+> - **A** EI v' = M
+> - **B** EI v'' = M
+> - **C** EI v''' = M
+> - **D** EI v = M
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> A fixed support provides which boundary conditions?
+
+> [!mcq|c2]
+> - **A** v = 0 only
+> - **B** θ = 0 only
+> - **C** v = 0 and θ = 0
+> - **D** M = 0
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> Maximum deflection of a simply supported beam with UDL is:
+
+> [!mcq|c2]
+> - **A** wL⁴/(8EI)
+> - **B** 5wL⁴/(384EI)
+> - **C** PL³/(48EI)
+> - **D** wL³/(24EI)
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> A cantilever's tip deflection under a tip load P is:
+
+> [!mcq|c2]
+> - **A** PL³/(48EI)
+> - **B** PL³/(3EI)
+> - **C** PL²/(2EI)
+> - **D** PL/(AE)
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> If a simply supported UDL beam's span is doubled, the mid-span deflection increases by:
+
+> [!mcq|c2]
+> - **A** 2
+> - **B** 4
+> - **C** 8
+> - **D** 16
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">6</span> Doubling the depth of a rectangular beam reduces deflection to:
+
+> [!mcq|c2]
+> - **A** 1/2
+> - **B** 1/4
+> - **C** 1/8
+> - **D** 1/16
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">7</span> Strain energy in a bar under axial force N is:
+
+> [!mcq|c2]
+> - **A** NL/AE
+> - **B** N²L/(2AE)
+> - **C** N²L/AE
+> - **D** ½NL
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">8</span> Castigliano's theorem gives deflection as:
+
+> [!mcq|c2]
+> - **A** ∂P/∂U
+> - **B** ∂U/∂P
+> - **C** U/P
+> - **D** PU
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">9</span> To find a rotation by the unit load method you apply:
+
+> [!mcq|c2]
+> - **A** a unit force
+> - **B** a unit couple
+> - **C** the real load
+> - **D** no load
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">10</span> For trusses the unit load method gives Δ =
+
+> [!mcq|c2]
+> - **A** ΣNnL/AE
+> - **B** ∫Mm/EI dx
+> - **C** ΣN²L/2AE
+> - **D** Σn/AE
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">11</span> A truss member has n = 0 under the unit load. Its contribution to the deflection is:
+
+> [!mcq|c2]
+> - **A** maximum
+> - **B** zero
+> - **C** negative
+> - **D** equal to N
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">12</span> ∫Mm dx for two similar triangles of heights M and m over L is:
+
+> [!mcq|c2]
+> - **A** MmL
+> - **B** ½MmL
+> - **C** ⅓MmL
+> - **D** ¼MmL
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
 ## Section B
 
-<span class="xq">1</span> Answer all parts.
+<span class="xq">13</span> Answer all parts.
+
+<span class="xp">(a)</span> A 5 m simply supported steel beam (EI = 20 000 kN·m²) carries 8 kN/m. Find the mid-span deflection. <span class="xm">[2]</span>
+> [!answerlines|3]
+>
+
+<span class="xp">(b)</span> A cantilever of length L carries a tip load P. Use the unit load method to find tip deflection. <span class="xm">[3]</span>
+> [!answerlines|3]
+>
+
+<span class="xp">(c)</span> A two-member truss: member 1 (N = 30 kN, n = 0.8, L = 3 m), member 2 (N = −20 kN, n = −0.6, L = 4 m), AE = 50 000 kN for both. Find the joint deflection. <span class="xm">[3]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">14</span> Answer all parts.
 
 <span class="xp">(a)</span> Steel beam (E = 210 GPa, I = 415×10⁶ mm⁴), simply supported span 6 m, UDL 27 kN/m. Midspan deflection? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -68,7 +202,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">2</span> Answer all parts.
+<span class="xq">15</span> Answer all parts.
 
 <span class="xp">(a)</span> Steel beam (E = 210 GPa, I = 111×10⁶ mm⁴), simply supported span 8 m, UDL 13 kN/m. Midspan deflection? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -82,7 +216,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">3</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
 
 <span class="xp">(a)</span> Steel beam (E = 210 GPa, I = 419×10⁶ mm⁴), simply supported span 8 m, UDL 15 kN/m. Midspan deflection? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -96,7 +230,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">4</span> Answer all parts.
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> Steel beam (E = 210 GPa, I = 438×10⁶ mm⁴), simply supported span 5 m, UDL 7 kN/m. Midspan deflection? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -110,7 +244,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">5</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> Steel beam (E = 210 GPa, I = 73×10⁶ mm⁴), span 10 m, 48 kN at midspan. Deflection? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -124,7 +258,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">6</span> Answer all parts.
+<span class="xq">19</span> Answer all parts.
 
 <span class="xp">(a)</span> Steel beam (E = 210 GPa, I = 255×10⁶ mm⁴), span 10 m, 74 kN at midspan. Deflection? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -138,7 +272,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">7</span> Answer all parts.
+<span class="xq">20</span> Answer all parts.
 
 <span class="xp">(a)</span> Steel beam (E = 210 GPa, I = 219×10⁶ mm⁴), span 8 m, 78 kN at midspan. Deflection? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -152,7 +286,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">8</span> Answer all parts.
+<span class="xq">21</span> Answer all parts.
 
 <span class="xp">(a)</span> Steel beam (E = 210 GPa, I = 162×10⁶ mm⁴), span 8 m, 24 kN at midspan. Deflection? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -166,7 +300,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">9</span> Answer all parts.
+<span class="xq">22</span> Answer all parts.
 
 <span class="xp">(a)</span> Steel cantilever (E = 210 GPa, I = 121×10⁶ mm⁴), length 3.3 m, UDL 2 kN/m. Tip deflection? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -180,7 +314,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">10</span> Answer all parts.
+<span class="xq">23</span> Answer all parts.
 
 <span class="xp">(a)</span> Steel cantilever (E = 210 GPa, I = 124×10⁶ mm⁴), length 3.2 m, UDL 8 kN/m. Tip deflection? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -194,7 +328,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">11</span> Answer all parts.
+<span class="xq">24</span> Answer all parts.
 
 <span class="xp">(a)</span> Steel cantilever (E = 210 GPa, I = 142×10⁶ mm⁴), length 3 m, UDL 3 kN/m. Tip deflection? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -208,7 +342,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">12</span> Answer all parts.
+<span class="xq">25</span> Answer all parts.
 
 <span class="xp">(a)</span> Steel cantilever (E = 210 GPa, I = 181×10⁶ mm⁴), length 1 m, UDL 8 kN/m. Tip deflection? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -222,7 +356,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">13</span> Answer all parts.
+<span class="xq">26</span> Answer all parts.
 
 <span class="xp">(a)</span> Using a span/depth ratio of 7 for a RC cantilever, what effective depth is needed for a 3.1 m span? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -236,7 +370,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">14</span> Answer all parts.
+<span class="xq">27</span> Answer all parts.
 
 <span class="xp">(a)</span> Using a span/depth ratio of 18 for a steel beam (rule of thumb), what effective depth is needed for a 8.4 m span? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -247,47 +381,5 @@ You should spend a maximum of 20 minutes on this section.
 >
 
 <span class="xp">(c)</span> What is the allowable deflection of a 11.3 m span under a limit of span/200? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xq">15</span> Answer all parts.
-
-<span class="xp">(a)</span> Using a span/depth ratio of 26 for a continuous RC beam, what effective depth is needed for a 5.1 m span? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(b)</span> Using a span/depth ratio of 18 for a steel beam (rule of thumb), what effective depth is needed for a 10.4 m span? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(c)</span> What is the allowable deflection of a 10.9 m span under a limit of span/360? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xq">16</span> Answer all parts.
-
-<span class="xp">(a)</span> Using a span/depth ratio of 18 for a steel beam (rule of thumb), what effective depth is needed for a 10.6 m span? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(b)</span> What is the allowable deflection of a 9.5 m span under a limit of span/200? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(c)</span> Using a span/depth ratio of 20 for a simply supported RC beam, what effective depth is needed for a 11.3 m span? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xq">17</span> Answer all parts.
-
-<span class="xp">(a)</span> Use the unit load method to find a joint deflection. E = 200 GPa. Members (N = real force, n = force from the unit load, + tension):<table class="mini"><tr><th>N (kN)</th><th>n</th><th>L (m)</th><th>A (mm²)</th></tr><tr><td>117</td><td>1</td><td>3.8</td><td>2000</td></tr><tr><td>101</td><td>0.625</td><td>2.3</td><td>1500</td></tr></table>Deflection in mm? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(b)</span> Use the unit load method to find a joint deflection. E = 200 GPa. Members (N = real force, n = force from the unit load, + tension):<table class="mini"><tr><th>N (kN)</th><th>n</th><th>L (m)</th><th>A (mm²)</th></tr><tr><td>57</td><td>0.75</td><td>2.2</td><td>2500</td></tr><tr><td>-44</td><td>0.5</td><td>2.5</td><td>1000</td></tr><tr><td>-54</td><td>0.75</td><td>6</td><td>2500</td></tr><tr><td>-57</td><td>-0.75</td><td>5.9</td><td>1000</td></tr></table>Deflection in mm? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(c)</span> Use the unit load method to find a joint deflection. E = 200 GPa. Members (N = real force, n = force from the unit load, + tension):<table class="mini"><tr><th>N (kN)</th><th>n</th><th>L (m)</th><th>A (mm²)</th></tr><tr><td>88</td><td>1.25</td><td>3.2</td><td>1500</td></tr><tr><td>-21</td><td>-1</td><td>3.8</td><td>1000</td></tr><tr><td>31</td><td>-0.5</td><td>5.5</td><td>1000</td></tr></table>Deflection in mm? <span class="xm">[2]</span>
 > [!answerlines|3]
 >

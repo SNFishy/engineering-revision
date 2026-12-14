@@ -42,5 +42,29 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 43})
 ```
 
+## Contents
+[[#7.1 Inverse and forward kinematics of closed chains|7.1]] · [[#7.2 Differential kinematics|7.2]] · [[#7.3 Singularities|7.3]]
+
+## 7.1 Inverse and forward kinematics of closed chains
+
+> [!sec]- Read 7.1
+> Lynch and Park treat parallel mechanisms, where loops add constraints. (PDF pp. 263–270)
+> - In a **closed chain**, only some joints are actuated; the rest are passive. Loop-closure equations relate all joint variables.
+> - For parallel robots, **inverse kinematics is often easy** and forward kinematics hard — the reverse of serial arms.
+> - **Stewart–Gough platform**: six extensible legs (UPS or SPS) connect base to platform. IK: each leg length is $l_i = \|p + R\,b_i - a_i\|$ for platform pose (R, p), base points $a_i$ and platform points $b_i$. FK requires solving nonlinear equations and has up to 40 solutions.
+> - **3×RPR planar parallel** mechanisms and the **Delta robot** are other common examples.
+> - **General parallel mechanisms**: write loop-closure equations and solve.
+
+## 7.2 Differential kinematics
+
+> [!sec]- Read 7.2
+> - Velocities of actuated and passive joints are linked by differentiating the loop equations. For a Stewart platform the relation between leg rates and the platform twist uses a Jacobian whose rows are the leg wrench axes; statics gives $\mathcal F = J^{-T}\tau$. (pp. 270–274)
+
+## 7.3 Singularities
+
+> [!sec]- Read 7.3
+> - Closed chains have three kinds: **actuator singularities** (actuated joints cannot produce motion in some direction; the mechanism may gain uncontrolled motion), **configuration space singularities** (C-space itself is not smooth, e.g. bifurcation points), and **end-effector singularities** (end-effector loses motion directions, like serial singularities). (pp. 274–279)
+> - Advantages of parallel robots: high stiffness, accuracy and speed, light moving mass. Drawbacks: smaller workspace and more complex singularities.
+
 > [!pagefoot]
 > [[43 Simple Notes|Simple notes →]] [[00 Home|⌂ Home]]

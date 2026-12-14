@@ -31,3 +31,24 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Path
+A geometric curve in configuration space parameterised by s.
+
+### Time scaling
+The function s(t) setting how fast the path is traversed.
+
+### Trajectory
+A path combined with a time scaling.
+
+### Trapezoidal profile
+Velocity profile with accelerate, coast and decelerate phases.
+
+### Via point
+An intermediate point the trajectory must pass through.
+
+### Bang-bang
+Control that always uses the maximum or minimum allowed acceleration.
+
+### Jerk
+Rate of change of acceleration.

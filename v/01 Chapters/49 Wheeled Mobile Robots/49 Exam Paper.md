@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 49
 page: "paper"
 paper: "ER49"
-marks: 103
+marks: 100
 type: "paper"
 markscheme: "49 Mark Scheme"
 chapters: [49]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/49 Wheeled Mobile Robot
 
 > [!paper] ER49 · EngRev practice paper
 > **Chapter 49: Wheeled Mobile Robots**
-> Time allowed: **2 h 20 min** · Total: **103 marks**
+> Time allowed: **2 h 15 min** · Total: **100 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,19 +40,79 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/49 Wheeled Mobile Robot
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/49 Wheeled Mobile Robots/49 Exam Paper.md", "code": "ER49", "mins": 140, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 6], [9, 6], [10, 6], [11, 6], [12, 6], [13, 6], [14, 6], [15, 6], [16, 6], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 6], [23, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/49 Wheeled Mobile Robots/49 Exam Paper.md", "code": "ER49", "mins": 135, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 3], [15, 6], [16, 6], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 6], [23, 6], [24, 6], [25, 6], [26, 6], [27, 6], [28, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/49 Wheeled Mobile Robots/49 Exam Paper.md", "ms": "01 Chapters/49 Wheeled Mobile Robots/49 Mark Scheme.md", "code": "ER49", "marks": 103})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/49 Wheeled Mobile Robots/49 Exam Paper.md", "ms": "01 Chapters/49 Wheeled Mobile Robots/49 Mark Scheme.md", "code": "ER49", "marks": 100})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Mecanum wheel rollers are mounted at…
+<span class="xq">1</span> A robot that can move sideways instantly is:
+
+> [!mcq|c2]
+> - **A** nonholonomic
+> - **B** omnidirectional
+> - **C** car-like
+> - **D** unicycle
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> Both wheels of a diff-drive spin at the same speed forward. The robot:
+
+> [!mcq|c2]
+> - **A** turns
+> - **B** drives straight
+> - **C** spins on the spot
+> - **D** stops
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> Wheels spin equal and opposite. The robot:
+
+> [!mcq|c2]
+> - **A** drives straight
+> - **B** spins on the spot
+> - **C** stops
+> - **D** moves sideways
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> A car's constraint against sideways motion is:
+
+> [!mcq|c2]
+> - **A** holonomic
+> - **B** nonholonomic
+> - **C** a joint limit
+> - **D** a singularity
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> Odometry error over time tends to:
+
+> [!mcq|c2]
+> - **A** decrease
+> - **B** stay constant
+> - **C** grow
+> - **D** vanish
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">6</span> Shortest paths for a forward-only car-like robot are:
+
+> [!mcq|c2]
+> - **A** straight lines
+> - **B** Dubins curves
+> - **C** Reeds–Shepp curves
+> - **D** spirals
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">7</span> Mecanum wheel rollers are mounted at…
 
 > [!mcq|c2]
 > - **A** 45° to the wheel axis
@@ -62,7 +122,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Which robot can move sideways instantly?
+<span class="xq">8</span> Which robot can move sideways instantly?
 
 > [!mcq|c2]
 > - **A** Mecanum-wheel (omnidirectional) robot
@@ -72,7 +132,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> How many independent velocities does an omnidirectional planar chassis have?
+<span class="xq">9</span> How many independent velocities does an omnidirectional planar chassis have?
 
 > [!mcq|c2]
 > - **A** 3 (ẋ, ẏ, φ̇)
@@ -82,7 +142,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> Can a car-like robot reach any position and heading in an open plane?
+<span class="xq">10</span> Can a car-like robot reach any position and heading in an open plane?
 
 > [!mcq|c2]
 > - **A** Yes, by manoeuvring (like parallel parking)
@@ -92,7 +152,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> A differential-drive robot is…
+<span class="xq">11</span> A differential-drive robot is…
 
 > [!mcq|c2]
 > - **A** Nonholonomic: it can't slide sideways
@@ -102,7 +162,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">6</span> A unicycle model has inputs…
+<span class="xq">12</span> A unicycle model has inputs…
 
 > [!mcq|c2]
 > - **A** Forward speed and turning rate
@@ -112,7 +172,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> A nonholonomic constraint restricts…
+<span class="xq">13</span> A nonholonomic constraint restricts…
 
 > [!mcq|c2]
 > - **A** Velocities, not reachable positions
@@ -124,7 +184,17 @@ You should spend a maximum of 20 minutes on this section.
 
 ## Section B
 
-<span class="xq">8</span> Answer all parts.
+<span class="xq">14</span> Answer all parts.
+
+<span class="xp">(a)</span> A diff-drive has r = 0.05 m, wheel separation 0.4 m (d = 0.2), u_R = 12 rad/s, u_L = 8 rad/s. Find v and ω. <span class="xm">[2]</span>
+> [!answerlines|3]
+>
+
+<span class="xp">(b)</span> For the robot above, find the turning radius. <span class="xm">[1]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">15</span> Answer all parts.
 
 <span class="xp">(a)</span> A 7.6 kg robot with 2 driven 100 mm wheels must accelerate at 0.5 m/s². Torque per wheel (ignore friction)? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -138,7 +208,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">9</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
 
 <span class="xp">(a)</span> What wheel speed gives 1.1 m/s with 100 mm wheels? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -152,7 +222,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">10</span> Answer all parts.
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> A 5.5 kg robot with 4 driven 80 mm wheels must accelerate at 0.6 m/s². Torque per wheel (ignore friction)? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -166,7 +236,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">11</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> A 80 mm wheel spins at 580 rpm. Robot speed? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -180,7 +250,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">12</span> Answer all parts.
+<span class="xq">19</span> Answer all parts.
 
 <span class="xp">(a)</span> Energy in a 7.4 V 1 Ah LiPo? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -194,7 +264,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">13</span> Answer all parts.
+<span class="xq">20</span> Answer all parts.
 
 <span class="xp">(a)</span> A 10 Ah battery supplies 7.2 A on average. Ideal runtime? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -208,7 +278,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">14</span> Answer all parts.
+<span class="xq">21</span> Answer all parts.
 
 <span class="xp">(a)</span> A 10 Ah battery supplies 0.4 A on average. Ideal runtime? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -222,7 +292,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">15</span> Answer all parts.
+<span class="xq">22</span> Answer all parts.
 
 <span class="xp">(a)</span> Energy in a 11.1 V 3 Ah LiPo? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -236,7 +306,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">16</span> Answer all parts.
+<span class="xq">23</span> Answer all parts.
 
 <span class="xp">(a)</span> A diff-drive robot (track 0.15 m) drives a circle of radius 1.3 m at 0.4 rad/s. Outer (right, turning left) wheel speed? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -250,7 +320,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">17</span> Answer all parts.
+<span class="xq">24</span> Answer all parts.
 
 <span class="xp">(a)</span> Diff-drive robot: left wheel 0.72 m/s, right wheel 0.87 m/s, track width 0.15 m. Forward speed? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -264,7 +334,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">18</span> Answer all parts.
+<span class="xq">25</span> Answer all parts.
 
 <span class="xp">(a)</span> A diff-drive robot (track 0.4 m) drives a circle of radius 2.2 m at 1.3 rad/s. Outer (right, turning left) wheel speed? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -278,7 +348,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">19</span> Answer all parts.
+<span class="xq">26</span> Answer all parts.
 
 <span class="xp">(a)</span> Diff-drive robot: left wheel -0.46 m/s, right wheel 0.09 m/s, track width 0.15 m. Forward speed? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -292,7 +362,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">20</span> Answer all parts.
+<span class="xq">27</span> Answer all parts.
 
 <span class="xp">(a)</span> Robot at (0, 0) facing 90°. Track width 0.25 m. Left wheel moves 0.32 m, right wheel 0.184 m. New x? (use the midpoint heading) <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -306,7 +376,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">21</span> Answer all parts.
+<span class="xq">28</span> Answer all parts.
 
 <span class="xp">(a)</span> Robot at (0, 0) facing 0°. Track width 0.25 m. Left wheel moves 0.06 m, right wheel 0.45 m. New heading θ (°)? (use the midpoint heading) <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -317,33 +387,5 @@ You should spend a maximum of 20 minutes on this section.
 >
 
 <span class="xp">(c)</span> Robot at (0, 0) facing 30°. Track width 0.25 m. Left wheel moves 0.086 m, right wheel 0.091 m. New y? (use the midpoint heading) <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xq">22</span> Answer all parts.
-
-<span class="xp">(a)</span> Robot at (0, 0) facing 0°. Track width 0.3 m. Left wheel moves 0.291 m, right wheel 0.321 m. New y? (use the midpoint heading) <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(b)</span> Robot at (0, 0) facing 30°. Track width 0.2 m. Left wheel moves 0.444 m, right wheel 0.394 m. New y? (use the midpoint heading) <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(c)</span> Robot at (0, 0) facing 90°. Track width 0.3 m. Left wheel moves 0.148 m, right wheel 0.219 m. New heading θ (°)? (use the midpoint heading) <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xq">23</span> Answer all parts.
-
-<span class="xp">(a)</span> Robot at (0, 0) facing 90°. Track width 0.3 m. Left wheel moves 0.056 m, right wheel 0.285 m. New heading θ (°)? (use the midpoint heading) <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(b)</span> Robot at (0, 0) facing 30°. Track width 0.3 m. Left wheel moves 0.122 m, right wheel 0.222 m. New heading θ (°)? (use the midpoint heading) <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(c)</span> Robot at (0, 0) facing 0°. Track width 0.2 m. Left wheel moves 0.456 m, right wheel 0.261 m. New heading θ (°)? (use the midpoint heading) <span class="xm">[2]</span>
 > [!answerlines|3]
 >

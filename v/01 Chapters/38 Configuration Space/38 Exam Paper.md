@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 38
 page: "paper"
 paper: "ER38"
-marks: 53
+marks: 58
 type: "paper"
 markscheme: "38 Mark Scheme"
 chapters: [38]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/38 Configuration Space/
 
 > [!paper] ER38 · EngRev practice paper
 > **Chapter 38: Configuration Space**
-> Time allowed: **1 h 10 min** · Total: **53 marks**
+> Time allowed: **1 h 20 min** · Total: **58 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,19 +40,109 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/38 Configuration Space/
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/38 Configuration Space/38 Exam Paper.md", "code": "ER38", "mins": 70, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 1], [15, 1], [16, 6], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 2]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/38 Configuration Space/38 Exam Paper.md", "code": "ER38", "mins": 80, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 1], [15, 1], [16, 5], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 6], [23, 2]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/38 Configuration Space/38 Exam Paper.md", "ms": "01 Chapters/38 Configuration Space/38 Mark Scheme.md", "code": "ER38", "marks": 53})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/38 Configuration Space/38 Exam Paper.md", "ms": "01 Chapters/38 Configuration Space/38 Mark Scheme.md", "code": "ER38", "marks": 58})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> How many degrees of freedom does a universal (U) joint have?
+<span class="xq">1</span> A rigid body in space has:
+
+> [!mcq|c2]
+> - **A** 3 dof
+> - **B** 6 dof
+> - **C** 9 dof
+> - **D** 12 dof
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> A planar four-bar linkage has:
+
+> [!mcq|c2]
+> - **A** 0 dof
+> - **B** 1 dof
+> - **C** 2 dof
+> - **D** 3 dof
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> In Grübler's formula N includes:
+
+> [!mcq|c2]
+> - **A** moving links only
+> - **B** all links including ground
+> - **C** joints
+> - **D** actuators
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> A planar 3R open chain has:
+
+> [!mcq|c2]
+> - **A** 2 dof
+> - **B** 3 dof
+> - **C** 6 dof
+> - **D** 1 dof
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> A spatial 6R open-chain arm has:
+
+> [!mcq|c2]
+> - **A** 3 dof
+> - **B** 6 dof
+> - **C** 12 dof
+> - **D** 36 dof
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">6</span> The C-space of a 2R planar arm is topologically a:
+
+> [!mcq|c2]
+> - **A** plane
+> - **B** sphere
+> - **C** torus
+> - **D** cylinder
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">7</span> A car that cannot slide sideways has a:
+
+> [!mcq|c2]
+> - **A** holonomic constraint
+> - **B** nonholonomic constraint
+> - **C** loop-closure constraint
+> - **D** joint limit
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">8</span> Holonomic constraints:
+
+> [!mcq|c2]
+> - **A** restrict velocities only
+> - **B** reduce the dimension of C-space
+> - **C** do not affect motion
+> - **D** apply only to wheels
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">9</span> A rotation matrix has 9 entries and 3 dof, so it satisfies how many independent constraints?
+
+> [!mcq|c2]
+> - **A** 3
+> - **B** 6
+> - **C** 9
+> - **D** 0
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">10</span> How many degrees of freedom does a universal (U) joint have?
 
 > [!mcq|c2]
 > - **A** 2
@@ -62,7 +152,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> How many degrees of freedom does a cylindrical (C) joint have?
+<span class="xq">11</span> How many degrees of freedom does a cylindrical (C) joint have?
 
 > [!mcq|c2]
 > - **A** 2
@@ -72,7 +162,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> A helical (screw) joint has how many DoF?
+<span class="xq">12</span> A helical (screw) joint has how many DoF?
 
 > [!mcq|c2]
 > - **A** 1
@@ -82,7 +172,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> A rigid body moving freely in space has how many DoF?
+<span class="xq">13</span> A rigid body moving freely in space has how many DoF?
 
 > [!mcq|c2]
 > - **A** 6
@@ -92,7 +182,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> A SCARA robot typically has joints…
+<span class="xq">14</span> A SCARA robot typically has joints…
 
 > [!mcq|c2]
 > - **A** RRPR (3 vertical-axis R + 1 P)
@@ -102,107 +192,29 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">6</span> How many degrees of freedom does a prismatic (P) joint have?
+<span class="xq">15</span> How many degrees of freedom does a prismatic (P) joint have?
 
 > [!mcq|c2]
 > - **A** 1
 > - **B** 2
 > - **C** 3
 > - **D** 6
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">7</span> How many degrees of freedom does a spherical (S) joint have?
-
-> [!mcq|c2]
-> - **A** 3
-> - **B** 1
-> - **C** 2
-> - **D** 6
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">8</span> A Cartesian (gantry) robot uses…
-
-> [!mcq|c2]
-> - **A** Three prismatic joints
-> - **B** Three revolute joints
-> - **C** A spherical wrist only
-> - **D** Cables
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">9</span> How many degrees of freedom does a revolute (R) joint have?
-
-> [!mcq|c2]
-> - **A** 1
-> - **B** 2
-> - **C** 3
-> - **D** 0
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">10</span> A rigid body moving in a plane has how many DoF?
-
-> [!mcq|c2]
-> - **A** 3
-> - **B** 2
-> - **C** 6
-> - **D** 1
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">11</span> Can a 2R arm with L1 = 0.8 m and L2 = 0.69 m reach the point (-0.52, 0.87) m?
-
-> [!mcq|c2]
-> - **A** Yes
-> - **B** No
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">12</span> Mecanum wheel rollers are mounted at…
-
-> [!mcq|c2]
-> - **A** 45° to the wheel axis
-> - **B** 90° to the wheel axis
-> - **C** 0°
-> - **D** Random angles
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">13</span> A differential-drive robot is…
-
-> [!mcq|c2]
-> - **A** Nonholonomic: it can't slide sideways
-> - **B** Holonomic
-> - **C** Unable to turn on the spot
-> - **D** A legged robot
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">14</span> Can a car-like robot reach any position and heading in an open plane?
-
-> [!mcq|c2]
-> - **A** Yes, by manoeuvring (like parallel parking)
-> - **B** No, never
-> - **C** Only forwards
-> - **D** Only with omni wheels
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">15</span> Which robot can move sideways instantly?
-
-> [!mcq|c2]
-> - **A** Mecanum-wheel (omnidirectional) robot
-> - **B** Differential drive
-> - **C** Car-like robot
-> - **D** Unicycle
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
 ## Section B
 
 <span class="xq">16</span> Answer all parts.
+
+<span class="xp">(a)</span> Find the dof of a planar mechanism with 6 links (including ground) and 7 revolute joints. <span class="xm">[2]</span>
+> [!answerlines|3]
+>
+
+<span class="xp">(b)</span> Find the dof of a Stewart platform: 14 links (ground, platform, 12 leg parts), 18 joints: 6 U, 6 P, 6 S. <span class="xm">[3]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> A planar four-bar linkage: planar (m = 3), N = 4 links including ground, J = 4 joints with Σf~i~ = 4. Degrees of freedom? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -216,7 +228,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">17</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> A planar five-bar linkage: planar (m = 3), N = 5 links including ground, J = 5 joints with Σf~i~ = 5. Degrees of freedom? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -230,7 +242,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">18</span> Answer all parts.
+<span class="xq">19</span> Answer all parts.
 
 <span class="xp">(a)</span> A Stewart platform (6 × UPS legs): spatial (m = 6), N = 14 links including ground, J = 18 joints with Σf~i~ = 36. Degrees of freedom? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -244,7 +256,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">19</span> Answer all parts.
+<span class="xq">20</span> Answer all parts.
 
 <span class="xp">(a)</span> A planar 2R arm has L1 = 0.8 m and L2 = 0.58 m (full joint range). Outer workspace radius?
 <svg class="fig" viewBox="0 0 360 260" width="360" height="260" font-family="Inter,sans-serif" font-size="12"><line x1="20" y1="190" x2="340" y2="190" stroke="#6b7285" stroke-dasharray="4 4"/><line x1="150" y1="250" x2="150" y2="20" stroke="#6b7285" stroke-dasharray="4 4"/><rect x="134" y="190" width="32" height="10" fill="#2a3142" stroke="#c9cfdb"/><line x1="150" y1="190" x2="216.6125602712155" y2="134.10542524464876" stroke="#f5c542" stroke-width="7" stroke-linecap="round"/><text x="191.30628013560775" y="154.05271262232438" fill="#e3e6ee" font-weight="700">L1</text><circle cx="150" cy="190" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><line x1="216.6125602712155" y1="134.10542524464876" x2="216.6125602712155" y2="71.0619469837792" stroke="#4c9bff" stroke-width="7" stroke-linecap="round"/><text x="224.6125602712155" y="94.58368611421398" fill="#e3e6ee" font-weight="700">L2</text><circle cx="216.6125602712155" cy="134.10542524464876" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><circle cx="216.6125602712155" cy="71.0619469837792" r="5" fill="#fb464c"/><text x="334" y="184" fill="#6b7285">x</text><text x="156" y="30" fill="#6b7285">y</text></svg> <span class="xm">[2]</span>
@@ -259,7 +271,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">20</span> Answer all parts.
+<span class="xq">21</span> Answer all parts.
 
 <span class="xp">(a)</span> A planar 2R arm (L1 = 0.47 m, L2 = 0.42 m, full range). Workspace area? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -274,7 +286,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">21</span> Answer all parts.
+<span class="xq">22</span> Answer all parts.
 
 <span class="xp">(a)</span> A planar 2R arm has L1 = 0.53 m and L2 = 0.4 m (full joint range). Inner workspace radius (the hole)? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -289,7 +301,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">22</span> Answer all parts.
+<span class="xq">23</span> Answer all parts.
 
 <span class="xp">(a)</span> A planar 2R arm has L1 = 0.68 m and L2 = 0.18 m (full joint range). Outer workspace radius?
 <svg class="fig" viewBox="0 0 360 260" width="360" height="260" font-family="Inter,sans-serif" font-size="12"><line x1="20" y1="190" x2="340" y2="190" stroke="#6b7285" stroke-dasharray="4 4"/><line x1="150" y1="250" x2="150" y2="20" stroke="#6b7285" stroke-dasharray="4 4"/><rect x="134" y="190" width="32" height="10" fill="#2a3142" stroke="#c9cfdb"/><line x1="150" y1="190" x2="240.85643395132064" y2="113.76239978136394" stroke="#f5c542" stroke-width="7" stroke-linecap="round"/><text x="203.42821697566032" y="143.88119989068196" fill="#e3e6ee" font-weight="700">L1</text><circle cx="150" cy="190" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><line x1="240.85643395132064" y1="113.76239978136394" x2="240.85643395132064" y2="82.36705094415464" stroke="#4c9bff" stroke-width="7" stroke-linecap="round"/><text x="248.85643395132064" y="90.06472536275929" fill="#e3e6ee" font-weight="700">L2</text><circle cx="240.85643395132064" cy="113.76239978136394" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><circle cx="240.85643395132064" cy="82.36705094415464" r="5" fill="#fb464c"/><text x="334" y="184" fill="#6b7285">x</text><text x="156" y="30" fill="#6b7285">y</text></svg> <span class="xm">[2]</span>

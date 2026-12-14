@@ -42,5 +42,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 40})
 ```
 
+## Contents
+[[#4.1 Product of exponentials formula|4.1]] · [[#4.2 The Universal Robot Description Format|4.2]]
+
+## 4.1 Product of exponentials formula
+
+> [!sec]- Read 4.1
+> Lynch and Park build forward kinematics from screw axes. (PDF pp. 155–170)
+> - **Forward kinematics (FK)** gives the end-effector pose $T(\theta)$ from joint values θ.
+> - Steps (space form): choose the **home configuration** (all θ = 0) and find **M**, the end-effector pose at home. For each joint find its screw axis $\mathcal S_i = (\omega_i, v_i)$ in the space frame at home: for a revolute joint $\omega_i$ is the unit axis and $v_i = -\omega_i \times q_i$ (q any point on the axis); for a prismatic joint $\omega_i = 0$ and $v_i$ is the unit direction.
+> - **Space-frame PoE**: $T(\theta) = e^{[\mathcal S_1]\theta_1}e^{[\mathcal S_2]\theta_2}\cdots e^{[\mathcal S_n]\theta_n}M$.
+> - **Body-frame PoE**: $T(\theta) = M e^{[\mathcal B_1]\theta_1}\cdots e^{[\mathcal B_n]\theta_n}$, with $\mathcal B_i = [\mathrm{Ad}_{M^{-1}}]\mathcal S_i$ (axes expressed in the end-effector frame at home).
+> - Compared with Denavit–Hartenberg: PoE needs no link frames and handles prismatic joints uniformly; D–H uses 4 parameters per link (a, α, d, θ).
+
+## 4.2 The Universal Robot Description Format
+
+> [!sec]- Read 4.2
+> - **URDF** is an XML file format describing a robot's links (mass, inertia, visual and collision geometry) and joints (type, parent, child, origin, axis, limits). It is used by ROS and simulators. It describes tree structures only (no closed loops). (pp. 170–176)
+
 > [!pagefoot]
 > [[40 Simple Notes|Simple notes →]] [[00 Home|⌂ Home]]

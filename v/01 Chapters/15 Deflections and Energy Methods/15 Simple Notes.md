@@ -37,8 +37,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 15})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[15 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Deflections come either from integrating EI v'' = M with boundary conditions, or from energy: the unit load method Δ = ∫Mm/EI dx (beams) or ΣNnL/AE (trusses).
+
+## Double integration (4.1)
+- $EI v'' = M$; integrate twice; apply [[15 Definitions#Boundary condition|boundary conditions]].
+- Simply supported UDL: $5wL^4/384EI$. Central P: $PL^3/48EI$. Cantilever tip P: $PL^3/3EI$. Cantilever UDL: $wL^4/8EI$.
+
+## Energy (4.2)
+- [[15 Definitions#Strain energy|Strain energy]]: axial $N^2L/2AE$, bending $\int M^2/2EI$.
+- [[15 Definitions#Castigliano's theorem|Castigliano]]: $\delta = \partial U/\partial P$.
+
+## Virtual work (4.3)
+- [[15 Definitions#Unit load method|Unit load]]: put 1 where you want Δ. Beams $\int Mm/EI$; trusses $\sum NnL/AE$; rotation → unit couple.
+- Temperature in trusses: $\Delta = \sum n\alpha\Delta T L$.
+
+> [!mistake] Common mistakes
+> - Using the same sign convention for M and m inconsistently.
+> - Forgetting that a truss member with n = 0 contributes nothing.
+> - Mixing units: keep N and mm (MPa) or kN and m consistently with EI.
 
 > [!pagefoot]
 > [[15 Source Notes|← Source notes]] [[15 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

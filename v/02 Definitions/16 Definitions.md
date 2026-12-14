@@ -31,3 +31,27 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Redundant
+A reaction or internal force beyond those needed for stable equilibrium.
+
+### Primary structure
+The determinate structure obtained by removing redundants.
+
+### Compatibility
+The requirement that displacements are continuous and match support conditions.
+
+### Flexibility coefficient
+Displacement at one point due to a unit force at another.
+
+### Maxwell's reciprocal theorem
+In a linear structure, the displacement at i due to a unit load at j equals that at j due to a unit load at i.
+
+### Fixed-end moment
+The moment at the end of a fully fixed member due to span loading.
+
+### Chord rotation
+The rotation of the line joining a member's ends, Δ/L.
+
+### Sidesway
+Lateral translation of a frame's joints.

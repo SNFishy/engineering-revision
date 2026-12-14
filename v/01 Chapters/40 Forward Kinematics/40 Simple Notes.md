@@ -37,8 +37,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 40})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[40 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Forward kinematics multiplies one matrix exponential per joint onto the home pose: T(θ) = e^{[S₁]θ₁}…e^{[Sₙ]θₙ}M.
+
+## PoE recipe (4.1)
+1. Choose [[40 Definitions#Home configuration|home]] (θ = 0) and find **M**.
+2. For each joint: revolute ω = axis, v = −ω × q; prismatic ω = 0, v = direction.
+3. [[40 Definitions#Product of exponentials|Space PoE]] $T = e^{[\mathcal S_1]\theta_1}\cdots M$; body PoE $T = M e^{[\mathcal B_1]\theta_1}\cdots$.
+
+## Planar 2R check
+- $x = L_1\cos\theta_1 + L_2\cos(\theta_1+\theta_2)$, $y = L_1\sin\theta_1 + L_2\sin(\theta_1+\theta_2)$.
+
+## URDF (4.2)
+- [[40 Definitions#URDF|URDF]] XML: links (inertia, geometry) + joints (type, parent, child, axis, limits). Trees only.
+
+> [!mistake] Common mistakes
+> - Using the axis location after motion instead of at home.
+> - Sign of v: it is −ω × q, not ω × q.
 
 > [!pagefoot]
 > [[40 Source Notes|← Source notes]] [[40 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

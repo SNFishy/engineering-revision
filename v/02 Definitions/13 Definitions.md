@@ -31,3 +31,39 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Roller support
+A support providing one reaction force perpendicular to the supporting surface.
+
+### Pin support
+A support providing two reaction forces and no moment.
+
+### Fixed support
+A support providing two reaction forces and a reaction moment.
+
+### Free-body diagram
+A sketch of an isolated body showing all external forces and moments acting on it.
+
+### Statically determinate
+A structure whose reactions and internal forces can be found from equilibrium equations alone.
+
+### Statically indeterminate
+A structure with more unknown forces than independent equilibrium equations.
+
+### Geometric instability
+A condition where a structure can move as a mechanism despite having enough reactions.
+
+### Method of joints
+Truss analysis by applying force equilibrium at each joint.
+
+### Method of sections
+Truss analysis by cutting through members and applying equilibrium to one part.
+
+### Zero-force member
+A truss member carrying no force under a particular loading.
+
+### Shear force
+The internal force acting perpendicular to a member's axis at a section.
+
+### Bending moment
+The internal moment at a section of a member that causes bending.

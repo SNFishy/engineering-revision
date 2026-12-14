@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 16
 page: "paper"
 paper: "ER16"
-marks: 69
+marks: 87
 type: "paper"
 markscheme: "16 Mark Scheme"
 chapters: [16]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/16 Statically Indetermi
 
 > [!paper] ER16 · EngRev practice paper
 > **Chapter 16: Statically Indeterminate Structures: Force and Slope-Deflection Methods**
-> Time allowed: **1 h 35 min** · Total: **69 marks**
+> Time allowed: **1 h 55 min** · Total: **87 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,19 +40,139 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/16 Statically Indetermi
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/16 Statically Indeterminate Structures Force and Slope-Deflection Methods/16 Exam Paper.md", "code": "ER16", "mins": 95, "qs": [[1, 1], [2, 1], [3, 1], [4, 6], [5, 6], [6, 6], [7, 6], [8, 6], [9, 6], [10, 6], [11, 6], [12, 6], [13, 6], [14, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/16 Statically Indeterminate Structures Force and Slope-Deflection Methods/16 Exam Paper.md", "code": "ER16", "mins": 115, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 1], [15, 1], [16, 6], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 6], [23, 6], [24, 6], [25, 6], [26, 6], [27, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/16 Statically Indeterminate Structures Force and Slope-Deflection Methods/16 Exam Paper.md", "ms": "01 Chapters/16 Statically Indeterminate Structures Force and Slope-Deflection Methods/16 Mark Scheme.md", "code": "ER16", "marks": 69})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/16 Statically Indeterminate Structures Force and Slope-Deflection Methods/16 Exam Paper.md", "ms": "01 Chapters/16 Statically Indeterminate Structures Force and Slope-Deflection Methods/16 Mark Scheme.md", "code": "ER16", "marks": 87})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Slope-deflection treats structures as…
+<span class="xq">1</span> In the force method the unknowns are:
+
+> [!mcq|c2]
+> - **A** joint rotations
+> - **B** redundant forces
+> - **C** deflections
+> - **D** strains
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> The primary structure must be:
+
+> [!mcq|c2]
+> - **A** indeterminate
+> - **B** determinate and stable
+> - **C** unstable
+> - **D** symmetric
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> Maxwell's reciprocal theorem states that:
+
+> [!mcq|c2]
+> - **A** f_ij = −f_ji
+> - **B** f_ij = f_ji
+> - **C** f_ii = 0
+> - **D** f_ij = 1
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> The prop reaction of a propped cantilever with UDL w over L is:
+
+> [!mcq|c2]
+> - **A** wL/2
+> - **B** 3wL/8
+> - **C** 5wL/8
+> - **D** wL/4
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> The fixed-end moment of a propped cantilever with UDL is:
+
+> [!mcq|c2]
+> - **A** wL²/12
+> - **B** wL²/8
+> - **C** wL²/24
+> - **D** 9wL²/128
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">6</span> Fixed-end moment for a UDL on a fixed–fixed beam is:
+
+> [!mcq|c2]
+> - **A** wL²/8
+> - **B** wL²/12
+> - **C** wL²/24
+> - **D** wL²/2
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">7</span> Fixed-end moment for a central point load is:
+
+> [!mcq|c2]
+> - **A** PL/4
+> - **B** PL/8
+> - **C** PL/12
+> - **D** PL/16
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">8</span> In slope-deflection, the unknowns are:
+
+> [!mcq|c2]
+> - **A** reactions
+> - **B** joint rotations and sways
+> - **C** member forces
+> - **D** loads
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">9</span> The stiffness of a member with its far end fixed is:
+
+> [!mcq|c2]
+> - **A** EI/L
+> - **B** 3EI/L
+> - **C** 4EI/L
+> - **D** 6EI/L
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">10</span> The carry-over factor to a fixed far end is:
+
+> [!mcq|c2]
+> - **A** 0
+> - **B** ½
+> - **C** 1
+> - **D** −½
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">11</span> Which extra equation is needed for a frame with sidesway?
+
+> [!mcq|c2]
+> - **A** joint moment equilibrium
+> - **B** horizontal shear equilibrium
+> - **C** vertical equilibrium of a joint
+> - **D** compatibility at the base
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">12</span> A beam fixed at one end and on two rollers has degree of indeterminacy:
+
+> [!mcq|c2]
+> - **A** 1
+> - **B** 2
+> - **C** 3
+> - **D** 0
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">13</span> Slope-deflection treats structures as…
 
 > [!mcq|c2]
 > - **A** Kinematically indeterminate (displacements unknown)
@@ -62,7 +182,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Rotational stiffness of a member with the far end pinned is…
+<span class="xq">14</span> Rotational stiffness of a member with the far end pinned is…
 
 > [!mcq|c2]
 > - **A** 3EI/L
@@ -72,7 +192,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> Rotational stiffness of a member with the far end fixed is…
+<span class="xq">15</span> Rotational stiffness of a member with the far end fixed is…
 
 > [!mcq|c2]
 > - **A** 4EI/L
@@ -84,7 +204,17 @@ You should spend a maximum of 20 minutes on this section.
 
 ## Section B
 
-<span class="xq">4</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
+
+<span class="xp">(a)</span> A propped cantilever of span 6 m carries 12 kN/m. Find the prop reaction and the wall moment. <span class="xm">[3]</span>
+> [!answerlines|3]
+>
+
+<span class="xp">(b)</span> A two-span continuous beam ABC (spans 6 m each, EI constant, A and C pinned, B continuous) carries 10 kN/m on both spans. Use symmetry to find M_B. <span class="xm">[3]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> A cantilever 3 m long carries a point load of 38 kN at the free end. Moment at the fixed support?
 <svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><rect x="36" y="55" width="14" height="80" fill="url(#hatch)" stroke="#c9cfdb"/><line x1="470" y1="37" x2="470" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M465 80 L470 88 L475 80z" fill="#fb464c"/><text x="470" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">38 kN</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="260" y="163" fill="#e3e6ee" text-anchor="middle">3 m</text></svg> <span class="xm">[2]</span>
@@ -101,7 +231,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">5</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> A cantilever 3.3 m long carries a UDL of 11 kN/m and a 31 kN point load at the tip. Moment at the fixed support?
 <svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><rect x="36" y="55" width="14" height="80" fill="url(#hatch)" stroke="#c9cfdb"/><rect x="50" y="61" width="420" height="20" fill="rgba(76,155,255,.12)" stroke="#4c9bff" stroke-dasharray="3 2"/><line x1="50" y1="61" x2="50" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M46.5 82 L50 88 L53.5 82z" fill="#4c9bff"/><line x1="85" y1="61" x2="85" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M81.5 82 L85 88 L88.5 82z" fill="#4c9bff"/><line x1="120" y1="61" x2="120" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M116.5 82 L120 88 L123.5 82z" fill="#4c9bff"/><line x1="155" y1="61" x2="155" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M151.5 82 L155 88 L158.5 82z" fill="#4c9bff"/><line x1="190" y1="61" x2="190" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M186.5 82 L190 88 L193.5 82z" fill="#4c9bff"/><line x1="225" y1="61" x2="225" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M221.5 82 L225 88 L228.5 82z" fill="#4c9bff"/><line x1="260" y1="61" x2="260" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M256.5 82 L260 88 L263.5 82z" fill="#4c9bff"/><line x1="295" y1="61" x2="295" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M291.5 82 L295 88 L298.5 82z" fill="#4c9bff"/><line x1="330" y1="61" x2="330" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M326.5 82 L330 88 L333.5 82z" fill="#4c9bff"/><line x1="365" y1="61" x2="365" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M361.5 82 L365 88 L368.5 82z" fill="#4c9bff"/><line x1="400" y1="61" x2="400" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M396.5 82 L400 88 L403.5 82z" fill="#4c9bff"/><line x1="435" y1="61" x2="435" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M431.5 82 L435 88 L438.5 82z" fill="#4c9bff"/><line x1="470" y1="61" x2="470" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M466.5 82 L470 88 L473.5 82z" fill="#4c9bff"/><text x="260" y="55" fill="#4c9bff" text-anchor="middle" font-weight="700">11 kN/m</text><line x1="470" y1="37" x2="470" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M465 80 L470 88 L475 80z" fill="#fb464c"/><text x="470" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">31 kN</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="260" y="163" fill="#e3e6ee" text-anchor="middle">3.3 m</text></svg> <span class="xm">[2]</span>
@@ -118,7 +248,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">6</span> Answer all parts.
+<span class="xq">19</span> Answer all parts.
 
 <span class="xp">(a)</span> A cantilever 4.3 m long carries a point load of 13 kN at the free end. Moment at the fixed support?
 <svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><rect x="36" y="55" width="14" height="80" fill="url(#hatch)" stroke="#c9cfdb"/><line x1="470" y1="37" x2="470" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M465 80 L470 88 L475 80z" fill="#fb464c"/><text x="470" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">13 kN</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="260" y="163" fill="#e3e6ee" text-anchor="middle">4.3 m</text></svg> <span class="xm">[2]</span>
@@ -135,7 +265,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">7</span> Answer all parts.
+<span class="xq">20</span> Answer all parts.
 
 <span class="xp">(a)</span> A cantilever 4.6 m long carries a UDL of 4 kN/m and a 20 kN point load at the tip. Moment at the fixed support?
 <svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><rect x="36" y="55" width="14" height="80" fill="url(#hatch)" stroke="#c9cfdb"/><rect x="50" y="61" width="420" height="20" fill="rgba(76,155,255,.12)" stroke="#4c9bff" stroke-dasharray="3 2"/><line x1="50" y1="61" x2="50" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M46.5 82 L50 88 L53.5 82z" fill="#4c9bff"/><line x1="85" y1="61" x2="85" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M81.5 82 L85 88 L88.5 82z" fill="#4c9bff"/><line x1="120" y1="61" x2="120" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M116.5 82 L120 88 L123.5 82z" fill="#4c9bff"/><line x1="155" y1="61" x2="155" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M151.5 82 L155 88 L158.5 82z" fill="#4c9bff"/><line x1="190" y1="61" x2="190" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M186.5 82 L190 88 L193.5 82z" fill="#4c9bff"/><line x1="225" y1="61" x2="225" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M221.5 82 L225 88 L228.5 82z" fill="#4c9bff"/><line x1="260" y1="61" x2="260" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M256.5 82 L260 88 L263.5 82z" fill="#4c9bff"/><line x1="295" y1="61" x2="295" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M291.5 82 L295 88 L298.5 82z" fill="#4c9bff"/><line x1="330" y1="61" x2="330" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M326.5 82 L330 88 L333.5 82z" fill="#4c9bff"/><line x1="365" y1="61" x2="365" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M361.5 82 L365 88 L368.5 82z" fill="#4c9bff"/><line x1="400" y1="61" x2="400" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M396.5 82 L400 88 L403.5 82z" fill="#4c9bff"/><line x1="435" y1="61" x2="435" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M431.5 82 L435 88 L438.5 82z" fill="#4c9bff"/><line x1="470" y1="61" x2="470" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M466.5 82 L470 88 L473.5 82z" fill="#4c9bff"/><text x="260" y="55" fill="#4c9bff" text-anchor="middle" font-weight="700">4 kN/m</text><line x1="470" y1="37" x2="470" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M465 80 L470 88 L475 80z" fill="#fb464c"/><text x="470" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">20 kN</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="260" y="163" fill="#e3e6ee" text-anchor="middle">4.6 m</text></svg> <span class="xm">[2]</span>
@@ -152,7 +282,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">8</span> Answer all parts.
+<span class="xq">21</span> Answer all parts.
 
 <span class="xp">(a)</span> Beam: pin at A (x = 0), roller at B (x = 5 m), overhang to 8 m. UDL 5 kN/m over the whole length. Where between A and B is the point of contraflexure?
 <svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><path d="M50 101 l-11 18 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><line x1="34" y1="121" x2="66" y2="121" stroke="#6b7285" stroke-width="1.5"/><path d="M312.5 101 l-11 14 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><circle cx="306.5" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><circle cx="318.5" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><line x1="296.5" y1="124" x2="328.5" y2="124" stroke="#6b7285" stroke-width="1.5"/><rect x="50" y="61" width="420" height="20" fill="rgba(76,155,255,.12)" stroke="#4c9bff" stroke-dasharray="3 2"/><line x1="50" y1="61" x2="50" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M46.5 82 L50 88 L53.5 82z" fill="#4c9bff"/><line x1="85" y1="61" x2="85" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M81.5 82 L85 88 L88.5 82z" fill="#4c9bff"/><line x1="120" y1="61" x2="120" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M116.5 82 L120 88 L123.5 82z" fill="#4c9bff"/><line x1="155" y1="61" x2="155" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M151.5 82 L155 88 L158.5 82z" fill="#4c9bff"/><line x1="190" y1="61" x2="190" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M186.5 82 L190 88 L193.5 82z" fill="#4c9bff"/><line x1="225" y1="61" x2="225" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M221.5 82 L225 88 L228.5 82z" fill="#4c9bff"/><line x1="260" y1="61" x2="260" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M256.5 82 L260 88 L263.5 82z" fill="#4c9bff"/><line x1="295" y1="61" x2="295" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M291.5 82 L295 88 L298.5 82z" fill="#4c9bff"/><line x1="330" y1="61" x2="330" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M326.5 82 L330 88 L333.5 82z" fill="#4c9bff"/><line x1="365" y1="61" x2="365" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M361.5 82 L365 88 L368.5 82z" fill="#4c9bff"/><line x1="400" y1="61" x2="400" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M396.5 82 L400 88 L403.5 82z" fill="#4c9bff"/><line x1="435" y1="61" x2="435" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M431.5 82 L435 88 L438.5 82z" fill="#4c9bff"/><line x1="470" y1="61" x2="470" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M466.5 82 L470 88 L473.5 82z" fill="#4c9bff"/><text x="260" y="55" fill="#4c9bff" text-anchor="middle" font-weight="700">5 kN/m</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="312.5" y1="140" x2="312.5" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="181.25" y="163" fill="#e3e6ee" text-anchor="middle">5 m</text><text x="391.25" y="163" fill="#e3e6ee" text-anchor="middle">3 m</text><text x="50" y="137" fill="#6b7285" text-anchor="middle" font-size="11">A</text><text x="312.5" y="137" fill="#6b7285" text-anchor="middle" font-size="11">B</text></svg> <span class="xm">[2]</span>
@@ -169,7 +299,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">9</span> Answer all parts.
+<span class="xq">22</span> Answer all parts.
 
 <span class="xp">(a)</span> Beam: pin at A (x = 0), roller at B (x = 4 m), overhang to 6.2 m. UDL 20 kN/m over the whole length. Where between A and B is the point of contraflexure?
 <svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><path d="M50 101 l-11 18 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><line x1="34" y1="121" x2="66" y2="121" stroke="#6b7285" stroke-width="1.5"/><path d="M320.96774193548384 101 l-11 14 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><circle cx="314.96774193548384" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><circle cx="326.96774193548384" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><line x1="304.96774193548384" y1="124" x2="336.96774193548384" y2="124" stroke="#6b7285" stroke-width="1.5"/><rect x="50" y="61" width="420" height="20" fill="rgba(76,155,255,.12)" stroke="#4c9bff" stroke-dasharray="3 2"/><line x1="50" y1="61" x2="50" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M46.5 82 L50 88 L53.5 82z" fill="#4c9bff"/><line x1="85" y1="61" x2="85" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M81.5 82 L85 88 L88.5 82z" fill="#4c9bff"/><line x1="120" y1="61" x2="120" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M116.5 82 L120 88 L123.5 82z" fill="#4c9bff"/><line x1="155" y1="61" x2="155" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M151.5 82 L155 88 L158.5 82z" fill="#4c9bff"/><line x1="190" y1="61" x2="190" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M186.5 82 L190 88 L193.5 82z" fill="#4c9bff"/><line x1="225" y1="61" x2="225" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M221.5 82 L225 88 L228.5 82z" fill="#4c9bff"/><line x1="260" y1="61" x2="260" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M256.5 82 L260 88 L263.5 82z" fill="#4c9bff"/><line x1="295" y1="61" x2="295" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M291.5 82 L295 88 L298.5 82z" fill="#4c9bff"/><line x1="330" y1="61" x2="330" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M326.5 82 L330 88 L333.5 82z" fill="#4c9bff"/><line x1="365" y1="61" x2="365" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M361.5 82 L365 88 L368.5 82z" fill="#4c9bff"/><line x1="400" y1="61" x2="400" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M396.5 82 L400 88 L403.5 82z" fill="#4c9bff"/><line x1="435" y1="61" x2="435" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M431.5 82 L435 88 L438.5 82z" fill="#4c9bff"/><line x1="470" y1="61" x2="470" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M466.5 82 L470 88 L473.5 82z" fill="#4c9bff"/><text x="260" y="55" fill="#4c9bff" text-anchor="middle" font-weight="700">20 kN/m</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="320.96774193548384" y1="140" x2="320.96774193548384" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="185.48387096774192" y="163" fill="#e3e6ee" text-anchor="middle">4 m</text><text x="395.48387096774195" y="163" fill="#e3e6ee" text-anchor="middle">2.2 m</text><text x="50" y="137" fill="#6b7285" text-anchor="middle" font-size="11">A</text><text x="320.96774193548384" y="137" fill="#6b7285" text-anchor="middle" font-size="11">B</text></svg> <span class="xm">[2]</span>
@@ -186,7 +316,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">10</span> Answer all parts.
+<span class="xq">23</span> Answer all parts.
 
 <span class="xp">(a)</span> Beam: pin at A (x = 0), roller at B (x = 4 m), overhang to 6.9 m. UDL 8 kN/m over the whole length. Where between A and B is the point of contraflexure?
 <svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><path d="M50 101 l-11 18 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><line x1="34" y1="121" x2="66" y2="121" stroke="#6b7285" stroke-width="1.5"/><path d="M293.47826086956525 101 l-11 14 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><circle cx="287.47826086956525" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><circle cx="299.47826086956525" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><line x1="277.47826086956525" y1="124" x2="309.47826086956525" y2="124" stroke="#6b7285" stroke-width="1.5"/><rect x="50" y="61" width="420" height="20" fill="rgba(76,155,255,.12)" stroke="#4c9bff" stroke-dasharray="3 2"/><line x1="50" y1="61" x2="50" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M46.5 82 L50 88 L53.5 82z" fill="#4c9bff"/><line x1="85" y1="61" x2="85" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M81.5 82 L85 88 L88.5 82z" fill="#4c9bff"/><line x1="120" y1="61" x2="120" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M116.5 82 L120 88 L123.5 82z" fill="#4c9bff"/><line x1="155" y1="61" x2="155" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M151.5 82 L155 88 L158.5 82z" fill="#4c9bff"/><line x1="190" y1="61" x2="190" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M186.5 82 L190 88 L193.5 82z" fill="#4c9bff"/><line x1="225" y1="61" x2="225" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M221.5 82 L225 88 L228.5 82z" fill="#4c9bff"/><line x1="260" y1="61" x2="260" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M256.5 82 L260 88 L263.5 82z" fill="#4c9bff"/><line x1="295" y1="61" x2="295" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M291.5 82 L295 88 L298.5 82z" fill="#4c9bff"/><line x1="330" y1="61" x2="330" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M326.5 82 L330 88 L333.5 82z" fill="#4c9bff"/><line x1="365" y1="61" x2="365" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M361.5 82 L365 88 L368.5 82z" fill="#4c9bff"/><line x1="400" y1="61" x2="400" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M396.5 82 L400 88 L403.5 82z" fill="#4c9bff"/><line x1="435" y1="61" x2="435" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M431.5 82 L435 88 L438.5 82z" fill="#4c9bff"/><line x1="470" y1="61" x2="470" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M466.5 82 L470 88 L473.5 82z" fill="#4c9bff"/><text x="260" y="55" fill="#4c9bff" text-anchor="middle" font-weight="700">8 kN/m</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="293.47826086956525" y1="140" x2="293.47826086956525" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="171.73913043478262" y="163" fill="#e3e6ee" text-anchor="middle">4 m</text><text x="381.7391304347826" y="163" fill="#e3e6ee" text-anchor="middle">2.9 m</text><text x="50" y="137" fill="#6b7285" text-anchor="middle" font-size="11">A</text><text x="293.47826086956525" y="137" fill="#6b7285" text-anchor="middle" font-size="11">B</text></svg> <span class="xm">[2]</span>
@@ -203,7 +333,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">11</span> Answer all parts.
+<span class="xq">24</span> Answer all parts.
 
 <span class="xp">(a)</span> Beam: pin at A (x = 0), roller at B (x = 7 m), overhang to 9.1 m. UDL 6 kN/m over the whole length. Where between A and B is the point of contraflexure?
 <svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><path d="M50 101 l-11 18 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><line x1="34" y1="121" x2="66" y2="121" stroke="#6b7285" stroke-width="1.5"/><path d="M373.0769230769231 101 l-11 14 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><circle cx="367.0769230769231" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><circle cx="379.0769230769231" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><line x1="357.0769230769231" y1="124" x2="389.0769230769231" y2="124" stroke="#6b7285" stroke-width="1.5"/><rect x="50" y="61" width="420" height="20" fill="rgba(76,155,255,.12)" stroke="#4c9bff" stroke-dasharray="3 2"/><line x1="50" y1="61" x2="50" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M46.5 82 L50 88 L53.5 82z" fill="#4c9bff"/><line x1="85" y1="61" x2="85" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M81.5 82 L85 88 L88.5 82z" fill="#4c9bff"/><line x1="120" y1="61" x2="120" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M116.5 82 L120 88 L123.5 82z" fill="#4c9bff"/><line x1="155" y1="61" x2="155" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M151.5 82 L155 88 L158.5 82z" fill="#4c9bff"/><line x1="190" y1="61" x2="190" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M186.5 82 L190 88 L193.5 82z" fill="#4c9bff"/><line x1="225" y1="61" x2="225" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M221.5 82 L225 88 L228.5 82z" fill="#4c9bff"/><line x1="260" y1="61" x2="260" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M256.5 82 L260 88 L263.5 82z" fill="#4c9bff"/><line x1="295" y1="61" x2="295" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M291.5 82 L295 88 L298.5 82z" fill="#4c9bff"/><line x1="330" y1="61" x2="330" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M326.5 82 L330 88 L333.5 82z" fill="#4c9bff"/><line x1="365" y1="61" x2="365" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M361.5 82 L365 88 L368.5 82z" fill="#4c9bff"/><line x1="400" y1="61" x2="400" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M396.5 82 L400 88 L403.5 82z" fill="#4c9bff"/><line x1="435" y1="61" x2="435" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M431.5 82 L435 88 L438.5 82z" fill="#4c9bff"/><line x1="470" y1="61" x2="470" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M466.5 82 L470 88 L473.5 82z" fill="#4c9bff"/><text x="260" y="55" fill="#4c9bff" text-anchor="middle" font-weight="700">6 kN/m</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="373.0769230769231" y1="140" x2="373.0769230769231" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="211.53846153846155" y="163" fill="#e3e6ee" text-anchor="middle">7 m</text><text x="421.53846153846155" y="163" fill="#e3e6ee" text-anchor="middle">2.1 m</text><text x="50" y="137" fill="#6b7285" text-anchor="middle" font-size="11">A</text><text x="373.0769230769231" y="137" fill="#6b7285" text-anchor="middle" font-size="11">B</text></svg> <span class="xm">[2]</span>
@@ -220,7 +350,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">12</span> Answer all parts.
+<span class="xq">25</span> Answer all parts.
 
 <span class="xp">(a)</span> Fixed-end moment at each end of a fixed–fixed beam, span 9 m, UDL 6 kN/m? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -234,7 +364,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">13</span> Answer all parts.
+<span class="xq">26</span> Answer all parts.
 
 <span class="xp">(a)</span> In slope-deflection, the near-end moment from a rotation θ~A~ (far end fixed, no sway) is 4EIθ/L. EI = 68000 kN·m², L = 9 m, θ~A~ = 0.0083 rad. Near-end moment? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -248,7 +378,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">14</span> Answer all parts.
+<span class="xq">27</span> Answer all parts.
 
 <span class="xp">(a)</span> Fixed-end moment at each end of a fixed–fixed beam, span 7 m, central point load 74 kN? <span class="xm">[2]</span>
 > [!answerlines|3]

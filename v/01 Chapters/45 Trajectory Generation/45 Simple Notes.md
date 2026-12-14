@@ -37,8 +37,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 45})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[45 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A trajectory = path θ(s) × time scaling s(t); cubic, quintic and trapezoidal profiles go rest-to-rest, and time-optimal scaling is bang-bang within torque limits.
+
+## Definitions (9.1)
+- [[45 Definitions#Path|Path]] θ(s) (geometry) + [[45 Definitions#Time scaling|time scaling]] s(t) (timing).
+
+## Point-to-point (9.2)
+- Cubic: $s = 3(t/T)^2 - 2(t/T)^3$, peak $\dot s = 1.5/T$.
+- Quintic: zero velocity and acceleration at ends (smooth).
+- [[45 Definitions#Trapezoidal profile|Trapezoid]]: accelerate–coast–decelerate; $T = (a + v^2)/(va)$.
+
+## Via points (9.3)
+- Piecewise cubics matching position and velocity at each via point.
+
+## Time-optimal (9.4)
+- [[45 Definitions#Bang-bang|Bang-bang]] in the (s, ṡ) phase plane.
+
+> [!mistake] Common mistakes
+> - Confusing path (geometry) with trajectory (geometry + timing).
+> - A joint-space straight line is not a task-space straight line.
 
 > [!pagefoot]
 > [[45 Source Notes|← Source notes]] [[45 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

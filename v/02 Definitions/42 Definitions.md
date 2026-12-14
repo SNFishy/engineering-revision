@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Inverse kinematics
+Finding joint values for a desired end-effector pose.
+
+### Elbow-up/elbow-down
+The two IK solutions of a 2R arm for one target.
+
+### Kinematic decoupling
+Separating position and orientation IK using a spherical wrist.
+
+### Newton–Raphson IK
+Iterative IK using the Jacobian to reduce pose error.
+
+### Pseudoinverse
+Generalised inverse giving least-squares or minimum-norm solutions.
+
+### Redundant robot
+A robot with more joints than task dimensions.

@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Forward kinematics
+Computing end-effector pose from joint variables.
+
+### Home configuration
+The reference configuration where all joint variables are zero.
+
+### Product of exponentials
+FK formula multiplying matrix exponentials of joint screws.
+
+### Screw axis
+A normalised twist describing a joint's motion.
+
+### Denavit–Hartenberg parameters
+Four parameters per link describing frame-to-frame transforms.
+
+### URDF
+XML format describing robot links and joints.

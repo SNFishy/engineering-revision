@@ -32,12 +32,12 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/37 Preview/37 Exam Pape
 
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 1 | A | 1 | AO1.1 |  |
-| 2 | A | 1 | AO1.1 |  |
-| 3 | A | 1 | AO1.1 |  |
-| 4 | A | 1 | AO1.1 |  |
-| 5 | A | 1 | AO1.1 |  |
-| 6 | A | 1 | AO1.1 |  |
+| 1 | B | 1 | AO1.1 | 1 DOF rotation. |
+| 2 | C | 1 | AO1.1 | Ball joint. |
+| 3 | B | 1 | AO1.1 | Two perpendicular revolutes. |
+| 4 | B | 1 | AO1.1 | Six legs form loops. |
+| 5 | B | 1 | AO1.1 | Geometry of motion. |
+| 6 | B | 1 | AO1.1 | 2 DOF. |
 | 7 | A | 1 | AO1.1 |  |
 | 8 | A | 1 | AO1.1 |  |
 | 9 | A | 1 | AO1.1 |  |

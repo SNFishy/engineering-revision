@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Look Up", 
 # Glossary
 
 > [!lede]
-> 878 terms from every chapter, A–Z. Search, or quiz yourself in the [[Glossary Quiz]].
+> 1049 terms from every chapter, A–Z. Search, or quiz yourself in the [[Glossary Quiz]].
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }

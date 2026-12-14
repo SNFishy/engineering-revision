@@ -37,8 +37,27 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 17})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[17 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Matrix analysis assembles element stiffness matrices into [K]{D} = {F}, applies supports, solves for joint displacements, and back-calculates member forces.
+
+## Matrices (6.1)
+- [[17 Definitions#Stiffness matrix|Stiffness matrices]] are square and symmetric. Solve by elimination, not inversion.
+
+## Direct stiffness (6.2)
+- Truss element local: $\frac{AE}{L}\begin{bmatrix}1&-1\\-1&1\end{bmatrix}$; global uses c = cos θ, s = sin θ.
+- [[17 Definitions#Assembly|Assemble]] by DOF numbers → apply [[17 Definitions#Boundary conditions|supports]] → solve → member force $N = \frac{AE}{L}(c(u_2-u_1)+s(v_2-v_1))$.
+- Frame element: 6 DOF; terms 12EI/L³, 6EI/L², 4EI/L, 2EI/L.
+
+## Energy and FEM (6.3–6.4)
+- [[17 Definitions#Minimum potential energy|Min potential energy]] ⇒ [K]{D} = {F}. [[17 Definitions#Shape function|Shape functions]] interpolate displacement. UDL → nodal wL/2 and wL²/12.
+
+## Extras (6.5)
+- Hinges (release θ), skew supports (rotate DOFs), settlements (prescribe d), thermal (±AEαΔT).
+
+> [!mistake] Common mistakes
+> - Wrong DOF numbering during assembly.
+> - Forgetting to transform to global coordinates.
+> - Singular [K]: supports missing or a mechanism exists.
 
 > [!pagefoot]
 > [[17 Source Notes|← Source notes]] [[17 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

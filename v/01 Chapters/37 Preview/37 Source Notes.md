@@ -42,5 +42,17 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 37})
 ```
 
+## Contents
+[[#Preview of the book|Preview of the book]]
+
+## Preview of the book
+
+> [!sec]- Read Preview of the book
+> Lynch and Park introduce what robotics studies and how the book is organised. (PDF pp. 21–30)
+> - A robot is a mechanism of **links** connected by **joints**, driven by **actuators**, sensed by **sensors**, and commanded by a **controller**. Open chains (serial arms) have one path from base to end-effector; closed chains (parallel robots) have loops.
+> - Common joints: **revolute (R)** — rotation about an axis, 1 DOF; **prismatic (P)** — sliding along an axis, 1 DOF; also helical, cylindrical (2 DOF), universal (2 DOF) and spherical (3 DOF).
+> - Topics that follow: configuration space and degrees of freedom; rigid-body motions using matrix exponentials and screw theory; forward, velocity and inverse kinematics; closed chains; dynamics; trajectory generation; motion planning; control; grasping and manipulation; wheeled mobile robots.
+> - The book's modern approach uses **screws, twists and wrenches** and the product-of-exponentials formula rather than Denavit–Hartenberg parameters as the main tool.
+
 > [!pagefoot]
 > [[37 Simple Notes|Simple notes →]] [[00 Home|⌂ Home]]

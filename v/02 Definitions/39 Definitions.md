@@ -31,3 +31,27 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Rotation matrix
+A 3×3 orthogonal matrix with determinant +1 representing orientation.
+
+### Skew-symmetric matrix
+A matrix equal to minus its transpose; [ω] represents the cross product.
+
+### Rodrigues' formula
+Closed form of the matrix exponential of a rotation.
+
+### Homogeneous transformation
+A 4×4 matrix combining rotation and translation.
+
+### Twist
+A 6-vector of angular and linear velocity of a rigid body.
+
+### Screw axis
+The axis about which a rigid body rotates and along which it translates.
+
+### Adjoint
+A 6×6 matrix transforming twists between frames.
+
+### Wrench
+A 6-vector of moment and force.

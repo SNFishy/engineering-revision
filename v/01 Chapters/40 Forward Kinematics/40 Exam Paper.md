@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 40
 page: "paper"
 paper: "ER40"
-marks: 72
+marks: 85
 type: "paper"
 markscheme: "40 Mark Scheme"
 chapters: [40]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/40 Forward Kinematics/4
 
 > [!paper] ER40 · EngRev practice paper
 > **Chapter 40: Forward Kinematics**
-> Time allowed: **1 h 35 min** · Total: **72 marks**
+> Time allowed: **1 h 55 min** · Total: **85 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,21 +40,111 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/40 Forward Kinematics/4
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/40 Forward Kinematics/40 Exam Paper.md", "code": "ER40", "mins": 95, "qs": [[1, 6], [2, 6], [3, 6], [4, 6], [5, 6], [6, 6], [7, 6], [8, 6], [9, 6], [10, 6], [11, 6], [12, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/40 Forward Kinematics/40 Exam Paper.md", "code": "ER40", "mins": 115, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 5], [10, 6], [11, 6], [12, 6], [13, 6], [14, 6], [15, 6], [16, 6], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/40 Forward Kinematics/40 Exam Paper.md", "ms": "01 Chapters/40 Forward Kinematics/40 Mark Scheme.md", "code": "ER40", "marks": 72})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/40 Forward Kinematics/40 Exam Paper.md", "ms": "01 Chapters/40 Forward Kinematics/40 Mark Scheme.md", "code": "ER40", "marks": 85})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
+<span class="xq">1</span> Forward kinematics maps:
+
+> [!mcq|c2]
+> - **A** end-effector pose to joint angles
+> - **B** joint values to end-effector pose
+> - **C** torques to motion
+> - **D** velocities to forces
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> In the space PoE formula, M appears:
+
+> [!mcq|c2]
+> - **A** first
+> - **B** last (right-most)
+> - **C** in the middle
+> - **D** not at all
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> For a revolute joint, v in the screw axis equals:
+
+> [!mcq|c2]
+> - **A** ω × q
+> - **B** −ω × q
+> - **C** q
+> - **D** 0
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> For a prismatic joint the angular part ω is:
+
+> [!mcq|c2]
+> - **A** the axis
+> - **B** zero
+> - **C** one
+> - **D** undefined
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> A 2R arm with L₁ = L₂ = 1 and θ₁ = θ₂ = 0 has its tip at:
+
+> [!mcq|c2]
+> - **A** (1, 0)
+> - **B** (2, 0)
+> - **C** (0, 2)
+> - **D** (1, 1)
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">6</span> A 2R arm, L₁ = L₂ = 1, θ₁ = 90°, θ₂ = −90°: tip at:
+
+> [!mcq|c2]
+> - **A** (1, 1)
+> - **B** (0, 2)
+> - **C** (1, 0)
+> - **D** (2, 0)
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">7</span> URDF files are written in:
+
+> [!mcq|c2]
+> - **A** JSON
+> - **B** XML
+> - **C** YAML
+> - **D** CSV
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">8</span> How many D–H parameters describe each link?
+
+> [!mcq|c2]
+> - **A** 2
+> - **B** 3
+> - **C** 4
+> - **D** 6
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
 ## Section B
 
-<span class="xq">1</span> Answer all parts.
+<span class="xq">9</span> Answer all parts.
+
+<span class="xp">(a)</span> A 2R arm has L₁ = 0.5 m, L₂ = 0.3 m, θ₁ = 30°, θ₂ = 45°. Find the tip position. <span class="xm">[3]</span>
+> [!answerlines|3]
+>
+
+<span class="xp">(b)</span> A planar RRR arm has joint axes along z at (0,0), (L₁,0), (L₁+L₂,0) at home. Write S₂. <span class="xm">[2]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">10</span> Answer all parts.
 
 <span class="xp">(a)</span> Frame {B} is rotated 45° relative to {A} and its origin is at (4, -2) in {A}. A point is at (1, 0) in {B}. Its y-coordinate in {A}? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -68,7 +158,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">2</span> Answer all parts.
+<span class="xq">11</span> Answer all parts.
 
 <span class="xp">(a)</span> Frame {B} is rotated 60° relative to {A} and its origin is at (4, -1) in {A}. A point is at (0, -2) in {B}. Its y-coordinate in {A}? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -82,7 +172,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">3</span> Answer all parts.
+<span class="xq">12</span> Answer all parts.
 
 <span class="xp">(a)</span> Frame {B} is rotated 0° relative to {A} and its origin is at (4, -2) in {A}. A point is at (0, -3) in {B}. Its x-coordinate in {A}? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -96,7 +186,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">4</span> Answer all parts.
+<span class="xq">13</span> Answer all parts.
 
 <span class="xp">(a)</span> Frame {B} is rotated -90° relative to {A} and its origin is at (-3, -4) in {A}. A point is at (-1, 2) in {B}. Its y-coordinate in {A}? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -110,7 +200,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">5</span> Answer all parts.
+<span class="xq">14</span> Answer all parts.
 
 <span class="xp">(a)</span> Planar 2R arm: L1 = 0.27 m, L2 = 0.47 m, θ1 = 99°, θ2 = -49° (θ2 relative to link 1). End-effector x?
 <svg class="fig" viewBox="0 0 360 260" width="360" height="260" font-family="Inter,sans-serif" font-size="12"><line x1="20" y1="190" x2="340" y2="190" stroke="#6b7285" stroke-dasharray="4 4"/><line x1="150" y1="250" x2="150" y2="20" stroke="#6b7285" stroke-dasharray="4 4"/><rect x="134" y="190" width="32" height="10" fill="#2a3142" stroke="#c9cfdb"/><line x1="150" y1="190" x2="141.4383840079333" y2="135.94408406202285" stroke="#f5c542" stroke-width="7" stroke-linecap="round"/><text x="153.71919200396667" y="154.97204203101143" fill="#e3e6ee" font-weight="700">L1</text><circle cx="150" cy="190" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><line x1="141.4383840079333" y1="135.94408406202285" x2="202.6769333091509" y2="62.96282292703913" stroke="#4c9bff" stroke-width="7" stroke-linecap="round"/><text x="180.0576586585421" y="91.45345349453099" fill="#e3e6ee" font-weight="700">L2</text><circle cx="141.4383840079333" cy="135.94408406202285" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><circle cx="202.6769333091509" cy="62.96282292703913" r="5" fill="#fb464c"/><text x="334" y="184" fill="#6b7285">x</text><text x="156" y="30" fill="#6b7285">y</text></svg> <span class="xm">[2]</span>
@@ -127,7 +217,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">6</span> Answer all parts.
+<span class="xq">15</span> Answer all parts.
 
 <span class="xp">(a)</span> Planar 2R arm: L1 = 0.86 m, L2 = 0.61 m, θ1 = 83°, θ2 = 57° (θ2 relative to link 1). End-effector y?
 <svg class="fig" viewBox="0 0 360 260" width="360" height="260" font-family="Inter,sans-serif" font-size="12"><line x1="20" y1="190" x2="340" y2="190" stroke="#6b7285" stroke-dasharray="4 4"/><line x1="150" y1="250" x2="150" y2="20" stroke="#6b7285" stroke-dasharray="4 4"/><rect x="134" y="190" width="32" height="10" fill="#2a3142" stroke="#c9cfdb"/><line x1="150" y1="190" x2="160.694656666166" y2="102.89901118249624" stroke="#f5c542" stroke-width="7" stroke-linecap="round"/><text x="163.347328333083" y="138.4495055912481" fill="#e3e6ee" font-weight="700">L1</text><circle cx="150" cy="190" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><line x1="160.694656666166" y1="102.89901118249624" x2="113.01229847202553" y2="62.88876200813001" stroke="#4c9bff" stroke-width="7" stroke-linecap="round"/><text x="144.85347756909576" y="74.89388659531312" fill="#e3e6ee" font-weight="700">L2</text><circle cx="160.694656666166" cy="102.89901118249624" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><circle cx="113.01229847202553" cy="62.88876200813001" r="5" fill="#fb464c"/><text x="334" y="184" fill="#6b7285">x</text><text x="156" y="30" fill="#6b7285">y</text></svg> <span class="xm">[2]</span>
@@ -144,7 +234,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">7</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
 
 <span class="xp">(a)</span> Planar 2R arm: L1 = 0.45 m, L2 = 0.27 m, θ1 = -15°, θ2 = -111° (θ2 relative to link 1). End-effector y?
 <svg class="fig" viewBox="0 0 360 260" width="360" height="260" font-family="Inter,sans-serif" font-size="12"><line x1="20" y1="190" x2="340" y2="190" stroke="#6b7285" stroke-dasharray="4 4"/><line x1="150" y1="250" x2="150" y2="20" stroke="#6b7285" stroke-dasharray="4 4"/><rect x="134" y="190" width="32" height="10" fill="#2a3142" stroke="#c9cfdb"/><line x1="150" y1="190" x2="240.55554621460016" y2="214.26428547836133" stroke="#f5c542" stroke-width="7" stroke-linecap="round"/><text x="203.27777310730008" y="194.13214273918067" fill="#e3e6ee" font-weight="700">L1</text><circle cx="150" cy="190" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><line x1="240.55554621460016" y1="214.26428547836133" x2="207.49262577314855" y2="259.7714914119521" stroke="#4c9bff" stroke-width="7" stroke-linecap="round"/><text x="232.02408599387434" y="229.01788844515673" fill="#e3e6ee" font-weight="700">L2</text><circle cx="240.55554621460016" cy="214.26428547836133" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><circle cx="207.49262577314855" cy="259.7714914119521" r="5" fill="#fb464c"/><text x="334" y="184" fill="#6b7285">x</text><text x="156" y="30" fill="#6b7285">y</text></svg> <span class="xm">[2]</span>
@@ -161,7 +251,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">8</span> Answer all parts.
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> Planar 2R arm: L1 = 0.48 m, L2 = 0.41 m, θ1 = 120°, θ2 = -96° (θ2 relative to link 1). End-effector y?
 <svg class="fig" viewBox="0 0 360 260" width="360" height="260" font-family="Inter,sans-serif" font-size="12"><line x1="20" y1="190" x2="340" y2="190" stroke="#6b7285" stroke-dasharray="4 4"/><line x1="150" y1="250" x2="150" y2="20" stroke="#6b7285" stroke-dasharray="4 4"/><rect x="134" y="190" width="32" height="10" fill="#2a3142" stroke="#c9cfdb"/><line x1="150" y1="190" x2="109.55056179775283" y2="119.93951789609035" stroke="#f5c542" stroke-width="7" stroke-linecap="round"/><text x="137.77528089887642" y="146.96975894804518" fill="#e3e6ee" font-weight="700">L1</text><circle cx="150" cy="190" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><line x1="109.55056179775283" y1="119.93951789609035" x2="172.67757937642693" y2="91.83355885208843" stroke="#4c9bff" stroke-width="7" stroke-linecap="round"/><text x="149.11407058708988" y="97.88653837408938" fill="#e3e6ee" font-weight="700">L2</text><circle cx="109.55056179775283" cy="119.93951789609035" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><circle cx="172.67757937642693" cy="91.83355885208843" r="5" fill="#fb464c"/><text x="334" y="184" fill="#6b7285">x</text><text x="156" y="30" fill="#6b7285">y</text></svg> <span class="xm">[2]</span>
@@ -178,7 +268,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">9</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> Planar 3R arm: L = (0.76, 0.44, 0.13) m, θ = (42°, -39°, -54°). End-effector x?
 <svg class="fig" viewBox="0 0 360 260" width="360" height="260" font-family="Inter,sans-serif" font-size="12"><line x1="20" y1="190" x2="340" y2="190" stroke="#6b7285" stroke-dasharray="4 4"/><line x1="150" y1="250" x2="150" y2="20" stroke="#6b7285" stroke-dasharray="4 4"/><rect x="134" y="190" width="32" height="10" fill="#2a3142" stroke="#c9cfdb"/><line x1="150" y1="190" x2="213.69812789806235" y2="132.6459480263836" stroke="#f5c542" stroke-width="7" stroke-linecap="round"/><text x="189.84906394903118" y="153.3229740131918" fill="#e3e6ee" font-weight="700">L1</text><circle cx="150" cy="190" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><line x1="213.69812789806235" y1="132.6459480263836" x2="263.2541799986653" y2="130.04882538575632" stroke="#4c9bff" stroke-width="7" stroke-linecap="round"/><text x="246.47615394836382" y="123.34738670606995" fill="#e3e6ee" font-weight="700">L2</text><circle cx="213.69812789806235" cy="132.6459480263836" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><line x1="263.2541799986653" y1="130.04882538575632" x2="272.48105791255387" y2="141.44307068531342" stroke="#44cf6e" stroke-width="7" stroke-linecap="round"/><text x="275.8676189556096" y="127.74594803553487" fill="#e3e6ee" font-weight="700">L3</text><circle cx="263.2541799986653" cy="130.04882538575632" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><circle cx="272.48105791255387" cy="141.44307068531342" r="5" fill="#fb464c"/><text x="334" y="184" fill="#6b7285">x</text><text x="156" y="30" fill="#6b7285">y</text></svg> <span class="xm">[2]</span>
@@ -195,7 +285,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">10</span> Answer all parts.
+<span class="xq">19</span> Answer all parts.
 
 <span class="xp">(a)</span> Planar 3R arm: L = (0.43, 0.35, 0.15) m, θ = (24°, -43°, -70°). End-effector orientation φ?
 <svg class="fig" viewBox="0 0 360 260" width="360" height="260" font-family="Inter,sans-serif" font-size="12"><line x1="20" y1="190" x2="340" y2="190" stroke="#6b7285" stroke-dasharray="4 4"/><line x1="150" y1="250" x2="150" y2="20" stroke="#6b7285" stroke-dasharray="4 4"/><rect x="134" y="190" width="32" height="10" fill="#2a3142" stroke="#c9cfdb"/><line x1="150" y1="190" x2="213.35879786876103" y2="161.79084572216226" stroke="#f5c542" stroke-width="7" stroke-linecap="round"/><text x="189.67939893438052" y="167.89542286108113" fill="#e3e6ee" font-weight="700">L1</text><circle cx="150" cy="190" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><line x1="213.35879786876103" y1="161.79084572216226" x2="266.7348464913031" y2="180.1696931511953" stroke="#4c9bff" stroke-width="7" stroke-linecap="round"/><text x="248.04682218003205" y="162.98026943667878" fill="#e3e6ee" font-weight="700">L2</text><circle cx="213.35879786876103" cy="161.79084572216226" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><line x1="266.7348464913031" y1="180.1696931511953" x2="267.1570821309148" y2="204.35955674368864" stroke="#44cf6e" stroke-width="7" stroke-linecap="round"/><text x="274.9459643111089" y="184.26462494744197" fill="#e3e6ee" font-weight="700">L3</text><circle cx="266.7348464913031" cy="180.1696931511953" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><circle cx="267.1570821309148" cy="204.35955674368864" r="5" fill="#fb464c"/><text x="334" y="184" fill="#6b7285">x</text><text x="156" y="30" fill="#6b7285">y</text></svg> <span class="xm">[2]</span>
@@ -212,7 +302,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">11</span> Answer all parts.
+<span class="xq">20</span> Answer all parts.
 
 <span class="xp">(a)</span> Planar 3R arm: L = (0.41, 0.44, 0.17) m, θ = (65°, -61°, -66°). End-effector orientation φ?
 <svg class="fig" viewBox="0 0 360 260" width="360" height="260" font-family="Inter,sans-serif" font-size="12"><line x1="20" y1="190" x2="340" y2="190" stroke="#6b7285" stroke-dasharray="4 4"/><line x1="150" y1="250" x2="150" y2="20" stroke="#6b7285" stroke-dasharray="4 4"/><rect x="134" y="190" width="32" height="10" fill="#2a3142" stroke="#c9cfdb"/><line x1="150" y1="190" x2="175.48139519318923" y2="135.3549716639667" stroke="#f5c542" stroke-width="7" stroke-linecap="round"/><text x="170.7406975965946" y="154.67748583198335" fill="#e3e6ee" font-weight="700">L1</text><circle cx="150" cy="190" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><line x1="175.48139519318923" y1="135.3549716639667" x2="240.0296572688249" y2="130.8413174805233" stroke="#4c9bff" stroke-width="7" stroke-linecap="round"/><text x="215.75552623100708" y="125.09814457224499" fill="#e3e6ee" font-weight="700">L2</text><circle cx="175.48139519318923" cy="135.3549716639667" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><line x1="240.0296572688249" y1="130.8413174805233" x2="251.76644633847218" y2="152.91500730199647" stroke="#44cf6e" stroke-width="7" stroke-linecap="round"/><text x="253.89805180364854" y="133.87816239125988" fill="#e3e6ee" font-weight="700">L3</text><circle cx="240.0296572688249" cy="130.8413174805233" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><circle cx="251.76644633847218" cy="152.91500730199647" r="5" fill="#fb464c"/><text x="334" y="184" fill="#6b7285">x</text><text x="156" y="30" fill="#6b7285">y</text></svg> <span class="xm">[2]</span>
@@ -229,7 +319,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">12</span> Answer all parts.
+<span class="xq">21</span> Answer all parts.
 
 <span class="xp">(a)</span> Planar 3R arm: L = (0.51, 0.48, 0.14) m, θ = (57°, -32°, 42°). End-effector orientation φ?
 <svg class="fig" viewBox="0 0 360 260" width="360" height="260" font-family="Inter,sans-serif" font-size="12"><line x1="20" y1="190" x2="340" y2="190" stroke="#6b7285" stroke-dasharray="4 4"/><line x1="150" y1="250" x2="150" y2="20" stroke="#6b7285" stroke-dasharray="4 4"/><rect x="134" y="190" width="32" height="10" fill="#2a3142" stroke="#c9cfdb"/><line x1="150" y1="190" x2="186.8715806890704" y2="133.2227447364381" stroke="#f5c542" stroke-width="7" stroke-linecap="round"/><text x="176.4357903445352" y="153.61137236821907" fill="#e3e6ee" font-weight="700">L1</text><circle cx="150" cy="190" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><line x1="186.8715806890704" y1="133.2227447364381" x2="244.61862552680387" y2="106.29485549278292" stroke="#4c9bff" stroke-width="7" stroke-linecap="round"/><text x="223.74510310793715" y="111.75880011461051" fill="#e3e6ee" font-weight="700">L2</text><circle cx="186.8715806890704" cy="133.2227447364381" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><line x1="244.61862552680387" y1="106.29485549278292" x2="251.8800004810293" y2="89.18812812773757" stroke="#44cf6e" stroke-width="7" stroke-linecap="round"/><text x="256.2493130039166" y="89.74149181026024" fill="#e3e6ee" font-weight="700">L3</text><circle cx="244.61862552680387" cy="106.29485549278292" r="6" fill="#0f1117" stroke="#c9cfdb" stroke-width="2"/><circle cx="251.8800004810293" cy="89.18812812773757" r="5" fill="#fb464c"/><text x="334" y="184" fill="#6b7285">x</text><text x="156" y="30" fill="#6b7285">y</text></svg> <span class="xm">[2]</span>

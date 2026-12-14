@@ -31,3 +31,27 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Motion planning
+Computing a collision-free motion from start to goal.
+
+### C-obstacle
+Configurations in collision with an obstacle.
+
+### Complete planner
+A planner guaranteed to find a solution if one exists.
+
+### Probabilistically complete
+Success probability approaches one with more samples.
+
+### A* search
+Best-first graph search using cost-to-come plus a heuristic.
+
+### RRT
+Rapidly-exploring random tree sampling planner.
+
+### PRM
+Probabilistic roadmap sampling planner.
+
+### Potential field
+Artificial potential whose gradient guides the robot.

@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Contact normal
+Direction perpendicular to the contacting surfaces.
+
+### Form closure
+Immobilisation using contact geometry without friction.
+
+### Force closure
+Ability of contact forces to resist arbitrary wrenches.
+
+### Coulomb friction
+Model where friction force ≤ μ × normal force.
+
+### Friction cone
+Set of contact forces satisfying Coulomb's law.
+
+### Quasistatic
+Motion slow enough that inertia is negligible.

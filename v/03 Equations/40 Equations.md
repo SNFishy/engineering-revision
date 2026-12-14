@@ -32,4 +32,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Space PoE
+$$T(\theta) = e^{[\mathcal S_1]\theta_1}e^{[\mathcal S_2]\theta_2}\cdots e^{[\mathcal S_n]\theta_n}M$$
+where $\mathcal S_i$ in space frame at home.
+Use for FK.
+
+### Body PoE
+$$T(\theta) = M e^{[\mathcal B_1]\theta_1}\cdots e^{[\mathcal B_n]\theta_n}$$
+where $\mathcal B_i = [\mathrm{Ad}_{M^{-1}}]\mathcal S_i$.
+Use for FK in end-effector frame.
+
+### Revolute screw axis
+$$\mathcal S = \begin{bmatrix}\omega\\ -\omega\times q\end{bmatrix}$$
+where $q$ point on axis.
+Use to build PoE.
+
+### Planar 2R
+$$x = L_1c_1 + L_2c_{12},\quad y = L_1s_1 + L_2s_{12}$$
+where $c_{12} = \cos(\theta_1+\theta_2)$.
+Use for quick FK.

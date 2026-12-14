@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Link
+A rigid body forming part of a robot.
+
+### Joint
+A connection between links that allows relative motion.
+
+### Actuator
+A device (motor, hydraulic cylinder) that drives a joint.
+
+### End-effector
+The tool or gripper at the end of a manipulator.
+
+### Open chain
+A serial mechanism with no closed loops.
+
+### Closed chain
+A mechanism containing one or more loops.

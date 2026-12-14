@@ -32,4 +32,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Factored design condition
+$$\phi R_n \ge \sum \gamma_i Q_i$$
+where $\phi$ resistance factor, $R_n$ nominal resistance, $\gamma_i$ load factors, $Q_i$ loads.
+Use as the general form of LRFD checks.

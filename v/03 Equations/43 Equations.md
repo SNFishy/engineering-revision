@@ -32,4 +32,12 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Stewart platform leg length
+$$l_i = \left\| p + R\,b_i - a_i \right\|$$
+where $a_i$ base point, $b_i$ platform point.
+Use for parallel IK.
+
+### Parallel statics
+$$\mathcal F = J^{-T}\tau$$
+where $\tau$ leg forces.
+Use for platform loads.

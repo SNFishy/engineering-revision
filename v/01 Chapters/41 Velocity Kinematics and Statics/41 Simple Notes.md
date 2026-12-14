@@ -37,8 +37,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 41})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[41 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> The Jacobian turns joint speeds into end-effector velocity (V = Jθ̇) and its transpose turns end-effector forces into joint torques (τ = JᵀF); it loses rank at singularities.
+
+## Jacobian (5.1)
+- $\mathcal V = J\dot\theta$; columns are current joint screw axes.
+- 2R: $J = \begin{bmatrix}-L_1s_1-L_2s_{12} & -L_2s_{12}\\ L_1c_1+L_2c_{12} & L_2c_{12}\end{bmatrix}$.
+
+## Statics (5.2)
+- [[41 Definitions#Statics relation|τ = JᵀF]].
+
+## Singularities (5.3)
+- [[41 Definitions#Kinematic singularity|Singularity]]: rank J drops. 2R: det J = L₁L₂ sin θ₂ = 0 at θ₂ = 0, π.
+
+## Manipulability (5.4)
+- [[41 Definitions#Manipulability ellipsoid|Ellipsoid]] from $JJ^T$; isotropic = circle. Force ellipsoid is the inverse shape.
+
+> [!mistake] Common mistakes
+> - Using J instead of Jᵀ for statics.
+> - Thinking singularities only happen at workspace boundaries (wrist singularities occur inside).
 
 > [!pagefoot]
 > [[41 Source Notes|← Source notes]] [[41 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

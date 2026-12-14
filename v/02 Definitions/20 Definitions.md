@@ -17,10 +17,10 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!tabs]
 > [[20 Source Notes|Source]] [[20 Simple Notes|Simple]] [[20 Trainers|Trainers]] [[20 Flashcards|Flashcards]] [[20 Practice Questions|Questions]] [[20 Exam Paper|Paper]] **Defs** [[20 Equations|Eqns]] [[19 Definitions|◀ 19]] [[21 Definitions|21 ▶]]
 
-# 20 · Code-Based Design of Steel and Concrete · Definitions
+# 20 · Programming the Finite Element Method · Definitions
 
 > [!lede]
-> Chapter 20: Code-Based Design of Steel and Concrete
+> Chapter 20: Programming the Finite Element Method
 
 > [!about]- How this page works
 > All chapters together: [[All Definitions]].
@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Connectivity
+The list of nodes that each element joins.
+
+### Fixity code
+A flag showing whether a DOF is free or restrained.
+
+### Gaussian elimination
+A direct method for solving linear equations by forward elimination and back substitution.
+
+### Bandwidth
+The width of the non-zero band about the diagonal of a stiffness matrix.
+
+### Verification
+Checking that software solves its equations correctly, e.g. against known solutions.
+
+### Skyline storage
+Storing each column of a symmetric matrix from its first non-zero to the diagonal.

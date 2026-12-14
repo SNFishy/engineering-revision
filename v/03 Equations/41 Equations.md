@@ -32,4 +32,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Velocity kinematics
+$$\mathcal V = J(\theta)\dot\theta$$
+where $J$ is 6×n.
+Use for end-effector velocity.
+
+### Statics
+$$\tau = J^T(\theta)\mathcal F$$
+where $\mathcal F$ end-effector wrench.
+Use for force control and payload torques.
+
+### Planar 2R Jacobian
+$$J = \begin{bmatrix}-L_1s_1 - L_2s_{12} & -L_2s_{12}\\ L_1c_1 + L_2c_{12} & L_2c_{12}\end{bmatrix},\quad \det J = L_1L_2 s_2$$
+where tip position only.
+Use for 2R arms.
+
+### Manipulability
+$$\mu_1 = \sqrt{\frac{\lambda_{max}}{\lambda_{min}}},\quad \mu_3 = \sqrt{\det(JJ^T)}$$
+where eigenvalues of $JJ^T$.
+Use to rate configurations.

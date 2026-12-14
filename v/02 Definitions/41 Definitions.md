@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Jacobian
+Matrix mapping joint velocities to end-effector velocity.
+
+### Space Jacobian
+Jacobian whose columns are joint screws in the space frame.
+
+### Body Jacobian
+Jacobian expressed in the end-effector frame.
+
+### Statics relation
+τ = JᵀF linking end-effector wrenches to joint torques.
+
+### Kinematic singularity
+Configuration where the Jacobian loses rank.
+
+### Manipulability ellipsoid
+Ellipsoid of achievable end-effector velocities for unit joint speeds.

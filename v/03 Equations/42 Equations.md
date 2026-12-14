@@ -32,4 +32,17 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### 2R inverse kinematics
+$$\cos\theta_2 = \frac{x^2+y^2-L_1^2-L_2^2}{2L_1L_2},\quad \theta_1 = \text{atan2}(y,x) - \text{atan2}(L_2s_2, L_1+L_2c_2)$$
+where two signs of $\theta_2$.
+Use for planar arms.
+
+### Newton–Raphson
+$$\theta^{k+1} = \theta^k + J^\dagger(\theta^k)\mathcal V_b$$
+where $[\mathcal V_b] = \log(T_{sb}^{-1}T_{sd})$.
+Use for numerical IK.
+
+### Pseudoinverse
+$$J^\dagger = J^T(JJ^T)^{-1}$$
+where J has full row rank.
+Use for redundant robots.

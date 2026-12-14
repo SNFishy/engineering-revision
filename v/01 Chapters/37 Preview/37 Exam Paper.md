@@ -52,7 +52,67 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/37 Preview/37 Exam Paper.
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> How many degrees of freedom does a spherical (S) joint have?
+<span class="xq">1</span> A revolute joint allows:
+
+> [!mcq|c2]
+> - **A** one translation
+> - **B** one rotation
+> - **C** two rotations
+> - **D** three rotations
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> A spherical joint has how many DOF?
+
+> [!mcq|c2]
+> - **A** 1
+> - **B** 2
+> - **C** 3
+> - **D** 6
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> A universal joint has how many DOF?
+
+> [!mcq|c2]
+> - **A** 1
+> - **B** 2
+> - **C** 3
+> - **D** 4
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> A Stewart platform is an example of:
+
+> [!mcq|c2]
+> - **A** an open chain
+> - **B** a closed chain
+> - **C** a mobile robot
+> - **D** a single joint
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> The study of motion without regard to forces is:
+
+> [!mcq|c2]
+> - **A** dynamics
+> - **B** kinematics
+> - **C** control
+> - **D** statics
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">6</span> A cylindrical joint allows:
+
+> [!mcq|c2]
+> - **A** rotation only
+> - **B** rotation and translation along the same axis
+> - **C** two rotations
+> - **D** no motion
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">7</span> How many degrees of freedom does a spherical (S) joint have?
 
 > [!mcq|c2]
 > - **A** 3
@@ -62,7 +122,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> How many degrees of freedom does a universal (U) joint have?
+<span class="xq">8</span> How many degrees of freedom does a universal (U) joint have?
 
 > [!mcq|c2]
 > - **A** 2
@@ -72,7 +132,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> How many degrees of freedom does a cylindrical (C) joint have?
+<span class="xq">9</span> How many degrees of freedom does a cylindrical (C) joint have?
 
 > [!mcq|c2]
 > - **A** 2
@@ -82,7 +142,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> A SCARA robot typically has joints…
+<span class="xq">10</span> A SCARA robot typically has joints…
 
 > [!mcq|c2]
 > - **A** RRPR (3 vertical-axis R + 1 P)
@@ -92,7 +152,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> A rigid body moving freely in space has how many DoF?
+<span class="xq">11</span> A rigid body moving freely in space has how many DoF?
 
 > [!mcq|c2]
 > - **A** 6
@@ -102,7 +162,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">6</span> How many degrees of freedom does a revolute (R) joint have?
+<span class="xq">12</span> How many degrees of freedom does a revolute (R) joint have?
 
 > [!mcq|c2]
 > - **A** 1
@@ -112,7 +172,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> How many degrees of freedom does a prismatic (P) joint have?
+<span class="xq">13</span> How many degrees of freedom does a prismatic (P) joint have?
 
 > [!mcq|c2]
 > - **A** 1
@@ -122,7 +182,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> A helical (screw) joint has how many DoF?
+<span class="xq">14</span> A helical (screw) joint has how many DoF?
 
 > [!mcq|c2]
 > - **A** 1
@@ -132,73 +192,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">9</span> A rigid body moving in a plane has how many DoF?
+<span class="xq">15</span> A rigid body moving in a plane has how many DoF?
 
 > [!mcq|c2]
 > - **A** 3
 > - **B** 2
 > - **C** 6
 > - **D** 1
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">10</span> A Cartesian (gantry) robot uses…
-
-> [!mcq|c2]
-> - **A** Three prismatic joints
-> - **B** Three revolute joints
-> - **C** A spherical wrist only
-> - **D** Cables
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">11</span> Which material is flexible (for tyres, grips)?
-
-> [!mcq|c2]
-> - **A** TPU
-> - **B** PLA
-> - **C** ABS
-> - **D** PETG
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">12</span> PVA filament is used as…
-
-> [!mcq|c2]
-> - **A** Water-soluble support
-> - **B** Structural parts
-> - **C** Flexible tyres
-> - **D** Conductive traces
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">13</span> FDM parts are weakest…
-
-> [!mcq|c2]
-> - **A** Between layers (along Z)
-> - **B** Along the extrusion lines
-> - **C** In compression
-> - **D** In the infill
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">14</span> SLS printing (nylon powder) needs no…
-
-> [!mcq|c2]
-> - **A** Support structures
-> - **B** Heat
-> - **C** Powder
-> - **D** Lasers
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">15</span> What does a brim help with?
-
-> [!mcq|c2]
-> - **A** Bed adhesion and warping
-> - **B** Overhangs
-> - **C** Stringing
-> - **D** Layer lines
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 

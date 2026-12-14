@@ -32,4 +32,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Compatibility (one redundant)
+$$\Delta_{10} + f_{11}R_1 = 0$$
+where $\Delta_{10}$ displacement of primary structure under loads.
+Use in the force method.
+
+### Flexibility matrix
+$$[f]\{R\} = -\{\Delta_0\}, \qquad f_{ij} = f_{ji}$$
+where several redundants.
+Use for higher degrees.
+
+### Slope-deflection
+$$M_{AB} = \frac{2EI}{L}(2\theta_A + \theta_B - 3\psi) + FEM_{AB}$$
+where $\psi = \Delta/L$.
+Use for beams and frames.
+
+### Fixed-end moments
+$$FEM_{UDL} = \frac{wL^2}{12} \qquad FEM_{P,mid} = \frac{PL}{8}$$
+where fixed–fixed member.
+Use in slope-deflection and moment distribution.

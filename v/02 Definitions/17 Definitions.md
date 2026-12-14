@@ -31,3 +31,27 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Degree of freedom
+An independent displacement or rotation at a node.
+
+### Stiffness matrix
+Matrix relating nodal forces to nodal displacements.
+
+### Assembly
+Adding element matrices into the global matrix using DOF numbering.
+
+### Boundary conditions
+Known displacements (supports) imposed on the system of equations.
+
+### Minimum potential energy
+Principle that the equilibrium configuration minimises total potential energy.
+
+### Shape function
+Interpolation function for displacement within a finite element.
+
+### Equivalent nodal load
+Nodal forces and moments that replace a distributed load on an element.
+
+### Transformation matrix
+Matrix rotating element quantities between local and global axes.

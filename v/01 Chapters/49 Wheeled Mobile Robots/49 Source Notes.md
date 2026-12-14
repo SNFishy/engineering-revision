@@ -42,5 +42,38 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 49})
 ```
 
+## Contents
+[[#13.1 Types of wheeled mobile robots|13.1]] · [[#13.2 Omnidirectional wheeled mobile robots|13.2]] · [[#13.3 Nonholonomic wheeled mobile robots|13.3]] · [[#13.4 Odometry|13.4]] · [[#13.5 Mobile manipulation|13.5]]
+
+## 13.1 Types of wheeled mobile robots
+
+> [!sec]- Read 13.1
+> Lynch and Park classify mobile bases by wheel type. (PDF pp. 535–537)
+> - **Omnidirectional** robots (omniwheels or mecanum wheels) can move in any direction instantly: 3 dof of velocity in the plane, no nonholonomic constraint.
+> - **Nonholonomic** robots (conventional wheels that cannot slip sideways): diff-drive, car-like; they cannot move sideways instantly but can reach any configuration.
+
+## 13.2 Omnidirectional wheeled mobile robots
+
+> [!sec]- Read 13.2
+> - Each omniwheel/mecanum wheel's driving speed is a linear function of the chassis twist: $u = H(\phi)\mathcal V_b$. Three omniwheels or four mecanum wheels give full planar mobility. Mecanum rollers at 45°. (pp. 537–542)
+
+## 13.3 Nonholonomic wheeled mobile robots
+
+> [!sec]- Read 13.3
+> - **Unicycle model**: $\dot x = v\cos\phi$, $\dot y = v\sin\phi$, $\dot\phi = \omega$. (pp. 542–568)
+> - **Differential drive** with wheel radius r and half-track d (wheel separation 2d): $v = \frac{r}{2}(u_R + u_L)$, $\omega = \frac{r}{2d}(u_R - u_L)$.
+> - **Car-like** (kinematic bicycle): steering angle limits turning radius; Reeds–Shepp and Dubins curves give shortest paths.
+> - Controllability: although only 2 inputs, Lie brackets of motions generate sideways motion, so the robot is controllable (but cannot be stabilised to a point by smooth time-invariant feedback). Trajectory tracking and motion planning methods follow.
+
+## 13.4 Odometry
+
+> [!sec]- Read 13.4
+> - Estimate the pose by integrating wheel encoder increments: $\Delta\phi = \frac{r}{2d}(\Delta\theta_R - \Delta\theta_L)$, $\Delta s = \frac{r}{2}(\Delta\theta_R + \Delta\theta_L)$. Errors (slip, wheel radius error) accumulate, so odometry is combined with other sensors. (pp. 568–570)
+
+## 13.5 Mobile manipulation
+
+> [!sec]- Read 13.5
+> - A manipulator on a mobile base: the combined Jacobian includes base and arm velocities, giving redundancy for whole-body motion. (pp. 570–574)
+
 > [!pagefoot]
 > [[49 Simple Notes|Simple notes →]] [[00 Home|⌂ Home]]

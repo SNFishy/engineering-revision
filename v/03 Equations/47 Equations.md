@@ -32,4 +32,27 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Second-order error dynamics
+$$\ddot\theta_e + K_d\dot\theta_e + K_p\theta_e = 0,\quad \omega_n = \sqrt{K_p},\quad \zeta = \frac{K_d}{2\sqrt{K_p}}$$
+where unit inertia.
+Use to choose gains.
+
+### Overshoot and settling
+$$M_p = e^{-\pi\zeta/\sqrt{1-\zeta^2}},\quad t_s \approx \frac{4}{\zeta\omega_n}$$
+where underdamped.
+Use to meet specs.
+
+### PID
+$$\tau = K_p\theta_e + K_i\int\theta_e\,dt + K_d\dot\theta_e$$
+where joint error.
+Use for joint control.
+
+### Computed torque
+$$\tau = \hat M(\theta)\left(\ddot\theta_d + K_p\theta_e + K_d\dot\theta_e\right) + \hat h(\theta,\dot\theta)$$
+where model estimates.
+Use for high-performance tracking.
+
+### Impedance
+$$M\ddot x + B\dot x + Kx = f_{ext}$$
+where virtual parameters.
+Use for safe contact.

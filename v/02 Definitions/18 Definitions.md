@@ -31,3 +31,30 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Node
+A connection point in a model where displacements are unknowns.
+
+### Element
+A discrete part of a model with a defined stiffness relationship.
+
+### Mesh
+The set of nodes and elements discretising a structure.
+
+### Pre-processing
+Creating the analysis model and its inputs.
+
+### Post-processing
+Interpreting and displaying analysis results.
+
+### Symmetry
+Using a mirror plane to model half a structure when all conditions are symmetric.
+
+### Convergence
+The tendency of results to stabilise as the mesh is refined.
+
+### Modal analysis
+Analysis to find natural frequencies and mode shapes.
+
+### Buckling analysis
+Eigenvalue analysis to find critical load factors for instability.

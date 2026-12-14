@@ -37,8 +37,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 16})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[16 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Indeterminate structures need compatibility: the force method finds redundant forces from displacement conditions, and slope-deflection finds joint rotations from moment equilibrium.
+
+## Force method (5.1)
+- Remove [[16 Definitions#Redundant|redundants]] → [[16 Definitions#Primary structure|primary structure]]. Compatibility: $\Delta_{10} + f_{11}R_1 = 0$.
+- [[16 Definitions#Flexibility coefficient|Flexibility]] $f_{ij}$ = displacement at i due to unit load at j; $f_{ij} = f_{ji}$ (Maxwell).
+- Propped cantilever UDL: prop $3wL/8$, wall moment $wL^2/8$.
+
+## Slope-deflection (5.2)
+- $M_{AB} = \frac{2EI}{L}(2\theta_A + \theta_B - 3\psi) + FEM_{AB}$.
+- [[16 Definitions#Fixed-end moment|FEMs]]: UDL $wL^2/12$; central P $PL/8$.
+- Joint equilibrium ΣM = 0 at each free joint; sway adds a shear equation.
+
+> [!mistake] Common mistakes
+> - Choosing redundants that leave an unstable primary structure.
+> - Sign of FEMs: clockwise positive on the member end in slope-deflection.
+> - Forgetting the sway term ψ in unbraced frames.
 
 > [!pagefoot]
 > [[16 Source Notes|← Source notes]] [[16 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

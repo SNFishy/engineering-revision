@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Closed chain
+A mechanism with at least one kinematic loop.
+
+### Passive joint
+A joint without an actuator.
+
+### Loop-closure equation
+Constraint equation expressing that a loop closes.
+
+### Stewart platform
+Six-leg parallel mechanism giving 6-dof platform motion.
+
+### Actuator singularity
+Configuration where actuated joints cannot control the mechanism fully.
+
+### Delta robot
+A parallel robot with three parallelogram arms for fast translation.

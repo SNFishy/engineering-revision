@@ -31,3 +31,27 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Elastic curve
+The deflected shape of a beam's neutral axis.
+
+### Flexural rigidity
+The product EI, measuring a beam's resistance to bending.
+
+### Boundary condition
+A known value of deflection or slope at a support used to fix integration constants.
+
+### Strain energy
+Energy stored in a body by elastic deformation.
+
+### Castigliano's theorem
+Deflection at a load point equals the partial derivative of strain energy with respect to that load.
+
+### Virtual work
+Work done by real forces through virtual displacements, or virtual forces through real displacements.
+
+### Unit load method
+A virtual-work method that applies a unit load at the point where displacement is required.
+
+### Superposition
+Combining results of separate load cases for linear elastic structures.

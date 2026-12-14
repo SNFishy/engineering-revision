@@ -32,4 +32,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Equilibrium in a plane
+$$\sum F_x = 0 \qquad \sum F_y = 0 \qquad \sum M = 0$$
+where moments may be taken about any point.
+Use to find reactions and internal forces.
+
+### Truss determinacy
+$$m + r \;\gtreqless\; 2j$$
+where $m$ members, $r$ reactions, $j$ joints.
+Use to classify planar trusses.
+
+### Load–shear–moment relationships
+$$\frac{dV}{dx} = -w \qquad \frac{dM}{dx} = V$$
+where $w$ distributed load (down positive).
+Use to draw shear and moment diagrams.
+
+### Standard maximum moments
+$$M_{UDL} = \frac{wL^2}{8} \qquad M_{P,mid} = \frac{PL}{4} \qquad M_{cant} = PL$$
+where simply supported unless stated.
+Use for quick checks.

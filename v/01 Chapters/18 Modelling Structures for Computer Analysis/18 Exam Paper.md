@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 18
 page: "paper"
 paper: "ER18"
-marks: 99
+marks: 101
 type: "paper"
 markscheme: "18 Mark Scheme"
 chapters: [18]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/18 Modelling Structures
 
 > [!paper] ER18 · EngRev practice paper
 > **Chapter 18: Modelling Structures for Computer Analysis**
-> Time allowed: **2 h 15 min** · Total: **99 marks**
+> Time allowed: **2 h 15 min** · Total: **101 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,19 +40,99 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/18 Modelling Structures
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/18 Modelling Structures for Computer Analysis/18 Exam Paper.md", "code": "ER18", "mins": 135, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 1], [15, 1], [16, 6], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 6], [23, 6], [24, 6], [25, 6], [26, 6], [27, 6], [28, 6], [29, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/18 Modelling Structures for Computer Analysis/18 Exam Paper.md", "code": "ER18", "mins": 135, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 1], [15, 1], [16, 2], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 6], [23, 6], [24, 6], [25, 6], [26, 6], [27, 6], [28, 6], [29, 6], [30, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/18 Modelling Structures for Computer Analysis/18 Exam Paper.md", "ms": "01 Chapters/18 Modelling Structures for Computer Analysis/18 Mark Scheme.md", "code": "ER18", "marks": 99})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/18 Modelling Structures for Computer Analysis/18 Exam Paper.md", "ms": "01 Chapters/18 Modelling Structures for Computer Analysis/18 Mark Scheme.md", "code": "ER18", "marks": 101})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> A plane pin-jointed truss has 21 members, 12 joints and 3 reaction components. It is…
+<span class="xq">1</span> Building geometry, elements and loads in software is called:
+
+> [!mcq|c2]
+> - **A** solution
+> - **B** pre-processing
+> - **C** post-processing
+> - **D** meshing only
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> A pin-jointed truss is best modelled with:
+
+> [!mcq|c2]
+> - **A** shell elements
+> - **B** truss (bar) elements
+> - **C** solid elements
+> - **D** frame elements with rigid joints
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> The first sanity check of any analysis is:
+
+> [!mcq|c2]
+> - **A** colour of the plot
+> - **B** sum of reactions equals applied load
+> - **C** run time
+> - **D** number of elements
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> Mesh convergence means:
+
+> [!mcq|c2]
+> - **A** elements touch
+> - **B** results stop changing as the mesh is refined
+> - **C** solver finishes
+> - **D** nodes are numbered
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> Symmetry may be used only if:
+
+> [!mcq|c2]
+> - **A** geometry is symmetric
+> - **B** geometry, supports and loads are all symmetric
+> - **C** loads are symmetric
+> - **D** the material is isotropic
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">6</span> A spring k = 4000 N/m carries m = 10 kg. ω is:
+
+> [!mcq|c2]
+> - **A** 2 rad/s
+> - **B** 20 rad/s
+> - **C** 200 rad/s
+> - **D** 400 rad/s
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">7</span> Doubling stiffness changes natural frequency by:
+
+> [!mcq|c2]
+> - **A** ×2
+> - **B** ×√2
+> - **C** ×4
+> - **D** ×½
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">8</span> A buckling analysis gives λ = 2.5. This means:
+
+> [!mcq|c2]
+> - **A** buckling at 40% of load
+> - **B** buckling at 2.5× the applied load
+> - **C** no buckling
+> - **D** 2.5 mm deflection
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">9</span> A plane pin-jointed truss has 21 members, 12 joints and 3 reaction components. It is…
 
 > [!mcq|c2]
 > - **A** Determinate
@@ -61,7 +141,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> A plane pin-jointed truss has 4 members, 4 joints and 4 reaction components. It is…
+<span class="xq">10</span> A plane pin-jointed truss has 4 members, 4 joints and 4 reaction components. It is…
 
 > [!mcq|c2]
 > - **A** Determinate
@@ -70,7 +150,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> A plane pin-jointed truss has 12 members, 8 joints and 3 reaction components. It is…
+<span class="xq">11</span> A plane pin-jointed truss has 12 members, 8 joints and 3 reaction components. It is…
 
 > [!mcq|c2]
 > - **A** Determinate
@@ -79,7 +159,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> A plane pin-jointed truss has 13 members, 8 joints and 3 reaction components. It is…
+<span class="xq">12</span> A plane pin-jointed truss has 13 members, 8 joints and 3 reaction components. It is…
 
 > [!mcq|c2]
 > - **A** Determinate
@@ -88,7 +168,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> A plane pin-jointed truss has 11 members, 8 joints and 4 reaction components. It is…
+<span class="xq">13</span> A plane pin-jointed truss has 11 members, 8 joints and 4 reaction components. It is…
 
 > [!mcq|c2]
 > - **A** Determinate
@@ -97,7 +177,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">6</span> A plane pin-jointed truss has 8 members, 5 joints and 4 reaction components. It is…
+<span class="xq">14</span> A plane pin-jointed truss has 8 members, 5 joints and 4 reaction components. It is…
 
 > [!mcq|c2]
 > - **A** Determinate
@@ -106,7 +186,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> 5D BIM adds…
+<span class="xq">15</span> 5D BIM adds…
 
 > [!mcq|c2]
 > - **A** Cost
@@ -116,89 +196,15 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> Which open file format is used to exchange BIM models between software?
-
-> [!mcq|c2]
-> - **A** IFC
-> - **B** DWG
-> - **C** STL
-> - **D** PDF
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">9</span> COBie is mainly used to hand over…
-
-> [!mcq|c2]
-> - **A** Asset data for facilities management
-> - **B** Rebar schedules
-> - **C** Wind loads
-> - **D** Rendered images
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">10</span> UK BIM Level 2 means…
-
-> [!mcq|c2]
-> - **A** Federated discipline models sharing data in common formats
-> - **B** Paper drawings
-> - **C** One single model edited live by all
-> - **D** 2D CAD only
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">11</span> A federated model is…
-
-> [!mcq|c2]
-> - **A** Several discipline models combined for coordination
-> - **B** A model with no data
-> - **C** A 2D drawing set
-> - **D** A cost plan
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">12</span> Clash detection finds…
-
-> [!mcq|c2]
-> - **A** Elements from different disciplines occupying the same space
-> - **B** Spelling mistakes
-> - **C** Load combinations
-> - **D** Survey errors only
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">13</span> 4D BIM adds…
-
-> [!mcq|c2]
-> - **A** Time / construction sequencing
-> - **B** Cost
-> - **C** Facilities management
-> - **D** Sustainability
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">14</span> In the ISO 19650 Common Data Environment, files move from WIP to…
-
-> [!mcq|c2]
-> - **A** Shared, then Published, then Archived
-> - **B** Deleted
-> - **C** Printed
-> - **D** Archived, then Shared
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">15</span> The BIM Execution Plan (BEP) explains…
-
-> [!mcq|c2]
-> - **A** How the team will deliver the information requirements
-> - **B** The building's structural design
-> - **C** Site safety rules
-> - **D** The bill of quantities
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
 ## Section B
 
 <span class="xq">16</span> Answer all parts.
+
+<span class="xp">(a)</span> A 500 kg machine sits on a support of stiffness 2×10⁶ N/m. Find f. <span class="xm">[2]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> A floor beam supports a strip of slab 5.1 m wide (tributary width). Imposed load 1.5 kN/m². Line load on the beam? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -212,7 +218,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">17</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> Beams at 3.1 m centres support a slab with dead load 6.9 kN/m² and imposed load 2.5 kN/m². Design ULS line load on an internal beam? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -226,7 +232,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">18</span> Answer all parts.
+<span class="xq">19</span> Answer all parts.
 
 <span class="xp">(a)</span> A floor beam supports a strip of slab 2.6 m wide (tributary width). Imposed load 3 kN/m². Line load on the beam? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -240,7 +246,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">19</span> Answer all parts.
+<span class="xq">20</span> Answer all parts.
 
 <span class="xp">(a)</span> A floor beam supports a strip of slab 6.6 m wide (tributary width). Imposed load 5 kN/m². Line load on the beam? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -254,7 +260,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">20</span> Answer all parts.
+<span class="xq">21</span> Answer all parts.
 
 <span class="xp">(a)</span> Degree of static indeterminacy of a fixed–fixed beam? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -268,7 +274,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">21</span> Answer all parts.
+<span class="xq">22</span> Answer all parts.
 
 <span class="xp">(a)</span> Degree of static indeterminacy of a two-span continuous beam (pin + 2 rollers)? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -282,7 +288,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">22</span> Answer all parts.
+<span class="xq">23</span> Answer all parts.
 
 <span class="xp">(a)</span> A benchmark has RL 39.354 m. Backsight on it = 1.849 m. Foresight on point P = 1.75 m. Reduced level of P? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -296,7 +302,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">23</span> Answer all parts.
+<span class="xq">24</span> Answer all parts.
 
 <span class="xp">(a)</span> A benchmark has RL 79.125 m. Backsight on it = 1.088 m. Foresight on point P = 3.153 m. Reduced level of P? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -310,7 +316,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">24</span> Answer all parts.
+<span class="xq">25</span> Answer all parts.
 
 <span class="xp">(a)</span> A benchmark has RL 53.794 m. Backsight on it = 2.213 m. Foresight on point P = 1.225 m. Reduced level of P? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -324,7 +330,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">25</span> Answer all parts.
+<span class="xq">26</span> Answer all parts.
 
 <span class="xp">(a)</span> A benchmark has RL 26.592 m. Backsight on it = 1.536 m. Foresight on point P = 2.692 m. Reduced level of P? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -338,7 +344,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">26</span> Answer all parts.
+<span class="xq">27</span> Answer all parts.
 
 <span class="xp">(a)</span> From station A (E 3009, N 1447) a point B is 165.62 m away on a whole-circle bearing of 335°. Easting of B? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -352,7 +358,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">27</span> Answer all parts.
+<span class="xq">28</span> Answer all parts.
 
 <span class="xp">(a)</span> From station A (E 3146, N 1529) a point B is 84.1 m away on a whole-circle bearing of 332°. Northing of B? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -366,7 +372,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">28</span> Answer all parts.
+<span class="xq">29</span> Answer all parts.
 
 <span class="xp">(a)</span> From station A (E 3637, N 3139) a point B is 265.46 m away on a whole-circle bearing of 323°. Easting of B? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -380,7 +386,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">29</span> Answer all parts.
+<span class="xq">30</span> Answer all parts.
 
 <span class="xp">(a)</span> From station A (E 1427, N 2649) a point B is 233.06 m away on a whole-circle bearing of 16°. Northing of B? <span class="xm">[2]</span>
 > [!answerlines|3]

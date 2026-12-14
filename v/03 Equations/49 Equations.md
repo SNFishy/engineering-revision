@@ -32,4 +32,17 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Unicycle
+$$\dot x = v\cos\phi,\quad \dot y = v\sin\phi,\quad \dot\phi = \omega$$
+where $v$ forward speed.
+Use for nonholonomic robots.
+
+### Differential drive
+$$v = \frac{r}{2}(u_R + u_L),\quad \omega = \frac{r}{2d}(u_R - u_L)$$
+where $u$ wheel angular speeds, $2d$ wheel separation.
+Use for diff-drive bases.
+
+### Odometry increment
+$$\Delta s = \frac r2(\Delta\theta_R + \Delta\theta_L),\quad \Delta\phi = \frac{r}{2d}(\Delta\theta_R - \Delta\theta_L)$$
+where encoder increments.
+Use for dead reckoning.

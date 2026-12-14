@@ -32,4 +32,12 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### A* evaluation
+$$f(n) = g(n) + h(n)$$
+where $h$ admissible heuristic.
+Use for optimal graph search.
+
+### Potential field
+$$P(q) = P_{att}(q) + P_{rep}(q),\quad \dot q = -\nabla P(q)$$
+where $P_{att} = \tfrac12 k\|q-q_{goal}\|^2$.
+Use for reactive planning.

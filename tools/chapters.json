@@ -166,11 +166,11 @@
    "n": 14,
    "book": "rajan",
    "field": "civil",
-   "title": "Stresses, Materials and Design for Strength",
-   "short": "Stresses, Materials and Design for Strength",
+   "title": "Structural Design Fundamentals: Materials, Stresses and Loads",
+   "short": "Structural Design Fundamentals: Materials, Stresses and Loads",
    "start": 134,
    "end": 240,
-   "folder": "01 Chapters/14 Stresses, Materials and Design for Strength"
+   "folder": "01 Chapters/14 Structural Design Fundamentals Materials, Stresses and Loads"
   },
   {
    "n": 15,
@@ -216,21 +216,21 @@
    "n": 19,
    "book": "rajan",
    "field": "civil",
-   "title": "Structural Design and Optimisation",
-   "short": "Structural Design and Optimisation",
+   "title": "Optimum Structural Design",
+   "short": "Optimum Structural Design",
    "start": 547,
    "end": 620,
-   "folder": "01 Chapters/19 Structural Design and Optimisation"
+   "folder": "01 Chapters/19 Optimum Structural Design"
   },
   {
    "n": 20,
    "book": "rajan",
    "field": "civil",
-   "title": "Code-Based Design of Steel and Concrete",
-   "short": "Code-Based Design of Steel and Concrete",
+   "title": "Programming the Finite Element Method",
+   "short": "Programming the Finite Element Method",
    "start": 621,
    "end": 672,
-   "folder": "01 Chapters/20 Code-Based Design of Steel and Concrete"
+   "folder": "01 Chapters/20 Programming the Finite Element Method"
   },
   {
    "n": 21,

@@ -32,4 +32,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Global system
+$$[K]\{D\} = \{F\}$$
+where $K$ stiffness, $D$ displacements, $F$ loads.
+Use after assembly and boundary conditions.
+
+### Truss element (local)
+$$k = \frac{AE}{L}\begin{bmatrix}1&-1\\-1&1\end{bmatrix}$$
+where axial DOFs only.
+Use for bar elements.
+
+### Truss member force
+$$N = \frac{AE}{L}\left[c(u_2-u_1) + s(v_2-v_1)\right]$$
+where $c=\cos\theta$, $s=\sin\theta$.
+Use after solving displacements.
+
+### Potential energy
+$$\Pi = \tfrac12 \{D\}^T[K]\{D\} - \{D\}^T\{F\}$$
+where stationary ⇒ $KD = F$.
+Use to derive element equations.

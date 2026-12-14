@@ -32,4 +32,12 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Grübler's formula
+$$\text{dof} = m(N - 1 - J) + \sum_{i=1}^{J} f_i$$
+where $m=3$ planar, 6 spatial; N links incl. ground; J joints.
+Use for mechanism mobility.
+
+### Pfaffian constraint
+$$A(\theta)\,\dot\theta = 0$$
+where $A$ constraint matrix.
+Use for velocity constraints.

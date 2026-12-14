@@ -32,4 +32,12 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Coulomb friction
+$$|f_t| \le \mu f_n$$
+where sliding at equality.
+Use for contact forces.
+
+### Friction cone half-angle
+$$\alpha = \tan^{-1}\mu$$
+where $\mu$ friction coefficient.
+Use to sketch cones.

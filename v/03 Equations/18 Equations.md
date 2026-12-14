@@ -32,4 +32,17 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Single-DOF natural frequency
+$$\omega = \sqrt{\frac{k}{m}} \qquad f = \frac{\omega}{2\pi} \qquad T = \frac{1}{f}$$
+where $k$ stiffness, $m$ mass.
+Use for quick dynamic checks.
+
+### Modal eigenproblem
+$$\left([K] - \omega^2[M]\right)\{\phi\} = 0$$
+where $M$ mass matrix.
+Use for natural frequencies.
+
+### Buckling eigenproblem
+$$\left([K] + \lambda[K_G]\right)\{\phi\} = 0$$
+where $K_G$ geometric stiffness.
+Use for critical load factor.

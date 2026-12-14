@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 41
 page: "paper"
 paper: "ER41"
-marks: 74
+marks: 84
 type: "paper"
 markscheme: "41 Mark Scheme"
 chapters: [41]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/41 Velocity Kinematics 
 
 > [!paper] ER41 · EngRev practice paper
 > **Chapter 41: Velocity Kinematics and Statics**
-> Time allowed: **1 h 40 min** · Total: **74 marks**
+> Time allowed: **1 h 55 min** · Total: **84 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,19 +40,99 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/41 Velocity Kinematics 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/41 Velocity Kinematics and Statics/41 Exam Paper.md", "code": "ER41", "mins": 100, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 6], [12, 6], [13, 6], [14, 6], [15, 6], [16, 6], [17, 6], [18, 6], [19, 6], [20, 6], [21, 4]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/41 Velocity Kinematics and Statics/41 Exam Paper.md", "code": "ER41", "mins": 115, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 1], [15, 1], [16, 5], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 6], [23, 6], [24, 6], [25, 6], [26, 6], [27, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/41 Velocity Kinematics and Statics/41 Exam Paper.md", "ms": "01 Chapters/41 Velocity Kinematics and Statics/41 Mark Scheme.md", "code": "ER41", "marks": 74})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/41 Velocity Kinematics and Statics/41 Exam Paper.md", "ms": "01 Chapters/41 Velocity Kinematics and Statics/41 Mark Scheme.md", "code": "ER41", "marks": 84})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> A redundant robot has…
+<span class="xq">1</span> The Jacobian maps:
+
+> [!mcq|c2]
+> - **A** joint torques to forces
+> - **B** joint velocities to end-effector velocity
+> - **C** poses to angles
+> - **D** accelerations to forces
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> Joint torques that balance an end-effector wrench F are:
+
+> [!mcq|c2]
+> - **A** JF
+> - **B** JᵀF
+> - **C** J⁻¹F
+> - **D** F/J
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> A planar 2R arm is singular when:
+
+> [!mcq|c2]
+> - **A** θ₁ = 0
+> - **B** θ₂ = 0 or π
+> - **C** θ₁ = θ₂
+> - **D** never
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> At a singularity, the Jacobian:
+
+> [!mcq|c2]
+> - **A** becomes identity
+> - **B** loses rank
+> - **C** becomes symmetric
+> - **D** has larger determinant
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> Near a singularity, to maintain end-effector speed the joints must:
+
+> [!mcq|c2]
+> - **A** slow down
+> - **B** move very fast
+> - **C** stop
+> - **D** reverse
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">6</span> An isotropic manipulability ellipsoid is:
+
+> [!mcq|c2]
+> - **A** a line
+> - **B** a sphere
+> - **C** flat
+> - **D** infinite
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">7</span> In a direction where the arm moves easily, it can apply:
+
+> [!mcq|c2]
+> - **A** a large force
+> - **B** a small force
+> - **C** infinite force
+> - **D** no force at all
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">8</span> The first column of the space Jacobian equals:
+
+> [!mcq|c2]
+> - **A** zero
+> - **B** S₁
+> - **C** Sₙ
+> - **D** M
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">9</span> A redundant robot has…
 
 > [!mcq|c2]
 > - **A** More joints than task DoF needed
@@ -62,7 +142,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> How many IK solutions does a planar 2R arm usually have for a reachable interior point?
+<span class="xq">10</span> How many IK solutions does a planar 2R arm usually have for a reachable interior point?
 
 > [!mcq|c2]
 > - **A** 2 (elbow up and elbow down)
@@ -72,7 +152,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> At a singularity the Jacobian…
+<span class="xq">11</span> At a singularity the Jacobian…
 
 > [!mcq|c2]
 > - **A** Loses rank (det = 0 for square J)
@@ -82,7 +162,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> A 'wrist singularity' in a 6-axis arm happens when…
+<span class="xq">12</span> A 'wrist singularity' in a 6-axis arm happens when…
 
 > [!mcq|c2]
 > - **A** Two wrist axes line up
@@ -92,7 +172,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> A planar 2R arm is singular when θ2 equals…
+<span class="xq">13</span> A planar 2R arm is singular when θ2 equals…
 
 > [!mcq|c2]
 > - **A** 0° or 180°
@@ -102,7 +182,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">6</span> Near a singularity, small end-effector motions need…
+<span class="xq">14</span> Near a singularity, small end-effector motions need…
 
 > [!mcq|c2]
 > - **A** Very large joint velocities
@@ -112,7 +192,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> For a 2R arm, manipulability is maximised when θ2 =
+<span class="xq">15</span> For a 2R arm, manipulability is maximised when θ2 =
 
 > [!mcq|c2]
 > - **A** ±90°
@@ -122,39 +202,19 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> A manipulability ellipsoid that is nearly a circle means…
-
-> [!mcq|c2]
-> - **A** The arm moves equally easily in all directions
-> - **B** The arm is at a singularity
-> - **C** The arm is unpowered
-> - **D** Joint limits are hit
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">9</span> The force ellipsoid is long in directions where the velocity ellipsoid is…
-
-> [!mcq|c2]
-> - **A** Short
-> - **B** Also long
-> - **C** Circular
-> - **D** Undefined
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">10</span> A flat (degenerate) manipulability ellipsoid means…
-
-> [!mcq|c2]
-> - **A** The arm is near a singularity
-> - **B** Perfect isotropy
-> - **C** Maximum payload in all directions
-> - **D** The Jacobian is the identity
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
 ## Section B
 
-<span class="xq">11</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
+
+<span class="xp">(a)</span> A 2R arm (L₁ = L₂ = 1 m) at θ₁ = 0, θ₂ = 90°. Find J and the tip velocity for θ̇ = (1, 1) rad/s. <span class="xm">[3]</span>
+> [!answerlines|3]
+>
+
+<span class="xp">(b)</span> For the same arm and pose, find the joint torques to push with F = (0, 10) N at the tip. <span class="xm">[2]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> 2R arm: L1 = 0.6 m, L2 = 0.61 m, θ1 = 63°, θ2 = 114°, θ̇1 = -0.61 rad/s, θ̇2 = 0.79 rad/s. End-effector velocity ẏ? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -168,7 +228,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">12</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> 2R arm: L1 = 0.92 m, L2 = 0.44 m, θ1 = 85°, θ2 = 16°, θ̇1 = -0.2 rad/s, θ̇2 = 0.14 rad/s. End-effector velocity ẋ? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -182,7 +242,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">13</span> Answer all parts.
+<span class="xq">19</span> Answer all parts.
 
 <span class="xp">(a)</span> 2R arm: L1 = 0.68 m, L2 = 0.36 m, θ1 = 71°, θ2 = 103°, θ̇1 = 0.91 rad/s, θ̇2 = -0.93 rad/s. End-effector velocity ẏ? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -196,7 +256,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">14</span> Answer all parts.
+<span class="xq">20</span> Answer all parts.
 
 <span class="xp">(a)</span> 2R arm: L1 = 0.69 m, L2 = 0.42 m, θ1 = 43°, θ2 = -12°, θ̇1 = -0.36 rad/s, θ̇2 = -0.94 rad/s. End-effector velocity ẋ? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -210,7 +270,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">15</span> Answer all parts.
+<span class="xq">21</span> Answer all parts.
 
 <span class="xp">(a)</span> 2R arm (L1 = 0.48 m, L2 = 0.65 m, θ1 = 85°, θ2 = 90°) pushes on the environment with F = (13, -17) N. Torque at joint 1? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -224,7 +284,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">16</span> Answer all parts.
+<span class="xq">22</span> Answer all parts.
 
 <span class="xp">(a)</span> 2R arm (L1 = 0.9 m, L2 = 0.38 m, θ1 = 42°, θ2 = 87°) pushes on the environment with F = (-4, -1) N. Torque at joint 2? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -238,7 +298,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">17</span> Answer all parts.
+<span class="xq">23</span> Answer all parts.
 
 <span class="xp">(a)</span> 2R arm (L1 = 0.69 m, L2 = 0.74 m, θ1 = 63°, θ2 = 89°) pushes on the environment with F = (15, 7) N. Torque at joint 2? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -252,7 +312,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">18</span> Answer all parts.
+<span class="xq">24</span> Answer all parts.
 
 <span class="xp">(a)</span> 2R arm (L1 = 0.4 m, L2 = 0.38 m, θ1 = 66°, θ2 = -79°) pushes on the environment with F = (-18, 13) N. Torque at joint 2? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -266,7 +326,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">19</span> Answer all parts.
+<span class="xq">25</span> Answer all parts.
 
 <span class="xp">(a)</span> For a planar 2R arm (positional Jacobian, square), manipulability w = √det(JJᵀ) = |det J| = L1L2|sin θ2|. L1 = 0.93 m, L2 = 0.38 m, θ2 = -113°. w? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -280,7 +340,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">20</span> Answer all parts.
+<span class="xq">26</span> Answer all parts.
 
 <span class="xp">(a)</span> For a planar 2R arm (positional Jacobian, square), manipulability w = √det(JJᵀ) = |det J| = L1L2|sin θ2|. L1 = 0.38 m, L2 = 0.5 m, θ2 = -103°. w? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -294,7 +354,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">21</span> Answer all parts.
+<span class="xq">27</span> Answer all parts.
 
 <span class="xp">(a)</span> For a planar 2R arm (positional Jacobian, square), manipulability w = √det(JJᵀ) = |det J| = L1L2|sin θ2|. L1 = 0.46 m, L2 = 0.68 m, θ2 = -91°. w? <span class="xm">[2]</span>
 > [!answerlines|3]

@@ -37,8 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 37})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[37 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A robot is links joined by joints, moved by actuators under control, and the course builds from geometry (kinematics) to forces (dynamics) to planning and control.
+
+## Robot anatomy
+- [[37 Definitions#Link|Links]] + [[37 Definitions#Joint|joints]] + actuators + sensors + controller.
+- [[37 Definitions#Open chain|Open chain]]: one path base → tool. [[37 Definitions#Closed chain|Closed chain]]: loops (e.g. Stewart platform).
+
+## Joints
+- Revolute R (1 DOF rotation), prismatic P (1 DOF slide), cylindrical C (2), universal U (2), spherical S (3).
+
+## Road map
+- C-space → rigid motions → FK → Jacobians → IK → closed chains → dynamics → trajectories → planning → control → grasping → mobile robots.
+
+> [!mistake] Common mistakes
+> - Calling a universal joint 1 DOF (it is 2).
+> - Thinking all robots are serial arms — parallel and mobile robots matter too.
 
 > [!pagefoot]
 > [[37 Source Notes|← Source notes]] [[37 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

@@ -409,7 +409,7 @@
   "desc": "1.35G + 1.5Q (Eurocode).",
   "chapters": [
    12,
-   20
+   14
   ]
  },
  {
@@ -437,7 +437,8 @@
   "name": "Wind pressure",
   "desc": "q = ½ρv².",
   "chapters": [
-   12
+   12,
+   14
   ]
  },
  {
@@ -530,7 +531,8 @@
   "name": "Method of joints",
   "desc": "Forces at a loaded apex joint.",
   "chapters": [
-   13
+   13,
+   20
   ]
  },
  {
@@ -594,8 +596,7 @@
   "name": "Euler buckling",
   "desc": "P_cr = π²EI/L_e².",
   "chapters": [
-   14,
-   20
+   14
   ]
  },
  {
@@ -613,7 +614,8 @@
   "name": "RC beam: steel area",
   "desc": "A_s = M / (0.87 f_yk z).",
   "chapters": [
-   20
+   14,
+   19
   ]
  },
  {
@@ -623,7 +625,7 @@
   "desc": "M = W_pl f_y / γ_M0.",
   "chapters": [
    14,
-   20
+   19
   ]
  },
  {
@@ -632,7 +634,7 @@
   "name": "Cover and effective depth",
   "desc": "d = h − cover − link − bar/2.",
   "chapters": [
-   20
+   14
   ]
  },
  {
@@ -668,8 +670,7 @@
   "name": "Strip footing width",
   "desc": "Load per metre ÷ allowable pressure.",
   "chapters": [
-   19,
-   20
+   19
   ]
  },
  {
@@ -751,7 +752,8 @@
   "name": "Unit load method (truss)",
   "desc": "δ = Σ nNL/AE (Rajan ch.4).",
   "chapters": [
-   15
+   15,
+   20
   ]
  },
  {
@@ -761,7 +763,8 @@
   "desc": "4EI/L, 2EI/L and fixed-end moments (Rajan §5.2).",
   "chapters": [
    16,
-   17
+   17,
+   20
   ]
  },
  {
@@ -770,7 +773,8 @@
   "name": "Truss element stiffness",
   "desc": "k = AE/L and direction cosines (Rajan ch.6).",
   "chapters": [
-   17
+   17,
+   20
   ]
  },
  {
@@ -780,7 +784,7 @@
   "desc": "Load combos and the code for each material (Rajan ch.3).",
   "chapters": [
    12,
-   20
+   14
   ]
  },
  {
@@ -1827,6 +1831,7 @@
   "desc": "Mesh, loads, fixtures and results.",
   "chapters": [
    17,
+   20,
    66,
    75
   ]

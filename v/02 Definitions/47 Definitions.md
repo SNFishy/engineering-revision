@@ -31,3 +31,27 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Error dynamics
+Differential equation governing how tracking error evolves.
+
+### Damping ratio
+ζ, describing how oscillatory a second-order response is.
+
+### Critical damping
+ζ = 1, the fastest non-overshooting response.
+
+### PID control
+Feedback using proportional, integral and derivative terms of error.
+
+### Computed torque control
+Model-based control cancelling robot dynamics.
+
+### Hybrid motion–force control
+Controlling force and motion in complementary directions.
+
+### Impedance control
+Regulating the dynamic relation between motion and contact force.
+
+### Steady-state error
+Error remaining after transients die out.

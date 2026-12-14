@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 13
 page: "paper"
 paper: "ER13"
-marks: 102
+marks: 101
 type: "paper"
 markscheme: "13 Mark Scheme"
 chapters: [13]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/13 Equilibrium, Determi
 
 > [!paper] ER13 · EngRev practice paper
 > **Chapter 13: Equilibrium, Determinacy and Statically Determinate Structures**
-> Time allowed: **2 h 20 min** · Total: **102 marks**
+> Time allowed: **2 h 15 min** · Total: **101 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,19 +40,149 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/13 Equilibrium, Determi
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/13 Equilibrium, Determinacy and Statically Determinate Structures/13 Exam Paper.md", "code": "ER13", "mins": 140, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 6], [14, 6], [15, 6], [16, 6], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 6], [23, 6], [24, 6], [25, 6], [26, 6], [27, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/13 Equilibrium, Determinacy and Statically Determinate Structures/13 Exam Paper.md", "code": "ER13", "mins": 135, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 1], [15, 1], [16, 8], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 6], [23, 6], [24, 6], [25, 6], [26, 6], [27, 6], [28, 6], [29, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/13 Equilibrium, Determinacy and Statically Determinate Structures/13 Exam Paper.md", "ms": "01 Chapters/13 Equilibrium, Determinacy and Statically Determinate Structures/13 Mark Scheme.md", "code": "ER13", "marks": 102})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/13 Equilibrium, Determinacy and Statically Determinate Structures/13 Exam Paper.md", "ms": "01 Chapters/13 Equilibrium, Determinacy and Statically Determinate Structures/13 Mark Scheme.md", "code": "ER13", "marks": 101})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> A plane pin-jointed truss has 17 members, 10 joints and 4 reaction components. It is…
+<span class="xq">1</span> A pin support provides:
+
+> [!mcq|c2]
+> - **A** one reaction
+> - **B** two reaction forces
+> - **C** two forces and a moment
+> - **D** a moment only
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> A fixed support provides:
+
+> [!mcq|c2]
+> - **A** one force
+> - **B** two forces
+> - **C** two forces and a moment
+> - **D** no reactions
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> A planar truss has 9 members, 3 reactions and 6 joints. It is:
+
+> [!mcq|c2]
+> - **A** unstable
+> - **B** statically determinate
+> - **C** indeterminate to degree 1
+> - **D** indeterminate to degree 3
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> A propped cantilever (fixed one end, roller at the other) is:
+
+> [!mcq|c2]
+> - **A** determinate
+> - **B** indeterminate to degree 1
+> - **C** indeterminate to degree 2
+> - **D** unstable
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> A UDL of 10 kN/m over 6 m has a resultant of:
+
+> [!mcq|c2]
+> - **A** 10 kN at 3 m
+> - **B** 60 kN at 3 m
+> - **C** 60 kN at 6 m
+> - **D** 30 kN at 2 m
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">6</span> A simply supported 8 m beam carries 5 kN/m. Maximum moment:
+
+> [!mcq|c2]
+> - **A** 20 kN·m
+> - **B** 40 kN·m
+> - **C** 80 kN·m
+> - **D** 160 kN·m
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">7</span> A 4 m cantilever has a 12 kN tip load. Moment at the wall:
+
+> [!mcq|c2]
+> - **A** 3 kN·m
+> - **B** 12 kN·m
+> - **C** 48 kN·m
+> - **D** 24 kN·m
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">8</span> Maximum bending moment in a beam occurs where:
+
+> [!mcq|c2]
+> - **A** shear is maximum
+> - **B** shear force is zero
+> - **C** load is zero
+> - **D** the beam is fixed
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">9</span> In the method of sections you should cut through no more than:
+
+> [!mcq|c2]
+> - **A** two unknown members
+> - **B** three unknown members
+> - **C** four unknown members
+> - **D** one member
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">10</span> At an unloaded joint with three members, two of which are collinear, the third member is:
+
+> [!mcq|c2]
+> - **A** in tension
+> - **B** in compression
+> - **C** a zero-force member
+> - **D** carrying the full load
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">11</span> A truss member force comes out as −25 kN when tension was assumed. The member is:
+
+> [!mcq|c2]
+> - **A** in tension, 25 kN
+> - **B** in compression, 25 kN
+> - **C** zero
+> - **D** unstable
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">12</span> A beam rests on three rollers on a horizontal surface. It is:
+
+> [!mcq|c2]
+> - **A** determinate
+> - **B** indeterminate
+> - **C** geometrically unstable
+> - **D** fixed
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">13</span> A point load on a beam causes:
+
+> [!mcq|c2]
+> - **A** a jump in the moment diagram
+> - **B** a jump in the shear diagram
+> - **C** no change in shear
+> - **D** a parabolic shear diagram
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">14</span> A plane pin-jointed truss has 17 members, 10 joints and 4 reaction components. It is…
 
 > [!mcq|c2]
 > - **A** Determinate
@@ -61,112 +191,32 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> A plane pin-jointed truss has 6 members, 5 joints and 3 reaction components. It is…
+<span class="xq">15</span> A plane pin-jointed truss has 6 members, 5 joints and 3 reaction components. It is…
 
 > [!mcq|c2]
 > - **A** Determinate
 > - **B** Indeterminate (degree 1)
 > - **C** Mechanism (unstable)
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">3</span> A plane pin-jointed truss has 11 members, 7 joints and 3 reaction components. It is…
-
-> [!mcq|c2]
-> - **A** Determinate
-> - **B** Indeterminate (degree 1)
-> - **C** Mechanism (unstable)
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">4</span> A plane pin-jointed truss has 21 members, 12 joints and 4 reaction components. It is…
-
-> [!mcq|c2]
-> - **A** Determinate
-> - **B** Indeterminate (degree 1)
-> - **C** Mechanism (unstable)
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">5</span> A plane pin-jointed truss has 10 members, 7 joints and 3 reaction components. It is…
-
-> [!mcq|c2]
-> - **A** Determinate
-> - **B** Indeterminate (degree 1)
-> - **C** Mechanism (unstable)
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">6</span> A plane pin-jointed truss has 18 members, 10 joints and 3 reaction components. It is…
-
-> [!mcq|c2]
-> - **A** Determinate
-> - **B** Indeterminate (degree 1)
-> - **C** Mechanism (unstable)
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">7</span> A plane pin-jointed truss has 5 members, 4 joints and 4 reaction components. It is…
-
-> [!mcq|c2]
-> - **A** Determinate
-> - **B** Indeterminate (degree 1)
-> - **C** Mechanism (unstable)
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">8</span> A plane pin-jointed truss has 22 members, 12 joints and 3 reaction components. It is…
-
-> [!mcq|c2]
-> - **A** Determinate
-> - **B** Indeterminate (degree 1)
-> - **C** Mechanism (unstable)
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">9</span> A loaded joint has two non-collinear members only. Can either be zero-force?
-
-> [!mcq|c2]
-> - **A** No, both must carry load
-> - **B** Yes, always
-> - **C** Only the horizontal one
-> - **D** Only if the load is vertical
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">10</span> Why include zero-force members in a truss?
-
-> [!mcq|c2]
-> - **A** Bracing against buckling and other load cases
-> - **B** To add weight
-> - **C** They carry the dead load
-> - **D** They are a mistake
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">11</span> At an unloaded joint with three members, two collinear, the third member carries…
-
-> [!mcq|c2]
-> - **A** Zero force
-> - **B** The same as the collinear ones
-> - **C** Twice the load
-> - **D** Only bending
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">12</span> At an unloaded joint where two non-collinear members meet, both members carry…
-
-> [!mcq|c2]
-> - **A** Zero force
-> - **B** Equal tension
-> - **C** Equal compression
-> - **D** Half the load each
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
 ## Section B
 
-<span class="xq">13</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
+
+<span class="xp">(a)</span> A 6 m simply supported beam carries a 30 kN point load 2 m from the left support A. Find the reactions. <span class="xm">[3]</span>
+> [!answerlines|3]
+>
+
+<span class="xp">(b)</span> For the beam above, find the maximum bending moment and where it occurs. <span class="xm">[2]</span>
+> [!answerlines|3]
+>
+
+<span class="xp">(c)</span> A symmetric triangular truss has a 20 kN load at its apex. Each rafter is at 30° to the horizontal and the supports are a pin and roller. Find the force in each rafter. <span class="xm">[3]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> A simply supported beam AB, span 4 m, carries a UDL of 14 kN/m over its whole length and a point load of 10 kN at 2.3 m from A. Find R~B~.
 <svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><path d="M50 101 l-11 18 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><line x1="34" y1="121" x2="66" y2="121" stroke="#6b7285" stroke-width="1.5"/><path d="M470 101 l-11 14 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><circle cx="464" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><circle cx="476" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><line x1="454" y1="124" x2="486" y2="124" stroke="#6b7285" stroke-width="1.5"/><rect x="50" y="61" width="420" height="20" fill="rgba(76,155,255,.12)" stroke="#4c9bff" stroke-dasharray="3 2"/><line x1="50" y1="61" x2="50" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M46.5 82 L50 88 L53.5 82z" fill="#4c9bff"/><line x1="85" y1="61" x2="85" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M81.5 82 L85 88 L88.5 82z" fill="#4c9bff"/><line x1="120" y1="61" x2="120" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M116.5 82 L120 88 L123.5 82z" fill="#4c9bff"/><line x1="155" y1="61" x2="155" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M151.5 82 L155 88 L158.5 82z" fill="#4c9bff"/><line x1="190" y1="61" x2="190" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M186.5 82 L190 88 L193.5 82z" fill="#4c9bff"/><line x1="225" y1="61" x2="225" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M221.5 82 L225 88 L228.5 82z" fill="#4c9bff"/><line x1="260" y1="61" x2="260" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M256.5 82 L260 88 L263.5 82z" fill="#4c9bff"/><line x1="295" y1="61" x2="295" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M291.5 82 L295 88 L298.5 82z" fill="#4c9bff"/><line x1="330" y1="61" x2="330" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M326.5 82 L330 88 L333.5 82z" fill="#4c9bff"/><line x1="365" y1="61" x2="365" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M361.5 82 L365 88 L368.5 82z" fill="#4c9bff"/><line x1="400" y1="61" x2="400" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M396.5 82 L400 88 L403.5 82z" fill="#4c9bff"/><line x1="435" y1="61" x2="435" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M431.5 82 L435 88 L438.5 82z" fill="#4c9bff"/><line x1="470" y1="61" x2="470" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M466.5 82 L470 88 L473.5 82z" fill="#4c9bff"/><text x="260" y="55" fill="#4c9bff" text-anchor="middle" font-weight="700">14 kN/m</text><line x1="291.5" y1="37" x2="291.5" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M286.5 80 L291.5 88 L296.5 80z" fill="#fb464c"/><text x="291.5" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">10 kN</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="291.5" y1="140" x2="291.5" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="170.75" y="163" fill="#e3e6ee" text-anchor="middle">2.3 m</text><text x="380.75" y="163" fill="#e3e6ee" text-anchor="middle">1.7 m</text><text x="50" y="137" fill="#6b7285" text-anchor="middle" font-size="11">A</text><text x="470" y="137" fill="#6b7285" text-anchor="middle" font-size="11">B</text></svg> <span class="xm">[2]</span>
@@ -183,7 +233,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">14</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> A simply supported beam AB, span 5 m, carries a UDL of 12 kN/m over its whole length and a point load of 25 kN at 2.9 m from A. Find R~B~.
 <svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><path d="M50 101 l-11 18 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><line x1="34" y1="121" x2="66" y2="121" stroke="#6b7285" stroke-width="1.5"/><path d="M470 101 l-11 14 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><circle cx="464" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><circle cx="476" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><line x1="454" y1="124" x2="486" y2="124" stroke="#6b7285" stroke-width="1.5"/><rect x="50" y="61" width="420" height="20" fill="rgba(76,155,255,.12)" stroke="#4c9bff" stroke-dasharray="3 2"/><line x1="50" y1="61" x2="50" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M46.5 82 L50 88 L53.5 82z" fill="#4c9bff"/><line x1="85" y1="61" x2="85" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M81.5 82 L85 88 L88.5 82z" fill="#4c9bff"/><line x1="120" y1="61" x2="120" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M116.5 82 L120 88 L123.5 82z" fill="#4c9bff"/><line x1="155" y1="61" x2="155" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M151.5 82 L155 88 L158.5 82z" fill="#4c9bff"/><line x1="190" y1="61" x2="190" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M186.5 82 L190 88 L193.5 82z" fill="#4c9bff"/><line x1="225" y1="61" x2="225" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M221.5 82 L225 88 L228.5 82z" fill="#4c9bff"/><line x1="260" y1="61" x2="260" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M256.5 82 L260 88 L263.5 82z" fill="#4c9bff"/><line x1="295" y1="61" x2="295" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M291.5 82 L295 88 L298.5 82z" fill="#4c9bff"/><line x1="330" y1="61" x2="330" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M326.5 82 L330 88 L333.5 82z" fill="#4c9bff"/><line x1="365" y1="61" x2="365" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M361.5 82 L365 88 L368.5 82z" fill="#4c9bff"/><line x1="400" y1="61" x2="400" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M396.5 82 L400 88 L403.5 82z" fill="#4c9bff"/><line x1="435" y1="61" x2="435" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M431.5 82 L435 88 L438.5 82z" fill="#4c9bff"/><line x1="470" y1="61" x2="470" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M466.5 82 L470 88 L473.5 82z" fill="#4c9bff"/><text x="260" y="55" fill="#4c9bff" text-anchor="middle" font-weight="700">12 kN/m</text><line x1="293.6" y1="37" x2="293.6" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M288.6 80 L293.6 88 L298.6 80z" fill="#fb464c"/><text x="293.6" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">25 kN</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="293.6" y1="140" x2="293.6" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="171.8" y="163" fill="#e3e6ee" text-anchor="middle">2.9 m</text><text x="381.8" y="163" fill="#e3e6ee" text-anchor="middle">2.1 m</text><text x="50" y="137" fill="#6b7285" text-anchor="middle" font-size="11">A</text><text x="470" y="137" fill="#6b7285" text-anchor="middle" font-size="11">B</text></svg> <span class="xm">[2]</span>
@@ -200,7 +250,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">15</span> Answer all parts.
+<span class="xq">19</span> Answer all parts.
 
 <span class="xp">(a)</span> A simply supported beam AB, span 10 m, carries a UDL of 11 kN/m over its whole length and a point load of 43 kN at 2.6 m from A. Find R~B~.
 <svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><path d="M50 101 l-11 18 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><line x1="34" y1="121" x2="66" y2="121" stroke="#6b7285" stroke-width="1.5"/><path d="M470 101 l-11 14 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><circle cx="464" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><circle cx="476" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><line x1="454" y1="124" x2="486" y2="124" stroke="#6b7285" stroke-width="1.5"/><rect x="50" y="61" width="420" height="20" fill="rgba(76,155,255,.12)" stroke="#4c9bff" stroke-dasharray="3 2"/><line x1="50" y1="61" x2="50" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M46.5 82 L50 88 L53.5 82z" fill="#4c9bff"/><line x1="85" y1="61" x2="85" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M81.5 82 L85 88 L88.5 82z" fill="#4c9bff"/><line x1="120" y1="61" x2="120" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M116.5 82 L120 88 L123.5 82z" fill="#4c9bff"/><line x1="155" y1="61" x2="155" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M151.5 82 L155 88 L158.5 82z" fill="#4c9bff"/><line x1="190" y1="61" x2="190" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M186.5 82 L190 88 L193.5 82z" fill="#4c9bff"/><line x1="225" y1="61" x2="225" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M221.5 82 L225 88 L228.5 82z" fill="#4c9bff"/><line x1="260" y1="61" x2="260" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M256.5 82 L260 88 L263.5 82z" fill="#4c9bff"/><line x1="295" y1="61" x2="295" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M291.5 82 L295 88 L298.5 82z" fill="#4c9bff"/><line x1="330" y1="61" x2="330" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M326.5 82 L330 88 L333.5 82z" fill="#4c9bff"/><line x1="365" y1="61" x2="365" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M361.5 82 L365 88 L368.5 82z" fill="#4c9bff"/><line x1="400" y1="61" x2="400" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M396.5 82 L400 88 L403.5 82z" fill="#4c9bff"/><line x1="435" y1="61" x2="435" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M431.5 82 L435 88 L438.5 82z" fill="#4c9bff"/><line x1="470" y1="61" x2="470" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M466.5 82 L470 88 L473.5 82z" fill="#4c9bff"/><text x="260" y="55" fill="#4c9bff" text-anchor="middle" font-weight="700">11 kN/m</text><line x1="159.2" y1="37" x2="159.2" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M154.2 80 L159.2 88 L164.2 80z" fill="#fb464c"/><text x="159.2" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">43 kN</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="159.2" y1="140" x2="159.2" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="104.6" y="163" fill="#e3e6ee" text-anchor="middle">2.6 m</text><text x="314.6" y="163" fill="#e3e6ee" text-anchor="middle">7.4 m</text><text x="50" y="137" fill="#6b7285" text-anchor="middle" font-size="11">A</text><text x="470" y="137" fill="#6b7285" text-anchor="middle" font-size="11">B</text></svg> <span class="xm">[2]</span>
@@ -217,7 +267,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">16</span> Answer all parts.
+<span class="xq">20</span> Answer all parts.
 
 <span class="xp">(a)</span> A simply supported beam AB, span 10 m, carries a UDL of 3 kN/m over its whole length and a point load of 37 kN at 2.9 m from A. Find R~A~.
 <svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><path d="M50 101 l-11 18 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><line x1="34" y1="121" x2="66" y2="121" stroke="#6b7285" stroke-width="1.5"/><path d="M470 101 l-11 14 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><circle cx="464" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><circle cx="476" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><line x1="454" y1="124" x2="486" y2="124" stroke="#6b7285" stroke-width="1.5"/><rect x="50" y="61" width="420" height="20" fill="rgba(76,155,255,.12)" stroke="#4c9bff" stroke-dasharray="3 2"/><line x1="50" y1="61" x2="50" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M46.5 82 L50 88 L53.5 82z" fill="#4c9bff"/><line x1="85" y1="61" x2="85" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M81.5 82 L85 88 L88.5 82z" fill="#4c9bff"/><line x1="120" y1="61" x2="120" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M116.5 82 L120 88 L123.5 82z" fill="#4c9bff"/><line x1="155" y1="61" x2="155" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M151.5 82 L155 88 L158.5 82z" fill="#4c9bff"/><line x1="190" y1="61" x2="190" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M186.5 82 L190 88 L193.5 82z" fill="#4c9bff"/><line x1="225" y1="61" x2="225" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M221.5 82 L225 88 L228.5 82z" fill="#4c9bff"/><line x1="260" y1="61" x2="260" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M256.5 82 L260 88 L263.5 82z" fill="#4c9bff"/><line x1="295" y1="61" x2="295" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M291.5 82 L295 88 L298.5 82z" fill="#4c9bff"/><line x1="330" y1="61" x2="330" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M326.5 82 L330 88 L333.5 82z" fill="#4c9bff"/><line x1="365" y1="61" x2="365" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M361.5 82 L365 88 L368.5 82z" fill="#4c9bff"/><line x1="400" y1="61" x2="400" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M396.5 82 L400 88 L403.5 82z" fill="#4c9bff"/><line x1="435" y1="61" x2="435" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M431.5 82 L435 88 L438.5 82z" fill="#4c9bff"/><line x1="470" y1="61" x2="470" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M466.5 82 L470 88 L473.5 82z" fill="#4c9bff"/><text x="260" y="55" fill="#4c9bff" text-anchor="middle" font-weight="700">3 kN/m</text><line x1="171.8" y1="37" x2="171.8" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M166.8 80 L171.8 88 L176.8 80z" fill="#fb464c"/><text x="171.8" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">37 kN</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="171.8" y1="140" x2="171.8" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="110.9" y="163" fill="#e3e6ee" text-anchor="middle">2.9 m</text><text x="320.9" y="163" fill="#e3e6ee" text-anchor="middle">7.1 m</text><text x="50" y="137" fill="#6b7285" text-anchor="middle" font-size="11">A</text><text x="470" y="137" fill="#6b7285" text-anchor="middle" font-size="11">B</text></svg> <span class="xm">[2]</span>
@@ -234,7 +284,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">17</span> Answer all parts.
+<span class="xq">21</span> Answer all parts.
 
 <span class="xp">(a)</span> Beam AB, span 8 m, simply supported. Loads: 18 kN at 1.1 m and 41 kN at 6.6 m from A. Find R~A~.
 <svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><path d="M50 101 l-11 18 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><line x1="34" y1="121" x2="66" y2="121" stroke="#6b7285" stroke-width="1.5"/><path d="M470 101 l-11 14 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><circle cx="464" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><circle cx="476" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><line x1="454" y1="124" x2="486" y2="124" stroke="#6b7285" stroke-width="1.5"/><line x1="107.75" y1="37" x2="107.75" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M102.75 80 L107.75 88 L112.75 80z" fill="#fb464c"/><text x="107.75" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">18 kN</text><line x1="396.5" y1="37" x2="396.5" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M391.5 80 L396.5 88 L401.5 80z" fill="#fb464c"/><text x="396.5" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">41 kN</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="107.75" y1="140" x2="107.75" y2="150" stroke="#6b7285"/><line x1="396.5" y1="140" x2="396.5" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="78.875" y="163" fill="#e3e6ee" text-anchor="middle">1.1 m</text><text x="252.125" y="163" fill="#e3e6ee" text-anchor="middle">5.5 m</text><text x="433.25" y="163" fill="#e3e6ee" text-anchor="middle">1.4 m</text><text x="50" y="137" fill="#6b7285" text-anchor="middle" font-size="11">A</text><text x="470" y="137" fill="#6b7285" text-anchor="middle" font-size="11">B</text></svg> <span class="xm">[2]</span>
@@ -251,7 +301,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">18</span> Answer all parts.
+<span class="xq">22</span> Answer all parts.
 
 <span class="xp">(a)</span> Beam AB, span 9 m, simply supported. Loads: 15 kN at 0.6 m and 38 kN at 8.3 m from A. Find R~A~.
 <svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><path d="M50 101 l-11 18 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><line x1="34" y1="121" x2="66" y2="121" stroke="#6b7285" stroke-width="1.5"/><path d="M470 101 l-11 14 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><circle cx="464" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><circle cx="476" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><line x1="454" y1="124" x2="486" y2="124" stroke="#6b7285" stroke-width="1.5"/><line x1="78" y1="37" x2="78" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M73 80 L78 88 L83 80z" fill="#fb464c"/><text x="78" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">15 kN</text><line x1="437.33333333333337" y1="37" x2="437.33333333333337" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M432.33333333333337 80 L437.33333333333337 88 L442.33333333333337 80z" fill="#fb464c"/><text x="437.33333333333337" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">38 kN</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="78" y1="140" x2="78" y2="150" stroke="#6b7285"/><line x1="437.33333333333337" y1="140" x2="437.33333333333337" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="64" y="163" fill="#e3e6ee" text-anchor="middle">0.6 m</text><text x="257.6666666666667" y="163" fill="#e3e6ee" text-anchor="middle">7.7 m</text><text x="453.6666666666667" y="163" fill="#e3e6ee" text-anchor="middle">0.7 m</text><text x="50" y="137" fill="#6b7285" text-anchor="middle" font-size="11">A</text><text x="470" y="137" fill="#6b7285" text-anchor="middle" font-size="11">B</text></svg> <span class="xm">[2]</span>
@@ -268,7 +318,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">19</span> Answer all parts.
+<span class="xq">23</span> Answer all parts.
 
 <span class="xp">(a)</span> Beam AB, span 7 m, simply supported. Loads: 27 kN at 1.6 m and 36 kN at 5.8 m from A. Find R~A~.
 <svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><path d="M50 101 l-11 18 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><line x1="34" y1="121" x2="66" y2="121" stroke="#6b7285" stroke-width="1.5"/><path d="M470 101 l-11 14 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><circle cx="464" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><circle cx="476" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><line x1="454" y1="124" x2="486" y2="124" stroke="#6b7285" stroke-width="1.5"/><line x1="146" y1="37" x2="146" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M141 80 L146 88 L151 80z" fill="#fb464c"/><text x="146" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">27 kN</text><line x1="398" y1="37" x2="398" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M393 80 L398 88 L403 80z" fill="#fb464c"/><text x="398" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">36 kN</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="146" y1="140" x2="146" y2="150" stroke="#6b7285"/><line x1="398" y1="140" x2="398" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="98" y="163" fill="#e3e6ee" text-anchor="middle">1.6 m</text><text x="272" y="163" fill="#e3e6ee" text-anchor="middle">4.2 m</text><text x="434" y="163" fill="#e3e6ee" text-anchor="middle">1.2 m</text><text x="50" y="137" fill="#6b7285" text-anchor="middle" font-size="11">A</text><text x="470" y="137" fill="#6b7285" text-anchor="middle" font-size="11">B</text></svg> <span class="xm">[2]</span>
@@ -285,7 +335,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">20</span> Answer all parts.
+<span class="xq">24</span> Answer all parts.
 
 <span class="xp">(a)</span> Beam AB, span 4 m, simply supported. Loads: 7 kN at 1.3 m and 5 kN at 3.3 m from A. Find R~B~.
 <svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><path d="M50 101 l-11 18 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><line x1="34" y1="121" x2="66" y2="121" stroke="#6b7285" stroke-width="1.5"/><path d="M470 101 l-11 14 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><circle cx="464" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><circle cx="476" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><line x1="454" y1="124" x2="486" y2="124" stroke="#6b7285" stroke-width="1.5"/><line x1="186.5" y1="37" x2="186.5" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M181.5 80 L186.5 88 L191.5 80z" fill="#fb464c"/><text x="186.5" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">7 kN</text><line x1="396.5" y1="37" x2="396.5" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M391.5 80 L396.5 88 L401.5 80z" fill="#fb464c"/><text x="396.5" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">5 kN</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="186.5" y1="140" x2="186.5" y2="150" stroke="#6b7285"/><line x1="396.5" y1="140" x2="396.5" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="118.25" y="163" fill="#e3e6ee" text-anchor="middle">1.3 m</text><text x="291.5" y="163" fill="#e3e6ee" text-anchor="middle">2 m</text><text x="433.25" y="163" fill="#e3e6ee" text-anchor="middle">0.7 m</text><text x="50" y="137" fill="#6b7285" text-anchor="middle" font-size="11">A</text><text x="470" y="137" fill="#6b7285" text-anchor="middle" font-size="11">B</text></svg> <span class="xm">[2]</span>
@@ -302,7 +352,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">21</span> Answer all parts.
+<span class="xq">25</span> Answer all parts.
 
 <span class="xp">(a)</span> Degree of static indeterminacy of a two-span continuous beam (pin + 2 rollers)? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -316,7 +366,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">22</span> Answer all parts.
+<span class="xq">26</span> Answer all parts.
 
 <span class="xp">(a)</span> Degree of static indeterminacy of a propped cantilever (fixed + roller)? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -332,7 +382,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">23</span> Answer all parts.
+<span class="xq">27</span> Answer all parts.
 
 <span class="xp">(a)</span> Beam with a pin at A (x = 0) and roller at B (x = 4 m) overhangs to C (x = 7 m). UDL 4 kN/m over the full 7 m and a point load of 36 kN at the tip C. Find R~A~.
 <svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><path d="M50 101 l-11 18 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><line x1="34" y1="121" x2="66" y2="121" stroke="#6b7285" stroke-width="1.5"/><path d="M290 101 l-11 14 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><circle cx="284" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><circle cx="296" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><line x1="274" y1="124" x2="306" y2="124" stroke="#6b7285" stroke-width="1.5"/><rect x="50" y="61" width="420" height="20" fill="rgba(76,155,255,.12)" stroke="#4c9bff" stroke-dasharray="3 2"/><line x1="50" y1="61" x2="50" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M46.5 82 L50 88 L53.5 82z" fill="#4c9bff"/><line x1="85" y1="61" x2="85" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M81.5 82 L85 88 L88.5 82z" fill="#4c9bff"/><line x1="120" y1="61" x2="120" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M116.5 82 L120 88 L123.5 82z" fill="#4c9bff"/><line x1="155" y1="61" x2="155" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M151.5 82 L155 88 L158.5 82z" fill="#4c9bff"/><line x1="190" y1="61" x2="190" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M186.5 82 L190 88 L193.5 82z" fill="#4c9bff"/><line x1="225" y1="61" x2="225" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M221.5 82 L225 88 L228.5 82z" fill="#4c9bff"/><line x1="260" y1="61" x2="260" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M256.5 82 L260 88 L263.5 82z" fill="#4c9bff"/><line x1="295" y1="61" x2="295" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M291.5 82 L295 88 L298.5 82z" fill="#4c9bff"/><line x1="330" y1="61" x2="330" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M326.5 82 L330 88 L333.5 82z" fill="#4c9bff"/><line x1="365" y1="61" x2="365" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M361.5 82 L365 88 L368.5 82z" fill="#4c9bff"/><line x1="400" y1="61" x2="400" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M396.5 82 L400 88 L403.5 82z" fill="#4c9bff"/><line x1="435" y1="61" x2="435" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M431.5 82 L435 88 L438.5 82z" fill="#4c9bff"/><line x1="470" y1="61" x2="470" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M466.5 82 L470 88 L473.5 82z" fill="#4c9bff"/><text x="260" y="55" fill="#4c9bff" text-anchor="middle" font-weight="700">4 kN/m</text><line x1="470" y1="37" x2="470" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M465 80 L470 88 L475 80z" fill="#fb464c"/><text x="470" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">36 kN</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="290" y1="140" x2="290" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="170" y="163" fill="#e3e6ee" text-anchor="middle">4 m</text><text x="380" y="163" fill="#e3e6ee" text-anchor="middle">3 m</text><text x="50" y="137" fill="#6b7285" text-anchor="middle" font-size="11">A</text><text x="290" y="137" fill="#6b7285" text-anchor="middle" font-size="11">B</text></svg> <span class="xm">[2]</span>
@@ -349,7 +399,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">24</span> Answer all parts.
+<span class="xq">28</span> Answer all parts.
 
 <span class="xp">(a)</span> Beam with a pin at A (x = 0) and roller at B (x = 8 m) overhangs to C (x = 9 m). UDL 7 kN/m over the full 9 m and a point load of 49 kN at the tip C. Find R~A~.
 <svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><path d="M50 101 l-11 18 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><line x1="34" y1="121" x2="66" y2="121" stroke="#6b7285" stroke-width="1.5"/><path d="M423.3333333333333 101 l-11 14 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><circle cx="417.3333333333333" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><circle cx="429.3333333333333" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><line x1="407.3333333333333" y1="124" x2="439.3333333333333" y2="124" stroke="#6b7285" stroke-width="1.5"/><rect x="50" y="61" width="420" height="20" fill="rgba(76,155,255,.12)" stroke="#4c9bff" stroke-dasharray="3 2"/><line x1="50" y1="61" x2="50" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M46.5 82 L50 88 L53.5 82z" fill="#4c9bff"/><line x1="85" y1="61" x2="85" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M81.5 82 L85 88 L88.5 82z" fill="#4c9bff"/><line x1="120" y1="61" x2="120" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M116.5 82 L120 88 L123.5 82z" fill="#4c9bff"/><line x1="155" y1="61" x2="155" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M151.5 82 L155 88 L158.5 82z" fill="#4c9bff"/><line x1="190" y1="61" x2="190" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M186.5 82 L190 88 L193.5 82z" fill="#4c9bff"/><line x1="225" y1="61" x2="225" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M221.5 82 L225 88 L228.5 82z" fill="#4c9bff"/><line x1="260" y1="61" x2="260" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M256.5 82 L260 88 L263.5 82z" fill="#4c9bff"/><line x1="295" y1="61" x2="295" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M291.5 82 L295 88 L298.5 82z" fill="#4c9bff"/><line x1="330" y1="61" x2="330" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M326.5 82 L330 88 L333.5 82z" fill="#4c9bff"/><line x1="365" y1="61" x2="365" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M361.5 82 L365 88 L368.5 82z" fill="#4c9bff"/><line x1="400" y1="61" x2="400" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M396.5 82 L400 88 L403.5 82z" fill="#4c9bff"/><line x1="435" y1="61" x2="435" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M431.5 82 L435 88 L438.5 82z" fill="#4c9bff"/><line x1="470" y1="61" x2="470" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M466.5 82 L470 88 L473.5 82z" fill="#4c9bff"/><text x="260" y="55" fill="#4c9bff" text-anchor="middle" font-weight="700">7 kN/m</text><line x1="470" y1="37" x2="470" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M465 80 L470 88 L475 80z" fill="#fb464c"/><text x="470" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">49 kN</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="423.3333333333333" y1="140" x2="423.3333333333333" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="236.66666666666666" y="163" fill="#e3e6ee" text-anchor="middle">8 m</text><text x="446.66666666666663" y="163" fill="#e3e6ee" text-anchor="middle">1 m</text><text x="50" y="137" fill="#6b7285" text-anchor="middle" font-size="11">A</text><text x="423.3333333333333" y="137" fill="#6b7285" text-anchor="middle" font-size="11">B</text></svg> <span class="xm">[2]</span>
@@ -366,7 +416,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">25</span> Answer all parts.
+<span class="xq">29</span> Answer all parts.
 
 <span class="xp">(a)</span> Beam with a pin at A (x = 0) and roller at B (x = 7 m) overhangs to C (x = 10 m). UDL 15 kN/m over the full 10 m and a point load of 27 kN at the tip C. Find R~A~.
 <svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><path d="M50 101 l-11 18 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><line x1="34" y1="121" x2="66" y2="121" stroke="#6b7285" stroke-width="1.5"/><path d="M344 101 l-11 14 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><circle cx="338" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><circle cx="350" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><line x1="328" y1="124" x2="360" y2="124" stroke="#6b7285" stroke-width="1.5"/><rect x="50" y="61" width="420" height="20" fill="rgba(76,155,255,.12)" stroke="#4c9bff" stroke-dasharray="3 2"/><line x1="50" y1="61" x2="50" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M46.5 82 L50 88 L53.5 82z" fill="#4c9bff"/><line x1="85" y1="61" x2="85" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M81.5 82 L85 88 L88.5 82z" fill="#4c9bff"/><line x1="120" y1="61" x2="120" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M116.5 82 L120 88 L123.5 82z" fill="#4c9bff"/><line x1="155" y1="61" x2="155" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M151.5 82 L155 88 L158.5 82z" fill="#4c9bff"/><line x1="190" y1="61" x2="190" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M186.5 82 L190 88 L193.5 82z" fill="#4c9bff"/><line x1="225" y1="61" x2="225" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M221.5 82 L225 88 L228.5 82z" fill="#4c9bff"/><line x1="260" y1="61" x2="260" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M256.5 82 L260 88 L263.5 82z" fill="#4c9bff"/><line x1="295" y1="61" x2="295" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M291.5 82 L295 88 L298.5 82z" fill="#4c9bff"/><line x1="330" y1="61" x2="330" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M326.5 82 L330 88 L333.5 82z" fill="#4c9bff"/><line x1="365" y1="61" x2="365" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M361.5 82 L365 88 L368.5 82z" fill="#4c9bff"/><line x1="400" y1="61" x2="400" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M396.5 82 L400 88 L403.5 82z" fill="#4c9bff"/><line x1="435" y1="61" x2="435" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M431.5 82 L435 88 L438.5 82z" fill="#4c9bff"/><line x1="470" y1="61" x2="470" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M466.5 82 L470 88 L473.5 82z" fill="#4c9bff"/><text x="260" y="55" fill="#4c9bff" text-anchor="middle" font-weight="700">15 kN/m</text><line x1="470" y1="37" x2="470" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M465 80 L470 88 L475 80z" fill="#fb464c"/><text x="470" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">27 kN</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="344" y1="140" x2="344" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="197" y="163" fill="#e3e6ee" text-anchor="middle">7 m</text><text x="407" y="163" fill="#e3e6ee" text-anchor="middle">3 m</text><text x="50" y="137" fill="#6b7285" text-anchor="middle" font-size="11">A</text><text x="344" y="137" fill="#6b7285" text-anchor="middle" font-size="11">B</text></svg> <span class="xm">[2]</span>
@@ -380,39 +430,5 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xp">(c)</span> Beam with a pin at A (x = 0) and roller at B (x = 7 m) overhangs to C (x = 10 m). UDL 14 kN/m over the full 10 m and a point load of 48 kN at the tip C. Find R~A~.
 <svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><path d="M50 101 l-11 18 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><line x1="34" y1="121" x2="66" y2="121" stroke="#6b7285" stroke-width="1.5"/><path d="M344 101 l-11 14 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><circle cx="338" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><circle cx="350" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><line x1="328" y1="124" x2="360" y2="124" stroke="#6b7285" stroke-width="1.5"/><rect x="50" y="61" width="420" height="20" fill="rgba(76,155,255,.12)" stroke="#4c9bff" stroke-dasharray="3 2"/><line x1="50" y1="61" x2="50" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M46.5 82 L50 88 L53.5 82z" fill="#4c9bff"/><line x1="85" y1="61" x2="85" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M81.5 82 L85 88 L88.5 82z" fill="#4c9bff"/><line x1="120" y1="61" x2="120" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M116.5 82 L120 88 L123.5 82z" fill="#4c9bff"/><line x1="155" y1="61" x2="155" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M151.5 82 L155 88 L158.5 82z" fill="#4c9bff"/><line x1="190" y1="61" x2="190" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M186.5 82 L190 88 L193.5 82z" fill="#4c9bff"/><line x1="225" y1="61" x2="225" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M221.5 82 L225 88 L228.5 82z" fill="#4c9bff"/><line x1="260" y1="61" x2="260" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M256.5 82 L260 88 L263.5 82z" fill="#4c9bff"/><line x1="295" y1="61" x2="295" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M291.5 82 L295 88 L298.5 82z" fill="#4c9bff"/><line x1="330" y1="61" x2="330" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M326.5 82 L330 88 L333.5 82z" fill="#4c9bff"/><line x1="365" y1="61" x2="365" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M361.5 82 L365 88 L368.5 82z" fill="#4c9bff"/><line x1="400" y1="61" x2="400" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M396.5 82 L400 88 L403.5 82z" fill="#4c9bff"/><line x1="435" y1="61" x2="435" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M431.5 82 L435 88 L438.5 82z" fill="#4c9bff"/><line x1="470" y1="61" x2="470" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M466.5 82 L470 88 L473.5 82z" fill="#4c9bff"/><text x="260" y="55" fill="#4c9bff" text-anchor="middle" font-weight="700">14 kN/m</text><line x1="470" y1="37" x2="470" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M465 80 L470 88 L475 80z" fill="#fb464c"/><text x="470" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">48 kN</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="344" y1="140" x2="344" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="197" y="163" fill="#e3e6ee" text-anchor="middle">7 m</text><text x="407" y="163" fill="#e3e6ee" text-anchor="middle">3 m</text><text x="50" y="137" fill="#6b7285" text-anchor="middle" font-size="11">A</text><text x="344" y="137" fill="#6b7285" text-anchor="middle" font-size="11">B</text></svg> <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xq">26</span> Answer all parts.
-
-<span class="xp">(a)</span> Beam with a pin at A (x = 0) and roller at B (x = 6 m) overhangs to C (x = 7 m). UDL 15 kN/m over the full 7 m and a point load of 49 kN at the tip C. Find R~B~.
-<svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><path d="M50 101 l-11 18 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><line x1="34" y1="121" x2="66" y2="121" stroke="#6b7285" stroke-width="1.5"/><path d="M410 101 l-11 14 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><circle cx="404" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><circle cx="416" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><line x1="394" y1="124" x2="426" y2="124" stroke="#6b7285" stroke-width="1.5"/><rect x="50" y="61" width="420" height="20" fill="rgba(76,155,255,.12)" stroke="#4c9bff" stroke-dasharray="3 2"/><line x1="50" y1="61" x2="50" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M46.5 82 L50 88 L53.5 82z" fill="#4c9bff"/><line x1="85" y1="61" x2="85" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M81.5 82 L85 88 L88.5 82z" fill="#4c9bff"/><line x1="120" y1="61" x2="120" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M116.5 82 L120 88 L123.5 82z" fill="#4c9bff"/><line x1="155" y1="61" x2="155" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M151.5 82 L155 88 L158.5 82z" fill="#4c9bff"/><line x1="190" y1="61" x2="190" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M186.5 82 L190 88 L193.5 82z" fill="#4c9bff"/><line x1="225" y1="61" x2="225" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M221.5 82 L225 88 L228.5 82z" fill="#4c9bff"/><line x1="260" y1="61" x2="260" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M256.5 82 L260 88 L263.5 82z" fill="#4c9bff"/><line x1="295" y1="61" x2="295" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M291.5 82 L295 88 L298.5 82z" fill="#4c9bff"/><line x1="330" y1="61" x2="330" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M326.5 82 L330 88 L333.5 82z" fill="#4c9bff"/><line x1="365" y1="61" x2="365" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M361.5 82 L365 88 L368.5 82z" fill="#4c9bff"/><line x1="400" y1="61" x2="400" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M396.5 82 L400 88 L403.5 82z" fill="#4c9bff"/><line x1="435" y1="61" x2="435" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M431.5 82 L435 88 L438.5 82z" fill="#4c9bff"/><line x1="470" y1="61" x2="470" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M466.5 82 L470 88 L473.5 82z" fill="#4c9bff"/><text x="260" y="55" fill="#4c9bff" text-anchor="middle" font-weight="700">15 kN/m</text><line x1="470" y1="37" x2="470" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M465 80 L470 88 L475 80z" fill="#fb464c"/><text x="470" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">49 kN</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="410" y1="140" x2="410" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="230" y="163" fill="#e3e6ee" text-anchor="middle">6 m</text><text x="440" y="163" fill="#e3e6ee" text-anchor="middle">1 m</text><text x="50" y="137" fill="#6b7285" text-anchor="middle" font-size="11">A</text><text x="410" y="137" fill="#6b7285" text-anchor="middle" font-size="11">B</text></svg> <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(b)</span> Simply supported beam, span 9 m, UDL 11 kN/m. Maximum bending moment?
-<svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><path d="M50 101 l-11 18 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><line x1="34" y1="121" x2="66" y2="121" stroke="#6b7285" stroke-width="1.5"/><path d="M470 101 l-11 14 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><circle cx="464" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><circle cx="476" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><line x1="454" y1="124" x2="486" y2="124" stroke="#6b7285" stroke-width="1.5"/><rect x="50" y="61" width="420" height="20" fill="rgba(76,155,255,.12)" stroke="#4c9bff" stroke-dasharray="3 2"/><line x1="50" y1="61" x2="50" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M46.5 82 L50 88 L53.5 82z" fill="#4c9bff"/><line x1="85" y1="61" x2="85" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M81.5 82 L85 88 L88.5 82z" fill="#4c9bff"/><line x1="120" y1="61" x2="120" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M116.5 82 L120 88 L123.5 82z" fill="#4c9bff"/><line x1="155" y1="61" x2="155" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M151.5 82 L155 88 L158.5 82z" fill="#4c9bff"/><line x1="190" y1="61" x2="190" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M186.5 82 L190 88 L193.5 82z" fill="#4c9bff"/><line x1="225" y1="61" x2="225" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M221.5 82 L225 88 L228.5 82z" fill="#4c9bff"/><line x1="260" y1="61" x2="260" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M256.5 82 L260 88 L263.5 82z" fill="#4c9bff"/><line x1="295" y1="61" x2="295" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M291.5 82 L295 88 L298.5 82z" fill="#4c9bff"/><line x1="330" y1="61" x2="330" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M326.5 82 L330 88 L333.5 82z" fill="#4c9bff"/><line x1="365" y1="61" x2="365" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M361.5 82 L365 88 L368.5 82z" fill="#4c9bff"/><line x1="400" y1="61" x2="400" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M396.5 82 L400 88 L403.5 82z" fill="#4c9bff"/><line x1="435" y1="61" x2="435" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M431.5 82 L435 88 L438.5 82z" fill="#4c9bff"/><line x1="470" y1="61" x2="470" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M466.5 82 L470 88 L473.5 82z" fill="#4c9bff"/><text x="260" y="55" fill="#4c9bff" text-anchor="middle" font-weight="700">11 kN/m</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="260" y="163" fill="#e3e6ee" text-anchor="middle">9 m</text><text x="50" y="137" fill="#6b7285" text-anchor="middle" font-size="11">A</text><text x="470" y="137" fill="#6b7285" text-anchor="middle" font-size="11">B</text></svg> <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(c)</span> Simply supported beam, span 8 m, UDL 14 kN/m. Maximum bending moment?
-<svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><path d="M50 101 l-11 18 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><line x1="34" y1="121" x2="66" y2="121" stroke="#6b7285" stroke-width="1.5"/><path d="M470 101 l-11 14 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><circle cx="464" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><circle cx="476" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><line x1="454" y1="124" x2="486" y2="124" stroke="#6b7285" stroke-width="1.5"/><rect x="50" y="61" width="420" height="20" fill="rgba(76,155,255,.12)" stroke="#4c9bff" stroke-dasharray="3 2"/><line x1="50" y1="61" x2="50" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M46.5 82 L50 88 L53.5 82z" fill="#4c9bff"/><line x1="85" y1="61" x2="85" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M81.5 82 L85 88 L88.5 82z" fill="#4c9bff"/><line x1="120" y1="61" x2="120" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M116.5 82 L120 88 L123.5 82z" fill="#4c9bff"/><line x1="155" y1="61" x2="155" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M151.5 82 L155 88 L158.5 82z" fill="#4c9bff"/><line x1="190" y1="61" x2="190" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M186.5 82 L190 88 L193.5 82z" fill="#4c9bff"/><line x1="225" y1="61" x2="225" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M221.5 82 L225 88 L228.5 82z" fill="#4c9bff"/><line x1="260" y1="61" x2="260" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M256.5 82 L260 88 L263.5 82z" fill="#4c9bff"/><line x1="295" y1="61" x2="295" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M291.5 82 L295 88 L298.5 82z" fill="#4c9bff"/><line x1="330" y1="61" x2="330" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M326.5 82 L330 88 L333.5 82z" fill="#4c9bff"/><line x1="365" y1="61" x2="365" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M361.5 82 L365 88 L368.5 82z" fill="#4c9bff"/><line x1="400" y1="61" x2="400" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M396.5 82 L400 88 L403.5 82z" fill="#4c9bff"/><line x1="435" y1="61" x2="435" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M431.5 82 L435 88 L438.5 82z" fill="#4c9bff"/><line x1="470" y1="61" x2="470" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M466.5 82 L470 88 L473.5 82z" fill="#4c9bff"/><text x="260" y="55" fill="#4c9bff" text-anchor="middle" font-weight="700">14 kN/m</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="260" y="163" fill="#e3e6ee" text-anchor="middle">8 m</text><text x="50" y="137" fill="#6b7285" text-anchor="middle" font-size="11">A</text><text x="470" y="137" fill="#6b7285" text-anchor="middle" font-size="11">B</text></svg> <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xq">27</span> Answer all parts.
-
-<span class="xp">(a)</span> Simply supported beam, span 12 m, UDL 26 kN/m plus a 53 kN point load at midspan. Maximum bending moment?
-<svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><path d="M50 101 l-11 18 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><line x1="34" y1="121" x2="66" y2="121" stroke="#6b7285" stroke-width="1.5"/><path d="M470 101 l-11 14 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><circle cx="464" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><circle cx="476" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><line x1="454" y1="124" x2="486" y2="124" stroke="#6b7285" stroke-width="1.5"/><rect x="50" y="61" width="420" height="20" fill="rgba(76,155,255,.12)" stroke="#4c9bff" stroke-dasharray="3 2"/><line x1="50" y1="61" x2="50" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M46.5 82 L50 88 L53.5 82z" fill="#4c9bff"/><line x1="85" y1="61" x2="85" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M81.5 82 L85 88 L88.5 82z" fill="#4c9bff"/><line x1="120" y1="61" x2="120" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M116.5 82 L120 88 L123.5 82z" fill="#4c9bff"/><line x1="155" y1="61" x2="155" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M151.5 82 L155 88 L158.5 82z" fill="#4c9bff"/><line x1="190" y1="61" x2="190" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M186.5 82 L190 88 L193.5 82z" fill="#4c9bff"/><line x1="225" y1="61" x2="225" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M221.5 82 L225 88 L228.5 82z" fill="#4c9bff"/><line x1="260" y1="61" x2="260" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M256.5 82 L260 88 L263.5 82z" fill="#4c9bff"/><line x1="295" y1="61" x2="295" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M291.5 82 L295 88 L298.5 82z" fill="#4c9bff"/><line x1="330" y1="61" x2="330" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M326.5 82 L330 88 L333.5 82z" fill="#4c9bff"/><line x1="365" y1="61" x2="365" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M361.5 82 L365 88 L368.5 82z" fill="#4c9bff"/><line x1="400" y1="61" x2="400" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M396.5 82 L400 88 L403.5 82z" fill="#4c9bff"/><line x1="435" y1="61" x2="435" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M431.5 82 L435 88 L438.5 82z" fill="#4c9bff"/><line x1="470" y1="61" x2="470" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M466.5 82 L470 88 L473.5 82z" fill="#4c9bff"/><text x="260" y="55" fill="#4c9bff" text-anchor="middle" font-weight="700">26 kN/m</text><line x1="260" y1="37" x2="260" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M255 80 L260 88 L265 80z" fill="#fb464c"/><text x="260" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">53 kN</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="260" y1="140" x2="260" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="155" y="163" fill="#e3e6ee" text-anchor="middle">6 m</text><text x="365" y="163" fill="#e3e6ee" text-anchor="middle">6 m</text><text x="50" y="137" fill="#6b7285" text-anchor="middle" font-size="11">A</text><text x="470" y="137" fill="#6b7285" text-anchor="middle" font-size="11">B</text></svg> <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(b)</span> Simply supported beam, span 4 m, UDL 12 kN/m plus a 16 kN point load at midspan. Maximum bending moment?
-<svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><path d="M50 101 l-11 18 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><line x1="34" y1="121" x2="66" y2="121" stroke="#6b7285" stroke-width="1.5"/><path d="M470 101 l-11 14 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><circle cx="464" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><circle cx="476" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><line x1="454" y1="124" x2="486" y2="124" stroke="#6b7285" stroke-width="1.5"/><rect x="50" y="61" width="420" height="20" fill="rgba(76,155,255,.12)" stroke="#4c9bff" stroke-dasharray="3 2"/><line x1="50" y1="61" x2="50" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M46.5 82 L50 88 L53.5 82z" fill="#4c9bff"/><line x1="85" y1="61" x2="85" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M81.5 82 L85 88 L88.5 82z" fill="#4c9bff"/><line x1="120" y1="61" x2="120" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M116.5 82 L120 88 L123.5 82z" fill="#4c9bff"/><line x1="155" y1="61" x2="155" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M151.5 82 L155 88 L158.5 82z" fill="#4c9bff"/><line x1="190" y1="61" x2="190" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M186.5 82 L190 88 L193.5 82z" fill="#4c9bff"/><line x1="225" y1="61" x2="225" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M221.5 82 L225 88 L228.5 82z" fill="#4c9bff"/><line x1="260" y1="61" x2="260" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M256.5 82 L260 88 L263.5 82z" fill="#4c9bff"/><line x1="295" y1="61" x2="295" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M291.5 82 L295 88 L298.5 82z" fill="#4c9bff"/><line x1="330" y1="61" x2="330" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M326.5 82 L330 88 L333.5 82z" fill="#4c9bff"/><line x1="365" y1="61" x2="365" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M361.5 82 L365 88 L368.5 82z" fill="#4c9bff"/><line x1="400" y1="61" x2="400" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M396.5 82 L400 88 L403.5 82z" fill="#4c9bff"/><line x1="435" y1="61" x2="435" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M431.5 82 L435 88 L438.5 82z" fill="#4c9bff"/><line x1="470" y1="61" x2="470" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M466.5 82 L470 88 L473.5 82z" fill="#4c9bff"/><text x="260" y="55" fill="#4c9bff" text-anchor="middle" font-weight="700">12 kN/m</text><line x1="260" y1="37" x2="260" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M255 80 L260 88 L265 80z" fill="#fb464c"/><text x="260" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">16 kN</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="260" y1="140" x2="260" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="155" y="163" fill="#e3e6ee" text-anchor="middle">2 m</text><text x="365" y="163" fill="#e3e6ee" text-anchor="middle">2 m</text><text x="50" y="137" fill="#6b7285" text-anchor="middle" font-size="11">A</text><text x="470" y="137" fill="#6b7285" text-anchor="middle" font-size="11">B</text></svg> <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(c)</span> Simply supported beam, span 5 m, UDL 25 kN/m plus a 48 kN point load at midspan. Maximum bending moment?
-<svg class="fig" viewBox="0 0 520 170" width="520" height="170" font-family="Inter,sans-serif" font-size="12"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#6b7285" stroke-width="2"/></pattern></defs><rect x="50" y="89" width="420" height="12" rx="2" fill="#2a3142" stroke="#c9cfdb"/><path d="M50 101 l-11 18 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><line x1="34" y1="121" x2="66" y2="121" stroke="#6b7285" stroke-width="1.5"/><path d="M470 101 l-11 14 h22z" fill="none" stroke="#c9cfdb" stroke-width="1.6"/><circle cx="464" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><circle cx="476" cy="119" r="3.5" fill="none" stroke="#c9cfdb"/><line x1="454" y1="124" x2="486" y2="124" stroke="#6b7285" stroke-width="1.5"/><rect x="50" y="61" width="420" height="20" fill="rgba(76,155,255,.12)" stroke="#4c9bff" stroke-dasharray="3 2"/><line x1="50" y1="61" x2="50" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M46.5 82 L50 88 L53.5 82z" fill="#4c9bff"/><line x1="85" y1="61" x2="85" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M81.5 82 L85 88 L88.5 82z" fill="#4c9bff"/><line x1="120" y1="61" x2="120" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M116.5 82 L120 88 L123.5 82z" fill="#4c9bff"/><line x1="155" y1="61" x2="155" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M151.5 82 L155 88 L158.5 82z" fill="#4c9bff"/><line x1="190" y1="61" x2="190" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M186.5 82 L190 88 L193.5 82z" fill="#4c9bff"/><line x1="225" y1="61" x2="225" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M221.5 82 L225 88 L228.5 82z" fill="#4c9bff"/><line x1="260" y1="61" x2="260" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M256.5 82 L260 88 L263.5 82z" fill="#4c9bff"/><line x1="295" y1="61" x2="295" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M291.5 82 L295 88 L298.5 82z" fill="#4c9bff"/><line x1="330" y1="61" x2="330" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M326.5 82 L330 88 L333.5 82z" fill="#4c9bff"/><line x1="365" y1="61" x2="365" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M361.5 82 L365 88 L368.5 82z" fill="#4c9bff"/><line x1="400" y1="61" x2="400" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M396.5 82 L400 88 L403.5 82z" fill="#4c9bff"/><line x1="435" y1="61" x2="435" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M431.5 82 L435 88 L438.5 82z" fill="#4c9bff"/><line x1="470" y1="61" x2="470" y2="85" stroke="#4c9bff" stroke-width="1.4"/><path d="M466.5 82 L470 88 L473.5 82z" fill="#4c9bff"/><text x="260" y="55" fill="#4c9bff" text-anchor="middle" font-weight="700">25 kN/m</text><line x1="260" y1="37" x2="260" y2="82" stroke="#fb464c" stroke-width="2"/><path d="M255 80 L260 88 L265 80z" fill="#fb464c"/><text x="260" y="33" fill="#fb464c" text-anchor="middle" font-weight="700">48 kN</text><line x1="50" y1="145" x2="470" y2="145" stroke="#6b7285"/><line x1="50" y1="140" x2="50" y2="150" stroke="#6b7285"/><line x1="260" y1="140" x2="260" y2="150" stroke="#6b7285"/><line x1="470" y1="140" x2="470" y2="150" stroke="#6b7285"/><text x="155" y="163" fill="#e3e6ee" text-anchor="middle">2.5 m</text><text x="365" y="163" fill="#e3e6ee" text-anchor="middle">2.5 m</text><text x="50" y="137" fill="#6b7285" text-anchor="middle" font-size="11">A</text><text x="470" y="137" fill="#6b7285" text-anchor="middle" font-size="11">B</text></svg> <span class="xm">[2]</span>
 > [!answerlines|3]
 >
