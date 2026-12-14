@@ -129,7 +129,7 @@
     rm.querySelector(".oc-rm-n").onclick = async e => { if (!("Notification" in window)) { toast("This browser can't show notifications. On iPhone, add EngRev to your home screen first."); return; } const p = await Notification.requestPermission(); setREM({ notify: p === "granted" }); e.target.textContent = p === "granted" ? "✓ Notifications on" : "Notifications blocked in your browser settings"; };
     // progress card
     const pc = card(host, "Share your progress");
-    pc.insertAdjacentHTML("beforeend", `<p class="oc-muted">Make an image of your level, streak and stats to share with friends.</p><div class="oc-set-row"><button class="oc-btn oc-pc-go">Make my progress card</button></div>`);
+    pc.insertAdjacentHTML("beforeend", `<p class="oc-muted">Send friends a link to your level, streak and stats. They see your progress card when they open it, and you can save it as an image too.</p><div class="oc-set-row"><button class="oc-btn oc-pc-go">📤 Share my progress</button></div>`);
     pc.querySelector(".oc-pc-go").onclick = () => progressCard();
   };
   const wrapPage = (name, after) => { const pg = OC.pages[name]; if (!pg || pg.__x) return; const orig = pg.render; pg.render = async function (el, comp) { await orig.call(this, el, comp); try { await after(el); } catch (e) { console.warn(e); } }; pg.__x = 1; };
@@ -139,44 +139,90 @@
     if (!window.ocGame) { try { const AF = Object.getPrototypeOf(async function () {}).constructor; await new AF("dv", "input", await ad().read("_Scripts/game/view.js"))(undefined, {}); } catch (e) { console.warn(e); } }
     try { return window.ocGame ? await window.ocGame.compute() : null; } catch (e) { console.warn(e); return null; }
   };
-  const progressCard = async () => {
+  // Shared like Crystal Forge's invite: the native share sheet with a text and a link, or "Copied" to the clipboard.
+  // The link carries a snapshot of the card (?p=...), so whoever opens it sees your progress card in EngRev.
+  const LIVE_URL = "https://snfishy.github.io/engineering-revision/";
+  const NAMEK = "oc-share-name";
+  const b64 = o => btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  const unb64 = t => JSON.parse(decodeURIComponent(escape(atob(t.replace(/-/g, "+").replace(/_/g, "/")))));
+  const progressData = async () => {
     const G = await gameData(); const act = await rj("_Data/activity.json", []), days = new Set(act.map(a => new Date(a.t).toDateString())).size;
+    const L = G ? G.lv : { L: 0, title: "Apprentice", pct: 0 };
+    const pb = G && G.pbs ? G.pbs.filter(p => p[2] && p[2] !== "–" && p[2] !== "0" && !/^0\b/.test(p[2])).slice(0, 3).map(p => [p[0], p[1], String(p[2])]) : [];
+    return { v: 1, nm: (localStorage.getItem(NAMEK) || "").slice(0, 24), l: L.L, t: L.title || "", x: G ? G.xp : 0, p: Math.round(100 * Math.max(0, Math.min(1, L.pct || 0))), s: G && G.cur || 0, d: days, a: act.length, h: G && G.hours ? Math.round(G.hours) : 0, b: pb, at: Date.now() };
+  };
+  const shareLink = D => LIVE_URL + "?p=" + b64(D) + "#/Progress";
+  const shareText = D => `I'm level ${D.l}${D.t ? " (" + D.t + ")" : ""} on EngRev, the engineering revision app: ${D.x.toLocaleString("en-GB")} XP, ${D.d} day${D.d === 1 ? "" : "s"} studied${D.s ? ", a " + D.s + "-day streak" : ""}. See my progress card:`;
+  const drawCard = async D => {
     const W = 1080, H = 1350, c = document.createElement("canvas"); c.width = W; c.height = H; const x = c.getContext("2d");
     const acc = (looks().acc) || "#f5c542";
     const g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, "#151a26"); g.addColorStop(1, "#0b0d14"); x.fillStyle = g; x.fillRect(0, 0, W, H);
     x.strokeStyle = acc; x.lineWidth = 3; x.globalAlpha = 0.12; for (let i = 0; i < 7; i++) { const cx = 860 + (i % 3) * 70, cy = 180 + i * 60, r = 46; x.beginPath(); for (let k = 0; k < 6; k++) { const a = Math.PI / 6 + k * Math.PI / 3; x.lineTo(cx + r * Math.cos(a), cy + r * Math.sin(a)); } x.closePath(); x.stroke(); } x.globalAlpha = 1;
     const font = (w, s) => `${w} ${s}px Inter, system-ui, sans-serif`;
     x.fillStyle = acc; x.font = font(900, 54); x.fillText("⚙ EngRev", 80, 130);
-    x.fillStyle = "#8b93a7"; x.font = font(600, 30); x.fillText("Engineering revision", 80, 178);
-    const L = G ? G.lv : { L: 0, title: "Apprentice", pct: 0 }, xp = G ? G.xp : 0;
+    x.fillStyle = "#8b93a7"; x.font = font(600, 30); x.fillText(D.nm ? `${D.nm} · engineering revision` : "Engineering revision", 80, 178);
     x.fillStyle = acc; x.beginPath(); x.roundRect ? x.roundRect(80, 250, 220, 220, 36) : x.rect(80, 250, 220, 220); x.fill();
-    x.fillStyle = "#14171f"; x.textAlign = "center"; x.font = font(900, 120); x.fillText(String(L.L), 190, 395); x.font = font(800, 26); x.fillText("LEVEL", 190, 440);
-    x.textAlign = "left"; x.fillStyle = "#fff"; x.font = font(800, 64); x.fillText(L.title || "", 340, 330);
-    x.fillStyle = "#c3c8d4"; x.font = font(600, 34); x.fillText(`${xp.toLocaleString("en-GB")} XP`, 340, 385);
-    x.fillStyle = "#222733"; x.fillRect(340, 420, 640, 22); x.fillStyle = acc; x.fillRect(340, 420, 640 * Math.max(0, Math.min(1, L.pct || 0)), 22);
-    const stats = [["🔥", G && G.cur ? `${G.cur} day${G.cur > 1 ? "s" : ""}` : "–", "current streak"], ["📆", String(days), "days studied"], ["✍️", act.length.toLocaleString("en-GB"), "answers and reviews"], ["⏱️", G && G.hours ? `${Math.round(G.hours)} h` : "–", "focused study"]];
+    x.fillStyle = "#14171f"; x.textAlign = "center"; x.font = font(900, 120); x.fillText(String(D.l), 190, 395); x.font = font(800, 26); x.fillText("LEVEL", 190, 440);
+    x.textAlign = "left"; x.fillStyle = "#fff"; x.font = font(800, 64); x.fillText(D.t, 340, 330);
+    x.fillStyle = "#c3c8d4"; x.font = font(600, 34); x.fillText(`${D.x.toLocaleString("en-GB")} XP`, 340, 385);
+    x.fillStyle = "#222733"; x.fillRect(340, 420, 640, 22); x.fillStyle = acc; x.fillRect(340, 420, 640 * D.p / 100, 22);
+    const stats = [["🔥", D.s ? `${D.s} day${D.s > 1 ? "s" : ""}` : "–", "current streak"], ["📆", String(D.d), "days studied"], ["✍️", D.a.toLocaleString("en-GB"), "answers and reviews"], ["⏱️", D.h ? `${D.h} h` : "–", "focused study"]];
     stats.forEach(([ic, v, l], i) => { const cx = 80 + (i % 2) * 470, cy = 540 + Math.floor(i / 2) * 250; x.fillStyle = "#1a1f2b"; x.beginPath(); x.roundRect ? x.roundRect(cx, cy, 450, 220, 30) : x.rect(cx, cy, 450, 220); x.fill();
       x.font = font(400, 54); x.fillText(ic, cx + 34, cy + 80); x.fillStyle = "#fff"; x.font = font(900, 64); x.fillText(v, cx + 34, cy + 160); x.fillStyle = "#8b93a7"; x.font = font(600, 28); x.fillText(l, cx + 34, cy + 200); });
-    const pb = G && G.pbs ? G.pbs.filter(p => p[2] && p[2] !== "–" && p[2] !== "0" && !/^0\b/.test(p[2])).slice(0, 3) : [];
     x.fillStyle = "#8b93a7"; x.font = font(800, 26); x.fillText("PERSONAL BESTS", 80, 1090);
-    pb.forEach((p, i) => { x.fillStyle = "#fff"; x.font = font(700, 32); x.fillText(`${p[0]} ${p[1]}: ${p[2]}`, 80, 1145 + i * 50); });
-    if (!pb.length) { x.fillStyle = "#c3c8d4"; x.font = font(600, 30); x.fillText("Just getting started. Watch this space!", 80, 1145); }
-    x.fillStyle = "#64748b"; x.font = font(600, 26); x.fillText(new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }), 80, 1290);
-    const blob = await new Promise(r => c.toBlob(r, "image/png")); const url = URL.createObjectURL(blob);
-    let sh = $(".oc-sheet"); if (sh) sh.remove(); sh = document.createElement("div"); sh.className = "oc-sheet";
-    sh.innerHTML = `<div class="oc-sheet-in oc-pc" role="dialog" aria-label="Progress card"><div class="oc-sheet-h"><b>Your progress card</b><button class="oc-sheet-x" aria-label="Close">✕</button></div><img src="${url}" alt="Progress card"><div class="oc-sheet-f"><button class="oc-btn is-quiet oc-pc-dl">Save image</button><button class="oc-btn oc-pc-sh">Share</button></div></div>`;
-    document.body.append(sh); requestAnimationFrame(() => sh.classList.add("is-open"));
-    const close = () => { sh.classList.remove("is-open"); setTimeout(() => { sh.remove(); URL.revokeObjectURL(url); }, 200); };
-    sh.querySelector(".oc-sheet-x").onclick = close; sh.onclick = e => { if (e.target === sh) close(); };
-    sh.querySelector(".oc-pc-dl").onclick = () => download("EngRev progress.png", blob, "image/png");
-    const file = new File([blob], "EngRev progress.png", { type: "image/png" }), shb = sh.querySelector(".oc-pc-sh");
-    if (!(navigator.canShare && navigator.canShare({ files: [file] }))) shb.style.display = "none";
-    shb.onclick = async () => { try { await navigator.share({ files: [file], title: "My EngRev progress" }); } catch (e) {} };
+    (D.b || []).forEach((p, i) => { x.fillStyle = "#fff"; x.font = font(700, 32); x.fillText(`${p[0]} ${p[1]}: ${p[2]}`.slice(0, 52), 80, 1145 + i * 50); });
+    if (!(D.b || []).length) { x.fillStyle = "#c3c8d4"; x.font = font(600, 30); x.fillText("Just getting started. Watch this space!", 80, 1145); }
+    x.fillStyle = "#64748b"; x.font = font(600, 26); x.fillText(new Date(D.at || Date.now()).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }), 80, 1290);
+    x.textAlign = "right"; x.fillText("snfishy.github.io/engineering-revision", W - 80, 1290); x.textAlign = "left";
+    return await new Promise(r => c.toBlob(r, "image/png"));
   };
+  const openSheet = (title, inner) => {
+    let sh = $(".oc-sheet"); if (sh) sh.remove(); sh = document.createElement("div"); sh.className = "oc-sheet";
+    sh.innerHTML = `<div class="oc-sheet-in oc-pc" role="dialog" aria-label="${title}"><div class="oc-sheet-h"><b>${title}</b><button class="oc-sheet-x" aria-label="Close">✕</button></div>${inner}</div>`;
+    document.body.append(sh); requestAnimationFrame(() => sh.classList.add("is-open"));
+    const close = () => { sh.classList.remove("is-open"); setTimeout(() => sh.remove(), 200); };
+    sh.querySelector(".oc-sheet-x").onclick = close; sh.onclick = e => { if (e.target === sh) close(); };
+    return sh;
+  };
+  const flash = (btn, txt) => { const o = btn.dataset.t || btn.textContent; btn.dataset.t = o; btn.textContent = txt; setTimeout(() => btn.textContent = o, 1800); };
+  const copyText = async t => { try { await navigator.clipboard.writeText(t); return true; } catch (e) { const ta = document.createElement("textarea"); ta.value = t; document.body.append(ta); ta.select(); let ok = false; try { ok = document.execCommand("copy"); } catch (e2) {} ta.remove(); return ok; } };
+  const progressCard = async () => {
+    let D = await progressData(), blob = await drawCard(D), url = URL.createObjectURL(blob);
+    const sh = openSheet("Share your progress", `<img src="${url}" alt="Progress card">
+      <label class="oc-pc-name"><span>Name on the card</span><input type="text" maxlength="24" placeholder="Optional" value="${(D.nm || "").replace(/"/g, "&quot;")}"></label>
+      <div class="oc-sheet-f"><span class="oc-sheet-s">Friends who open your link see this card in EngRev.</span><button class="oc-btn is-quiet oc-pc-dl">Save image</button><button class="oc-btn is-quiet oc-pc-img">Share image</button><button class="oc-btn is-quiet oc-pc-cp">Copy link</button><button class="oc-btn oc-pc-sh">Share progress</button></div>`);
+    const img = sh.querySelector("img"), nameIn = sh.querySelector(".oc-pc-name input");
+    let tmr = 0; nameIn.oninput = () => { clearTimeout(tmr); tmr = setTimeout(async () => { localStorage.setItem(NAMEK, nameIn.value.trim()); D = Object.assign({}, D, { nm: nameIn.value.trim().slice(0, 24) }); blob = await drawCard(D); URL.revokeObjectURL(url); url = URL.createObjectURL(blob); img.src = url; }, 300); };
+    sh.querySelector(".oc-pc-dl").onclick = () => download("EngRev progress.png", blob, "image/png");
+    const imgBtn = sh.querySelector(".oc-pc-img"), fileOf = () => new File([blob], "EngRev progress.png", { type: "image/png" });
+    if (!(navigator.canShare && navigator.canShare({ files: [fileOf()] }))) imgBtn.style.display = "none";
+    imgBtn.onclick = async () => { try { await navigator.share({ files: [fileOf()], title: "My EngRev progress" }); } catch (e) {} };
+    sh.querySelector(".oc-pc-cp").onclick = async e => { flash(e.target, (await copyText(shareLink(D))) ? "Copied" : "Couldn't copy"); };
+    sh.querySelector(".oc-pc-sh").onclick = async e => {
+      const link = shareLink(D), text = shareText(D);
+      try {
+        if (navigator.share) await navigator.share({ title: "EngRev", text, url: link });
+        else flash(e.target, (await copyText(text + " " + link)) ? "Copied" : "Couldn't copy");
+      } catch (err) { /* cancelled */ }
+    };
+  };
+  // someone opened a shared link: show their card, then tidy the address bar
+  const openShared = async () => {
+    const q = new URLSearchParams(location.search).get("p"); if (!q) return;
+    history.replaceState(history.state, "", location.pathname + (location.hash || "#/Progress"));
+    let D; try { D = unb64(q); if (!D || typeof D.l !== "number") throw 0; } catch (e) { toast("That progress link is broken or incomplete."); return; }
+    D.nm = String(D.nm || "").slice(0, 24); D.t = String(D.t || "").slice(0, 40); D.b = (Array.isArray(D.b) ? D.b : []).slice(0, 3).map(p => (Array.isArray(p) ? p : []).slice(0, 3).map(v => String(v).slice(0, 40)));
+    for (const k of ["x", "p", "s", "d", "a", "h", "at"]) D[k] = Math.max(0, Number(D[k]) || 0);
+    const blob = await drawCard(D), url = URL.createObjectURL(blob), who = D.nm ? D.nm.replace(/[<>&"]/g, "") + "'s" : "A friend's";
+    const sh = openSheet(`${who} EngRev progress`, `<img src="${url}" alt="Shared progress card"><div class="oc-sheet-f"><span class="oc-sheet-s">Shared ${new Date(D.at || Date.now()).toLocaleDateString("en-GB", { day: "numeric", month: "short" })}</span><button class="oc-btn is-quiet oc-pc-mine">Make my own card</button><button class="oc-btn oc-pc-go">Start revising</button></div>`);
+    sh.querySelector(".oc-pc-go").onclick = () => { sh.querySelector(".oc-sheet-x").click(); location.hash = "#/00 Home"; };
+    sh.querySelector(".oc-pc-mine").onclick = () => { sh.querySelector(".oc-sheet-x").click(); setTimeout(progressCard, 250); };
+  };
+  setTimeout(() => openShared().catch(e => console.warn(e)), 1200);
   OC.progressCard = progressCard;
   const progressBtn = () => {
     if (OC.current !== "Progress.md") return; const card1 = $("#oc-page .gm-card"); if (!card1 || $("#oc-page .oc-pcbtn")) return;
-    const b = document.createElement("button"); b.className = "oc-btn oc-pcbtn"; b.textContent = "📸 Share my progress card"; b.onclick = progressCard;
+    const b = document.createElement("button"); b.className = "oc-btn oc-pcbtn"; b.textContent = "📤 Share my progress"; b.onclick = progressCard;
     card1.parentNode.insertBefore(b, card1.nextSibling);
   };
 
