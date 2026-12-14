@@ -523,7 +523,7 @@ def tmpl(rel):
 def set_subnav(s, new):
     return re.sub(r"> \[!subnav\]\n> .*", "> [!subnav]\n> " + new, s)
 
-TRAINERS_SUB = lambda act: " ".join(f"**{l}**" if l == act else f"[[{p}|{l}]]" for p, l in [("Trainers", "Overview"), ("Spaced Review", "Spaced Review"), ("Mock Exams", "Mock Exams"), ("Redo Mistakes", "Redo Mistakes"), ("Daily 10", "Daily 10"), ("Question Bank", "Questions"), ("Chapter Questions", "Chapter Qs"), ("All Trainers", "Generators"), ("Glossary Quiz", "Glossary")])
+TRAINERS_SUB = lambda act: " ".join(f"**{l}**" if l == act else f"[[{p}|{l}]]" for p, l in [("Trainers", "Overview"), ("Spaced Review", "Spaced Review"), ("Mock Exams", "Mock Exams"), ("Build the Derivation", "Build the Derivation"), ("Redo Mistakes", "Redo Mistakes"), ("Daily 10", "Daily 10"), ("Question Bank", "Questions"), ("Chapter Questions", "Chapter Qs"), ("Numeric Drill", "Numeric Drill"), ("Flashcard Flip", "Flip")])
 EXAMS_SUB = lambda act: " ".join(f"**{l}**" if l == act else f"[[{p}|{l}]]" for p, l in [("Exam Prep", "Overview"), ("University Papers", "Uni Papers"), ("Mini Papers", "Mini Papers"), ("Revision Planner", "Planner"), ("Spec Checklist", "Spec"), ("Mistake Log", "Mistake Log")])
 LOOKUP_SUB = lambda act: " ".join(f"**{l}**" if l == act else f"[[{p}|{l}]]" for p, l in [("Look Up", "Overview"), ("Spec Checklist", "Spec"), ("Formula and Data Sheet", "Data Sheet"), ("Data Book Home", "Data Book"), ("Compare Tables", "Compare"), ("Glossary", "Glossary"), ("Command Words", "Command Words"), ("Units and Conversions", "Units")])
 
@@ -542,16 +542,19 @@ def hubs(stats):
         "## Across all chapters", cards([["All Definitions", "📖", "Every definition"], ["All Equations", "🧮", "Every formula"], ["Glossary", "🔤", f"{stats['gloss']} terms A–Z"], ["Sources", "📚", "The five textbooks and their licences"]]),
         pagefoot()])
     write("Chapters.md", s + "\n")
-    # Trainers
-    s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site", "oc-hub"], tags=["oc/hub"]), site("Trainers"), back([["00 Home", "⌂ Home"], [None, "Trainers"]]),
+    # Trainers (AstroPhys / OrgChem layout: 40 trainers, ten for each way of revising)
+    from trdata import TRAINERS, GROUPS
+    parts = [fm(cssclasses=["oc-wide", "oc-site", "oc-hub"], tags=["oc/hub"]), site("Trainers"), back([["00 Home", "⌂ Home"], [None, "Trainers"]]),
         "> [!subnav]\n> " + TRAINERS_SUB("Overview"), "# Trainers",
-        "> [!lede]\n> Every trainer and question bank in one place. Each chapter has 40 trainers in four sets of ten: recall, exam practice, calculate and apply, and understand. Written answers are auto-marked and you can always mark them yourself.",
+        "> [!lede]\n> Forty trainers, ten for each way of revising, plus the question banks. Written answers are typed and auto-marked: you can always change the mark or mark it yourself.",
         dvjs("game", {"strip": True}),
-        "## Chapter trainers · 40 per chapter", dvjs("ctrain", {"hub": True}),
-        "## Review", cards([["Spaced Review", "🧠", "Flashcards and misses, spaced"], ["Mock Exams", "⏱️", "Timed, auto-marked, grade estimate"], ["Redo Mistakes", "🔁", "Everything you got wrong, spaced out"], ["Daily 10", "🌟", "10 questions a day"]]),
-        "## Question banks", cards([["Question Bank", "❓", f"{q:,} exam questions, typed + auto-marked"], ["Chapter Questions", "📝", f"{ng:,} worked problems, auto-marked"], ["Glossary Quiz", "🔤", "Definition → term"]]),
-        "## Endless generators", cards([["All Trainers", "🎯", f"{stats['trainers']} generators, endless questions"]] + [[f"{FIELD[f][1]} Trainers", FIELD[f][3], f"{stats['tr_by_field'].get(f, 0)} trainers"] for f, *_ in FIELDS]),
-        pagefoot()])
+        "## Review", cards([["Spaced Review", "🔁", "Terms, formulas and misses, spaced"], ["Mock Exams", "⏱️", "Timed, auto-marked, grade estimate"], ["Build the Derivation", "✍️", "Put each derivation in order"], ["Redo Mistakes", "♻️", "Everything you got wrong, spaced out"]])]
+    for g, about in GROUPS:
+        parts += [f"## {g}", f"> [!lede]\n> {about}", cards([[page, icon, d] for k, page, icon, d, gg, sc in TRAINERS if gg == g])]
+    parts += ["## Chapter by chapter · 40 per chapter", "> [!lede]\n> Every chapter's Trainers tab has its own 40 quick rounds built from that chapter alone.", dvjs("ctrain", {"hub": True}),
+              "## Endless generators", cards([["All Trainers", "🎯", f"{stats['trainers']} generators, endless questions"]] + [[f"{FIELD[f][1]} Trainers", FIELD[f][3], f"{stats['tr_by_field'].get(f, 0)} trainers"] for f, *_ in FIELDS]),
+              pagefoot()]
+    s = "\n\n".join(parts)
     write("Trainers.md", s + "\n")
     # Look Up
     s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site", "oc-hub"], tags=["oc/hub"]), site("Look Up"), back([["00 Home", "⌂ Home"], [None, "Look Up"]]),
@@ -822,6 +825,65 @@ def spec_data():
     write("_Data/book-spec.json", {"chapters": chs})
 
 # ---------------------------------------------------------------- main
+def tr_chapter(n, defs, eqs):
+    """Everything the 40 trainers need from chapter n, including the AstroPhys-style kinds:
+    why (Q :: A :: key; points), tf (S :: T/F :: reason), derivs (### name, start:, 1. step, goal:), order (### name, - step),
+    oddone (a; b; c; d :: odd :: why), classify (### Title :: c1; c2, then item :: cat), cause (a :: b), mistakes (wrong :: right), teach."""
+    def lines(k):
+        return [l.strip() for l in csec(n, k).split("\n") if l.strip() and not l.strip().startswith("//")]
+    def h3(k):
+        return [(m.group(1).strip(), m.group(2)) for m in re.finditer(r"^### (.+?)\n(.*?)(?=^### |\Z)", csec(n, k), re.S | re.M)]
+    C = {"title": BYN[n]["title"], "field": BYN[n]["field"], "defs": defs, "eqns": eqs, "cards": [(g, a, b) for g, cs in cards_for(n) for a, b in cs]}
+    simple = csec(n, "simple")
+    C["simple"] = simple
+    C["source"] = csec(n, "source")
+    m = re.search(r"> \[!oneline\][^\n]*\n> (.+)", simple)
+    C["oneline"] = strip_md(m.group(1)) if m else ""
+    C["notes"] = []
+    for m in re.finditer(r"^## (.+?)\n(.*?)(?=^## |^> \[!mistake|\Z)", simple, re.S | re.M):
+        bl = [strip_md(l[2:]) for l in m.group(2).splitlines() if l.startswith("- ")]
+        if bl:
+            C["notes"].append((re.sub(r"\s*\(.*?\)\s*$", "", m.group(1).strip()), bl))
+    C["why"] = [(p + [""])[:3] for p in ([x.strip() for x in l.split("::")] for l in lines("why")) if len(p) >= 2]
+    C["tf"] = []
+    for l in lines("tf"):
+        p = [x.strip() for x in l.split("::")]
+        if len(p) >= 2 and p[1][:1].upper() in "TF":
+            C["tf"].append((p[0], p[1][:1].upper() == "T", p[2] if len(p) > 2 else ""))
+    C["derivs"] = []
+    for name, body in h3("derivs"):
+        st = re.search(r"^start:\s*(.+)$", body, re.M)
+        gl = re.search(r"^goal:\s*(.+)$", body, re.M)
+        steps = [re.sub(r"^\d+\.\s*", "", x).strip() for x in body.split("\n") if re.match(r"^\d+\.\s", x.strip())]
+        if len(steps) >= 2:
+            C["derivs"].append({"name": name, "start": st.group(1).strip() if st else "", "goal": gl.group(1).strip() if gl else "", "steps": steps})
+    C["order"] = [(name, [x.strip()[2:].strip() for x in body.split("\n") if x.strip().startswith("- ")]) for name, body in h3("order")]
+    C["order"] = [o for o in C["order"] if len(o[1]) >= 3]
+    C["oddone"] = []
+    for l in lines("oddone"):
+        p = [x.strip() for x in l.split("::")]
+        if len(p) >= 2:
+            its = [x.strip() for x in p[0].split(";") if x.strip()]
+            if p[1] in its and len(its) >= 3:
+                C["oddone"].append((its, p[1], p[2] if len(p) > 2 else ""))
+    C["classify"] = []
+    for name, body in h3("classify"):
+        if "::" not in name:
+            continue
+        t, cats = name.split("::", 1)
+        cats = [x.strip() for x in cats.split(";") if x.strip()]
+        its = [[x.strip() for x in l.split("::", 1)] for l in body.split("\n") if "::" in l]
+        its = [i for i in its if i[1] in cats]
+        if len(its) >= 4:
+            C["classify"].append((t.strip(), cats, its))
+    C["cause"] = [tuple(x.strip() for x in l.split("::", 1)) for l in lines("cause") if "::" in l]
+    C["mistakes"] = [tuple(x.strip() for x in l.split("::", 1)) for l in lines("mistakes") if "::" in l]
+    if not C["mistakes"]:
+        m = re.search(r"> \[!mistake\][^\n]*\n((?:>.*\n?)+)", simple)
+        C["mistakes"] = []
+    C["teach"] = " ".join(lines("teach"))
+    return C
+
 def main():
     # clean generated markdown (keep figures and scripts)
     for p in glob.glob(os.path.join(V, "**", "*.md"), recursive=True):
@@ -829,6 +891,7 @@ def main():
     for p in glob.glob(os.path.join(V, "_Data", "**", "*.json"), recursive=True):
         os.remove(p)
     chapters_json, glossary, qbank, papers = {}, [], [], []
+    TRC = {}
     trainer_map = json.load(open(os.path.join(T, "trainer_map.json"))) if os.path.exists(os.path.join(T, "trainer_map.json")) else {}
     tot_cards = tot_chq = 0
     for c in CHAPTERS:
@@ -842,6 +905,7 @@ def main():
         eqs = eqns_page(n)
         trainers_page(n, trainer_map.get(str(n), []))
         ct_data(n, defs, eqs)
+        TRC[n] = tr_chapter(n, defs, eqs)
         qb = parse_qbank(n)
         # generated multiple-choice and numeric items join the question bank as calc / mcq
         for j, g in enumerate([g for g in GEN if g.get("chapter") == n], 1):
@@ -889,6 +953,24 @@ def main():
     trn = json.load(open(os.path.join(T, "src", "trainers_index.json"))) if os.path.exists(os.path.join(T, "src", "trainers_index.json")) else []
     stats = {"qbank": len(qbank), "cards": tot_cards, "chq": tot_chq, "gloss": len(glossary), "papers": len(papers), "unipapers": len(uni), "minis": 20,
              "trainers": len(trn), "tr_by_field": {f: sum(1 for t in trn if t["field"] == f) for f, *_ in FIELDS}}
+    # the 40 trainers
+    import trdata
+    TR = trdata.build(TRC, qbank, GEN)
+    for k, t in TR.items():
+        write(f"_Data/tr/{k}.json", t)
+    tr_counts = {k: len(t["items"]) for k, t in TR.items()}
+    pool = {"qbank": len(qbank), "chq": tot_chq, "daily": None, "mini": 50, "mock": len(qbank), "paper": len(papers) + len(uni), "srs": len(glossary), "redo": None, "glossary": len(glossary)}
+    write("_Data/trainers.json", [{"k": k, "i": i, "t": page, "p": page, "d": d, "g": g, "n": tr_counts.get(k, pool.get(k))} for k, page, i, d, g, sc in trdata.TRAINERS])
+    for k, page, icon, d, g, sc in trdata.TRAINERS:
+        if sc != "trainer":
+            continue
+        body = "\n\n".join([fm(cssclasses=["oc-wide", "oc-tool", "oc-site"], tags=["oc/study-tools"]), site("Trainers"), back([["00 Home", "⌂ Home"], ["Trainers", "Trainers"], [None, page]]),
+            "> [!subnav]\n> " + TRAINERS_SUB(page if page in ("Build the Derivation", "Numeric Drill") else ("Flip" if page == "Flashcard Flip" else "")), f"# {page}",
+            f"> [!lede]\n> {d} · {tr_counts.get(k, 0):,} in the pool · {g}", callout("about", "How this page works", TR[k]["about"], "-"),
+            dvjs("trainer", {"id": k}), dvjs("keys"), pagefoot(["[[Trainers|← Back to Trainers]]"])])
+        write(f"08 Study Tools/Trainers/{page}.md", body + "\n")
+    stats["tr_counts"] = tr_counts
+    print(json.dumps(tr_counts))
     hubs(stats)
     study_tools()
     lookup_pages()

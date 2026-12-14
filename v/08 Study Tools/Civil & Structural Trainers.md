@@ -12,7 +12,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 ```
 
 > [!subnav]
-> [[Trainers|Overview]] [[Spaced Review|Spaced Review]] [[Mock Exams|Mock Exams]] [[Redo Mistakes|Redo Mistakes]] [[Daily 10|Daily 10]] [[Question Bank|Questions]] [[Chapter Questions|Chapter Qs]] **Generators** [[Glossary Quiz|Glossary]]
+> [[Trainers|Overview]] [[Spaced Review|Spaced Review]] [[Mock Exams|Mock Exams]] [[Build the Derivation|Build the Derivation]] [[Redo Mistakes|Redo Mistakes]] [[Daily 10|Daily 10]] [[Question Bank|Questions]] [[Chapter Questions|Chapter Qs]] [[Numeric Drill|Numeric Drill]] [[Flashcard Flip|Flip]]
 
 # 🏗️ Civil & Structural Trainers
 
