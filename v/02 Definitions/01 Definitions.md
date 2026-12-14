@@ -32,6 +32,60 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
 
+### Time between overhauls (TBO)
+The manufacturer's recommended operating time before an engine should be overhauled.
+
+### Opposed engine
+An engine with cylinders in two horizontal rows on opposite sides of the crankshaft.
+
+### Radial engine
+An engine with cylinders arranged in a circle round a single-throw crankshaft.
+
+### Crankshaft
+The shaft that converts the reciprocating motion of the pistons into rotation.
+
+### Firing order
+The sequence in which the cylinders fire, chosen for smoothness and balanced loading.
+
+### Four-stroke cycle
+The Otto cycle of intake, compression, power and exhaust strokes taking two crankshaft revolutions.
+
+### Valve overlap
+The crank angle during which both intake and exhaust valves are open.
+
+### Indicated horsepower
+Power developed in the cylinders, calculated from the indicated mean effective pressure.
+
+### Brake horsepower
+The useful power delivered to the propeller shaft.
+
+### Friction horsepower
+Power lost to friction and pumping: indicated hp minus brake hp.
+
+### Compression ratio
+The ratio of cylinder volume at BDC to volume at TDC.
+
+### Detonation
+Uncontrolled explosive burning of the remaining charge after normal ignition, causing high pressures and damage.
+
+### Volumetric efficiency
+The ratio of the charge actually taken into a cylinder to its swept volume at ambient conditions.
+
+### Turbojet
+A gas turbine producing all its thrust from the exhaust jet.
+
+### Turbofan
+A gas turbine with a ducted fan, most of whose air bypasses the core.
+
+### Bypass ratio
+The ratio of air mass flowing round the core to that flowing through it.
+
+### Compressor stall
+Disruption of airflow through a compressor when blade angle of attack is too high.
+
+### Brayton cycle
+The constant-pressure thermodynamic cycle of a gas turbine.
+
 ### Abradable strip
 A strip of material in the compressor housing of some axial-flow gas turbine engines. The tip of the compressor blade touches the abradable strip, and wears, or abrades a groove in it. This groove ensures the minimum tip clearance.
 
@@ -191,9 +245,6 @@ Brake mean effective pressure. The average pressure inside the cylinder of a rec
 ### Borescope
 An inspection tool for viewing the inside of a turbine engine without disassembling it. The instrument consists of a light, mirror, and magnifying lens mounted inside a small-diameter tube that is inserted into a turbine engine through borescope inspection ports.
 
-### Brayton cycle
-The constant-pressure cycle of energy transformation used by gas turbine engines. Fuel is sprayed into the air passing through the engine and burned. Heat from the burning air/fuel mixture expands the air and accelerates it as it moves through the engine. The Brayton cycle is an open cycle in that the intake, compression, combustion, expansion, and exhaust events all take place at the same time, but in different locations within the engine.
-
 ### British thermal unit (Btu)
 The basic unit of heat energy in the English system. One Btu is the amount of heat energy needed to raise the temperature of one pound of pure water from 60 ˚F to 61˚F.
 
@@ -208,9 +259,6 @@ An elastic cord made of small strips of rubber encased in a loosely braided clot
 
 ### Burner
 See combustor.
-
-### Bypass ratio
-The ratio of the mass of air moved by the fan to the mass of air moved by the core engine.
 
 ### Cam
 An eccentric, or lobe, on a rotating shaft that changes rotary motion into linear motion. A cam is mounted on the magnet shaft in a magneto to push upward on the insulated breaker point to separate, or open, the points when the magnet is in a particular location.
@@ -349,9 +397,6 @@ A duct that has a decreasing cross section in the direction of flow.
 
 ### Crankcase
 The housing that encloses the crankshaft, camshaft, and many of the accessory drive gears of a reciprocating engine. The cylinders are mounted on the crankcase, and the engine attaches to the airframe by the crankcase.
-
-### Crankshaft
-The central component of a reciprocating engine. This high-strength alloy steel shaft has hardened and polished bearing surfaces that ride in bearings in the crankcase. Offset throws, formed on the crankshaft, have ground and polished surfaces on which the connecting rods ride. The connecting rods change the in-and-out motion of the pistons into rotation of the crankshaft.
 
 ### Creep
 The deformation of a metal part that is continually exposed to high centrifugal loads and temperatures.
@@ -511,9 +556,6 @@ Pulverized wood or cotton fibers mixed with an adhesive. Flock, attached to a wi
 
 ### FMC. Flight management computer
 An electronic flight instrumentation system that enables the flight crew to initiate and implement a given flight plan and monitor its execution.
-
-### Four-stroke cycle
-A constant-volume cycle of energy transformation that has separate strokes for intake, compression, power, and exhaust.
 
 ### Fractional distillation
 Procedure used for separating various components from a physical mixture of liquids. Crude oil is a mixture of many different types of hydrocarbon fuels which can be separated by carefully raising its temperature. The first products to be released, those having the lowest boiling points, are some of the gaseous fuels; next are gasoline, kerosene, diesel fuel, heavy fuel oils, lubricating oils, and finally, tar and asphalt.
@@ -1216,9 +1258,6 @@ Vectoring in forward flight. A method of enhancing the maneuverability of an air
 
 ### Viscosity index improver
 An additive used to produce a multi-viscosity lubricating oil. The polymer additive expands as temperature increases and contracts as temperature decreases. VI improvers cause viscosity to increase as oil heats and decrease as it cools.
-
-### Volumetric efficiency
-The ratio of the volume of the charge of the fuel and air inside the cylinder of a reciprocating engine to the total physical volume of the cylinder.
 
 ### Von Ohain, Dr. Hans Pabst
 The designer and developer of the first turbojet engine to power an airplane. His HeS3b engine was built in Germany by the Heinkel Company and it flew in a Heinkel He178 airplane on August 27, 1939.

@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 10
 page: "paper"
 paper: "ER10"
-marks: 102
+marks: 104
 type: "paper"
 markscheme: "10 Mark Scheme"
 chapters: [10]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/10 Engine Maintenance a
 
 > [!paper] ER10 · EngRev practice paper
 > **Chapter 10: Engine Maintenance and Operation**
-> Time allowed: **2 h 20 min** · Total: **102 marks**
+> Time allowed: **2 h 20 min** · Total: **104 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,21 +40,161 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/10 Engine Maintenance a
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/10 Engine Maintenance and Operation/10 Exam Paper.md", "code": "ER10", "mins": 140, "qs": [[1, 6], [2, 6], [3, 6], [4, 6], [5, 6], [6, 6], [7, 6], [8, 6], [9, 6], [10, 6], [11, 6], [12, 6], [13, 6], [14, 6], [15, 6], [16, 6], [17, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/10 Engine Maintenance and Operation/10 Exam Paper.md", "code": "ER10", "mins": 140, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 7], [15, 6], [16, 6], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 6], [23, 6], [24, 6], [25, 6], [26, 6], [27, 6], [28, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/10 Engine Maintenance and Operation/10 Exam Paper.md", "ms": "01 Chapters/10 Engine Maintenance and Operation/10 Mark Scheme.md", "code": "ER10", "marks": 102})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/10 Engine Maintenance and Operation/10 Exam Paper.md", "ms": "01 Chapters/10 Engine Maintenance and Operation/10 Mark Scheme.md", "code": "ER10", "marks": 104})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
+<span class="xq">1</span> A top overhaul includes work on:
+
+> [!mcq|c2]
+> - **A** crankshaft and camshaft
+> - **B** cylinders, pistons, rings and valves
+> - **C** accessories only
+> - **D** the propeller
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> The correct order in an overhaul is:
+
+> [!mcq|c2]
+> - **A** clean, disassemble, inspect, reassemble
+> - **B** disassemble, visual inspection, clean, structural/dimensional inspection, reassemble
+> - **C** inspect, reassemble, clean
+> - **D** test, disassemble, clean
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> Magnetic particle inspection can be used on:
+
+> [!mcq|c2]
+> - **A** aluminium pistons
+> - **B** steel crankshafts
+> - **C** magnesium cases
+> - **D** composite blades
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> To find a crack in an aluminium cylinder head, a suitable method is:
+
+> [!mcq|c2]
+> - **A** magnetic particle
+> - **B** dye penetrant
+> - **C** weighing
+> - **D** compression test
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> Indentations in a bearing race from impact load are called:
+
+> [!mcq|c2]
+> - **A** galling
+> - **B** brinelling
+> - **C** fretting
+> - **D** scoring
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">6</span> In a differential compression test, air heard at the crankcase breather indicates leaking:
+
+> [!mcq|c2]
+> - **A** exhaust valve
+> - **B** intake valve
+> - **C** piston rings
+> - **D** spark plug
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">7</span> A differential compression test reads 80 psi in and 60 psi in the cylinder. The leakage is:
+
+> [!mcq|c2]
+> - **A** 20%
+> - **B** 25%
+> - **C** 75%
+> - **D** 60%
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">8</span> The piston must be at TDC on the compression stroke during the test because:
+
+> [!mcq|c2]
+> - **A** the valves must be closed and the propeller won't be forced round
+> - **B** it is easier to reach
+> - **C** the spark plug fires
+> - **D** oil must cover the rings
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">9</span> Shock cooling is most likely during:
+
+> [!mcq|c2]
+> - **A** take-off
+> - **B** a steep, power-off descent from high altitude
+> - **C** ground run-up
+> - **D** climb with cowl flaps open
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">10</span> A borescope inspection is used to:
+
+> [!mcq|c2]
+> - **A** measure oil pressure
+> - **B** view internal parts such as turbine blades without disassembly
+> - **C** balance the fan
+> - **D** weigh the engine
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">11</span> Compressor washing mainly restores:
+
+> [!mcq|c2]
+> - **A** oil pressure
+> - **B** compressor efficiency and EGT margin
+> - **C** propeller balance
+> - **D** fuel quantity
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">12</span> Detonation differs from pre-ignition in that detonation:
+
+> [!mcq|c2]
+> - **A** occurs before the spark
+> - **B** is explosive burning of the end gas after normal ignition
+> - **C** happens only in turbines
+> - **D** is harmless
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">13</span> An engine runs rough and a cold cylinder check shows one cylinder much cooler. The most likely cause is:
+
+> [!mcq|c2]
+> - **A** a rich mixture overall
+> - **B** that cylinder is not firing (plug, lead or valve fault)
+> - **C** low oil pressure
+> - **D** a dirty propeller
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
 ## Section B
 
-<span class="xq">1</span> Answer all parts.
+<span class="xq">14</span> Answer all parts.
+
+<span class="xp">(a)</span> Describe how to perform a differential compression test and how to interpret leaks. <span class="xm">[4]</span>
+> [!answerlines|3]
+>
+
+<span class="xp">(b)</span> Compare magnetic particle and dye penetrant inspection. <span class="xm">[3]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">15</span> Answer all parts.
 
 <span class="xp">(a)</span> A round bar of diameter **14 mm** carries a tensile load of **12 kN**. Find the stress. <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -68,7 +208,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">2</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
 
 <span class="xp">(a)</span> A round bar of diameter **21 mm** carries a tensile load of **83 kN**. Find the stress. <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -82,7 +222,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">3</span> Answer all parts.
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> A round bar of diameter **39 mm** carries a tensile load of **112 kN**. Find the stress. <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -96,7 +236,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">4</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> A round bar of diameter **7 mm** carries a tensile load of **37 kN**. Find the stress. <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -110,7 +250,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">5</span> Answer all parts.
+<span class="xq">19</span> Answer all parts.
 
 <span class="xp">(a)</span> A copper bar (E = 120 GPa) is 2000 mm long and is stressed to **49 MPa**. How much does it stretch? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -124,7 +264,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">6</span> Answer all parts.
+<span class="xq">20</span> Answer all parts.
 
 <span class="xp">(a)</span> A copper bar (E = 120 GPa) is 900 mm long and is stressed to **170 MPa**. How much does it stretch? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -138,7 +278,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">7</span> Answer all parts.
+<span class="xq">21</span> Answer all parts.
 
 <span class="xp">(a)</span> A titanium bar (E = 110 GPa) is 2000 mm long and is stressed to **213 MPa**. How much does it stretch? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -152,7 +292,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">8</span> Answer all parts.
+<span class="xq">22</span> Answer all parts.
 
 <span class="xp">(a)</span> A titanium bar (E = 110 GPa) is 300 mm long and is stressed to **140 MPa**. How much does it stretch? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -166,7 +306,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">9</span> Answer all parts.
+<span class="xq">23</span> Answer all parts.
 
 <span class="xp">(a)</span> A tie of area 147 mm² is steel with yield 450 MPa. Using FoS 2, what is the maximum safe load? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -180,7 +320,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">10</span> Answer all parts.
+<span class="xq">24</span> Answer all parts.
 
 <span class="xp">(a)</span> Yield strength 450 MPa, required factor of safety 3. Allowable stress? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -194,7 +334,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">11</span> Answer all parts.
+<span class="xq">25</span> Answer all parts.
 
 <span class="xp">(a)</span> A tie of area 369 mm² is steel with yield 500 MPa. Using FoS 1.5, what is the maximum safe load? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -208,7 +348,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">12</span> Answer all parts.
+<span class="xq">26</span> Answer all parts.
 
 <span class="xp">(a)</span> A tie of area 191 mm² is steel with yield 500 MPa. Using FoS 2, what is the maximum safe load? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -222,7 +362,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">13</span> Answer all parts.
+<span class="xq">27</span> Answer all parts.
 
 <span class="xp">(a)</span> A rectangular beam 80 mm wide and 100 mm deep carries a bending moment of **19.3 kN·m**. Maximum bending stress? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -236,7 +376,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">14</span> Answer all parts.
+<span class="xq">28</span> Answer all parts.
 
 <span class="xp">(a)</span> A rectangular beam 30 mm wide and 220 mm deep carries a bending moment of **25 kN·m**. Maximum bending stress? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -247,47 +387,5 @@ You should spend a maximum of 20 minutes on this section.
 >
 
 <span class="xp">(c)</span> A rectangular beam 120 mm wide and 280 mm deep carries a bending moment of **32.3 kN·m**. Maximum bending stress? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xq">15</span> Answer all parts.
-
-<span class="xp">(a)</span> A rectangular beam 40 mm wide and 180 mm deep carries a bending moment of **5.3 kN·m**. Maximum bending stress? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(b)</span> A rectangular beam 120 mm wide and 290 mm deep carries a bending moment of **6.9 kN·m**. Maximum bending stress? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(c)</span> A rectangular beam 90 mm wide and 250 mm deep carries a bending moment of **27.3 kN·m**. Maximum bending stress? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xq">16</span> Answer all parts.
-
-<span class="xp">(a)</span> A rectangular beam 100 mm wide and 50 mm deep carries a bending moment of **26.8 kN·m**. Maximum bending stress? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(b)</span> A rectangular beam 30 mm wide and 220 mm deep carries a bending moment of **27 kN·m**. Maximum bending stress? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(c)</span> A rectangular beam 110 mm wide and 130 mm deep carries a bending moment of **25.8 kN·m**. Maximum bending stress? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xq">17</span> Answer all parts.
-
-<span class="xp">(a)</span> Find I for a tube, outside diameter 40 mm, inside diameter 22 mm. <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(b)</span> Find I about the horizontal centroidal axis of a rectangle 180 mm wide, 150 mm deep. <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(c)</span> Find I for a tube, outside diameter 60 mm, inside diameter 52 mm. <span class="xm">[2]</span>
 > [!answerlines|3]
 >

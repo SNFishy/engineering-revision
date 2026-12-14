@@ -32,6 +32,33 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
 
+### Fire zone
+A region of an engine installation with its own detection and extinguishing provisions.
+
+### Thermal switch
+A detector that closes a circuit when a set temperature is reached.
+
+### Thermocouple detector
+A fire detector responding to the rate of temperature rise.
+
+### Continuous-loop detector
+A tube detector whose resistance falls (or pressure rises) when heated anywhere along its length.
+
+### HRD bottle
+A high-rate-discharge fire extinguisher container.
+
+### Squib
+An electrically fired explosive cartridge that opens a fire bottle.
+
+### Fire handle
+The cockpit control that isolates the engine and discharges the extinguisher.
+
+### Halon 1301
+A gaseous fire-extinguishing agent widely used in aircraft, now being replaced.
+
+### Discharge indicator
+A red or yellow disc showing that a fire bottle has been discharged.
+
 ### APU
 Auxiliary power unit. A small turbineor reciprocatingengine-powered generator, hydraulic pump, and air pump. APUs are installed in the aircraft and are used to supply electrical power, air, and hydraulic pressure when the main engines are not running.
 

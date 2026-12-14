@@ -32,4 +32,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Bottle pressure check (ideal gas trend)
+$$\frac{p_1}{T_1} = \frac{p_2}{T_2}$$
+where absolute temperatures.
+Use to see why bottle pressure limits depend on temperature.

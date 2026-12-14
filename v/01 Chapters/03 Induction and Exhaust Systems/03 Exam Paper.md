@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 3
 page: "paper"
 paper: "ER03"
-marks: 96
+marks: 103
 type: "paper"
 markscheme: "03 Mark Scheme"
 chapters: [3]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/03 Induction and Exhaus
 
 > [!paper] ER03 · EngRev practice paper
 > **Chapter 3: Induction and Exhaust Systems**
-> Time allowed: **2 h 10 min** · Total: **96 marks**
+> Time allowed: **2 h 20 min** · Total: **103 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,21 +40,161 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/03 Induction and Exhaus
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/03 Induction and Exhaust Systems/03 Exam Paper.md", "code": "ER03", "mins": 130, "qs": [[1, 6], [2, 6], [3, 6], [4, 6], [5, 6], [6, 6], [7, 6], [8, 6], [9, 6], [10, 6], [11, 6], [12, 6], [13, 6], [14, 6], [15, 6], [16, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/03 Induction and Exhaust Systems/03 Exam Paper.md", "code": "ER03", "mins": 140, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 6], [15, 6], [16, 6], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 6], [23, 6], [24, 6], [25, 6], [26, 6], [27, 6], [28, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/03 Induction and Exhaust Systems/03 Exam Paper.md", "ms": "01 Chapters/03 Induction and Exhaust Systems/03 Mark Scheme.md", "code": "ER03", "marks": 96})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/03 Induction and Exhaust Systems/03 Exam Paper.md", "ms": "01 Chapters/03 Induction and Exhaust Systems/03 Mark Scheme.md", "code": "ER03", "marks": 103})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
+<span class="xq">1</span> A turbocharger is driven by:
+
+> [!mcq|c2]
+> - **A** the crankshaft through gears
+> - **B** an exhaust-gas turbine
+> - **C** an electric motor
+> - **D** ram air
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> To increase turbocharger boost, the wastegate is:
+
+> [!mcq|c2]
+> - **A** opened
+> - **B** closed
+> - **C** removed
+> - **D** bypassed
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> An intercooler is fitted to:
+
+> [!mcq|c2]
+> - **A** heat the induction air
+> - **B** cool compressed air, raising its density
+> - **C** filter the air
+> - **D** control the wastegate
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> Critical altitude for a turbocharged engine is where:
+
+> [!mcq|c2]
+> - **A** the engine stops
+> - **B** the turbocharger can no longer maintain rated manifold pressure
+> - **C** the wastegate first closes
+> - **D** the propeller stalls
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> A subsonic turbine engine inlet is usually:
+
+> [!mcq|c2]
+> - **A** convergent
+> - **B** divergent
+> - **C** straight
+> - **D** variable only
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">6</span> Supersonic inlets slow the airflow to subsonic speed using:
+
+> [!mcq|c2]
+> - **A** fans
+> - **B** shock waves
+> - **C** bleed air only
+> - **D** inertial separators
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">7</span> An inertial separator protects the engine by:
+
+> [!mcq|c2]
+> - **A** heating the air
+> - **B** making heavy particles carry on past the inlet as the air turns sharply
+> - **C** filtering with paper elements
+> - **D** closing the inlet
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">8</span> A crack in an exhaust heat exchanger is dangerous because:
+
+> [!mcq|c2]
+> - **A** it reduces power
+> - **B** carbon monoxide can enter the cabin
+> - **C** it causes icing
+> - **D** it increases noise only
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">9</span> Thrust reversers are used to:
+
+> [!mcq|c2]
+> - **A** increase take-off thrust
+> - **B** slow the aircraft after landing
+> - **C** cool the engine
+> - **D** reduce noise in cruise
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">10</span> Afterburning increases thrust by:
+
+> [!mcq|c2]
+> - **A** speeding up the compressor
+> - **B** burning extra fuel in the exhaust stream
+> - **C** adding water injection
+> - **D** closing the nozzle
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">11</span> High-bypass turbofans are quieter mainly because:
+
+> [!mcq|c2]
+> - **A** they burn less fuel
+> - **B** their exhaust velocity is lower
+> - **C** they have no compressor
+> - **D** they use afterburners
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">12</span> NOx emissions are highest when combustion temperatures are:
+
+> [!mcq|c2]
+> - **A** low
+> - **B** high
+> - **C** at idle only
+> - **D** unaffected
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">13</span> Why does a non-turbocharged engine lose power as altitude increases?
+
+> [!mcq|c2]
+> - **A** The fuel is colder
+> - **B** Air density falls, so less mass of air (and fuel) is burnt per cycle
+> - **C** The propeller slips more
+> - **D** Oil pressure drops
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
 ## Section B
 
-<span class="xq">1</span> Answer all parts.
+<span class="xq">14</span> Answer all parts.
+
+<span class="xp">(a)</span> Explain how a turbocharger allows an engine to maintain power at altitude. <span class="xm">[3]</span>
+> [!answerlines|3]
+>
+
+<span class="xp">(b)</span> Describe how a cascade-type thrust reverser on a turbofan works. <span class="xm">[3]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">15</span> Answer all parts.
 
 <span class="xp">(a)</span> A brass bar (α = 19×10⁻⁶ /°C, E = 100 GPa) is fixed between rigid walls and heated by 65 °C. What stress develops? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -68,7 +208,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">2</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
 
 <span class="xp">(a)</span> A aluminium bar (α = 23×10⁻⁶ /°C, E = 70 GPa) is fixed between rigid walls and heated by 25 °C. What stress develops? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -82,7 +222,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">3</span> Answer all parts.
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> A aluminium rod (α = 23×10⁻⁶ /°C) of length 5.1 m warms by 91 °C. Free expansion? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -96,7 +236,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">4</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> A aluminium rod (α = 23×10⁻⁶ /°C) of length 6.4 m warms by 78 °C. Free expansion? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -110,7 +250,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">5</span> Answer all parts.
+<span class="xq">19</span> Answer all parts.
 
 <span class="xp">(a)</span> A gas at 106 kPa, 2.3 L and 280 K is changed to 0.5 L and 600 K. New pressure? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -124,7 +264,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">6</span> Answer all parts.
+<span class="xq">20</span> Answer all parts.
 
 <span class="xp">(a)</span> A gas at 254 kPa, 1.7 L and 297 K is changed to 1.8 L and 502 K. New pressure? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -138,7 +278,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">7</span> Answer all parts.
+<span class="xq">21</span> Answer all parts.
 
 <span class="xp">(a)</span> A gas at 237 kPa, 4.3 L and 303 K is changed to 3.6 L and 434 K. New pressure? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -152,7 +292,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">8</span> Answer all parts.
+<span class="xq">22</span> Answer all parts.
 
 <span class="xp">(a)</span> A gas at 365 kPa, 4.8 L and 298 K is changed to 4.7 L and 658 K. New pressure? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -166,7 +306,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">9</span> Answer all parts.
+<span class="xq">23</span> Answer all parts.
 
 <span class="xp">(a)</span> Water flows at 0.9 m/s in a 100 mm pipe that narrows to 20 mm. Speed in the narrow part? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -180,7 +320,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">10</span> Answer all parts.
+<span class="xq">24</span> Answer all parts.
 
 <span class="xp">(a)</span> Water flows at 2.8 m/s in a 120 mm pipe that narrows to 25 mm. Speed in the narrow part? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -194,7 +334,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">11</span> Answer all parts.
+<span class="xq">25</span> Answer all parts.
 
 <span class="xp">(a)</span> Water flows at 3.1 m/s in a 60 mm pipe that narrows to 40 mm. Speed in the narrow part? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -208,7 +348,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">12</span> Answer all parts.
+<span class="xq">26</span> Answer all parts.
 
 <span class="xp">(a)</span> Water flows at 3.3 m/s in a 290 mm pipe that narrows to 70 mm. Speed in the narrow part? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -222,7 +362,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">13</span> Answer all parts.
+<span class="xq">27</span> Answer all parts.
 
 <span class="xp">(a)</span> Speed of sound in air at -33 °C? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -236,7 +376,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">14</span> Answer all parts.
+<span class="xq">28</span> Answer all parts.
 
 <span class="xp">(a)</span> Speed of sound in air at -13 °C? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -247,33 +387,5 @@ You should spend a maximum of 20 minutes on this section.
 >
 
 <span class="xp">(c)</span> Speed of sound in air at -5 °C? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xq">15</span> Answer all parts.
-
-<span class="xp">(a)</span> An aircraft flies at 313 m/s where the air is 9 °C. Mach number? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(b)</span> An aircraft flies at 127 m/s where the air is -35 °C. Mach number? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(c)</span> Speed of sound in air at -43 °C? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xq">16</span> Answer all parts.
-
-<span class="xp">(a)</span> Speed of sound in air at 18 °C? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(b)</span> Speed of sound in air at 14 °C? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(c)</span> Speed of sound in air at 0 °C? <span class="xm">[2]</span>
 > [!answerlines|3]
 >

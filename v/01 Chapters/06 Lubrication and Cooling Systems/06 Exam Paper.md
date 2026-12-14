@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 6
 page: "paper"
 paper: "ER06"
-marks: 67
+marks: 85
 type: "paper"
 markscheme: "06 Mark Scheme"
 chapters: [6]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/06 Lubrication and Cool
 
 > [!paper] ER06 · EngRev practice paper
 > **Chapter 6: Lubrication and Cooling Systems**
-> Time allowed: **1 h 30 min** · Total: **67 marks**
+> Time allowed: **1 h 55 min** · Total: **85 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,19 +40,139 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/06 Lubrication and Cool
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/06 Lubrication and Cooling Systems/06 Exam Paper.md", "code": "ER06", "mins": 90, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 6], [7, 6], [8, 6], [9, 6], [10, 6], [11, 6], [12, 6], [13, 6], [14, 6], [15, 6], [16, 2]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/06 Lubrication and Cooling Systems/06 Exam Paper.md", "code": "ER06", "mins": 115, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 1], [15, 1], [16, 8], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 6], [23, 6], [24, 6], [25, 6], [26, 6], [27, 2]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/06 Lubrication and Cooling Systems/06 Exam Paper.md", "ms": "01 Chapters/06 Lubrication and Cooling Systems/06 Mark Scheme.md", "code": "ER06", "marks": 67})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/06 Lubrication and Cooling Systems/06 Exam Paper.md", "ms": "01 Chapters/06 Lubrication and Cooling Systems/06 Mark Scheme.md", "code": "ER06", "marks": 85})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> In a dry-sump engine the oil is stored…
+<span class="xq">1</span> Which is NOT a function of engine oil?
+
+> [!mcq|c2]
+> - **A** Cooling
+> - **B** Sealing
+> - **C** Increasing compression ratio
+> - **D** Cleaning
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> An oil with a high viscosity index:
+
+> [!mcq|c2]
+> - **A** thickens a lot when cold
+> - **B** changes viscosity little with temperature
+> - **C** has a low flash point
+> - **D** is only used in turbines
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> In a dry-sump system, the scavenge pump has a greater capacity than the pressure pump because:
+
+> [!mcq|c2]
+> - **A** scavenge oil is cooler
+> - **B** returning oil is foamy and expanded and the sump must be kept empty
+> - **C** it also pumps fuel
+> - **D** it drives the oil cooler
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> The purpose of the oil filter bypass valve is to:
+
+> [!mcq|c2]
+> - **A** increase filtration
+> - **B** keep oil flowing if the filter becomes clogged
+> - **C** reduce oil temperature
+> - **D** relieve excess pressure to the tank
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> A vernatherm valve:
+
+> [!mcq|c2]
+> - **A** controls oil pressure
+> - **B** directs oil round or through the cooler according to temperature
+> - **C** measures oil quantity
+> - **D** drains the sump
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">6</span> Most light aircraft flat engines use:
+
+> [!mcq|c2]
+> - **A** dry-sump systems
+> - **B** wet-sump systems
+> - **C** total-loss systems
+> - **D** splash-only systems
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">7</span> Cutting open an oil filter at an oil change is done to:
+
+> [!mcq|c2]
+> - **A** reuse the filter
+> - **B** inspect for metal particles that indicate wear
+> - **C** check viscosity
+> - **D** measure flash point
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">8</span> Turbine engines use synthetic oils mainly because they:
+
+> [!mcq|c2]
+> - **A** are cheaper
+> - **B** stay stable at high temperatures with low volatility
+> - **C** are thicker
+> - **D** do not need filtering
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">9</span> A chip detector warns of:
+
+> [!mcq|c2]
+> - **A** low oil pressure
+> - **B** ferrous metal particles from bearing or gear wear
+> - **C** water in the oil
+> - **D** high oil temperature
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">10</span> In a fuel-oil heat exchanger:
+
+> [!mcq|c2]
+> - **A** fuel cools and oil warms
+> - **B** oil cools and fuel warms
+> - **C** both cool
+> - **D** both warm
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">11</span> Cowl flaps should normally be:
+
+> [!mcq|c2]
+> - **A** closed for ground running
+> - **B** open for ground running and climb
+> - **C** closed for take-off
+> - **D** always open in cruise
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">12</span> Roughly what proportion of compressor airflow in a turbine is used for cooling and dilution rather than combustion?
+
+> [!mcq|c2]
+> - **A** 5%
+> - **B** 25%
+> - **C** About 75%
+> - **D** 100%
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">13</span> In a dry-sump engine the oil is stored…
 
 > [!mcq|c2]
 > - **A** In a separate tank
@@ -62,7 +182,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Cylinder head temperature is mainly controlled by…
+<span class="xq">14</span> Cylinder head temperature is mainly controlled by…
 
 > [!mcq|c2]
 > - **A** Cowl flaps and airflow
@@ -72,7 +192,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> The oil system can carry away up to what share of the engine's waste heat?
+<span class="xq">15</span> The oil system can carry away up to what share of the engine's waste heat?
 
 > [!mcq|c2]
 > - **A** About 50%
@@ -82,29 +202,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> A scavenge pump in a dry-sump system…
-
-> [!mcq|c2]
-> - **A** Returns oil from the engine to the tank
-> - **B** Feeds oil to the bearings at high pressure
-> - **C** Pumps fuel
-> - **D** Cools the cylinders
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">5</span> Which property describes an oil's resistance to flow?
-
-> [!mcq|c2]
-> - **A** Viscosity
-> - **B** Flash point
-> - **C** Pour point
-> - **D** Density
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
 ## Section B
 
-<span class="xq">6</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
+
+<span class="xp">(a)</span> An oil cooler must remove 18 kW. Oil (cp = 2.0 kJ/kg·K) cools by 15 K across it. Calculate the oil mass flow. <span class="xm">[2]</span>
+> [!answerlines|3]
+>
+
+<span class="xp">(b)</span> Compare wet-sump and dry-sump lubrication systems, giving one advantage of each. <span class="xm">[4]</span>
+> [!answerlines|3]
+>
+
+<span class="xp">(c)</span> Explain the purpose of spectrometric oil analysis. <span class="xm">[2]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> A aluminium rod (α = 23×10⁻⁶ /°C) of length 11 m warms by 20 °C. Free expansion? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -118,7 +232,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">7</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> A aluminium rod (α = 23×10⁻⁶ /°C) of length 11.5 m warms by 36 °C. Free expansion? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -132,7 +246,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">8</span> Answer all parts.
+<span class="xq">19</span> Answer all parts.
 
 <span class="xp">(a)</span> A steel bar (α = 12×10⁻⁶ /°C, E = 200 GPa) is fixed between rigid walls and heated by 87 °C. What stress develops? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -146,7 +260,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">9</span> Answer all parts.
+<span class="xq">20</span> Answer all parts.
 
 <span class="xp">(a)</span> A aluminium rod (α = 23×10⁻⁶ /°C) of length 15.5 m warms by 68 °C. Free expansion? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -160,7 +274,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">10</span> Answer all parts.
+<span class="xq">21</span> Answer all parts.
 
 <span class="xp">(a)</span> Gauge pressure at a depth of 30.3 m in mercury (ρ = 13600 kg/m³)? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -174,7 +288,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">11</span> Answer all parts.
+<span class="xq">22</span> Answer all parts.
 
 <span class="xp">(a)</span> Absolute pressure at 29.9 m depth in water (ρ = 1000 kg/m³), atmospheric 101.3 kPa? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -188,7 +302,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">12</span> Answer all parts.
+<span class="xq">23</span> Answer all parts.
 
 <span class="xp">(a)</span> Gauge pressure at a depth of 35.8 m in sea water (ρ = 1025 kg/m³)? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -202,7 +316,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">13</span> Answer all parts.
+<span class="xq">24</span> Answer all parts.
 
 <span class="xp">(a)</span> Gauge pressure at a depth of 25.5 m in water (ρ = 1000 kg/m³)? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -216,7 +330,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">14</span> Answer all parts.
+<span class="xq">25</span> Answer all parts.
 
 <span class="xp">(a)</span> An engine delivers 297 hp of brake power at a thermal efficiency of 30%. How much power is wasted as heat? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -230,7 +344,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">15</span> Answer all parts.
+<span class="xq">26</span> Answer all parts.
 
 <span class="xp">(a)</span> An engine delivers 387 hp of brake power at a thermal efficiency of 28.000000000000004%. How much power is wasted as heat? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -244,7 +358,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">16</span> Answer all parts.
+<span class="xq">27</span> Answer all parts.
 
 <span class="xp">(a)</span> An engine delivers 314 hp of brake power at a thermal efficiency of 28.000000000000004%. How much power is wasted as heat? <span class="xm">[2]</span>
 > [!answerlines|3]

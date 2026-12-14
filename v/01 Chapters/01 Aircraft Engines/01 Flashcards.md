@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 1 · Aircraft Engines · Flashcards
 
 > [!lede]
-> 407 flashcards for chapter 1. Rate each card and it comes back when it is due.
+> 465 flashcards for chapter 1. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -28,6 +28,54 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## Requirements and types
+#flashcards/oc/ch01/requirements-and-types
+Name four key requirements of an aircraft engine.::Reliability, high power-to-weight ratio, fuel economy, durability (also compactness and ease of maintenance).
+What does TBO stand for?::Time between overhauls.
+Most common engine layout in light aircraft?::Horizontally opposed (flat) air-cooled engine.
+Why do radial engines have an odd number of cylinders per row?::So the every-other-cylinder firing order gives evenly spaced power strokes.
+What type of connecting rod do radials use?::A master rod with articulating rods.
+What type of rod assembly do V engines use?::Fork-and-blade rods.
+
+## Reciprocating parts
+#flashcards/oc/ch01/reciprocating-parts
+What does the crankcase do?::Supports the crankshaft and bearings, carries the cylinders and takes thrust and torque loads.
+Name the parts of a crankshaft.::Main journals, crankpins and crank cheeks (with counterweights).
+What are dynamic dampers for?::Reducing torsional vibration of the crankshaft.
+What do compression rings do?::Seal the combustion gases in the cylinder.
+What do oil control rings do?::Regulate the oil film on the cylinder wall.
+Why are some exhaust valves sodium-filled?::Molten sodium carries heat from the valve head to the stem.
+What opens the valves in an opposed engine?::A camshaft acting through tappets/lifters, pushrods and rocker arms.
+Firing order of a typical flat four?::1-3-2-4.
+Firing order of a nine-cylinder radial?::1-3-5-7-9-2-4-6-8.
+Why use propeller reduction gearing?::To let the engine run fast while keeping propeller tips below sonic speed.
+
+## Cycles and power
+#flashcards/oc/ch01/cycles-and-power
+Four strokes in order?::Intake, compression, power, exhaust.
+How many crankshaft revolutions per four-stroke cycle?::Two.
+What is valve overlap?::The period when intake and exhaust valves are both open near TDC.
+State the PLANK formula.::ihp = PLANK/33 000.
+What is N in PLANK for a four-stroke?::Power strokes per minute per cylinder = rpm/2.
+Define brake horsepower.::The power actually delivered at the propeller shaft.
+Friction horsepower?::ihp − bhp.
+Define compression ratio.::Total cylinder volume (BDC) ÷ clearance volume (TDC).
+What limits compression ratio?::Detonation (and fuel octane).
+What is volumetric efficiency?::Actual charge drawn in ÷ the cylinder's swept volume at ambient conditions.
+
+## Gas turbines
+#flashcards/oc/ch01/gas-turbines
+Four types of gas turbine engine?::Turbojet, turbofan, turboprop, turboshaft.
+What is bypass ratio?::Mass of air bypassing the core ÷ mass of air through the core.
+Two compressor types?::Centrifugal and axial-flow.
+Three combustion chamber types?::Can, can-annular and annular.
+What is a compressor stall?::Breakdown of airflow when compressor blades meet the air at too high an angle of attack.
+Name the thermodynamic cycle of a gas turbine.::The Brayton (constant-pressure) cycle.
+Basic thrust equation?::F = (Wa/g)(V2 − V1): mass flow × velocity change.
+Effect of high air temperature on thrust?::Thrust falls (lower air density).
+What does the diffuser do?::Slows the compressor air and raises its pressure before the combustor.
+What do labyrinth seals do?::Restrict oil and air leakage past rotating shafts without contact.
 
 ## Glossary (FAA handbook)
 #flashcards/oc/ch01/glossary-faa-handbook
@@ -438,6 +486,34 @@ What is meant by “Windmilling propeller” (FAA glossary)?::A propeller that i
 What is meant by “Work” (FAA glossary)?::The product of a force times the distance the force is moved.
 What is meant by “Yaw” (FAA glossary)?::Rotation of an aircraft about its vertical axis.
 What is meant by “Zero-lash valve lifter” (FAA glossary)?::A hydraulic valve lifter that maintains zero clearance in the valve actuating mechanism.
+
+## Definitions
+#flashcards/oc/ch01/definitions
+Define: Time between overhauls (TBO)::The manufacturer's recommended operating time before an engine should be overhauled.
+Define: Opposed engine::An engine with cylinders in two horizontal rows on opposite sides of the crankshaft.
+Define: Radial engine::An engine with cylinders arranged in a circle round a single-throw crankshaft.
+Define: Crankshaft::The shaft that converts the reciprocating motion of the pistons into rotation.
+Define: Firing order::The sequence in which the cylinders fire, chosen for smoothness and balanced loading.
+Define: Four-stroke cycle::The Otto cycle of intake, compression, power and exhaust strokes taking two crankshaft revolutions.
+Define: Valve overlap::The crank angle during which both intake and exhaust valves are open.
+Define: Indicated horsepower::Power developed in the cylinders, calculated from the indicated mean effective pressure.
+Define: Brake horsepower::The useful power delivered to the propeller shaft.
+Define: Friction horsepower::Power lost to friction and pumping: indicated hp minus brake hp.
+Define: Compression ratio::The ratio of cylinder volume at BDC to volume at TDC.
+Define: Detonation::Uncontrolled explosive burning of the remaining charge after normal ignition, causing high pressures and damage.
+Define: Volumetric efficiency::The ratio of the charge actually taken into a cylinder to its swept volume at ambient conditions.
+Define: Turbojet::A gas turbine producing all its thrust from the exhaust jet.
+Define: Turbofan::A gas turbine with a ducted fan, most of whose air bypasses the core.
+Define: Bypass ratio::The ratio of air mass flowing round the core to that flowing through it.
+Define: Compressor stall::Disruption of airflow through a compressor when blade angle of attack is too high.
+Define: Brayton cycle::The constant-pressure thermodynamic cycle of a gas turbine.
+
+## Equations
+#flashcards/oc/ch01/equations
+Write the equation: PLANK formula::$$\text{ihp} = \frac{P\,L\,A\,N\,K}{33\,000}$$
+Write the equation: Compression ratio::$$CR = \frac{V_{swept} + V_{clearance}}{V_{clearance}}$$
+Write the equation: Mechanical efficiency::$$\eta_m = \frac{\text{bhp}}{\text{ihp}}$$
+Write the equation: Gas turbine thrust::$$F = \frac{W_a}{g}\,(V_2 - V_1)$$
 
 > [!pagefoot]
 > [[01 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

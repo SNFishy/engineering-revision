@@ -32,11 +32,41 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
 
-### Absolute pressure
-Pressure referenced from zero pressure or a vacuum.
+### Supercharger
+An engine-driven compressor that increases the pressure of the induction air.
+
+### Turbocharger
+A compressor driven by an exhaust-gas turbine to increase induction air pressure.
+
+### Manifold pressure
+The absolute pressure in the intake manifold, used to indicate power in piston engines.
+
+### Wastegate
+A valve that bypasses exhaust gas around a turbocharger turbine to control boost.
+
+### Overboost
+Manifold pressure exceeding the engine's limit.
+
+### Intercooler
+A heat exchanger that cools compressed induction air.
+
+### Critical altitude
+The highest altitude at which rated manifold pressure can be maintained.
+
+### Inertial separator
+An inlet system that removes particles by sudden changes in airflow direction.
+
+### Thrust reverser
+A device that redirects engine flow forward to provide braking.
 
 ### Afterburner
-A component in the exhaust system of a turbojet or turbofan engine used to increase the thrust for takeoff and for special flight conditions. Since much of the air passing through a gas turbine engine is used only for cooling, it still contains a great deal of oxygen. Fuel is sprayed into the hot, oxygen-rich exhaust in the afterburner, where it is ignited and burned to produce additional thrust.
+A section behind the turbine where extra fuel is burned to increase thrust.
+
+### Foreign object damage (FOD)
+Damage caused by objects ingested into an engine.
+
+### Absolute pressure
+Pressure referenced from zero pressure or a vacuum.
 
 ### Augmentor tube
 A long, specially shaped stainless steel tube mounted around the exhaust tail pipe of a reciprocating engine. As exhaust gases flow through the augmentor tube, they produce a low pressure in the engine compartment that draws in cooling air through the cylinder fins.
@@ -56,9 +86,6 @@ The solid carbon residue left when all volatile parts of a mineral oil have been
 ### Collector ring
 A ring made of thin corrosion-resistant steel tubing that encircles a radial engine and collects exhaust gases from each cylinder. The ring ends with a connection to the exhaust tail pipe.
 
-### Critical altitude
-The altitude above which a reciprocating engine will no longer produce its rated horsepower with its throttle wide open.
-
 ### Divergent duct
 A duct that has an increased cross-sectional area in the direction of flow.
 
@@ -68,9 +95,6 @@ The opening at the rear of the exhaust pipe.
 ### Mach number
 The ratio of the speed of an object through the air to the speed of sound under the same atmospheric conditions. An object traveling at the speed of sound is traveling at Mach one (M1.0).
 
-### Overboost
-A condition of excessive manifold pressure in a reciprocating engine. Overboosting occurs when the supercharger is operated at too high a speed.
-
 ### Pressure altitude
 The altitude in standard atmosphere at which the pressure is the same as the existing pressure.
 
@@ -79,12 +103,6 @@ The pressure of an unmoving fluid.
 
 ### Supercharged engine
 A reciprocating engine that uses a mechanically driven compressor to increase the air pressure before it enters the engine cylinders.
-
-### Supercharger
-An air compressor used to increase the pressure of the air being taken into the cylinders of a reciprocating engine.
-
-### Turbocharger
-An exhaust-driven air compressor used to increase the power of a reciprocating engine. A turbocharger uses a small radial inflow turbine in the exhaust system to drive a centrifugal-type air compressor on the turbine shaft. The compressed air is directed into the engine cylinders to increase power.
 
 ### Turbosupercharger
 A centrifugal air compressor driven by exhaust gases flowing through a turbine. The compressed air is used to increase the power produced by a reciprocating engine at altitude.

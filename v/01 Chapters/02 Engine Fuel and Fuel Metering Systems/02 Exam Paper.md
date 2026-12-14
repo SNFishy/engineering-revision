@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 2
 page: "paper"
 paper: "ER02"
-marks: 105
+marks: 100
 type: "paper"
 markscheme: "02 Mark Scheme"
 chapters: [2]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/02 Engine Fuel and Fuel
 
 > [!paper] ER02 · EngRev practice paper
 > **Chapter 2: Engine Fuel and Fuel Metering Systems**
-> Time allowed: **2 h 20 min** · Total: **105 marks**
+> Time allowed: **2 h 15 min** · Total: **100 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,19 +40,149 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/02 Engine Fuel and Fuel
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/02 Engine Fuel and Fuel Metering Systems/02 Exam Paper.md", "code": "ER02", "mins": 140, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 1], [15, 1], [16, 6], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 6], [23, 6], [24, 6], [25, 6], [26, 6], [27, 6], [28, 6], [29, 6], [30, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/02 Engine Fuel and Fuel Metering Systems/02 Exam Paper.md", "code": "ER02", "mins": 135, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 1], [15, 1], [16, 7], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 6], [23, 6], [24, 6], [25, 6], [26, 6], [27, 6], [28, 6], [29, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/02 Engine Fuel and Fuel Metering Systems/02 Exam Paper.md", "ms": "01 Chapters/02 Engine Fuel and Fuel Metering Systems/02 Mark Scheme.md", "code": "ER02", "marks": 105})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/02 Engine Fuel and Fuel Metering Systems/02 Exam Paper.md", "ms": "01 Chapters/02 Engine Fuel and Fuel Metering Systems/02 Mark Scheme.md", "code": "ER02", "marks": 100})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> oil (ρ = 900, μ = 0.1 Pa·s) flows at 0.21 m/s in a 163 mm pipe. What is the flow regime?
+<span class="xq">1</span> A carburettor venturi draws fuel because:
+
+> [!mcq|c2]
+> - **A** air pressure rises in the throat
+> - **B** air speeds up and pressure falls in the throat
+> - **C** the fuel pump pushes fuel in
+> - **D** gravity alone is enough
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> The chemically correct fuel/air ratio by weight is about:
+
+> [!mcq|c2]
+> - **A** 0.0067
+> - **B** 0.067
+> - **C** 0.67
+> - **D** 0.15
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> As an aircraft climbs without adjusting the mixture, the mixture becomes:
+
+> [!mcq|c2]
+> - **A** leaner
+> - **B** richer
+> - **C** unchanged
+> - **D** chemically correct
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> Carburettor ice can form at outside air temperatures up to about:
+
+> [!mcq|c2]
+> - **A** −10 °C
+> - **B** 0 °C
+> - **C** +20 °C or more in humid air
+> - **D** only below −20 °C
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> Applying carburettor heat:
+
+> [!mcq|c2]
+> - **A** leans the mixture and raises power
+> - **B** richens the mixture and slightly reduces power
+> - **C** has no effect on mixture
+> - **D** stops the engine
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">6</span> The accelerating pump in a carburettor:
+
+> [!mcq|c2]
+> - **A** enriches the mixture at high power
+> - **B** provides extra fuel when the throttle is opened suddenly
+> - **C** shuts off fuel at idle
+> - **D** prevents icing
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">7</span> The economizer system:
+
+> [!mcq|c2]
+> - **A** leans the mixture at cruise
+> - **B** enriches the mixture at high power settings
+> - **C** controls idle speed
+> - **D** primes the engine
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">8</span> Vapour lock is caused by:
+
+> [!mcq|c2]
+> - **A** water in the fuel
+> - **B** fuel vaporising in the lines
+> - **C** a blocked air filter
+> - **D** excessive fuel pressure
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">9</span> A key advantage of fuel injection over a float carburettor is:
+
+> [!mcq|c2]
+> - **A** simpler hot starting
+> - **B** freedom from carburettor icing and better fuel distribution
+> - **C** no need for a fuel pump
+> - **D** lower cost
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">10</span> Turbine engine fuel heaters are fitted to:
+
+> [!mcq|c2]
+> - **A** improve combustion
+> - **B** prevent ice crystals blocking fuel filters
+> - **C** warm the oil
+> - **D** reduce fuel density
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">11</span> A duplex fuel nozzle has:
+
+> [!mcq|c2]
+> - **A** one orifice
+> - **B** primary and secondary orifices for good atomisation across the flow range
+> - **C** two separate fuel pumps
+> - **D** no spray pattern
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">12</span> An automatic mixture control senses air density using:
+
+> [!mcq|c2]
+> - **A** a thermocouple
+> - **B** an aneroid bellows
+> - **C** a float
+> - **D** a venturi
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">13</span> The main purpose of a turbine fuel control unit is to:
+
+> [!mcq|c2]
+> - **A** pump fuel to the tanks
+> - **B** schedule fuel flow so the engine accelerates without over-temperature, stall or flame-out
+> - **C** measure fuel quantity
+> - **D** heat the fuel
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">14</span> oil (ρ = 900, μ = 0.1 Pa·s) flows at 0.21 m/s in a 163 mm pipe. What is the flow regime?
 
 > [!mcq|c2]
 > - **A** Laminar
@@ -61,142 +191,28 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> air (ρ = 1.2, μ = 0.000018 Pa·s) flows at 4.05 m/s in a 235 mm pipe. What is the flow regime?
+<span class="xq">15</span> air (ρ = 1.2, μ = 0.000018 Pa·s) flows at 4.05 m/s in a 235 mm pipe. What is the flow regime?
 
 > [!mcq|c2]
 > - **A** Laminar
 > - **B** Transitional
 > - **C** Turbulent
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">3</span> water (ρ = 1000, μ = 0.001 Pa·s) flows at 1.77 m/s in a 137 mm pipe. What is the flow regime?
-
-> [!mcq|c2]
-> - **A** Laminar
-> - **B** Transitional
-> - **C** Turbulent
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">4</span> oil (ρ = 900, μ = 0.1 Pa·s) flows at 0.15 m/s in a 59 mm pipe. What is the flow regime?
-
-> [!mcq|c2]
-> - **A** Laminar
-> - **B** Transitional
-> - **C** Turbulent
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">5</span> oil (ρ = 900, μ = 0.1 Pa·s) flows at 1.91 m/s in a 268 mm pipe. What is the flow regime?
-
-> [!mcq|c2]
-> - **A** Laminar
-> - **B** Transitional
-> - **C** Turbulent
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">6</span> water (ρ = 1000, μ = 0.001 Pa·s) flows at 1.11 m/s in a 242 mm pipe. What is the flow regime?
-
-> [!mcq|c2]
-> - **A** Laminar
-> - **B** Transitional
-> - **C** Turbulent
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">7</span> air (ρ = 1.2, μ = 0.000018 Pa·s) flows at 3.86 m/s in a 286 mm pipe. What is the flow regime?
-
-> [!mcq|c2]
-> - **A** Laminar
-> - **B** Transitional
-> - **C** Turbulent
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">8</span> water (ρ = 1000, μ = 0.001 Pa·s) flows at 1.97 m/s in a 237 mm pipe. What is the flow regime?
-
-> [!mcq|c2]
-> - **A** Laminar
-> - **B** Transitional
-> - **C** Turbulent
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">9</span> According to the FAA Powerplant Handbook, an air/fuel ratio of **Richer than about 8:1** is…
-
-> [!mcq|c2]
-> - **A** Chemically correct (stoichiometric)
-> - **B** Maximum power (rich)
-> - **C** Too lean to burn reliably
-> - **D** Too rich to burn reliably
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">10</span> According to the FAA Powerplant Handbook, an air/fuel ratio of **Leaner than about 16:1** is…
-
-> [!mcq|c2]
-> - **A** Chemically correct (stoichiometric)
-> - **B** Maximum power (rich)
-> - **C** Too lean to burn reliably
-> - **D** Too rich to burn reliably
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">11</span> According to the FAA Powerplant Handbook, an air/fuel ratio of **About 12:1** is…
-
-> [!mcq|c2]
-> - **A** Chemically correct (stoichiometric)
-> - **B** Maximum power (rich)
-> - **C** Too lean to burn reliably
-> - **D** Too rich to burn reliably
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">12</span> According to the FAA Powerplant Handbook, an air/fuel ratio of **About 15:1** is…
-
-> [!mcq|c2]
-> - **A** Chemically correct (stoichiometric)
-> - **B** Maximum power (rich)
-> - **C** Too lean to burn reliably
-> - **D** Too rich to burn reliably
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">13</span> What does the venturi in a float carburettor do?
-
-> [!mcq|c2]
-> - **A** Creates a pressure drop that meters fuel
-> - **B** Stores fuel at a constant level
-> - **C** Heats the intake air
-> - **D** Raises manifold pressure above ambient
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">14</span> Impact ice forms when the air temperature is…
-
-> [!mcq|c2]
-> - **A** Below 32 °F
-> - **B** Above 100 °F
-> - **C** Exactly 59 °F
-> - **D** Above 70 °F
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">15</span> Fuel evaporation ice can form in a carburettor at outside air temperatures up to about…
-
-> [!mcq|c2]
-> - **A** 100 °F
-> - **B** 32 °F
-> - **C** 50 °F
-> - **D** 212 °F
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
 ## Section B
 
 <span class="xq">16</span> Answer all parts.
+
+<span class="xp">(a)</span> Explain why carburettor ice can form on a warm, humid day and how the pilot deals with it. <span class="xm">[3]</span>
+> [!answerlines|3]
+>
+
+<span class="xp">(b)</span> Describe the effects of running an engine with a mixture that is (a) too lean and (b) too rich. <span class="xm">[4]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> Gauge pressure at a depth of 36.1 m in mercury (ρ = 13600 kg/m³)? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -210,7 +226,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">17</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> Gauge pressure at a depth of 20.6 m in sea water (ρ = 1025 kg/m³)? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -224,7 +240,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">18</span> Answer all parts.
+<span class="xq">19</span> Answer all parts.
 
 <span class="xp">(a)</span> Absolute pressure at 5.7 m depth in oil (ρ = 870 kg/m³), atmospheric 101.3 kPa? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -238,7 +254,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">19</span> Answer all parts.
+<span class="xq">20</span> Answer all parts.
 
 <span class="xp">(a)</span> Absolute pressure at 8.1 m depth in mercury (ρ = 13600 kg/m³), atmospheric 101.3 kPa? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -252,7 +268,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">20</span> Answer all parts.
+<span class="xq">21</span> Answer all parts.
 
 <span class="xp">(a)</span> Air (ρ = 1.225 kg/m³) speeds up from 73 m/s to 124.1 m/s in a horizontal duct. Pressure drop? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -266,7 +282,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">21</span> Answer all parts.
+<span class="xq">22</span> Answer all parts.
 
 <span class="xp">(a)</span> Air (ρ = 1.225 kg/m³) speeds up from 67 m/s to 174.2 m/s in a horizontal duct. Pressure drop? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -280,7 +296,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">22</span> Answer all parts.
+<span class="xq">23</span> Answer all parts.
 
 <span class="xp">(a)</span> Air (ρ = 1.225 kg/m³) speeds up from 38 m/s to 83.6 m/s in a horizontal duct. Pressure drop? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -294,7 +310,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">23</span> Answer all parts.
+<span class="xq">24</span> Answer all parts.
 
 <span class="xp">(a)</span> Water (ρ = 1000 kg/m³) speeds up from 2.8 m/s to 7.84 m/s in a horizontal duct. Pressure drop? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -308,7 +324,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">24</span> Answer all parts.
+<span class="xq">25</span> Answer all parts.
 
 <span class="xp">(a)</span> water (ρ = 1000, μ = 0.001 Pa·s) flows at 4.02 m/s in a 25 mm pipe. Reynolds number? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -322,7 +338,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">25</span> Answer all parts.
+<span class="xq">26</span> Answer all parts.
 
 <span class="xp">(a)</span> water (ρ = 1000, μ = 0.001 Pa·s) flows at 1.85 m/s in a 198 mm pipe. Reynolds number? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -336,7 +352,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">26</span> Answer all parts.
+<span class="xq">27</span> Answer all parts.
 
 <span class="xp">(a)</span> Water flows at 2.2 m/s in a 150 mm pipe that narrows to 75 mm. Speed in the narrow part? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -350,7 +366,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">27</span> Answer all parts.
+<span class="xq">28</span> Answer all parts.
 
 <span class="xp">(a)</span> Water flows at 1 m/s in a 60 mm pipe that narrows to 45 mm. Speed in the narrow part? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -364,7 +380,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">28</span> Answer all parts.
+<span class="xq">29</span> Answer all parts.
 
 <span class="xp">(a)</span> Water flows at 2.9 m/s in a 70 mm pipe that narrows to 30 mm. Speed in the narrow part? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -375,33 +391,5 @@ You should spend a maximum of 20 minutes on this section.
 >
 
 <span class="xp">(c)</span> Water flows at 0.7 m/s in a 270 mm pipe that narrows to 100 mm. Speed in the narrow part? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xq">29</span> Answer all parts.
-
-<span class="xp">(a)</span> Water flows at 2.5 m/s in a 280 mm pipe that narrows to 175 mm. Speed in the narrow part? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(b)</span> Express an air/fuel ratio of 15:1 as a fuel/air ratio (decimal). <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(c)</span> An engine burns 8 lb of fuel per hour at a 16:1 air/fuel ratio by weight. How many lb of air per hour? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xq">30</span> Answer all parts.
-
-<span class="xp">(a)</span> An engine burns 25 lb of fuel per hour at a 8:1 air/fuel ratio by weight. How many lb of air per hour? <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(b)</span> Express an air/fuel ratio of 12:1 as a fuel/air ratio (decimal). <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(c)</span> An engine burns 14 lb of fuel per hour at a 14:1 air/fuel ratio by weight. How many lb of air per hour? <span class="xm">[2]</span>
 > [!answerlines|3]
 >

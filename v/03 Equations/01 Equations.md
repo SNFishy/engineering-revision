@@ -32,4 +32,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### PLANK formula
+$$\text{ihp} = \frac{P\,L\,A\,N\,K}{33\,000}$$
+where $P$ IMEP (psi), $L$ stroke (ft), $A$ piston area (in²), $N$ power strokes per minute per cylinder (rpm/2), $K$ cylinders.
+Use to find indicated horsepower.
+
+### Compression ratio
+$$CR = \frac{V_{swept} + V_{clearance}}{V_{clearance}}$$
+where volumes in any unit.
+Use for engine geometry.
+
+### Mechanical efficiency
+$$\eta_m = \frac{\text{bhp}}{\text{ihp}}$$
+where both in hp.
+Use to find friction losses.
+
+### Gas turbine thrust
+$$F = \frac{W_a}{g}\,(V_2 - V_1)$$
+where $W_a$ air weight flow, $V_1$ inlet, $V_2$ exhaust velocity.
+Use for basic jet thrust.

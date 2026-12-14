@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 11 · Light-Sport Aircraft Engines · Flashcards
 
 > [!lede]
-> 10 flashcards for chapter 11. Rate each card and it comes back when it is due.
+> 35 flashcards for chapter 11. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -28,6 +28,32 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## Types
+#flashcards/oc/ch11/types
+What is the main difference between two-stroke and four-stroke engines?::Two-strokes fire every revolution; four-strokes fire every two revolutions.
+Name a common two-stroke LSA engine.::Rotax 447, 503 or 582.
+Name a common four-stroke LSA engine.::Rotax 912 (or 914 turbo).
+How is a two-stroke lubricated?::Oil premixed with fuel or oil-injected.
+Do two-strokes use poppet valves?::No, they use ports in the cylinder (sometimes a rotary valve).
+How is the Rotax 912 cooled?::Liquid-cooled heads and air-cooled cylinders.
+What lubrication system does the Rotax 912 use?::Dry sump with a separate oil tank.
+Why does the Rotax 912 have a gearbox?::To reduce propeller speed from the high engine rpm.
+What is a VW conversion?::A Volkswagen car engine adapted for aircraft use, often direct drive.
+
+## Maintenance
+#flashcards/oc/ch11/maintenance
+What is carburettor synchronisation?::Balancing the airflow of two carburettors so cylinders get equal mixture.
+How do you check Rotax 912 oil level correctly?::Turn the propeller (with ignition off) until oil gurgles back into the tank, then read the dipstick.
+What standards apply to many LSA engines?::ASTM consensus standards.
+Who may maintain special LSA engines?::Appropriately rated people, e.g. light-sport repairman (maintenance) or A&P mechanic.
+Name three pre-flight checks on an LSA engine.::Oil level, coolant level, exhaust springs/safety, carb boots, fuel (any three).
+Why is ethanol auto fuel a concern?::It can attack fuel system parts, absorb water and cause vapour lock.
+
+## Troubleshooting
+#flashcards/oc/ch11/troubleshooting
+Common causes of rough running in LSA engines?::Carb synchronisation, fouled plugs, carb icing, fuel problems, ignition faults.
+What does excessive two-stroke carbon build-up affect?::Exhaust ports and rings, reducing power.
 
 ## Glossary (FAA handbook)
 #flashcards/oc/ch11/glossary-faa-handbook
@@ -41,6 +67,20 @@ What is meant by “Module (modular engine construction)” (FAA glossary)?::The
 What is meant by “Octane rating” (FAA glossary)?::A system used to rate the antidetonation characteristics of a reciprocating engine fuel. Fuel with an octane rating of 80 performs in a laboratory test engine the same as the fuel made of a mixture of 80% iso-octane and 20% heptanes.
 What is meant by “Plenum chamber” (FAA glossary)?::An enclosed chamber in which air can be held at a pressure slightly higher than that of the surrounding air. Plenum chambers are used to stabilize the pressure of the air before it enters a double entry centrifugal compressor.
 What is meant by “Propeller end” (FAA glossary)?::The end of a reciprocating engine to which the propeller is attached.
+
+## Definitions
+#flashcards/oc/ch11/definitions
+Define: Light-sport aircraft::A category of simple, light aircraft certified to consensus standards.
+Define: Two-stroke engine::An engine completing its cycle in one crankshaft revolution, firing every revolution.
+Define: Premix::Two-stroke lubrication in which oil is mixed with the fuel.
+Define: Carburettor synchronisation::Adjusting twin carburettors so both pass equal airflow.
+Define: Reduction gearbox::A gearbox reducing propeller speed relative to engine speed.
+Define: Dry sump::Lubrication system storing oil in a separate tank.
+
+## Equations
+#flashcards/oc/ch11/equations
+Write the equation: Premix ratio::$$V_{oil} = \frac{V_{fuel}}{R}$$
+Write the equation: Gear reduction::$$N_{prop} = \frac{N_{engine}}{\text{gear ratio}}$$
 
 > [!pagefoot]
 > [[11 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

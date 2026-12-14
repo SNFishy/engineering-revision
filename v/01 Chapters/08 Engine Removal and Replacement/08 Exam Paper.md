@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 8
 page: "paper"
 paper: "ER08"
-marks: 96
+marks: 102
 type: "paper"
 markscheme: "08 Mark Scheme"
 chapters: [8]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/08 Engine Removal and R
 
 > [!paper] ER08 · EngRev practice paper
 > **Chapter 8: Engine Removal and Replacement**
-> Time allowed: **2 h 10 min** · Total: **96 marks**
+> Time allowed: **2 h 20 min** · Total: **102 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,21 +40,151 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/08 Engine Removal and R
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/08 Engine Removal and Replacement/08 Exam Paper.md", "code": "ER08", "mins": 130, "qs": [[1, 6], [2, 6], [3, 6], [4, 6], [5, 6], [6, 6], [7, 6], [8, 6], [9, 6], [10, 6], [11, 6], [12, 6], [13, 6], [14, 6], [15, 6], [16, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/08 Engine Removal and Replacement/08 Exam Paper.md", "code": "ER08", "mins": 140, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 6], [14, 6], [15, 6], [16, 6], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 6], [23, 6], [24, 6], [25, 6], [26, 6], [27, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/08 Engine Removal and Replacement/08 Exam Paper.md", "ms": "01 Chapters/08 Engine Removal and Replacement/08 Mark Scheme.md", "code": "ER08", "marks": 96})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/08 Engine Removal and Replacement/08 Exam Paper.md", "ms": "01 Chapters/08 Engine Removal and Replacement/08 Mark Scheme.md", "code": "ER08", "marks": 102})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
+<span class="xq">1</span> Which is a common reason for removing an engine?
+
+> [!mcq|c2]
+> - **A** New paint
+> - **B** Reaching TBO
+> - **C** A flat tyre
+> - **D** Changing a spark plug
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> After a propeller strike (sudden stoppage), most manufacturers require:
+
+> [!mcq|c2]
+> - **A** a new propeller only
+> - **B** a teardown inspection of the engine
+> - **C** an oil change only
+> - **D** no action if it runs smoothly
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> When removing an engine, all disconnected lines should be:
+
+> [!mcq|c2]
+> - **A** left open to drain
+> - **B** capped or plugged
+> - **C** cut off
+> - **D** taped together
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> The tail of an aircraft is supported during engine removal because:
+
+> [!mcq|c2]
+> - **A** the tail is fragile
+> - **B** the centre of gravity moves aft
+> - **C** the wings fold
+> - **D** it is required for painting
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> A QECA is:
+
+> [!mcq|c2]
+> - **A** a type of propeller
+> - **B** an engine with its accessories pre-installed for quick replacement
+> - **C** an engine test cell
+> - **D** a preservation oil
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">6</span> Dynafocal engine mounts have isolators that:
+
+> [!mcq|c2]
+> - **A** are all horizontal
+> - **B** point toward the engine's centre of gravity
+> - **C** carry no load
+> - **D** are made of steel springs only
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">7</span> Pre-oiling a newly installed engine prevents:
+
+> [!mcq|c2]
+> - **A** carburettor icing
+> - **B** a dry start with no oil at the bearings
+> - **C** spark plug fouling
+> - **D** vapour lock
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">8</span> Engine controls should have a small amount of cushion at the cockpit stops to ensure:
+
+> [!mcq|c2]
+> - **A** the control levers are loose
+> - **B** the engine control reaches its full travel stop
+> - **C** the cables are slack
+> - **D** the throttle sticks
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">9</span> During a run-up, oil pressure should normally show within about:
+
+> [!mcq|c2]
+> - **A** 2 minutes
+> - **B** 30 seconds
+> - **C** 5 minutes
+> - **D** 1 second
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">10</span> A blue cobalt-chloride humidity indicator in a stored engine shows:
+
+> [!mcq|c2]
+> - **A** moisture present
+> - **B** dry conditions
+> - **C** corrosion
+> - **D** fuel leak
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">11</span> Preservation of an engine for storage typically includes:
+
+> [!mcq|c2]
+> - **A** draining all oil and leaving it dry
+> - **B** running with corrosion-preventive oil, spraying cylinders and fitting desiccant plugs
+> - **C** painting the engine
+> - **D** removing the crankshaft
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">12</span> An idle mixture check is done by slowly pulling the mixture to cut-off at idle and watching for:
+
+> [!mcq|c2]
+> - **A** a large rpm drop
+> - **B** a small rpm rise before the engine stops
+> - **C** no change at all
+> - **D** oil pressure rise
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
 ## Section B
 
-<span class="xq">1</span> Answer all parts.
+<span class="xq">13</span> Answer all parts.
+
+<span class="xp">(a)</span> Describe the key safety and quality steps when hoisting a replacement engine into position. <span class="xm">[4]</span>
+> [!answerlines|3]
+>
+
+<span class="xp">(b)</span> Explain why engines in storage must be inspected periodically. <span class="xm">[2]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">14</span> Answer all parts.
 
 <span class="xp">(a)</span> A force of **198 N** acts at **28°** above the horizontal. Find its **y**-component. <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -68,7 +198,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">2</span> Answer all parts.
+<span class="xq">15</span> Answer all parts.
 
 <span class="xp">(a)</span> A force of **245 N** acts at **25°** above the horizontal. Find its **y**-component. <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -82,7 +212,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">3</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
 
 <span class="xp">(a)</span> A force of **273 N** acts at **12°** above the horizontal. Find its **x**-component. <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -96,7 +226,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">4</span> Answer all parts.
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> A force of **389 N** acts at **44°** above the horizontal. Find its **y**-component. <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -110,7 +240,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">5</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> A spanner handle is **0.23 m** long. A force of **8 N** is applied at the end at **45°** to the handle. What moment does it create about the nut? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -124,7 +254,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">6</span> Answer all parts.
+<span class="xq">19</span> Answer all parts.
 
 <span class="xp">(a)</span> A spanner handle is **1.44 m** long. A force of **67 N** is applied at the end at **30°** to the handle. What moment does it create about the nut? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -138,7 +268,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">7</span> Answer all parts.
+<span class="xq">20</span> Answer all parts.
 
 <span class="xp">(a)</span> A spanner handle is **2.59 m** long. A force of **112 N** is applied at the end at **90°** to the handle. What moment does it create about the nut? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -152,7 +282,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">8</span> Answer all parts.
+<span class="xq">21</span> Answer all parts.
 
 <span class="xp">(a)</span> A spanner handle is **1.55 m** long. A force of **33 N** is applied at the end at **90°** to the handle. What moment does it create about the nut? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -166,7 +296,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">9</span> Answer all parts.
+<span class="xq">22</span> Answer all parts.
 
 <span class="xp">(a)</span> A **23 kg** block on a **18°** slope, μ = **0.26**. What is the maximum (limiting) friction force?
 <svg class="fig" viewBox="0 0 320 170" width="320" height="170" font-family="Inter,sans-serif" font-size="12"><path d="M30 150 L290 150 L290 65.52087897944436 Z" fill="#1d2230" stroke="#c9cfdb" stroke-width="1.5"/>
@@ -189,7 +319,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">10</span> Answer all parts.
+<span class="xq">23</span> Answer all parts.
 
 <span class="xp">(a)</span> A **56 kg** block sits on a **12°** slope. Find the normal reaction.
 <svg class="fig" viewBox="0 0 320 170" width="320" height="170" font-family="Inter,sans-serif" font-size="12"><path d="M30 150 L290 150 L290 94.73529396579426 Z" fill="#1d2230" stroke="#c9cfdb" stroke-width="1.5"/>
@@ -212,7 +342,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">11</span> Answer all parts.
+<span class="xq">24</span> Answer all parts.
 
 <span class="xp">(a)</span> A **2 kg** block sits on a **40°** slope. Find the normal reaction.
 <svg class="fig" viewBox="0 0 320 170" width="320" height="170" font-family="Inter,sans-serif" font-size="12"><path d="M30 150 L184.9279670372473 150 L184.9279670372473 20 Z" fill="#1d2230" stroke="#c9cfdb" stroke-width="1.5"/>
@@ -235,7 +365,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">12</span> Answer all parts.
+<span class="xq">25</span> Answer all parts.
 
 <span class="xp">(a)</span> A **30 kg** block on a **33°** slope, μ = **0.63**. What is the maximum (limiting) friction force?
 <svg class="fig" viewBox="0 0 320 170" width="320" height="170" font-family="Inter,sans-serif" font-size="12"><path d="M30 150 L230.18244529589577 150 L230.18244529589577 20 Z" fill="#1d2230" stroke="#c9cfdb" stroke-width="1.5"/>
@@ -258,7 +388,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">13</span> Answer all parts.
+<span class="xq">26</span> Answer all parts.
 
 <span class="xp">(a)</span> Find the CG (inches aft of datum):<table class="mini"><tr><td>Empty aircraft</td><td>1681 lb</td><td>arm 39 in</td></tr><tr><td>Pilot and passenger</td><td>326 lb</td><td>arm 36.8 in</td></tr><tr><td>Fuel</td><td>190 lb</td><td>arm 47.4 in</td></tr><tr><td>Baggage</td><td>24 lb</td><td>arm 91 in</td></tr></table> <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -272,7 +402,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">14</span> Answer all parts.
+<span class="xq">27</span> Answer all parts.
 
 <span class="xp">(a)</span> Find the CG (inches aft of datum):<table class="mini"><tr><td>Empty aircraft</td><td>1893 lb</td><td>arm 39.3 in</td></tr><tr><td>Pilot and passenger</td><td>359 lb</td><td>arm 37.3 in</td></tr><tr><td>Fuel</td><td>159 lb</td><td>arm 47.5 in</td></tr><tr><td>Baggage</td><td>59 lb</td><td>arm 96.7 in</td></tr></table> <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -283,33 +413,5 @@ You should spend a maximum of 20 minutes on this section.
 >
 
 <span class="xp">(c)</span> Find the CG (inches aft of datum):<table class="mini"><tr><td>Empty aircraft</td><td>1449 lb</td><td>arm 39.1 in</td></tr><tr><td>Pilot and passenger</td><td>376 lb</td><td>arm 36.7 in</td></tr><tr><td>Fuel</td><td>207 lb</td><td>arm 47.5 in</td></tr><tr><td>Baggage</td><td>34 lb</td><td>arm 92.8 in</td></tr></table> <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xq">15</span> Answer all parts.
-
-<span class="xp">(a)</span> Find the CG (inches aft of datum):<table class="mini"><tr><td>Empty aircraft</td><td>1496 lb</td><td>arm 39.1 in</td></tr><tr><td>Pilot and passenger</td><td>377 lb</td><td>arm 37.4 in</td></tr><tr><td>Fuel</td><td>161 lb</td><td>arm 46.6 in</td></tr><tr><td>Baggage</td><td>28 lb</td><td>arm 100 in</td></tr></table> <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(b)</span> Find the CG (inches aft of datum):<table class="mini"><tr><td>Empty aircraft</td><td>1640 lb</td><td>arm 35.4 in</td></tr><tr><td>Pilot and passenger</td><td>331 lb</td><td>arm 36.7 in</td></tr><tr><td>Fuel</td><td>160 lb</td><td>arm 47.1 in</td></tr><tr><td>Baggage</td><td>90 lb</td><td>arm 95.2 in</td></tr></table> <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(c)</span> Find the CG (inches aft of datum):<table class="mini"><tr><td>Empty aircraft</td><td>1883 lb</td><td>arm 35.4 in</td></tr><tr><td>Pilot and passenger</td><td>346 lb</td><td>arm 36.9 in</td></tr><tr><td>Fuel</td><td>236 lb</td><td>arm 47.3 in</td></tr><tr><td>Baggage</td><td>58 lb</td><td>arm 96.7 in</td></tr></table> <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xq">16</span> Answer all parts.
-
-<span class="xp">(a)</span> Find the CG (inches aft of datum):<table class="mini"><tr><td>Empty aircraft</td><td>1446 lb</td><td>arm 35.6 in</td></tr><tr><td>Pilot and passenger</td><td>358 lb</td><td>arm 37.4 in</td></tr><tr><td>Fuel</td><td>299 lb</td><td>arm 47.1 in</td></tr><tr><td>Baggage</td><td>66 lb</td><td>arm 96.1 in</td></tr></table> <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(b)</span> Find the CG (inches aft of datum):<table class="mini"><tr><td>Empty aircraft</td><td>1452 lb</td><td>arm 36.7 in</td></tr><tr><td>Pilot and passenger</td><td>359 lb</td><td>arm 37.1 in</td></tr><tr><td>Fuel</td><td>235 lb</td><td>arm 46.5 in</td></tr><tr><td>Baggage</td><td>27 lb</td><td>arm 91.2 in</td></tr></table> <span class="xm">[2]</span>
-> [!answerlines|3]
->
-
-<span class="xp">(c)</span> Find the CG (inches aft of datum):<table class="mini"><tr><td>Empty aircraft</td><td>1486 lb</td><td>arm 36.9 in</td></tr><tr><td>Pilot and passenger</td><td>350 lb</td><td>arm 37.8 in</td></tr><tr><td>Fuel</td><td>269 lb</td><td>arm 46.5 in</td></tr><tr><td>Baggage</td><td>34 lb</td><td>arm 99 in</td></tr></table> <span class="xm">[2]</span>
 > [!answerlines|3]
 >

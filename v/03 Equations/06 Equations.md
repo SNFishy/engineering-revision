@@ -32,4 +32,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Heat removed by oil
+$$\dot Q = \dot m\,c_p\,\Delta T$$
+where $\dot m$ mass flow, $c_p$ specific heat, $\Delta T$ temperature rise.
+Use to size oil coolers.

@@ -32,6 +32,39 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
 
+### Vapour lock
+Interruption of fuel flow caused by fuel vaporising in the lines.
+
+### Venturi
+A tube with a narrow throat that speeds up flow and lowers pressure.
+
+### Fuel/air ratio
+The ratio by weight of fuel to air in the mixture.
+
+### Stoichiometric mixture
+The chemically correct mixture in which all fuel and oxygen are used (about 0.067).
+
+### Economizer
+A carburettor system that enriches the mixture at high power settings.
+
+### Accelerating pump
+A pump that adds fuel when the throttle is opened quickly to prevent a lean stumble.
+
+### Carburettor icing
+Ice formation in the carburettor caused by cooling from fuel vaporisation and pressure drop.
+
+### Automatic mixture control
+A device using an aneroid bellows to keep the mixture correct as air density changes.
+
+### Fuel control unit
+The device that meters fuel to a turbine engine according to operating conditions.
+
+### FADEC
+Full authority digital engine control, a computer system controlling engine fuel and functions.
+
+### Flow divider
+A valve in fuel injection systems that divides metered fuel among the nozzles.
+
 ### Acceleration
 The amount the velocity of an object is increased by a force during each second it is acted upon by that force. Acceleration is usually measured and expressed in terms of feet per second, per second (fps²).
 
@@ -80,9 +113,6 @@ A maintenance procedure in which the fuel control on a gas turbine engine is adj
 ### EPR
 Engine pressure ratio. The ratio of the turbine discharge total pressure to the compressor inlet total pressure. EPR is normally used as the parameter to determine the amount of thrust an axial-flow turbojet or turbofan engine is producing.
 
-### FADEC
-Full-authority digital electronic control. A digital electronic fuel control for a gas turbine engine that is functioning during all engine operations, hence full authority. It includes the EEC (see EEC) and functions with the flight management computer. FADEC schedules the fuel to the nozzles in such a way that prevents overshooting power changes and over-temperature conditions. FADEC furnishes information to the EICAS (engine indication and crew alerting system).
-
 ### Flameout
 A condition of turbine engine operation when the fire unintentionally goes out. Improper air/fuel mixture or interruption of the air flow through the engine can cause a flameout.
 
@@ -130,9 +160,6 @@ A air/fuel mixture that contains less than 15 parts of air to 1 part of fuel, by
 
 ### Springback
 A condition in the rigging of an aircraft engine control in which the stop at the engine is reached before the stop in the flight deck. The flight deck control moves slightly after the stop in the engine is reached, and when it is released, it springs back slightly.
-
-### Stoichiometric mixture
-The air/fuel mixture ratio that, when burned, leaves no uncombined oxygen nor any free carbon. It releases the maximum amount of heat, and therefore produces the highest exhaust gas temperature. A stoichiometric mixture of gasoline and air contains 15 pounds of air for 1 pound of gasoline.
 
 ### Throttle
 The control in an aircraft that regulates the power or thrust the pilot wants the engine to produce.

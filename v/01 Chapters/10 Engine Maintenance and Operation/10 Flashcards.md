@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 10 · Engine Maintenance and Operation · Flashcards
 
 > [!lede]
-> 49 flashcards for chapter 10. Rate each card and it comes back when it is due.
+> 84 flashcards for chapter 10. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -28,6 +28,45 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## Overhaul
+#flashcards/oc/ch10/overhaul
+What is a top overhaul?::Overhaul of parts on the crankcase only: cylinders, pistons, rings and valves.
+What is a major overhaul?::Complete disassembly, inspection, repair and reassembly to serviceable limits.
+What is a rebuilt (zero-time) engine?::One restored by the manufacturer to new limits, with a new logbook.
+Order of overhaul steps?::Receiving inspection, disassembly, visual inspection, cleaning, structural inspection, dimensional inspection, repair, reassembly, testing.
+
+## Damage terms
+#flashcards/oc/ch10/damage-terms
+What is brinelling?::Indentations in bearing surfaces from high static or impact loads.
+What is galling?::Material transfer from one surface to another due to friction and heat.
+What is spalling?::Flaking of surface material, often on bearings.
+What is fretting?::Wear from small repeated movements between tight-fitting parts.
+
+## NDI
+#flashcards/oc/ch10/ndi
+Which NDI works only on ferrous parts?::Magnetic particle inspection.
+Which NDI finds surface cracks in non-porous materials including aluminium?::Dye (liquid) penetrant inspection.
+Name two volumetric NDI methods.::Ultrasonic and radiography (X-ray).
+What does eddy current inspection detect?::Surface and near-surface cracks and conductivity changes.
+
+## Operation and troubleshooting
+#flashcards/oc/ch10/operation-and-troubleshooting
+What is shock cooling?::Rapid cooling of cylinders (e.g. steep power-off descent) that can crack them.
+What is detonation?::Explosive combustion of the end gas after normal ignition.
+What is pre-ignition?::Ignition before the spark, from a hot spot.
+Differential compression test pressure?::80 psi regulated input.
+Air escaping from the exhaust during a compression test indicates?::A leaking exhaust valve.
+Air escaping from the crankcase breather indicates?::Worn or broken piston rings.
+Air escaping from the intake indicates?::A leaking intake valve.
+What is a cold cylinder check?::Measuring cylinder temperatures to find a cylinder that is not firing.
+
+## Turbines
+#flashcards/oc/ch10/turbines
+What is a borescope used for?::Viewing internal engine parts (blades, combustors) without disassembly.
+Name four turbine engine instruments.::EPR, N1/N2, EGT/ITT, fuel flow (also oil pressure/temperature, vibration).
+What is compressor washing for?::Removing deposits to restore compressor efficiency and EGT margin.
+What is a trim run?::Adjusting fuel control settings during engine runs to get rated performance.
 
 ## Glossary (FAA handbook)
 #flashcards/oc/ch10/glossary-faa-handbook
@@ -80,6 +119,23 @@ What is meant by “Turbine inlet guide vanes” (FAA glossary)?::A series of st
 What is meant by “Turbine nozzle” (FAA glossary)?::Another name for turbine inlet guide vanes.
 What is meant by “V-blocks” (FAA glossary)?::A fixture that allows a shaft to be centered and rotated to measure any out-of-round condition.
 What is meant by “Valve overlap” (FAA glossary)?::The portion of the operating cycle of a fourstroke-cycle reciprocating engine during which both the intake and exhaust valves are off of their seats at the same time.
+
+## Definitions
+#flashcards/oc/ch10/definitions
+Define: Top overhaul::Overhaul of the cylinders, pistons, rings and valves without splitting the crankcase.
+Define: Major overhaul::Complete disassembly, inspection, repair and reassembly of an engine to serviceable limits.
+Define: Brinelling::Permanent indentations in a bearing surface caused by excessive load or impact.
+Define: Galling::Surface damage from material transfer between sliding parts.
+Define: Magnetic particle inspection::NDI method for ferromagnetic parts using magnetisation and iron particles to reveal cracks.
+Define: Dye penetrant inspection::NDI method using a penetrating dye and developer to reveal surface cracks.
+Define: Differential compression test::A leak-down test measuring how much regulated air a cylinder holds at TDC.
+Define: Borescope::An optical instrument for inspecting internal engine parts through small ports.
+Define: Shock cooling::Rapid cooling of engine cylinders that can cause cracking.
+Define: Pre-ignition::Combustion started by a hot spot before the normal spark.
+
+## Equations
+#flashcards/oc/ch10/equations
+Write the equation: Leak-down percentage::$$\text{Leakage}\,\% = \frac{p_{in} - p_{cyl}}{p_{in}}\times100$$
 
 > [!pagefoot]
 > [[10 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

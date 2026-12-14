@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-ms"]
 chapter: 9
 page: "ms"
 paper: "ER09"
-marks: 8
+marks: 22
 type: "ms"
 tags: ["oc/ms", "oc/ch09"]
 ---
@@ -25,22 +25,33 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/09 Engine Fire Protecti
 ```
 
 > [!ms] ER09 Mark Scheme · Chapter 9: Engine Fire Protection Systems
-> Maximum mark **8**. AO1 = knowledge and understanding, AO2 = application, AO3 = analysis and evaluation.
+> Maximum mark **22**. AO1 = knowledge and understanding, AO2 = application, AO3 = analysis and evaluation.
 > **ALLOW** = accept this alternative · **DO NOT ALLOW** = reject · **IGNORE** = neither credit nor penalise · **ecf** = error carried forward · **/** = alternative wording.
 
 ## Section A
 
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 1 | A | 1 | AO1.1 |  |
-| 2 | A | 1 | AO1.1 |  |
-| 3 | A | 1 | AO1.1 |  |
-| 4 | A | 1 | AO1.1 |  |
-| 5 | A | 1 | AO1.1 |  |
-| 6 | A | 1 | AO1.1 |  |
-| 7 | A | 1 | AO1.1 |  |
-| 8 | A | 1 | AO1.1 |  |
+| 1 | B | 1 | AO1.1 | Rapid rise triggers it. |
+| 2 | A | 1 | AO1.1 | Allowing current to flow and trigger the warning. |
+| 3 | B | 1 | AO1.1 | Both loops must agree. |
+| 4 | B | 1 | AO1.1 | Flammable liquids. |
+| 5 | B | 1 | AO1.1 | The squib ruptures a frangible disc. |
+| 6 | B | 1 | AO1.1 | Isolation first, discharge second. |
+| 7 | B | 1 | AO1.1 | Yellow indicates normal discharge. |
+| 8 | B | 1 | AO1.1 | Gives a second shot. |
+| 9 | B | 1 | AO1.1 | Pressure varies with temperature. |
+| 10 | B | 1 | AO1.1 | Environmental regulations. |
+| 11 | B | 1 | AO1.1 | Damage reduces insulation resistance. |
+| 12 | B | 1 | AO1.1 | Gas expansion. |
+| 13 | A | 1 | AO1.1 |  |
+| 14 | A | 1 | AO1.1 |  |
+| 15 | A | 1 | AO1.1 |  |
 
 ## Section B
 
-
+### Question 16
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 16 (a) | Warning: fire bell and light from the detection system ✓ <br> Pull the fire handle: closes fuel and hydraulic shut-off valves, bleed air, trips generator, arms squibs ✓ <br> Turn/push to discharge the first bottle into the engine ✓ <br> If the warning persists after a set time, discharge the second bottle (two-shot system) ✓ | 4 | AO1.2 |  |
+| 16 (b) | Check bottle pressure against the temperature chart or weigh the bottle ✓ <br> Check squib/cartridge service dates and connections ✓ <br> Inspect discharge indicators, lines and nozzles for damage or blockage ✓ | 3 | AO1.2 |  |

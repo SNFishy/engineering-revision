@@ -32,4 +32,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Leak-down percentage
+$$\text{Leakage}\,\% = \frac{p_{in} - p_{cyl}}{p_{in}}\times100$$
+where $p_{in}$ regulated pressure (80 psi), $p_{cyl}$ cylinder pressure.
+Use to judge cylinder condition (e.g. 80/72 ⇒ 10%).

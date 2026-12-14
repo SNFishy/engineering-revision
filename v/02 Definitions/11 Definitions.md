@@ -32,6 +32,24 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
 
+### Light-sport aircraft
+A category of simple, light aircraft certified to consensus standards.
+
+### Two-stroke engine
+An engine completing its cycle in one crankshaft revolution, firing every revolution.
+
+### Premix
+Two-stroke lubrication in which oil is mixed with the fuel.
+
+### Carburettor synchronisation
+Adjusting twin carburettors so both pass equal airflow.
+
+### Reduction gearbox
+A gearbox reducing propeller speed relative to engine speed.
+
+### Dry sump
+Lubrication system storing oil in a separate tank.
+
 ### AC
 Alternating current. Electrical current in which the electrons continually change their rate of flow and periodically reverse their direction.
 

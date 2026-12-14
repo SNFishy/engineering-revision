@@ -32,6 +32,36 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
 
+### Magneto
+A self-contained, engine-driven generator that produces high-voltage ignition current.
+
+### Breaker points
+Contacts that open and close the magneto primary circuit to trigger the spark.
+
+### Capacitor (condenser)
+A component across the breaker points that prevents arcing and speeds field collapse.
+
+### E-gap
+The position of the rotating magnet a few degrees past neutral where opening the points gives the strongest spark.
+
+### P-lead
+The primary lead from the magneto to the ignition switch, grounded to switch the magneto off.
+
+### Impulse coupling
+A spring coupling that gives a retarded, intense spark at cranking speed.
+
+### Ignition timing
+The crankshaft position at which the spark occurs, usually degrees before top dead centre.
+
+### Spark plug heat range
+The plug's ability to transfer heat from the firing end to the cylinder head.
+
+### Exciter
+The capacitor-discharge unit providing high-energy sparks for turbine ignition.
+
+### Bonding
+Electrical connection of metal parts to provide low-resistance paths and prevent static buildup.
+
 ### Anodizing
 A hard, airtight, unbroken oxide film electrolytically deposited on an aluminum alloy surface to protect it from corrosion.
 
@@ -82,9 +112,6 @@ The registered trade name of a special helical insert used to restore threads st
 
 ### Igniter
 The component in a turbine-engine ignition system that provides a high-energy spark for igniting the air/fuel mixture in the combustion chamber for starting.
-
-### Impulse coupling
-A spring-loaded coupling between a magneto shaft and the drive gear inside the engine. When the engine is rotated for starting, the impulse coupling locks the magnet so it cannot turn. The spring in the coupling winds up as the crankshaft continues to turn, and when the piston is near top center, the coupling releases and spins the magnet, producing a hot and retarded spark.
 
 ### Incandescent
 Glowing because of intense heat.

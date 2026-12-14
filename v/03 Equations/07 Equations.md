@@ -32,4 +32,17 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Geometric pitch
+$$\text{GP} = 2\pi r\tan\beta$$
+where $r$ blade station radius, $\beta$ blade angle.
+Use to relate blade angle and pitch at a station.
+
+### Propeller efficiency
+$$\eta_p = \frac{\text{thp}}{\text{shp}} = \frac{T\,V}{P_{shaft}}$$
+where $T$ thrust, $V$ airspeed.
+Use to compare useful power with shaft power.
+
+### Tip speed
+$$v_{tip} = \sqrt{(\pi D N/60)^2 + V^2}$$
+where $D$ diameter (m), $N$ rpm, $V$ airspeed.
+Use to check tip Mach number.

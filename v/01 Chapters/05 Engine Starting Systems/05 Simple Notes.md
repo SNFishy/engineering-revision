@@ -37,8 +37,30 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 5})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[05 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Starters spin an engine fast enough to start: piston engines use electric starters engaging the crankshaft, while gas turbines must be accelerated past self-sustaining speed by electric starter-generators or air turbine starters.
+
+## Reciprocating engine starting systems
+- Early systems: hand-propping, inertia starters (a flywheel spun up then clutched in).
+- Modern light aircraft use a direct-cranking [[05 Definitions#Electric starter|electric starter]]: a series-wound DC motor (high starting torque) engages the ring gear through a Bendix drive or solenoid-shifted pinion and overrunning clutch.
+- The starter is energised through a heavy-duty [[05 Definitions#Starter solenoid|solenoid]] (relay) because the cranking current is hundreds of amps. Starters have duty cycles: crank for a limited time then allow cooling.
+- A starter that stays engaged after start can be destroyed; a "starter engaged" light warns of this.
+
+## Gas turbine starters
+- A turbine must be turned to a speed where its compressor supplies enough air for combustion, then helped until it reaches [[05 Definitions#Self-sustaining speed|self-sustaining speed]]; the starter cuts out at a set percentage of N2 or N1.
+- Start sequence: rotate with starter → ignition on → fuel on at the right rpm → light-up (EGT rises) → accelerate → starter cut-out → idle.
+
+## Electric starting systems and starter-generators
+- [[05 Definitions#Starter-generator|Starter-generators]] (small turbines and turboprops) act as a motor for starting and then as the DC generator, saving weight.
+
+## Air turbine starters
+- Large turbines use an [[05 Definitions#Air turbine starter|air turbine starter]] (ATS): compressed air from the APU, a ground cart or another engine spins a small turbine geared to the engine's accessory gearbox. A clutch disengages it after start.
+- Faults to recognise: [[05 Definitions#Hot start|hot start]] (EGT too high), [[05 Definitions#Hung start|hung start]] (engine stabilises below idle), no start (no light-up). Each needs the start aborted following the checklist.
+
+> [!mistake] Common mistakes
+> - Exceeding starter duty-cycle limits.
+> - Introducing fuel before enough rpm on a turbine (causes a hot start).
+> - Confusing a hung start (low rpm, normal light-up) with a no-start (no light-up).
 
 > [!pagefoot]
 > [[05 Source Notes|← Source notes]] [[05 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

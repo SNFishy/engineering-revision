@@ -32,6 +32,39 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
 
+### Viscosity
+A measure of a fluid's resistance to flow.
+
+### Viscosity index
+A measure of how little a fluid's viscosity changes with temperature.
+
+### Flash point
+The temperature at which oil gives off enough vapour to flash when a flame is applied.
+
+### Pour point
+The lowest temperature at which an oil will flow.
+
+### Wet sump
+A lubrication system in which oil is stored in the engine crankcase.
+
+### Dry sump
+A lubrication system with a separate oil tank and scavenge pumps.
+
+### Scavenge pump
+A pump that returns oil from the engine to the tank.
+
+### Pressure relief valve
+A valve that limits maximum oil pressure.
+
+### Vernatherm valve
+A thermostatic valve controlling oil flow through the cooler.
+
+### Chip detector
+A magnetic plug that collects metal particles from the oil.
+
+### Cowl flaps
+Adjustable flaps on the engine cowling that control cooling airflow.
+
 ### Air cooling
 The removal of unwanted heat from an aircraft engine by transferring the heat directly into the air flowing over the engine components.
 
@@ -43,9 +76,6 @@ The major component in a gage-pressure measuring instrument. It is a thin-wall m
 
 ### Capillary tube
 A glass or metal tube with a tiny inside diameter. Capillary action causes the fluid to move within the tube.
-
-### Chip detector
-A component in a lubrication system that attracts and holds ferrous metal chips circulating with the engine oil. Some chip detectors are part of an electrical circuit. When metal particles short across the two contacts in the detector, the circuit is completed, and an annunciator light is turned on to inform the flight crew that metal particles are loose in the lubrication system.
 
 ### Cold section
 The portion of a gas turbine engine ahead of the combustion section. The cold section includes the inlet, compressor, and diffuser.
@@ -61,9 +91,6 @@ A gage, in the form of a thin metal rod, used to measure the level of liquid in 
 
 ### Dry-sump engine
 An engine that carries its lubricating oil supply in a tank external to the engine.
-
-### Flash point
-The temperature to which a liquid must be raised for it to ignite, but not continue to burn when a flame is passed above it.
 
 ### Gerotor pump
 A form of constant-displacement pump that uses an external-tooth drive gear that meshes with and drives an internal-tooth gear that has one more space for a tooth than there are teeth on the drive gear. Both gears turn inside a close-tolerance housing. As the gears rotate, fluid flows between the teeth that are beginning to un-mesh, and is carried around the pump as the space continues to open up. On the discharge side of the pump, the teeth becomes smaller, fluid is forced out of the pump.
@@ -109,9 +136,6 @@ A temperature-sensitive valve that controls the temperature of oil in an aircraf
 
 ### Viscosimeter
 An instrument used to measure the viscosity of a liquid. The time required for a given volume of liquid at a specified temperature to flow through a calibrated orifice is used to indicate the viscosity of the liquid.
-
-### Viscosity
-The resistance of a fluid to flow. Viscosity is the stiffness of the fluid, or its internal friction.
 
 ### Viscosity index (VI)
 A measure of change in viscosity of an oil as it changes temperature. The higher the viscosity index, the less the viscosity changes.

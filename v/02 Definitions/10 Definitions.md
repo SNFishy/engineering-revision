@@ -32,6 +32,36 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
 
+### Top overhaul
+Overhaul of the cylinders, pistons, rings and valves without splitting the crankcase.
+
+### Major overhaul
+Complete disassembly, inspection, repair and reassembly of an engine to serviceable limits.
+
+### Brinelling
+Permanent indentations in a bearing surface caused by excessive load or impact.
+
+### Galling
+Surface damage from material transfer between sliding parts.
+
+### Magnetic particle inspection
+NDI method for ferromagnetic parts using magnetisation and iron particles to reveal cracks.
+
+### Dye penetrant inspection
+NDI method using a penetrating dye and developer to reveal surface cracks.
+
+### Differential compression test
+A leak-down test measuring how much regulated air a cylinder holds at TDC.
+
+### Borescope
+An optical instrument for inspecting internal engine parts through small ports.
+
+### Shock cooling
+Rapid cooling of engine cylinders that can cause cracking.
+
+### Pre-ignition
+Combustion started by a hot spot before the normal spark.
+
 ### Airworthiness Directive
 Airworthiness Directives (ADs) are legally enforceable regulations issued by the FAA in accordance with 14 CFR part 39 to correct an unsafe condition in a product. Part 39 defines a product as an aircraft, engine, propeller, or appliance.
 
@@ -95,12 +125,6 @@ A type of fit used when assembling certain mechanical devices. The hole is made 
 ### Kerosene
 A light, almost colorless, hydrocarbon liquid obtained from crude oil through the fractional distillation process. Kerosene is the base for turbine engine fuel.
 
-### Magnetic particle inspection
-A method of non-destructive inspection for ferrous metal components. The part being inspected is magnetized and then flooded with a solution of iron oxide suspended in a light oil, much like kerosene. Any flaw, either on the surface or just below the surface, forms a north and south pole, and the iron oxide attracted to these poles helps locate the flaw. The iron oxide is normally treated with a fluorescent dye, and the inspection is conducted in a darkened booth. When an ultraviolet light (black light) is shone on the part, the treated iron oxide shows up as a brilliant line.
-
-### Major overhaul
-The disassembly, cleaning, and inspection of an engine and the repair and replacement of all parts that do not meet the manufacturer’s specification.
-
 ### Manifold pressure
 The absolute pressure of the air inside the induction system of a reciprocating engine.
 
@@ -112,9 +136,6 @@ See wrist pin.
 
 ### Powerplant
 The complete installation of an aircraft engine, propeller, and all accessories needed for its proper function.
-
-### Pre-ignition
-Ignition of the air/fuel mixture inside the cylinder of an engine before the time for normal ignition. Pre-ignition is often caused by incandescent objects inside the cylinder.
 
 ### Push fit
 A fit between pieces in a mechanical assembly that is close enough to require the parts to be pushed together. A push fit is looser than a press fit, but closer than a free fit.
@@ -154,9 +175,6 @@ A device used to generate an electrical current. A thermocouple is made of two d
 
 ### TIT
 Turbine inlet temperature. The temperature of the gases from the combustion section of a gas turbine engine as they enter the turbine inlet guide vanes or the first stage of the turbine.
-
-### Top overhaul
-An overhaul of the cylinders of an aircraft engine. The valves, pistons, and cylinders are overhauled, but the crankcase is not opened.
 
 ### Torque
 A force that produces or tries to produce rotation.

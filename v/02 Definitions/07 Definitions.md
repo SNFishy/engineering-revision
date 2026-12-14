@@ -32,11 +32,44 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
 
-### Accumulator
-A hydraulic component that stores a non-compressible fluid, such as oil, under pressure. An accumulator has two compartments separated by a flexible or movable partition with one compartment containing compressed air. When oil is pumped into the other compartment, the partition moves over, further compressing the air which holds pressure on the oil.
+### Blade angle
+The angle between a propeller blade's chord line and its plane of rotation.
 
 ### Angle of attack
-The acute angle between the chordline of a propeller blade and the relative wind. The angle of attack is affected by both the engine rpm and the forward speed of the aircraft.
+The angle between a blade's chord and the relative airflow.
+
+### Blade twist
+The decrease in blade angle from root to tip.
+
+### Geometric pitch
+The theoretical distance a propeller advances in one revolution.
+
+### Effective pitch
+The actual distance a propeller advances in one revolution.
+
+### Slip
+The difference between geometric and effective pitch.
+
+### Propeller governor
+A flyweight device that adjusts blade angle to maintain the selected rpm.
+
+### Constant-speed propeller
+A propeller whose blade angle is automatically varied to keep rpm constant.
+
+### Feathering
+Rotating blades to about 90° so the propeller stops windmilling and drag is minimised.
+
+### Reverse pitch
+A negative blade angle used to produce reverse thrust.
+
+### Beta range
+The turboprop range in which blade angle is controlled directly by the power lever, used on the ground.
+
+### Tracking
+Checking that all blade tips rotate in the same plane.
+
+### Accumulator
+A hydraulic component that stores a non-compressible fluid, such as oil, under pressure. An accumulator has two compartments separated by a flexible or movable partition with one compartment containing compressed air. When oil is pumped into the other compartment, the partition moves over, further compressing the air which holds pressure on the oil.
 
 ### Annual inspection
 A complete inspection of the airframe and powerplant required for FAA-certificated aircraft operating under 14 CFR part 91 General Operating and Flight Rules, and not on one of the authorized special inspection programs. An annual inspection must be conducted every 12 calendar months, and it must be conducted by an aviation maintenance technician who holds an Airframe and Powerplant rating and an Inspection Authorization. The scope of an annual inspection is the same as that of a 100-hour inspection.
@@ -59,14 +92,8 @@ Cathode ray tube. An electronic display tube in which a stream of electrons is a
 ### Deicing
 The removal of ice that has formed on a surface.
 
-### Effective pitch
-The actual distance a propeller advances in one revolution through the air.
-
 ### Feathering propeller
 A controllable-pitch propeller whose blades can be moved into a high pitch angle of approximately 90º. Feathering the propeller of an inoperative engine prevents it from wind-milling and greatly decreases drag.
-
-### Geometric pitch
-The distance a propeller would advance in one revolution if it were rotating in a solid.
 
 ### Governor
 A control used to automatically change the pitch of a constant speed propeller to maintain a constant engine rpm as air loads vary in flight.

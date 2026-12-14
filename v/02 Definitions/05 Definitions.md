@@ -32,6 +32,33 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
 
+### Electric starter
+A DC motor that cranks the engine through a pinion engaging a ring gear.
+
+### Starter solenoid
+A heavy-duty relay switching the starter motor's high current.
+
+### Bendix drive
+A starter drive that engages the pinion automatically and disengages when the engine overruns it.
+
+### Self-sustaining speed
+The rpm at which a gas turbine can accelerate without starter help.
+
+### Starter-generator
+A single machine serving as starter motor and then as the generator.
+
+### Air turbine starter
+A small turbine driven by compressed air to start a gas turbine engine.
+
+### Hot start
+A start in which exhaust gas temperature exceeds the limit.
+
+### Hung start
+A start in which the engine lights but fails to accelerate to idle.
+
+### Duty cycle
+The allowed on-time and required cool-down for a starter.
+
 ### Cartridge starter
 A self-contained starter used on some military aircraft. A cartridge similar in size to a shotgun shell is ignited in the starter breech. The expanding gases drive a piston attached to a helical spline that converts the linear movement of the piston into rotary motion to rotate the crankshaft.
 

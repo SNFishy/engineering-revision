@@ -32,4 +32,12 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Premix ratio
+$$V_{oil} = \frac{V_{fuel}}{R}$$
+where $R$ is the ratio (e.g. 50 for 50:1).
+Use to mix two-stroke fuel.
+
+### Gear reduction
+$$N_{prop} = \frac{N_{engine}}{\text{gear ratio}}$$
+where e.g. ratio 2.43 for a Rotax 912.
+Use to find propeller rpm.

@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 6 · Lubrication and Cooling Systems · Flashcards
 
 > [!lede]
-> 31 flashcards for chapter 6. Rate each card and it comes back when it is due.
+> 66 flashcards for chapter 6. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -28,6 +28,41 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## Principles
+#flashcards/oc/ch06/principles
+Five functions of engine oil?::Reduce friction, cool, seal, clean, protect against corrosion (also cushion loads).
+What is fluid friction?::Friction within a fluid film that separates surfaces, much lower than metal-to-metal friction.
+What is viscosity?::A fluid's resistance to flow.
+What does a high viscosity index mean?::Viscosity changes little with temperature.
+What is flash point?::The temperature at which oil vapour flashes momentarily when a flame is applied.
+What is pour point?::The lowest temperature at which oil still flows.
+What does ashless dispersant oil do?::Holds contaminants in suspension so they are removed with the oil or filter.
+
+## Piston systems
+#flashcards/oc/ch06/piston-systems
+What is a wet-sump system?::Oil stored in the crankcase sump.
+What is a dry-sump system?::Oil stored in a separate tank, returned by scavenge pumps.
+Why are scavenge pumps larger than pressure pumps?::Returning oil is foamy and hot with greater volume, and the sump must be kept empty.
+What does the oil pressure relief valve do?::Limits oil pressure to a safe value.
+Why does an oil filter have a bypass valve?::So oil still reaches the engine if the filter clogs.
+What does a vernatherm (thermostatic) valve do?::Bypasses the oil cooler when oil is cold, routes oil through it when hot.
+What does oil analysis (SOAP) do?::Measures wear metals in the oil to trend engine condition.
+
+## Turbine systems
+#flashcards/oc/ch06/turbine-systems
+Why do turbines use synthetic oil?::Stable at high temperatures, low volatility and low pour point.
+Can you mix different turbine oils?::No, never mix brands or specifications unless approved.
+Three subsystems of a turbine dry-sump lube system?::Pressure, scavenge and breather/vent.
+What does a chip detector do?::A magnet that collects ferrous particles, warning of bearing or gear wear.
+What does a fuel-oil cooler do?::Cools the oil using fuel, which is warmed at the same time.
+
+## Cooling
+#flashcards/oc/ch06/cooling
+What controls cooling airflow on an air-cooled engine?::Fins, baffles and cowl flaps.
+When should cowl flaps be open?::Ground running, take-off and climb.
+What is CHT?::Cylinder head temperature.
+How are turbine blades cooled?::Compressor air through internal passages and film cooling holes.
 
 ## Glossary (FAA handbook)
 #flashcards/oc/ch06/glossary-faa-handbook
@@ -62,6 +97,24 @@ What is meant by “Viscosity index (VI)” (FAA glossary)?::A measure of change
 What is meant by “Wet-sump engine” (FAA glossary)?::An engine that carries its lubricating oil supply in a reservoir that is part of the engine itself.
 What is meant by “Wet-sump lubrication system” (FAA glossary)?::A lubrication system in which the oil supply is carried within the engine itself. Return oil drains into the oil reservoir by gravity.
 What is meant by “Wrist pin” (FAA glossary)?::The hardened steel pin that attaches a piston to the small end of a connecting rod.
+
+## Definitions
+#flashcards/oc/ch06/definitions
+Define: Viscosity::A measure of a fluid's resistance to flow.
+Define: Viscosity index::A measure of how little a fluid's viscosity changes with temperature.
+Define: Flash point::The temperature at which oil gives off enough vapour to flash when a flame is applied.
+Define: Pour point::The lowest temperature at which an oil will flow.
+Define: Wet sump::A lubrication system in which oil is stored in the engine crankcase.
+Define: Dry sump::A lubrication system with a separate oil tank and scavenge pumps.
+Define: Scavenge pump::A pump that returns oil from the engine to the tank.
+Define: Pressure relief valve::A valve that limits maximum oil pressure.
+Define: Vernatherm valve::A thermostatic valve controlling oil flow through the cooler.
+Define: Chip detector::A magnetic plug that collects metal particles from the oil.
+Define: Cowl flaps::Adjustable flaps on the engine cowling that control cooling airflow.
+
+## Equations
+#flashcards/oc/ch06/equations
+Write the equation: Heat removed by oil::$$\dot Q = \dot m\,c_p\,\Delta T$$
 
 > [!pagefoot]
 > [[06 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

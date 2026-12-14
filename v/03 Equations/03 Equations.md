@@ -32,4 +32,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Pressure ratio (boost)
+$$PR = \frac{p_{manifold}}{p_{ambient}}$$
+where absolute pressures.
+Use to compare boost with ambient pressure.

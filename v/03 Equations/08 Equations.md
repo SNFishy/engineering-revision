@@ -32,4 +32,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Centre of gravity after engine removal
+$$x_{CG} = \frac{\sum W_i x_i}{\sum W_i}$$
+where $W_i$ weights, $x_i$ arms from datum.
+Use to see why the CG moves aft when the engine is removed.

@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 7 · Propellers · Flashcards
 
 > [!lede]
-> 34 flashcards for chapter 7. Rate each card and it comes back when it is due.
+> 74 flashcards for chapter 7. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -28,6 +28,46 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## Principles
+#flashcards/oc/ch07/principles
+What is blade angle?::The angle between the blade chord and the plane of rotation.
+What is propeller angle of attack?::The angle between the blade chord and the relative wind.
+Why are propeller blades twisted?::Tip sections travel faster, so reducing blade angle toward the tip keeps a similar angle of attack along the blade.
+What is geometric pitch?::The distance a propeller would advance in one revolution if it moved through a solid medium.
+What is slip?::The difference between geometric pitch and effective pitch.
+Where are blade stations measured from?::The centre of the hub.
+Largest force on a propeller blade?::Centrifugal force.
+What does centrifugal twisting moment tend to do?::Reduce blade angle (toward fine pitch).
+What does aerodynamic twisting moment tend to do?::Increase blade angle (toward coarse pitch).
+Typical propeller efficiency?::About 50–87%.
+
+## Types
+#flashcards/oc/ch07/types
+Tractor vs pusher propeller?::Tractor is at the front pulling; pusher is behind pushing.
+What is a fixed-pitch climb propeller?::Low blade angle: good take-off/climb, poorer cruise.
+What is a constant-speed propeller?::One whose blade angle is changed automatically by a governor to hold selected rpm.
+
+## Governor
+#flashcards/oc/ch07/governor
+Main parts of a propeller governor?::Flyweights, speeder spring, pilot valve, governor oil pump (boost pump).
+Overspeed condition: what happens?::Flyweights move out, pilot valve moves, blade angle increases to slow the engine.
+Underspeed condition: what happens?::Flyweights move in, blade angle decreases so rpm rises.
+What sets the speeder spring force?::The pilot's propeller control lever.
+
+## Feathering and reversing
+#flashcards/oc/ch07/feathering-and-reversing
+What is feathering?::Turning the blades to about 90° (edge-on) to stop windmilling and reduce drag after engine failure.
+How is a feathered propeller unfeathered?::With oil pressure from an accumulator (or the starter turning the engine).
+What is reverse pitch?::A negative blade angle that produces rearward thrust for braking.
+What is the beta range?::The ground-handling range of a turboprop propeller controlled directly by the power lever.
+
+## Maintenance
+#flashcards/oc/ch07/maintenance
+What is propeller tracking?::Checking that each blade tip follows the same path of rotation.
+Two kinds of propeller balance?::Static and dynamic balance.
+How are small nicks repaired?::By blending/dressing them smoothly within published limits.
+What does a synchrophaser do?::Keeps the blades of multiple propellers in a set phase relationship to reduce noise and vibration.
 
 ## Glossary (FAA handbook)
 #flashcards/oc/ch07/glossary-faa-handbook
@@ -65,6 +105,27 @@ What is meant by “SOAP” (FAA glossary)?::Spectrometric oil analysis program.
 What is meant by “Test club” (FAA glossary)?::A wide-blade, short-diameter propeller used on a reciprocating engine when it is run in a test cell. A test club applies a specific load to the engine and forces the maximum amount of air through the engine cooling fins.
 What is meant by “Track” (FAA glossary)?::The path followed by a blade segment of a propeller or helicopter rotor in one rotation.
 What is meant by “Underspeed condition” (FAA glossary)?::A speed condition in which the engine is turning at an RPM lower than that for which the propeller governor is set.
+
+## Definitions
+#flashcards/oc/ch07/definitions
+Define: Blade angle::The angle between a propeller blade's chord line and its plane of rotation.
+Define: Angle of attack::The angle between a blade's chord and the relative airflow.
+Define: Blade twist::The decrease in blade angle from root to tip.
+Define: Geometric pitch::The theoretical distance a propeller advances in one revolution.
+Define: Effective pitch::The actual distance a propeller advances in one revolution.
+Define: Slip::The difference between geometric and effective pitch.
+Define: Propeller governor::A flyweight device that adjusts blade angle to maintain the selected rpm.
+Define: Constant-speed propeller::A propeller whose blade angle is automatically varied to keep rpm constant.
+Define: Feathering::Rotating blades to about 90° so the propeller stops windmilling and drag is minimised.
+Define: Reverse pitch::A negative blade angle used to produce reverse thrust.
+Define: Beta range::The turboprop range in which blade angle is controlled directly by the power lever, used on the ground.
+Define: Tracking::Checking that all blade tips rotate in the same plane.
+
+## Equations
+#flashcards/oc/ch07/equations
+Write the equation: Geometric pitch::$$\text{GP} = 2\pi r\tan\beta$$
+Write the equation: Propeller efficiency::$$\eta_p = \frac{\text{thp}}{\text{shp}} = \frac{T\,V}{P_{shaft}}$$
+Write the equation: Tip speed::$$v_{tip} = \sqrt{(\pi D N/60)^2 + V^2}$$
 
 > [!pagefoot]
 > [[07 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

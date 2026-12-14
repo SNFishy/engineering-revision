@@ -32,4 +32,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Starter power
+$$P = T\omega = T\cdot\frac{2\pi N}{60}$$
+where $T$ torque (N·m), $N$ rpm.
+Use to estimate cranking power.

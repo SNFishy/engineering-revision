@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 4 · Engine Ignition and Electrical Systems · Flashcards
 
 > [!lede]
-> 43 flashcards for chapter 4. Rate each card and it comes back when it is due.
+> 76 flashcards for chapter 4. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -28,6 +28,39 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## Magnetos
+#flashcards/oc/ch04/magnetos
+What is a magneto?::A self-contained engine-driven generator that produces high-voltage ignition sparks.
+Why do aircraft piston engines have dual ignition?::Safety (redundancy) and better combustion from two flame fronts.
+What happens at the E-gap position?::Primary current is at maximum flux change, so opening the points gives the strongest secondary voltage.
+What does the magneto capacitor (condenser) do?::Prevents arcing at the points and speeds the collapse of primary current.
+Roughly what voltage does the secondary produce?::About 20 000 V.
+How does the ignition switch stop a magneto?::It grounds the primary circuit through the P-lead.
+Why is a broken P-lead dangerous?::The magneto stays live (hot) even with the switch off, so turning the propeller could start the engine.
+What does the distributor do?::Routes high-tension current to each spark plug in firing order.
+What does an impulse coupling do?::Retards the spark and spins the magnet quickly at cranking speed for a hot starting spark.
+
+## Spark plugs
+#flashcards/oc/ch04/spark-plugs
+Main parts of a spark plug?::Centre electrode, ceramic insulator, metal shell, ground electrode.
+What is a hot spark plug?::One with a long insulator nose that retains heat, for low-power engines.
+What engine needs a cold plug?::A high-power/high-compression engine (to avoid pre-ignition).
+Why rotate spark plugs in service?::To equalise electrode wear caused by polarity and lead fouling at bottom plugs.
+Three types of spark plug fouling?::Lead, carbon and oil fouling.
+
+## Timing
+#flashcards/oc/ch04/timing
+What units is ignition timing set in?::Degrees of crankshaft rotation before top dead centre (BTDC).
+Difference between internal and external timing?::Internal: points/E-gap inside the magneto; external: magneto to engine crankshaft position.
+
+## Turbines and wiring
+#flashcards/oc/ch04/turbines-and-wiring
+When is turbine ignition used?::For starting, and continuously in heavy rain, icing, turbulence or take-off/landing as required.
+How is turbine ignition energy rated?::In joules (stored in a capacitor discharge exciter).
+Why wait before touching turbine igniter leads?::Exciter capacitors can store a lethal charge.
+What is bonding?::Electrically connecting metal parts to give low-resistance current paths, prevent static and reduce radio noise.
+Why must wire bundles be laced or clamped?::To prevent chafing and vibration damage and keep them away from heat and fluids.
 
 ## Glossary (FAA handbook)
 #flashcards/oc/ch04/glossary-faa-handbook
@@ -74,6 +107,24 @@ What is meant by “Thermal shock” (FAA glossary)?::The sudden change in engin
 What is meant by “Timing light” (FAA glossary)?::An indicator light used when timing magnetos to an engine to indicate when the breaker points open. Some timing lights incorporate an oscillator or buzzer that changes its pitch when the points open.
 What is meant by “Toggle” (FAA glossary)?::A T-shaped handle fitted onto the end of a cable used to engage a simple starter with an overrunning clutch.
 What is meant by “Transformer” (FAA glossary)?::An electrical component used to change the voltage and current in an AC circuit.
+
+## Definitions
+#flashcards/oc/ch04/definitions
+Define: Magneto::A self-contained, engine-driven generator that produces high-voltage ignition current.
+Define: Breaker points::Contacts that open and close the magneto primary circuit to trigger the spark.
+Define: Capacitor (condenser)::A component across the breaker points that prevents arcing and speeds field collapse.
+Define: E-gap::The position of the rotating magnet a few degrees past neutral where opening the points gives the strongest spark.
+Define: P-lead::The primary lead from the magneto to the ignition switch, grounded to switch the magneto off.
+Define: Impulse coupling::A spring coupling that gives a retarded, intense spark at cranking speed.
+Define: Ignition timing::The crankshaft position at which the spark occurs, usually degrees before top dead centre.
+Define: Spark plug heat range::The plug's ability to transfer heat from the firing end to the cylinder head.
+Define: Exciter::The capacitor-discharge unit providing high-energy sparks for turbine ignition.
+Define: Bonding::Electrical connection of metal parts to provide low-resistance paths and prevent static buildup.
+
+## Equations
+#flashcards/oc/ch04/equations
+Write the equation: Transformer action in the magneto coil::$$\frac{V_s}{V_p} \approx \frac{N_s}{N_p}$$
+Write the equation: Exciter energy::$$W = \tfrac12 C V^2$$
 
 > [!pagefoot]
 > [[04 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

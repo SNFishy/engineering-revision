@@ -32,6 +32,33 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
 
+### TBO
+Time between overhauls, the recommended operating time before an engine overhaul.
+
+### Sudden stoppage
+An abrupt stop or rapid reduction in engine speed, usually from a propeller striking an object.
+
+### QECA
+Quick engine change assembly: an engine with accessories pre-installed.
+
+### Engine mount
+The structure that attaches the engine to the airframe.
+
+### Vibration isolator
+A rubber or elastomer mount reducing vibration transfer to the airframe.
+
+### Dynafocal mount
+An engine mount whose isolators are aimed at the engine's centre of gravity.
+
+### Pre-oiling
+Supplying oil under pressure to an engine before its first start.
+
+### Preservation
+Protecting an engine against corrosion during storage.
+
+### Desiccant
+A material that absorbs moisture, used in stored engines and containers.
+
 ### N1
 A symbol representing the rotational speed of the lowpressure compressor in a dual-spool gas turbine engine.
 

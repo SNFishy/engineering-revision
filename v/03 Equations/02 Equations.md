@@ -32,4 +32,12 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Fuel/air ratio
+$$\text{F/A} = \frac{\dot m_{fuel}}{\dot m_{air}}$$
+where flows by weight.
+Use to describe mixture strength.
+
+### Venturi pressure drop (Bernoulli)
+$$p_1 - p_2 = \tfrac12\rho\,(v_2^2 - v_1^2)$$
+where $v_2$ throat velocity.
+Use for the suction that meters fuel.

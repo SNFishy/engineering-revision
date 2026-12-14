@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 2 · Engine Fuel and Fuel Metering Systems · Flashcards
 
 > [!lede]
-> 40 flashcards for chapter 2. Rate each card and it comes back when it is due.
+> 76 flashcards for chapter 2. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -28,6 +28,41 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## System
+#flashcards/oc/ch02/system
+Name four parts of a basic aircraft fuel system.::Tanks, selector valve, strainer/filter, pumps, metering device, primer (any four).
+What is vapour lock?::Fuel vaporising in the lines so bubbles block the flow to the engine.
+Why is a boost pump used?::To supply fuel pressure for starting, take-off and if the engine-driven pump fails, and to prevent vapour lock.
+
+## Carburation
+#flashcards/oc/ch02/carburation
+How does a venturi make fuel flow?::It speeds up air, lowering its pressure so fuel is pushed from the float chamber through the nozzle.
+Chemically correct fuel/air ratio by weight?::About 0.067 (1:15).
+Best power mixture?::About 0.08 (rich).
+Best economy mixture?::About 0.0625 (lean).
+Effect of too lean a mixture?::Overheating, detonation, rough running.
+What happens to the mixture as altitude increases (no leaning)?::It becomes richer.
+What does the accelerating pump do?::Squirts extra fuel when the throttle is opened suddenly.
+What does the economizer do?::Enriches the mixture at high power for cooling and detonation suppression.
+What does idle cut-off do?::Stops fuel flow to shut the engine down cleanly.
+
+## Icing
+#flashcards/oc/ch02/icing
+Why can carburettor ice form at +20 °C?::Fuel evaporation and venturi pressure drop cool the air by up to about 40 °C.
+Effect of applying carburettor heat?::Melts ice, richens mixture, reduces power slightly.
+Which carburettor type is less prone to icing?::Pressure injection carburettor (fuel discharged after the throttle).
+What does an automatic mixture control use?::An aneroid (sealed) bellows that responds to air density.
+
+## Injection and turbines
+#flashcards/oc/ch02/injection-and-turbines
+Benefits of fuel injection over carburettors?::Better distribution, no carburettor icing, faster response, better economy.
+What is a flow divider?::A valve that distributes metered fuel equally to the injector nozzles.
+What does a turbine fuel control schedule fuel from?::Throttle position, rpm, compressor discharge pressure and inlet temperature.
+What is FADEC?::Full authority digital engine control: a computer that controls fuel and engine functions.
+Why do turbine fuel systems have fuel heaters?::To melt ice crystals that would block the fuel filters.
+Simplex vs duplex nozzle?::Simplex has one orifice; duplex has primary and secondary orifices for good atomisation at all flows.
+What is a dump valve?::A valve that drains the fuel manifold at shutdown to prevent coking and afterfire.
 
 ## Glossary (FAA handbook)
 #flashcards/oc/ch02/glossary-faa-handbook
@@ -71,6 +106,25 @@ What is meant by “Vapor lock” (FAA glossary)?::A condition of fuel starvatio
 What is meant by “Vaporize” (FAA glossary)?::The changing of a liquid into a vapor.
 What is meant by “Volatile memory” (FAA glossary)?::Computer memory that is lost when the power to the computer is turned off.
 What is meant by “Volatility” (FAA glossary)?::The characteristic of a liquid that relates to its ability to vaporize or change into a gas.
+
+## Definitions
+#flashcards/oc/ch02/definitions
+Define: Vapour lock::Interruption of fuel flow caused by fuel vaporising in the lines.
+Define: Venturi::A tube with a narrow throat that speeds up flow and lowers pressure.
+Define: Fuel/air ratio::The ratio by weight of fuel to air in the mixture.
+Define: Stoichiometric mixture::The chemically correct mixture in which all fuel and oxygen are used (about 0.067).
+Define: Economizer::A carburettor system that enriches the mixture at high power settings.
+Define: Accelerating pump::A pump that adds fuel when the throttle is opened quickly to prevent a lean stumble.
+Define: Carburettor icing::Ice formation in the carburettor caused by cooling from fuel vaporisation and pressure drop.
+Define: Automatic mixture control::A device using an aneroid bellows to keep the mixture correct as air density changes.
+Define: Fuel control unit::The device that meters fuel to a turbine engine according to operating conditions.
+Define: FADEC::Full authority digital engine control, a computer system controlling engine fuel and functions.
+Define: Flow divider::A valve in fuel injection systems that divides metered fuel among the nozzles.
+
+## Equations
+#flashcards/oc/ch02/equations
+Write the equation: Fuel/air ratio::$$\text{F/A} = \frac{\dot m_{fuel}}{\dot m_{air}}$$
+Write the equation: Venturi pressure drop (Bernoulli)::$$p_1 - p_2 = \tfrac12\rho\,(v_2^2 - v_1^2)$$
 
 > [!pagefoot]
 > [[02 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

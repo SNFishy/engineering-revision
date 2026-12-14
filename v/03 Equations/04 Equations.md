@@ -32,4 +32,12 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Transformer action in the magneto coil
+$$\frac{V_s}{V_p} \approx \frac{N_s}{N_p}$$
+where $N$ turns on secondary and primary.
+Use to see why the secondary gives thousands of volts.
+
+### Exciter energy
+$$W = \tfrac12 C V^2$$
+where $C$ storage capacitance, $V$ charging voltage.
+Use to estimate igniter spark energy (joules).
