@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Build the Derivation
 
 > [!lede]
-> Put each derivation's steps in order · 0 in the pool · Understanding
+> Put each derivation's steps in order · 34 in the pool · Understanding
 
 > [!about]- How this page works
 > Click the steps of each derivation or method in order. Start and result are shown.
