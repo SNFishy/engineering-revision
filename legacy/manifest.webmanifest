@@ -1,0 +1,12 @@
+{
+  "name": "EngRev: Engineering & CAD revision",
+  "short_name": "EngRev",
+  "description": "Engineering revision: notes, question banks, trainers, flashcards, mocks and stats.",
+  "start_url": "./index.html#/",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f1117",
+  "theme_color": "#0f1117",
+  "icons": [{ "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }],
+  "shortcuts": [{ "name": "Daily 10", "url": "./index.html#/daily" }, { "name": "Trainers", "url": "./index.html#/trainers" }]
+}

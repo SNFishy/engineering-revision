@@ -1,0 +1,816 @@
+{
+ "books": {
+  "faa": {
+   "pdf": "/tmp/books/1 Mechanical & Aerospace - FAA AMT Handbook Powerplant.pdf",
+   "field": "mech",
+   "verbatim": true,
+   "cite": "FAA, *Aviation Maintenance Technician Handbook: Powerplant* (FAA-H-8083-32B). U.S. Government work, public domain."
+  },
+  "rajan": {
+   "pdf": "/tmp/books/2 Civil & Structural - Rajan Intermediate Structural Analysis and Design.pdf",
+   "field": "civil",
+   "verbatim": false,
+   "cite": "S. D. Rajan, *Intermediate Structural Analysis and Design*. © S. D. Rajan. Notes here are written in my own words with page references; the book's text is not copied."
+  },
+  "lec": {
+   "pdf": "/tmp/books/3 Electrical & Electronics - Lessons in Electric Circuits Vol 1 DC.pdf",
+   "field": "elec",
+   "verbatim": true,
+   "cite": "T. R. Kuphaldt, *Lessons in Electric Circuits*, Volume I (DC). CC BY 1.0."
+  },
+  "mr": {
+   "pdf": "/tmp/books/4 Robotics - Modern Robotics Lynch and Park.pdf",
+   "field": "robo",
+   "verbatim": false,
+   "cite": "K. M. Lynch and F. C. Park, *Modern Robotics: Mechanics, Planning, and Control* (preprint). © Cambridge University Press; preprint for personal use. Notes here are written in my own words with page references; the book's text is not copied."
+  },
+  "njit": {
+   "pdf": "/tmp/books/5 CAD Handbook - Intro to CAD Using SOLIDWORKS (NJIT).pdf",
+   "field": "cad",
+   "verbatim": true,
+   "cite": "S. Moon, *Introduction to Computer-Aided Design Using SOLIDWORKS* (NJIT Open Textbook). CC BY-NC-SA 4.0."
+  }
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "book": "faa",
+   "field": "mech",
+   "title": "Aircraft Engines",
+   "short": "Aircraft Engines",
+   "start": 22,
+   "end": 82,
+   "folder": "01 Chapters/01 Aircraft Engines"
+  },
+  {
+   "n": 2,
+   "book": "faa",
+   "field": "mech",
+   "title": "Engine Fuel and Fuel Metering Systems",
+   "short": "Engine Fuel and Fuel Metering Systems",
+   "start": 83,
+   "end": 128,
+   "folder": "01 Chapters/02 Engine Fuel and Fuel Metering Systems"
+  },
+  {
+   "n": 3,
+   "book": "faa",
+   "field": "mech",
+   "title": "Induction and Exhaust Systems",
+   "short": "Induction and Exhaust Systems",
+   "start": 129,
+   "end": 159,
+   "folder": "01 Chapters/03 Induction and Exhaust Systems"
+  },
+  {
+   "n": 4,
+   "book": "faa",
+   "field": "mech",
+   "title": "Engine Ignition and Electrical Systems",
+   "short": "Engine Ignition and Electrical Systems",
+   "start": 160,
+   "end": 230,
+   "folder": "01 Chapters/04 Engine Ignition and Electrical Systems"
+  },
+  {
+   "n": 5,
+   "book": "faa",
+   "field": "mech",
+   "title": "Engine Starting Systems",
+   "short": "Engine Starting Systems",
+   "start": 231,
+   "end": 246,
+   "folder": "01 Chapters/05 Engine Starting Systems"
+  },
+  {
+   "n": 6,
+   "book": "faa",
+   "field": "mech",
+   "title": "Lubrication and Cooling Systems",
+   "short": "Lubrication and Cooling Systems",
+   "start": 247,
+   "end": 286,
+   "folder": "01 Chapters/06 Lubrication and Cooling Systems"
+  },
+  {
+   "n": 7,
+   "book": "faa",
+   "field": "mech",
+   "title": "Propellers",
+   "short": "Propellers",
+   "start": 287,
+   "end": 327,
+   "folder": "01 Chapters/07 Propellers"
+  },
+  {
+   "n": 8,
+   "book": "faa",
+   "field": "mech",
+   "title": "Engine Removal and Replacement",
+   "short": "Engine Removal and Replacement",
+   "start": 328,
+   "end": 349,
+   "folder": "01 Chapters/08 Engine Removal and Replacement"
+  },
+  {
+   "n": 9,
+   "book": "faa",
+   "field": "mech",
+   "title": "Engine Fire Protection Systems",
+   "short": "Engine Fire Protection Systems",
+   "start": 350,
+   "end": 368,
+   "folder": "01 Chapters/09 Engine Fire Protection Systems"
+  },
+  {
+   "n": 10,
+   "book": "faa",
+   "field": "mech",
+   "title": "Engine Maintenance and Operation",
+   "short": "Engine Maintenance and Operation",
+   "start": 369,
+   "end": 433,
+   "folder": "01 Chapters/10 Engine Maintenance and Operation"
+  },
+  {
+   "n": 11,
+   "book": "faa",
+   "field": "mech",
+   "title": "Light-Sport Aircraft Engines",
+   "short": "Light-Sport Aircraft Engines",
+   "start": 434,
+   "end": 458,
+   "folder": "01 Chapters/11 Light-Sport Aircraft Engines"
+  },
+  {
+   "n": 12,
+   "book": "rajan",
+   "field": "civil",
+   "title": "Introduction to Structural Analysis and Design",
+   "short": "Introduction to Structural Analysis and Design",
+   "start": 18,
+   "end": 37,
+   "folder": "01 Chapters/12 Introduction to Structural Analysis and Design"
+  },
+  {
+   "n": 13,
+   "book": "rajan",
+   "field": "civil",
+   "title": "Equilibrium, Determinacy and Statically Determinate Structures",
+   "short": "Equilibrium, Determinacy and Statically Determinate Structures",
+   "start": 38,
+   "end": 133,
+   "folder": "01 Chapters/13 Equilibrium, Determinacy and Statically Determinate Structures"
+  },
+  {
+   "n": 14,
+   "book": "rajan",
+   "field": "civil",
+   "title": "Stresses, Materials and Design for Strength",
+   "short": "Stresses, Materials and Design for Strength",
+   "start": 134,
+   "end": 240,
+   "folder": "01 Chapters/14 Stresses, Materials and Design for Strength"
+  },
+  {
+   "n": 15,
+   "book": "rajan",
+   "field": "civil",
+   "title": "Deflections and Energy Methods",
+   "short": "Deflections and Energy Methods",
+   "start": 241,
+   "end": 276,
+   "folder": "01 Chapters/15 Deflections and Energy Methods"
+  },
+  {
+   "n": 16,
+   "book": "rajan",
+   "field": "civil",
+   "title": "Statically Indeterminate Structures: Force and Slope-Deflection Methods",
+   "short": "Statically Indeterminate Structures: Force and Slope-Deflection Methods",
+   "start": 277,
+   "end": 374,
+   "folder": "01 Chapters/16 Statically Indeterminate Structures Force and Slope-Deflection Methods"
+  },
+  {
+   "n": 17,
+   "book": "rajan",
+   "field": "civil",
+   "title": "Matrix Structural Analysis and the Finite Element Method",
+   "short": "Matrix Structural Analysis and the Finite Element Method",
+   "start": 375,
+   "end": 483,
+   "folder": "01 Chapters/17 Matrix Structural Analysis and the Finite Element Method"
+  },
+  {
+   "n": 18,
+   "book": "rajan",
+   "field": "civil",
+   "title": "Modelling Structures for Computer Analysis",
+   "short": "Modelling Structures for Computer Analysis",
+   "start": 484,
+   "end": 546,
+   "folder": "01 Chapters/18 Modelling Structures for Computer Analysis"
+  },
+  {
+   "n": 19,
+   "book": "rajan",
+   "field": "civil",
+   "title": "Structural Design and Optimisation",
+   "short": "Structural Design and Optimisation",
+   "start": 547,
+   "end": 620,
+   "folder": "01 Chapters/19 Structural Design and Optimisation"
+  },
+  {
+   "n": 20,
+   "book": "rajan",
+   "field": "civil",
+   "title": "Code-Based Design of Steel and Concrete",
+   "short": "Code-Based Design of Steel and Concrete",
+   "start": 621,
+   "end": 672,
+   "folder": "01 Chapters/20 Code-Based Design of Steel and Concrete"
+  },
+  {
+   "n": 21,
+   "book": "lec",
+   "field": "elec",
+   "title": "Basic Concepts of Electricity",
+   "short": "Basic Concepts of Electricity",
+   "start": 11,
+   "end": 44,
+   "folder": "01 Chapters/21 Basic Concepts of Electricity"
+  },
+  {
+   "n": 22,
+   "book": "lec",
+   "field": "elec",
+   "title": "Ohm's Law",
+   "short": "Ohm's Law",
+   "start": 45,
+   "end": 86,
+   "folder": "01 Chapters/22 Ohm's Law"
+  },
+  {
+   "n": 23,
+   "book": "lec",
+   "field": "elec",
+   "title": "Electrical Safety",
+   "short": "Electrical Safety",
+   "start": 87,
+   "end": 128,
+   "folder": "01 Chapters/23 Electrical Safety"
+  },
+  {
+   "n": 24,
+   "book": "lec",
+   "field": "elec",
+   "title": "Scientific Notation and Metric Prefixes",
+   "short": "Scientific Notation and Metric Prefixes",
+   "start": 129,
+   "end": 138,
+   "folder": "01 Chapters/24 Scientific Notation and Metric Prefixes"
+  },
+  {
+   "n": 25,
+   "book": "lec",
+   "field": "elec",
+   "title": "Series and Parallel Circuits",
+   "short": "Series and Parallel Circuits",
+   "start": 139,
+   "end": 180,
+   "folder": "01 Chapters/25 Series and Parallel Circuits"
+  },
+  {
+   "n": 26,
+   "book": "lec",
+   "field": "elec",
+   "title": "Divider Circuits and Kirchhoff's Laws",
+   "short": "Divider Circuits and Kirchhoff's Laws",
+   "start": 181,
+   "end": 206,
+   "folder": "01 Chapters/26 Divider Circuits and Kirchhoff's Laws"
+  },
+  {
+   "n": 27,
+   "book": "lec",
+   "field": "elec",
+   "title": "Series-parallel Combination Circuits",
+   "short": "Series-parallel Combination Circuits",
+   "start": 207,
+   "end": 244,
+   "folder": "01 Chapters/27 Series-parallel Combination Circuits"
+  },
+  {
+   "n": 28,
+   "book": "lec",
+   "field": "elec",
+   "title": "DC Metering Circuits",
+   "short": "DC Metering Circuits",
+   "start": 245,
+   "end": 310,
+   "folder": "01 Chapters/28 DC Metering Circuits"
+  },
+  {
+   "n": 29,
+   "book": "lec",
+   "field": "elec",
+   "title": "Electrical Instrumentation Signals",
+   "short": "Electrical Instrumentation Signals",
+   "start": 311,
+   "end": 338,
+   "folder": "01 Chapters/29 Electrical Instrumentation Signals"
+  },
+  {
+   "n": 30,
+   "book": "lec",
+   "field": "elec",
+   "title": "DC Network Analysis",
+   "short": "DC Network Analysis",
+   "start": 339,
+   "end": 400,
+   "folder": "01 Chapters/30 DC Network Analysis"
+  },
+  {
+   "n": 31,
+   "book": "lec",
+   "field": "elec",
+   "title": "Batteries and Power Systems",
+   "short": "Batteries and Power Systems",
+   "start": 401,
+   "end": 418,
+   "folder": "01 Chapters/31 Batteries and Power Systems"
+  },
+  {
+   "n": 32,
+   "book": "lec",
+   "field": "elec",
+   "title": "Physics of Conductors and Insulators",
+   "short": "Physics of Conductors and Insulators",
+   "start": 419,
+   "end": 448,
+   "folder": "01 Chapters/32 Physics of Conductors and Insulators"
+  },
+  {
+   "n": 33,
+   "book": "lec",
+   "field": "elec",
+   "title": "Capacitors",
+   "short": "Capacitors",
+   "start": 449,
+   "end": 470,
+   "folder": "01 Chapters/33 Capacitors"
+  },
+  {
+   "n": 34,
+   "book": "lec",
+   "field": "elec",
+   "title": "Magnetism and Electromagnetism",
+   "short": "Magnetism and Electromagnetism",
+   "start": 471,
+   "end": 490,
+   "folder": "01 Chapters/34 Magnetism and Electromagnetism"
+  },
+  {
+   "n": 35,
+   "book": "lec",
+   "field": "elec",
+   "title": "Inductors",
+   "short": "Inductors",
+   "start": 491,
+   "end": 508,
+   "folder": "01 Chapters/35 Inductors"
+  },
+  {
+   "n": 36,
+   "book": "lec",
+   "field": "elec",
+   "title": "RC and L/R Time Constants",
+   "short": "RC and L/R Time Constants",
+   "start": 509,
+   "end": 532,
+   "folder": "01 Chapters/36 RC and LR Time Constants"
+  },
+  {
+   "n": 37,
+   "book": "mr",
+   "field": "robo",
+   "title": "Preview",
+   "short": "Preview",
+   "start": 21,
+   "end": 30,
+   "folder": "01 Chapters/37 Preview"
+  },
+  {
+   "n": 38,
+   "book": "mr",
+   "field": "robo",
+   "title": "Configuration Space",
+   "short": "Configuration Space",
+   "start": 31,
+   "end": 76,
+   "folder": "01 Chapters/38 Configuration Space"
+  },
+  {
+   "n": 39,
+   "book": "mr",
+   "field": "robo",
+   "title": "Rigid-Body Motions",
+   "short": "Rigid-Body Motions",
+   "start": 77,
+   "end": 154,
+   "folder": "01 Chapters/39 Rigid-Body Motions"
+  },
+  {
+   "n": 40,
+   "book": "mr",
+   "field": "robo",
+   "title": "Forward Kinematics",
+   "short": "Forward Kinematics",
+   "start": 155,
+   "end": 188,
+   "folder": "01 Chapters/40 Forward Kinematics"
+  },
+  {
+   "n": 41,
+   "book": "mr",
+   "field": "robo",
+   "title": "Velocity Kinematics and Statics",
+   "short": "Velocity Kinematics and Statics",
+   "start": 189,
+   "end": 236,
+   "folder": "01 Chapters/41 Velocity Kinematics and Statics"
+  },
+  {
+   "n": 42,
+   "book": "mr",
+   "field": "robo",
+   "title": "Inverse Kinematics",
+   "short": "Inverse Kinematics",
+   "start": 237,
+   "end": 262,
+   "folder": "01 Chapters/42 Inverse Kinematics"
+  },
+  {
+   "n": 43,
+   "book": "mr",
+   "field": "robo",
+   "title": "Kinematics of Closed Chains",
+   "short": "Kinematics of Closed Chains",
+   "start": 263,
+   "end": 288,
+   "folder": "01 Chapters/43 Kinematics of Closed Chains"
+  },
+  {
+   "n": 44,
+   "book": "mr",
+   "field": "robo",
+   "title": "Dynamics of Open Chains",
+   "short": "Dynamics of Open Chains",
+   "start": 289,
+   "end": 346,
+   "folder": "01 Chapters/44 Dynamics of Open Chains"
+  },
+  {
+   "n": 45,
+   "book": "mr",
+   "field": "robo",
+   "title": "Trajectory Generation",
+   "short": "Trajectory Generation",
+   "start": 347,
+   "end": 374,
+   "folder": "01 Chapters/45 Trajectory Generation"
+  },
+  {
+   "n": 46,
+   "book": "mr",
+   "field": "robo",
+   "title": "Motion Planning",
+   "short": "Motion Planning",
+   "start": 375,
+   "end": 424,
+   "folder": "01 Chapters/46 Motion Planning"
+  },
+  {
+   "n": 47,
+   "book": "mr",
+   "field": "robo",
+   "title": "Robot Control",
+   "short": "Robot Control",
+   "start": 425,
+   "end": 482,
+   "folder": "01 Chapters/47 Robot Control"
+  },
+  {
+   "n": 48,
+   "book": "mr",
+   "field": "robo",
+   "title": "Grasping and Manipulation",
+   "short": "Grasping and Manipulation",
+   "start": 483,
+   "end": 534,
+   "folder": "01 Chapters/48 Grasping and Manipulation"
+  },
+  {
+   "n": 49,
+   "book": "mr",
+   "field": "robo",
+   "title": "Wheeled Mobile Robots",
+   "short": "Wheeled Mobile Robots",
+   "start": 535,
+   "end": 586,
+   "folder": "01 Chapters/49 Wheeled Mobile Robots"
+  },
+  {
+   "n": 50,
+   "book": "njit",
+   "field": "cad",
+   "title": "SOLIDWORKS UI",
+   "short": "SOLIDWORKS UI",
+   "start": 16,
+   "end": 32,
+   "folder": "01 Chapters/50 SOLIDWORKS UI"
+  },
+  {
+   "n": 51,
+   "book": "njit",
+   "field": "cad",
+   "title": "Support Mount",
+   "short": "Support Mount",
+   "start": 33,
+   "end": 62,
+   "folder": "01 Chapters/51 Support Mount"
+  },
+  {
+   "n": 52,
+   "book": "njit",
+   "field": "cad",
+   "title": "Shaft Support Bracket",
+   "short": "Shaft Support Bracket",
+   "start": 63,
+   "end": 91,
+   "folder": "01 Chapters/52 Shaft Support Bracket"
+  },
+  {
+   "n": 53,
+   "book": "njit",
+   "field": "cad",
+   "title": "Shaft Bearing Support",
+   "short": "Shaft Bearing Support",
+   "start": 92,
+   "end": 122,
+   "folder": "01 Chapters/53 Shaft Bearing Support"
+  },
+  {
+   "n": 54,
+   "book": "njit",
+   "field": "cad",
+   "title": "Pulley",
+   "short": "Pulley",
+   "start": 123,
+   "end": 142,
+   "folder": "01 Chapters/54 Pulley"
+  },
+  {
+   "n": 55,
+   "book": "njit",
+   "field": "cad",
+   "title": "Shaft",
+   "short": "Shaft",
+   "start": 143,
+   "end": 164,
+   "folder": "01 Chapters/55 Shaft"
+  },
+  {
+   "n": 56,
+   "book": "njit",
+   "field": "cad",
+   "title": "Stepped Pulley",
+   "short": "Stepped Pulley",
+   "start": 165,
+   "end": 187,
+   "folder": "01 Chapters/56 Stepped Pulley"
+  },
+  {
+   "n": 57,
+   "book": "njit",
+   "field": "cad",
+   "title": "Hexagonal Bolt",
+   "short": "Hexagonal Bolt",
+   "start": 188,
+   "end": 209,
+   "folder": "01 Chapters/57 Hexagonal Bolt"
+  },
+  {
+   "n": 58,
+   "book": "njit",
+   "field": "cad",
+   "title": "Reinforced Mounting Bracket",
+   "short": "Reinforced Mounting Bracket",
+   "start": 210,
+   "end": 252,
+   "folder": "01 Chapters/58 Reinforced Mounting Bracket"
+  },
+  {
+   "n": 59,
+   "book": "njit",
+   "field": "cad",
+   "title": "Spatial Tube Frame",
+   "short": "Spatial Tube Frame",
+   "start": 253,
+   "end": 272,
+   "folder": "01 Chapters/59 Spatial Tube Frame"
+  },
+  {
+   "n": 60,
+   "book": "njit",
+   "field": "cad",
+   "title": "From Concept to Prototype (Luggage Tag)",
+   "short": "From Concept to Prototype (Luggage Tag)",
+   "start": 273,
+   "end": 315,
+   "folder": "01 Chapters/60 From Concept to Prototype (Luggage Tag)"
+  },
+  {
+   "n": 61,
+   "book": "njit",
+   "field": "cad",
+   "title": "3D Printing with PrusaSlicer",
+   "short": "3D Printing with PrusaSlicer",
+   "start": 316,
+   "end": 335,
+   "folder": "01 Chapters/61 3D Printing with PrusaSlicer"
+  },
+  {
+   "n": 62,
+   "book": "njit",
+   "field": "cad",
+   "title": "Rendering Using SOLIDWORKS Visualize",
+   "short": "Rendering Using SOLIDWORKS Visualize",
+   "start": 336,
+   "end": 361,
+   "folder": "01 Chapters/62 Rendering Using SOLIDWORKS Visualize"
+  },
+  {
+   "n": 63,
+   "book": "njit",
+   "field": "cad",
+   "title": "Reinforced Housing",
+   "short": "Reinforced Housing",
+   "start": 362,
+   "end": 397,
+   "folder": "01 Chapters/63 Reinforced Housing"
+  },
+  {
+   "n": 64,
+   "book": "njit",
+   "field": "cad",
+   "title": "Helical Compression Spring",
+   "short": "Helical Compression Spring",
+   "start": 398,
+   "end": 422,
+   "folder": "01 Chapters/64 Helical Compression Spring"
+  },
+  {
+   "n": 65,
+   "book": "njit",
+   "field": "cad",
+   "title": "Loft with 3D Guide Curve",
+   "short": "Loft with 3D Guide Curve",
+   "start": 423,
+   "end": 460,
+   "folder": "01 Chapters/65 Loft with 3D Guide Curve"
+  },
+  {
+   "n": 66,
+   "book": "njit",
+   "field": "cad",
+   "title": "Lifting Hook with Mount Base",
+   "short": "Lifting Hook with Mount Base",
+   "start": 461,
+   "end": 503,
+   "folder": "01 Chapters/66 Lifting Hook with Mount Base"
+  },
+  {
+   "n": 67,
+   "book": "njit",
+   "field": "cad",
+   "title": "Diagonal Support Mount",
+   "short": "Diagonal Support Mount",
+   "start": 504,
+   "end": 539,
+   "folder": "01 Chapters/67 Diagonal Support Mount"
+  },
+  {
+   "n": 68,
+   "book": "njit",
+   "field": "cad",
+   "title": "Roller Support Assembly",
+   "short": "Roller Support Assembly",
+   "start": 540,
+   "end": 579,
+   "folder": "01 Chapters/68 Roller Support Assembly"
+  },
+  {
+   "n": 69,
+   "book": "njit",
+   "field": "cad",
+   "title": "Drone Arm Sub-Assembly",
+   "short": "Drone Arm Sub-Assembly",
+   "start": 580,
+   "end": 610,
+   "folder": "01 Chapters/69 Drone Arm Sub-Assembly"
+  },
+  {
+   "n": 70,
+   "book": "njit",
+   "field": "cad",
+   "title": "Drone Main Assembly",
+   "short": "Drone Main Assembly",
+   "start": 611,
+   "end": 691,
+   "folder": "01 Chapters/70 Drone Main Assembly"
+  },
+  {
+   "n": 71,
+   "book": "njit",
+   "field": "cad",
+   "title": "Using SOLIDWORKS Toolbox and McMaster",
+   "short": "Using SOLIDWORKS Toolbox and McMaster",
+   "start": 692,
+   "end": 709,
+   "folder": "01 Chapters/71 Using SOLIDWORKS Toolbox and McMaster"
+  },
+  {
+   "n": 72,
+   "book": "njit",
+   "field": "cad",
+   "title": "Top-Down Assembly Modeling",
+   "short": "Top-Down Assembly Modeling",
+   "start": 710,
+   "end": 757,
+   "folder": "01 Chapters/72 Top-Down Assembly Modeling"
+  },
+  {
+   "n": 73,
+   "book": "njit",
+   "field": "cad",
+   "title": "Assembly Drawing and BOM",
+   "short": "Assembly Drawing and BOM",
+   "start": 758,
+   "end": 785,
+   "folder": "01 Chapters/73 Assembly Drawing and BOM"
+  },
+  {
+   "n": 74,
+   "book": "njit",
+   "field": "cad",
+   "title": "Mount Block Drawing",
+   "short": "Mount Block Drawing",
+   "start": 786,
+   "end": 810,
+   "folder": "01 Chapters/74 Mount Block Drawing"
+  },
+  {
+   "n": 75,
+   "book": "njit",
+   "field": "cad",
+   "title": "Jansen Mechanism",
+   "short": "Jansen Mechanism",
+   "start": 811,
+   "end": 862,
+   "folder": "01 Chapters/75 Jansen Mechanism"
+  },
+  {
+   "n": 76,
+   "book": "njit",
+   "field": "cad",
+   "title": "Curved Support Frame Bracket",
+   "short": "Curved Support Frame Bracket",
+   "start": 863,
+   "end": 887,
+   "folder": "01 Chapters/76 Curved Support Frame Bracket"
+  },
+  {
+   "n": 77,
+   "book": "njit",
+   "field": "cad",
+   "title": "Surface Modeling (Cover)",
+   "short": "Surface Modeling (Cover)",
+   "start": 888,
+   "end": 931,
+   "folder": "01 Chapters/77 Surface Modeling (Cover)"
+  },
+  {
+   "n": 78,
+   "book": "njit",
+   "field": "cad",
+   "title": "Clutch Diaphragm Plate",
+   "short": "Clutch Diaphragm Plate",
+   "start": 932,
+   "end": 966,
+   "folder": "01 Chapters/78 Clutch Diaphragm Plate"
+  }
+ ]
+}

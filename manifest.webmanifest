@@ -1,12 +1,23 @@
 {
-  "name": "EngRev: Engineering & CAD revision",
+  "name": "EngRev",
   "short_name": "EngRev",
-  "description": "Engineering revision: notes, question banks, trainers, flashcards, mocks and stats.",
-  "start_url": "./index.html#/",
-  "scope": "./",
+  "description": "Engineering revision: chapters, mechanisms, flashcards, question banks, exam papers and 3D models.",
+  "id": "./index.html",
+  "start_url": "./index.html#/00 Home",
+  "scope": "./index.html",
   "display": "standalone",
   "background_color": "#0f1117",
   "theme_color": "#0f1117",
-  "icons": [{ "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }],
-  "shortcuts": [{ "name": "Daily 10", "url": "./index.html#/daily" }, { "name": "Trainers", "url": "./index.html#/trainers" }]
+  "orientation": "any",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "Daily 10", "url": "./index.html#/08 Study Tools/Daily 10" },
+    { "name": "Chapters", "url": "./index.html#/Chapters" },
+    { "name": "Search", "url": "./index.html#/08 Study Tools/Search" }
+  ]
 }

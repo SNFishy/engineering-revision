@@ -1,0 +1,1872 @@
+[
+ {
+  "id": "m-resolve",
+  "field": "mech",
+  "name": "Resolve a force",
+  "desc": "Split a force into x and y components.",
+  "chapters": [
+   7,
+   8
+  ]
+ },
+ {
+  "id": "m-moment",
+  "field": "mech",
+  "name": "Moments about a point",
+  "desc": "Moment = force × perpendicular distance.",
+  "chapters": [
+   8
+  ]
+ },
+ {
+  "id": "m-friction",
+  "field": "mech",
+  "name": "Friction on a slope",
+  "desc": "Will the block slide? Friction force and limiting angle.",
+  "chapters": [
+   8
+  ]
+ },
+ {
+  "id": "m-units",
+  "field": "mech",
+  "name": "Unit conversions",
+  "desc": "Imperial and SI conversions used in aerospace.",
+  "chapters": [
+   1
+  ]
+ },
+ {
+  "id": "m-stress",
+  "field": "mech",
+  "name": "Direct stress",
+  "desc": "σ = F/A for rods and bolts.",
+  "chapters": [
+   10,
+   14
+  ]
+ },
+ {
+  "id": "m-strain",
+  "field": "mech",
+  "name": "Strain and extension",
+  "desc": "Hooke's law: ε = σ/E, δ = εL.",
+  "chapters": [
+   10,
+   14
+  ]
+ },
+ {
+  "id": "m-thermal",
+  "field": "mech",
+  "name": "Thermal expansion",
+  "desc": "δ = αLΔT and thermal stress.",
+  "chapters": [
+   3,
+   6
+  ]
+ },
+ {
+  "id": "m-fos",
+  "field": "mech",
+  "name": "Factor of safety",
+  "desc": "FoS = failure stress / working stress.",
+  "chapters": [
+   10
+  ]
+ },
+ {
+  "id": "m-bending",
+  "field": "mech",
+  "name": "Bending stress",
+  "desc": "σ = My/I for rectangular sections.",
+  "chapters": [
+   10,
+   14
+  ]
+ },
+ {
+  "id": "m-secmom",
+  "field": "mech",
+  "name": "Second moment of area",
+  "desc": "I for rectangles, circles and tubes.",
+  "chapters": [
+   10,
+   14
+  ]
+ },
+ {
+  "id": "m-torsion",
+  "field": "mech",
+  "name": "Shaft torsion",
+  "desc": "τ = Tr/J for solid shafts.",
+  "chapters": [
+   1
+  ]
+ },
+ {
+  "id": "m-shaftpower",
+  "field": "mech",
+  "name": "Shaft power",
+  "desc": "P = Tω = 2πNT/60.",
+  "chapters": [
+   1,
+   5
+  ]
+ },
+ {
+  "id": "m-suvat",
+  "field": "mech",
+  "name": "SUVAT",
+  "desc": "Constant acceleration problems.",
+  "chapters": [
+   10
+  ]
+ },
+ {
+  "id": "m-energy",
+  "field": "mech",
+  "name": "Energy and power",
+  "desc": "KE, PE, work and power.",
+  "chapters": [
+   1,
+   11
+  ]
+ },
+ {
+  "id": "m-gears",
+  "field": "mech",
+  "name": "Gear trains",
+  "desc": "Gear ratios, speeds and torques.",
+  "chapters": [
+   5
+  ]
+ },
+ {
+  "id": "m-momentum",
+  "field": "mech",
+  "name": "Momentum and impulse",
+  "desc": "Collisions and F·t = Δmv.",
+  "chapters": [
+   5
+  ]
+ },
+ {
+  "id": "m-rotdyn",
+  "field": "mech",
+  "name": "Rotational dynamics",
+  "desc": "T = Iα, rotational KE.",
+  "chapters": [
+   5
+  ]
+ },
+ {
+  "id": "m-gaslaw",
+  "field": "mech",
+  "name": "Gas laws",
+  "desc": "pV = mRT and combined gas law.",
+  "chapters": [
+   1,
+   3
+  ]
+ },
+ {
+  "id": "m-carnot",
+  "field": "mech",
+  "name": "Carnot efficiency",
+  "desc": "Maximum efficiency η = 1 − Tc/Th.",
+  "chapters": [
+   1
+  ]
+ },
+ {
+  "id": "m-otto",
+  "field": "mech",
+  "name": "Otto cycle efficiency",
+  "desc": "η = 1 − 1/r^(γ−1) for piston engines.",
+  "chapters": [
+   1,
+   11
+  ]
+ },
+ {
+  "id": "m-cr",
+  "field": "mech",
+  "name": "Compression ratio",
+  "desc": "From swept and clearance volume (FAA ch.1).",
+  "chapters": [
+   1
+  ]
+ },
+ {
+  "id": "m-pressure",
+  "field": "mech",
+  "name": "Hydrostatic pressure",
+  "desc": "p = ρgh, gauge and absolute.",
+  "chapters": [
+   2,
+   6
+  ]
+ },
+ {
+  "id": "m-bernoulli",
+  "field": "mech",
+  "name": "Bernoulli",
+  "desc": "Pressure drop as flow speeds up.",
+  "chapters": [
+   2
+  ]
+ },
+ {
+  "id": "m-reynolds",
+  "field": "mech",
+  "name": "Reynolds number",
+  "desc": "Re = ρvD/μ and laminar vs turbulent.",
+  "chapters": [
+   2
+  ]
+ },
+ {
+  "id": "m-continuity",
+  "field": "mech",
+  "name": "Continuity",
+  "desc": "A₁v₁ = A₂v₂.",
+  "chapters": [
+   2,
+   3
+  ]
+ },
+ {
+  "id": "m-lift",
+  "field": "mech",
+  "name": "Lift equation",
+  "desc": "L = ½ρv²SC_L.",
+  "chapters": [
+   7
+  ]
+ },
+ {
+  "id": "m-mach",
+  "field": "mech",
+  "name": "Mach number",
+  "desc": "M = v/a, a = √(γRT).",
+  "chapters": [
+   3,
+   7
+  ]
+ },
+ {
+  "id": "m-loadfactor",
+  "field": "mech",
+  "name": "Load factor in a turn",
+  "desc": "n = 1/cos(bank).",
+  "chapters": [
+   7
+  ]
+ },
+ {
+  "id": "m-wingload",
+  "field": "mech",
+  "name": "Wing loading and aspect ratio",
+  "desc": "W/S and AR = b²/S.",
+  "chapters": [
+   7,
+   11
+  ]
+ },
+ {
+  "id": "m-prop",
+  "field": "mech",
+  "name": "Propeller efficiency",
+  "desc": "η = thrust power / shaft power (FAA ch.7).",
+  "chapters": [
+   7
+  ]
+ },
+ {
+  "id": "m-cg",
+  "field": "mech",
+  "name": "Weight and balance (CG)",
+  "desc": "CG = Σmoments / Σweights.",
+  "chapters": [
+   8,
+   11
+  ]
+ },
+ {
+  "id": "m-natfreq",
+  "field": "mech",
+  "name": "Natural frequency",
+  "desc": "f = (1/2π)√(k/m).",
+  "chapters": [
+   10
+  ]
+ },
+ {
+  "id": "m-fatigue",
+  "field": "mech",
+  "name": "Fatigue and stress range",
+  "desc": "Mean stress, amplitude and stress ratio.",
+  "chapters": [
+   10
+  ]
+ },
+ {
+  "id": "m-plank",
+  "field": "mech",
+  "name": "PLANK indicated horsepower",
+  "desc": "ihp = PLANK / 33,000 (FAA ch.1).",
+  "chapters": [
+   1
+  ]
+ },
+ {
+  "id": "m-bhp",
+  "field": "mech",
+  "name": "Prony brake bhp",
+  "desc": "bhp = 2π × torque × rpm / 33,000 (FAA ch.1).",
+  "chapters": [
+   1
+  ]
+ },
+ {
+  "id": "m-displacement",
+  "field": "mech",
+  "name": "Engine displacement",
+  "desc": "Bore, stroke and cylinders (FAA ch.1).",
+  "chapters": [
+   1,
+   11
+  ]
+ },
+ {
+  "id": "m-afr",
+  "field": "mech",
+  "name": "Fuel/air mixtures",
+  "desc": "Ratios, rich vs lean (FAA ch.2).",
+  "chapters": [
+   2
+  ]
+ },
+ {
+  "id": "m-sfc",
+  "field": "mech",
+  "name": "Specific fuel consumption",
+  "desc": "SFC = lb fuel / hp / h (FAA ch.1).",
+  "chapters": [
+   2
+  ]
+ },
+ {
+  "id": "m-venturi",
+  "field": "mech",
+  "name": "Carburettor venturi",
+  "desc": "Venturi speed-up and carb icing facts (FAA ch.2).",
+  "chapters": [
+   2
+  ]
+ },
+ {
+  "id": "m-sparks",
+  "field": "mech",
+  "name": "Ignition maths",
+  "desc": "Sparks per second and magneto facts (FAA ch.4).",
+  "chapters": [
+   4
+  ]
+ },
+ {
+  "id": "m-heat",
+  "field": "mech",
+  "name": "Engine heat and lubrication",
+  "desc": "Heat balance and oil system (FAA ch.6).",
+  "chapters": [
+   6
+  ]
+ },
+ {
+  "id": "m-geopitch",
+  "field": "mech",
+  "name": "Geometric pitch",
+  "desc": "GP = 2πr·tan(blade angle) at 75% radius (FAA ch.7).",
+  "chapters": [
+   7
+  ]
+ },
+ {
+  "id": "m-firequiz",
+  "field": "mech",
+  "name": "Fire protection",
+  "desc": "Detection and extinguishing (FAA ch.10).",
+  "chapters": [
+   9
+  ]
+ },
+ {
+  "id": "c-ulsload",
+  "field": "civil",
+  "name": "ULS load combination",
+  "desc": "1.35G + 1.5Q (Eurocode).",
+  "chapters": [
+   12,
+   20
+  ]
+ },
+ {
+  "id": "c-udl",
+  "field": "civil",
+  "name": "Area load to line load",
+  "desc": "Tributary width × area load.",
+  "chapters": [
+   12,
+   18
+  ]
+ },
+ {
+  "id": "c-selfweight",
+  "field": "civil",
+  "name": "Self-weight",
+  "desc": "Volume × unit weight.",
+  "chapters": [
+   12
+  ]
+ },
+ {
+  "id": "c-wind",
+  "field": "civil",
+  "name": "Wind pressure",
+  "desc": "q = ½ρv².",
+  "chapters": [
+   12
+  ]
+ },
+ {
+  "id": "c-reactions",
+  "field": "civil",
+  "name": "Reactions: UDL + point load",
+  "desc": "Simply supported beam reactions.",
+  "chapters": [
+   13
+  ]
+ },
+ {
+  "id": "c-pointreact",
+  "field": "civil",
+  "name": "Reactions: point loads",
+  "desc": "Moments about a support.",
+  "chapters": [
+   13
+  ]
+ },
+ {
+  "id": "c-determinacy",
+  "field": "civil",
+  "name": "Determinacy",
+  "desc": "Determinate, indeterminate or mechanism?",
+  "chapters": [
+   13,
+   18
+  ]
+ },
+ {
+  "id": "c-overhang",
+  "field": "civil",
+  "name": "Overhanging beam",
+  "desc": "Reactions with an overhang.",
+  "chapters": [
+   13
+  ]
+ },
+ {
+  "id": "c-mmax",
+  "field": "civil",
+  "name": "Maximum bending moment",
+  "desc": "wL²/8 and PL/4 and friends.",
+  "chapters": [
+   13
+  ]
+ },
+ {
+  "id": "c-sfpoint",
+  "field": "civil",
+  "name": "Shear force at a point",
+  "desc": "Sum of forces to one side.",
+  "chapters": [
+   13
+  ]
+ },
+ {
+  "id": "c-bmat",
+  "field": "civil",
+  "name": "Bending moment at a point",
+  "desc": "Moments of forces to one side.",
+  "chapters": [
+   13
+  ]
+ },
+ {
+  "id": "c-cantilever",
+  "field": "civil",
+  "name": "Cantilever moments",
+  "desc": "Fixed-end moment and shear.",
+  "chapters": [
+   13,
+   16
+  ]
+ },
+ {
+  "id": "c-contraflexure",
+  "field": "civil",
+  "name": "Point of contraflexure",
+  "desc": "Where the moment changes sign.",
+  "chapters": [
+   13,
+   16
+  ]
+ },
+ {
+  "id": "c-joint",
+  "field": "civil",
+  "name": "Method of joints",
+  "desc": "Forces at a loaded apex joint.",
+  "chapters": [
+   13
+  ]
+ },
+ {
+  "id": "c-section",
+  "field": "civil",
+  "name": "Method of sections",
+  "desc": "Chord force in a Pratt/Warren truss.",
+  "chapters": [
+   13
+  ]
+ },
+ {
+  "id": "c-zeroforce",
+  "field": "civil",
+  "name": "Zero-force members",
+  "desc": "Spot members carrying no load.",
+  "chapters": [
+   13
+  ]
+ },
+ {
+  "id": "c-deflect",
+  "field": "civil",
+  "name": "Midspan deflection (UDL)",
+  "desc": "δ = 5wL⁴/384EI.",
+  "chapters": [
+   15
+  ]
+ },
+ {
+  "id": "c-defpoint",
+  "field": "civil",
+  "name": "Midspan deflection (point load)",
+  "desc": "δ = PL³/48EI.",
+  "chapters": [
+   15
+  ]
+ },
+ {
+  "id": "c-cantdef",
+  "field": "civil",
+  "name": "Cantilever tip deflection",
+  "desc": "PL³/3EI and wL⁴/8EI.",
+  "chapters": [
+   15
+  ]
+ },
+ {
+  "id": "c-span-depth",
+  "field": "civil",
+  "name": "Span/depth and limits",
+  "desc": "Deflection limits and preliminary sizing.",
+  "chapters": [
+   15,
+   19
+  ]
+ },
+ {
+  "id": "c-euler",
+  "field": "civil",
+  "name": "Euler buckling",
+  "desc": "P_cr = π²EI/L_e².",
+  "chapters": [
+   14,
+   20
+  ]
+ },
+ {
+  "id": "c-slender",
+  "field": "civil",
+  "name": "Slenderness ratio",
+  "desc": "λ = L_e / r, r = √(I/A).",
+  "chapters": [
+   14
+  ]
+ },
+ {
+  "id": "c-rcbeam",
+  "field": "civil",
+  "name": "RC beam: steel area",
+  "desc": "A_s = M / (0.87 f_yk z).",
+  "chapters": [
+   20
+  ]
+ },
+ {
+  "id": "c-steelbend",
+  "field": "civil",
+  "name": "Steel bending resistance",
+  "desc": "M = W_pl f_y / γ_M0.",
+  "chapters": [
+   14,
+   20
+  ]
+ },
+ {
+  "id": "c-cover",
+  "field": "civil",
+  "name": "Cover and effective depth",
+  "desc": "d = h − cover − link − bar/2.",
+  "chapters": [
+   20
+  ]
+ },
+ {
+  "id": "c-bearing",
+  "field": "civil",
+  "name": "Bearing pressure",
+  "desc": "q = N/A vs allowable.",
+  "chapters": [
+   14
+  ]
+ },
+ {
+  "id": "c-effstress",
+  "field": "civil",
+  "name": "Effective stress",
+  "desc": "σ' = σ − u.",
+  "chapters": [
+   19
+  ]
+ },
+ {
+  "id": "c-rankine",
+  "field": "civil",
+  "name": "Rankine earth pressure",
+  "desc": "K_a, K_p and wall thrust.",
+  "chapters": [
+   19
+  ]
+ },
+ {
+  "id": "c-footing",
+  "field": "civil",
+  "name": "Strip footing width",
+  "desc": "Load per metre ÷ allowable pressure.",
+  "chapters": [
+   19,
+   20
+  ]
+ },
+ {
+  "id": "c-manning",
+  "field": "civil",
+  "name": "Manning's equation",
+  "desc": "V = (1/n)R^(2/3)S^(1/2).",
+  "chapters": [
+   19
+  ]
+ },
+ {
+  "id": "c-rational",
+  "field": "civil",
+  "name": "Rational method",
+  "desc": "Q = CiA/360.",
+  "chapters": [
+   19
+  ]
+ },
+ {
+  "id": "c-gradient",
+  "field": "civil",
+  "name": "Gradients",
+  "desc": "Percent, 1 in n, rise and run.",
+  "chapters": [
+   19
+  ]
+ },
+ {
+  "id": "c-superelev",
+  "field": "civil",
+  "name": "Curves and superelevation",
+  "desc": "e + f = V²/127R.",
+  "chapters": [
+   19
+  ]
+ },
+ {
+  "id": "c-stopping",
+  "field": "civil",
+  "name": "Stopping sight distance",
+  "desc": "vt + v²/2gf.",
+  "chapters": [
+   19
+  ]
+ },
+ {
+  "id": "c-levelling",
+  "field": "civil",
+  "name": "Levelling",
+  "desc": "Height of collimation method.",
+  "chapters": [
+   18
+  ]
+ },
+ {
+  "id": "c-coords",
+  "field": "civil",
+  "name": "Coordinates from bearing",
+  "desc": "ΔE = d sin θ, ΔN = d cos θ.",
+  "chapters": [
+   18
+  ]
+ },
+ {
+  "id": "c-bimquiz",
+  "field": "civil",
+  "name": "BIM essentials",
+  "desc": "Levels, ISO 19650, IFC, CDE, clash detection.",
+  "chapters": [
+   12,
+   18
+  ]
+ },
+ {
+  "id": "c-unitload",
+  "field": "civil",
+  "name": "Unit load method (truss)",
+  "desc": "δ = Σ nNL/AE (Rajan ch.4).",
+  "chapters": [
+   15
+  ]
+ },
+ {
+  "id": "c-slopedef",
+  "field": "civil",
+  "name": "Slope-deflection and stiffness",
+  "desc": "4EI/L, 2EI/L and fixed-end moments (Rajan §5.2).",
+  "chapters": [
+   16,
+   17
+  ]
+ },
+ {
+  "id": "c-trussk",
+  "field": "civil",
+  "name": "Truss element stiffness",
+  "desc": "k = AE/L and direction cosines (Rajan ch.6).",
+  "chapters": [
+   17
+  ]
+ },
+ {
+  "id": "c-lrfd",
+  "field": "civil",
+  "name": "LRFD and codes",
+  "desc": "Load combos and the code for each material (Rajan ch.3).",
+  "chapters": [
+   12,
+   20
+  ]
+ },
+ {
+  "id": "e-ohm",
+  "field": "elec",
+  "name": "Ohm's law",
+  "desc": "V = IR, any way round.",
+  "chapters": [
+   4,
+   21,
+   22,
+   24
+  ]
+ },
+ {
+  "id": "e-power",
+  "field": "elec",
+  "name": "Power",
+  "desc": "P = VI = I²R = V²/R.",
+  "chapters": [
+   21,
+   22,
+   24
+  ]
+ },
+ {
+  "id": "e-resistivity",
+  "field": "elec",
+  "name": "Resistivity",
+  "desc": "R = ρL/A.",
+  "chapters": [
+   32
+  ]
+ },
+ {
+  "id": "e-colour",
+  "field": "elec",
+  "name": "Resistor colour code",
+  "desc": "Read 4-band resistors.",
+  "chapters": [
+   22,
+   24
+  ]
+ },
+ {
+  "id": "e-energycost",
+  "field": "elec",
+  "name": "Energy cost",
+  "desc": "kWh × price.",
+  "chapters": [
+   21,
+   22,
+   31
+  ]
+ },
+ {
+  "id": "e-series",
+  "field": "elec",
+  "name": "Series resistors",
+  "desc": "Total resistance and current.",
+  "chapters": [
+   25,
+   27
+  ]
+ },
+ {
+  "id": "e-parallel",
+  "field": "elec",
+  "name": "Parallel resistors",
+  "desc": "1/R = Σ1/Rᵢ.",
+  "chapters": [
+   25,
+   27
+  ]
+ },
+ {
+  "id": "e-divider",
+  "field": "elec",
+  "name": "Voltage divider",
+  "desc": "Vout = Vin·R2/(R1+R2).",
+  "chapters": [
+   26,
+   27,
+   28
+  ]
+ },
+ {
+  "id": "e-thevenin",
+  "field": "elec",
+  "name": "Thévenin equivalent",
+  "desc": "V_th and R_th of a divider.",
+  "chapters": [
+   30
+  ]
+ },
+ {
+  "id": "e-kcl",
+  "field": "elec",
+  "name": "Kirchhoff's laws",
+  "desc": "KCL at a node, KVL round a loop.",
+  "chapters": [
+   26,
+   30
+  ]
+ },
+ {
+  "id": "e-wheatstone",
+  "field": "elec",
+  "name": "Wheatstone bridge",
+  "desc": "Balance condition R1/R2 = R3/Rx.",
+  "chapters": [
+   26,
+   28
+  ]
+ },
+ {
+  "id": "e-rc",
+  "field": "elec",
+  "name": "RC charging",
+  "desc": "τ = RC, V = V₀(1 − e^(−t/τ)).",
+  "chapters": [
+   36
+  ]
+ },
+ {
+  "id": "e-capseries",
+  "field": "elec",
+  "name": "Capacitors in series/parallel",
+  "desc": "Opposite of resistors.",
+  "chapters": [
+   33
+  ]
+ },
+ {
+  "id": "e-capenergy",
+  "field": "elec",
+  "name": "Capacitor energy and charge",
+  "desc": "Q = CV, E = ½CV².",
+  "chapters": [
+   33
+  ]
+ },
+ {
+  "id": "e-rlc",
+  "field": "elec",
+  "name": "RL time constant",
+  "desc": "τ = L/R and inductor energy.",
+  "chapters": [
+   35,
+   36
+  ]
+ },
+ {
+  "id": "e-rms",
+  "field": "elec",
+  "name": "RMS and peak",
+  "desc": "V_rms = V_pk/√2.",
+  "chapters": [
+   31
+  ]
+ },
+ {
+  "id": "e-reactance",
+  "field": "elec",
+  "name": "Reactance",
+  "desc": "X_L = 2πfL, X_C = 1/2πfC.",
+  "chapters": [
+   33,
+   35
+  ]
+ },
+ {
+  "id": "e-impedance",
+  "field": "elec",
+  "name": "Impedance",
+  "desc": "Z = √(R² + X²) and phase.",
+  "chapters": [
+   35,
+   36
+  ]
+ },
+ {
+  "id": "e-resonance",
+  "field": "elec",
+  "name": "Resonance",
+  "desc": "f₀ = 1/(2π√LC).",
+  "chapters": [
+   35
+  ]
+ },
+ {
+  "id": "e-pf",
+  "field": "elec",
+  "name": "Power factor",
+  "desc": "P = VI cos φ, S, Q.",
+  "chapters": [
+   31
+  ]
+ },
+ {
+  "id": "e-filter",
+  "field": "elec",
+  "name": "RC filter cutoff",
+  "desc": "f_c = 1/2πRC.",
+  "chapters": [
+   36
+  ]
+ },
+ {
+  "id": "e-transformer",
+  "field": "elec",
+  "name": "Transformers",
+  "desc": "Vs/Vp = Ns/Np.",
+  "chapters": [
+   4,
+   31,
+   34
+  ]
+ },
+ {
+  "id": "e-3phase",
+  "field": "elec",
+  "name": "Three-phase",
+  "desc": "√3 relationships.",
+  "chapters": [
+   31
+  ]
+ },
+ {
+  "id": "e-syncspeed",
+  "field": "elec",
+  "name": "Motor speed and slip",
+  "desc": "N_s = 120f/p.",
+  "chapters": [
+   31,
+   34
+  ]
+ },
+ {
+  "id": "e-motorpower",
+  "field": "elec",
+  "name": "Motor efficiency",
+  "desc": "Input, output and losses.",
+  "chapters": [
+   31,
+   34
+  ]
+ },
+ {
+  "id": "e-led",
+  "field": "elec",
+  "name": "LED resistor",
+  "desc": "R = (Vs − Vf)/If.",
+  "chapters": [
+   22
+  ]
+ },
+ {
+  "id": "e-rectifier",
+  "field": "elec",
+  "name": "Rectifiers",
+  "desc": "Peak DC and ripple.",
+  "chapters": [
+   32
+  ]
+ },
+ {
+  "id": "e-zener",
+  "field": "elec",
+  "name": "Zener regulator",
+  "desc": "Series resistor and currents.",
+  "chapters": [
+   32
+  ]
+ },
+ {
+  "id": "e-bjt",
+  "field": "elec",
+  "name": "BJT switch",
+  "desc": "I_C = βI_B, base resistor.",
+  "chapters": [
+   32
+  ]
+ },
+ {
+  "id": "e-opamp",
+  "field": "elec",
+  "name": "Op-amp gain",
+  "desc": "Inverting and non-inverting.",
+  "chapters": [
+   29
+  ]
+ },
+ {
+  "id": "e-binary",
+  "field": "elec",
+  "name": "Binary ⇄ decimal",
+  "desc": "Convert both ways.",
+  "chapters": [
+   29
+  ]
+ },
+ {
+  "id": "e-hex",
+  "field": "elec",
+  "name": "Hexadecimal",
+  "desc": "Hex ⇄ decimal ⇄ binary.",
+  "chapters": [
+   29
+  ]
+ },
+ {
+  "id": "e-gates",
+  "field": "elec",
+  "name": "Logic gates",
+  "desc": "Gate outputs for given inputs.",
+  "chapters": [
+   29
+  ]
+ },
+ {
+  "id": "e-boolean",
+  "field": "elec",
+  "name": "Boolean algebra",
+  "desc": "Simplify expressions.",
+  "chapters": [
+   29
+  ]
+ },
+ {
+  "id": "e-adc",
+  "field": "elec",
+  "name": "ADC resolution",
+  "desc": "LSB = Vref/2ⁿ and code values.",
+  "chapters": [
+   29
+  ]
+ },
+ {
+  "id": "e-twos",
+  "field": "elec",
+  "name": "Two's complement",
+  "desc": "Signed 8-bit numbers.",
+  "chapters": [
+   29
+  ]
+ },
+ {
+  "id": "e-trace",
+  "field": "elec",
+  "name": "PCB trace width",
+  "desc": "IPC-2221 external traces.",
+  "chapters": [
+   32
+  ]
+ },
+ {
+  "id": "e-cabledrop",
+  "field": "elec",
+  "name": "Cable voltage drop",
+  "desc": "V = I·ρ·2L/A.",
+  "chapters": [
+   32
+  ]
+ },
+ {
+  "id": "e-pcbquiz",
+  "field": "elec",
+  "name": "PCB design",
+  "desc": "Layers, vias, Gerbers, DFM.",
+  "chapters": [
+   32
+  ]
+ },
+ {
+  "id": "e-symbols",
+  "field": "elec",
+  "name": "Schematic symbols & conventions",
+  "desc": "Recognise parts and reference designators.",
+  "chapters": [
+   21
+  ]
+ },
+ {
+  "id": "e-shock",
+  "field": "elec",
+  "name": "Shock and body current",
+  "desc": "I = V/R through the body (LEC ch.3).",
+  "chapters": [
+   23
+  ]
+ },
+ {
+  "id": "e-420",
+  "field": "elec",
+  "name": "4–20 mA loops",
+  "desc": "Scale process signals (LEC ch.9).",
+  "chapters": [
+   29
+  ]
+ },
+ {
+  "id": "e-batteries",
+  "field": "elec",
+  "name": "Batteries and cells",
+  "desc": "Series/parallel, Ah and runtime (LEC ch.11).",
+  "chapters": [
+   31
+  ]
+ },
+ {
+  "id": "e-awg",
+  "field": "elec",
+  "name": "Wire gauge (AWG)",
+  "desc": "Diameter, area and the 3-gauge rule (LEC ch.12).",
+  "chapters": [
+   32
+  ]
+ },
+ {
+  "id": "r-grubler",
+  "field": "robo",
+  "name": "Grübler's formula",
+  "desc": "dof = m(N − 1 − J) + Σfᵢ.",
+  "chapters": [
+   38,
+   43
+  ]
+ },
+ {
+  "id": "r-dofquiz",
+  "field": "robo",
+  "name": "Joints and DoF",
+  "desc": "Freedoms of common joints and bodies.",
+  "chapters": [
+   37,
+   38,
+   43
+  ]
+ },
+ {
+  "id": "r-workspace",
+  "field": "robo",
+  "name": "Workspace",
+  "desc": "Reach limits of a 2-link arm.",
+  "chapters": [
+   38,
+   42,
+   46
+  ]
+ },
+ {
+  "id": "r-rot2d",
+  "field": "robo",
+  "name": "2D rotation",
+  "desc": "Rotate a point by θ.",
+  "chapters": [
+   39
+  ]
+ },
+ {
+  "id": "r-homog",
+  "field": "robo",
+  "name": "Homogeneous transforms",
+  "desc": "Rotate then translate a point.",
+  "chapters": [
+   39,
+   40
+  ]
+ },
+ {
+  "id": "r-rotcompose",
+  "field": "robo",
+  "name": "Composing rotations",
+  "desc": "Angles add in 2D; matrix facts.",
+  "chapters": [
+   39
+  ]
+ },
+ {
+  "id": "r-fk2",
+  "field": "robo",
+  "name": "Forward kinematics (2R)",
+  "desc": "End-effector position from joint angles.",
+  "chapters": [
+   40
+  ]
+ },
+ {
+  "id": "r-ik2",
+  "field": "robo",
+  "name": "Inverse kinematics (2R)",
+  "desc": "Elbow angle from target position.",
+  "chapters": [
+   42
+  ]
+ },
+ {
+  "id": "r-fk3",
+  "field": "robo",
+  "name": "Forward kinematics (3R)",
+  "desc": "Add a wrist link and find orientation.",
+  "chapters": [
+   40
+  ]
+ },
+ {
+  "id": "r-reach",
+  "field": "robo",
+  "name": "Reach and singularities",
+  "desc": "When does a 2R arm lose a DoF?",
+  "chapters": [
+   41,
+   42
+  ]
+ },
+ {
+  "id": "r-jacobian",
+  "field": "robo",
+  "name": "Jacobian velocities",
+  "desc": "ẋ = J θ̇ for a 2R arm.",
+  "chapters": [
+   41
+  ]
+ },
+ {
+  "id": "r-torque",
+  "field": "robo",
+  "name": "Joint torque (gravity)",
+  "desc": "Holding torque for an arm and payload.",
+  "chapters": [
+   44
+  ]
+ },
+ {
+  "id": "r-statics",
+  "field": "robo",
+  "name": "Static forces: τ = Jᵀ F",
+  "desc": "Joint torques to push with a force.",
+  "chapters": [
+   41
+  ]
+ },
+ {
+  "id": "r-gearmotor",
+  "field": "robo",
+  "name": "Gearmotor sizing",
+  "desc": "Ratio, speed, torque and power.",
+  "chapters": [
+   44
+  ]
+ },
+ {
+  "id": "r-stepper",
+  "field": "robo",
+  "name": "Stepper motors",
+  "desc": "Steps, microsteps and speed.",
+  "chapters": [
+   44
+  ]
+ },
+ {
+  "id": "r-pwm",
+  "field": "robo",
+  "name": "PWM and servos",
+  "desc": "Duty cycle, average voltage, servo pulses.",
+  "chapters": [
+   47
+  ]
+ },
+ {
+  "id": "r-leadscrew",
+  "field": "robo",
+  "name": "Lead screws",
+  "desc": "Lead, speed and thrust.",
+  "chapters": [
+   44
+  ]
+ },
+ {
+  "id": "r-wheel",
+  "field": "robo",
+  "name": "Wheels and drive",
+  "desc": "Speed from rpm and wheel diameter; traction.",
+  "chapters": [
+   49
+  ]
+ },
+ {
+  "id": "r-battery",
+  "field": "robo",
+  "name": "Robot battery life",
+  "desc": "Runtime from capacity and current.",
+  "chapters": [
+   49
+  ]
+ },
+ {
+  "id": "r-encoder",
+  "field": "robo",
+  "name": "Encoders",
+  "desc": "Counts, angle and speed.",
+  "chapters": [
+   47
+  ]
+ },
+ {
+  "id": "r-ultrasonic",
+  "field": "robo",
+  "name": "Ultrasonic ranging",
+  "desc": "d = v·t/2.",
+  "chapters": [
+   46
+  ]
+ },
+ {
+  "id": "r-sensorquiz",
+  "field": "robo",
+  "name": "Pick the sensor",
+  "desc": "Which sensor suits the job?",
+  "chapters": [
+   46
+  ]
+ },
+ {
+  "id": "r-adcsensor",
+  "field": "robo",
+  "name": "Analogue sensors",
+  "desc": "Scale ADC readings to physical values.",
+  "chapters": [
+   47
+  ]
+ },
+ {
+  "id": "r-pid",
+  "field": "robo",
+  "name": "PID control",
+  "desc": "Compute the controller output; tuning effects.",
+  "chapters": [
+   47
+  ]
+ },
+ {
+  "id": "r-diffdrive",
+  "field": "robo",
+  "name": "Differential drive",
+  "desc": "v and ω from wheel speeds.",
+  "chapters": [
+   49
+  ]
+ },
+ {
+  "id": "r-odometry",
+  "field": "robo",
+  "name": "Odometry",
+  "desc": "Update pose from wheel distances.",
+  "chapters": [
+   49
+  ]
+ },
+ {
+  "id": "r-motionprofile",
+  "field": "robo",
+  "name": "Trapezoidal motion profile",
+  "desc": "Accelerate, cruise, decelerate.",
+  "chapters": [
+   45
+  ]
+ },
+ {
+  "id": "r-print",
+  "field": "robo",
+  "name": "3D printing choices",
+  "desc": "Materials, settings and processes.",
+  "chapters": [
+   37
+  ]
+ },
+ {
+  "id": "r-printtime",
+  "field": "robo",
+  "name": "Print time and cost",
+  "desc": "Estimate time, mass and material cost.",
+  "chapters": [
+   37
+  ]
+ },
+ {
+  "id": "r-clearance",
+  "field": "robo",
+  "name": "Fits and clearances",
+  "desc": "Hole sizes for printed and laser-cut parts.",
+  "chapters": [
+   37
+  ]
+ },
+ {
+  "id": "r-filament",
+  "field": "robo",
+  "name": "Filament length",
+  "desc": "Mass ⇄ length for 1.75 / 2.85 mm filament.",
+  "chapters": [
+   37
+  ]
+ },
+ {
+  "id": "r-lasercut",
+  "field": "robo",
+  "name": "Laser cutting",
+  "desc": "Cut time and materials.",
+  "chapters": [
+   37
+  ]
+ },
+ {
+  "id": "r-protoquiz",
+  "field": "robo",
+  "name": "Prototyping process",
+  "desc": "Iteration, DFM and electronics prototyping.",
+  "chapters": [
+   37
+  ]
+ },
+ {
+  "id": "r-timescale",
+  "field": "robo",
+  "name": "Time scaling",
+  "desc": "Cubic and trapezoidal s(t) (MR ch.9).",
+  "chapters": [
+   45
+  ]
+ },
+ {
+  "id": "r-manip",
+  "field": "robo",
+  "name": "Manipulability",
+  "desc": "√det(JJᵀ) for a 2R arm (MR ch.5).",
+  "chapters": [
+   41
+  ]
+ },
+ {
+  "id": "r-holonomic",
+  "field": "robo",
+  "name": "Wheeled robot types",
+  "desc": "Holonomic vs nonholonomic (MR ch.13).",
+  "chapters": [
+   38,
+   49
+  ]
+ },
+ {
+  "id": "r-friccone",
+  "field": "robo",
+  "name": "Friction cones and grasping",
+  "desc": "Half-angle tan⁻¹μ, force closure (MR ch.12).",
+  "chapters": [
+   48
+  ]
+ },
+ {
+  "id": "k-modeltype",
+  "field": "cad",
+  "name": "Modelling approaches",
+  "desc": "Parametric, direct, surface, mesh.",
+  "chapters": [
+   50,
+   59,
+   65,
+   77
+  ]
+ },
+ {
+  "id": "k-units",
+  "field": "cad",
+  "name": "Units and precision",
+  "desc": "mm, inches and model units.",
+  "chapters": [
+   50
+  ]
+ },
+ {
+  "id": "k-sketchdof",
+  "field": "cad",
+  "name": "Sketch degrees of freedom",
+  "desc": "Count DoF left in a 2D sketch.",
+  "chapters": [
+   51,
+   67,
+   76
+  ]
+ },
+ {
+  "id": "k-constraint",
+  "field": "cad",
+  "name": "Pick the constraint",
+  "desc": "Which relation captures the intent?",
+  "chapters": [
+   51,
+   67
+  ]
+ },
+ {
+  "id": "k-circlegeom",
+  "field": "cad",
+  "name": "Sketch geometry maths",
+  "desc": "Bolt circles, polygons and chords.",
+  "chapters": [
+   52,
+   54,
+   57
+  ]
+ },
+ {
+  "id": "k-extrude",
+  "field": "cad",
+  "name": "Extrude volume",
+  "desc": "Area × depth, minus cuts.",
+  "chapters": [
+   51,
+   52
+  ]
+ },
+ {
+  "id": "k-revolve",
+  "field": "cad",
+  "name": "Revolve volume",
+  "desc": "Pappus and stepped shafts.",
+  "chapters": [
+   53,
+   54,
+   55,
+   56
+  ]
+ },
+ {
+  "id": "k-shell",
+  "field": "cad",
+  "name": "Shell",
+  "desc": "Wall thickness and remaining volume.",
+  "chapters": [
+   63,
+   77
+  ]
+ },
+ {
+  "id": "k-pattern",
+  "field": "cad",
+  "name": "Patterns",
+  "desc": "Instance counts and spacing.",
+  "chapters": [
+   64,
+   78
+  ]
+ },
+ {
+  "id": "k-featurepick",
+  "field": "cad",
+  "name": "Pick the feature",
+  "desc": "Which feature builds this shape?",
+  "chapters": [
+   52,
+   58,
+   65
+  ]
+ },
+ {
+  "id": "k-draft",
+  "field": "cad",
+  "name": "Draft angles",
+  "desc": "Taper offset for moulded parts.",
+  "chapters": [
+   58,
+   63
+  ]
+ },
+ {
+  "id": "k-equation",
+  "field": "cad",
+  "name": "Equations and global variables",
+  "desc": "Drive dimensions from parameters.",
+  "chapters": [
+   64,
+   72,
+   78
+  ]
+ },
+ {
+  "id": "k-mass",
+  "field": "cad",
+  "name": "Mass properties",
+  "desc": "Volume × density, material choice.",
+  "chapters": [
+   56,
+   58,
+   66
+  ]
+ },
+ {
+  "id": "k-intentquiz",
+  "field": "cad",
+  "name": "Design intent",
+  "desc": "Robust modelling choices.",
+  "chapters": [
+   59,
+   60,
+   72
+  ]
+ },
+ {
+  "id": "k-matedof",
+  "field": "cad",
+  "name": "Assembly DoF and mates",
+  "desc": "Freedoms removed by mates.",
+  "chapters": [
+   68,
+   69,
+   70,
+   75
+  ]
+ },
+ {
+  "id": "k-matepick",
+  "field": "cad",
+  "name": "Pick the mate",
+  "desc": "Mates for real mechanisms.",
+  "chapters": [
+   68,
+   69
+  ]
+ },
+ {
+  "id": "k-stackup",
+  "field": "cad",
+  "name": "Tolerance stack-up",
+  "desc": "Worst-case and RSS.",
+  "chapters": [
+   70
+  ]
+ },
+ {
+  "id": "k-interference",
+  "field": "cad",
+  "name": "Clearance or interference",
+  "desc": "Hole and shaft limits.",
+  "chapters": [
+   68,
+   70
+  ]
+ },
+ {
+  "id": "k-projection",
+  "field": "cad",
+  "name": "Orthographic projection",
+  "desc": "First vs third angle, view placement.",
+  "chapters": [
+   73,
+   74
+  ]
+ },
+ {
+  "id": "k-scale",
+  "field": "cad",
+  "name": "Drawing scales",
+  "desc": "Scaled and real sizes.",
+  "chapters": [
+   73
+  ]
+ },
+ {
+  "id": "k-linetype",
+  "field": "cad",
+  "name": "Line types",
+  "desc": "What each line on a drawing means.",
+  "chapters": [
+   74
+  ]
+ },
+ {
+  "id": "k-drawquiz",
+  "field": "cad",
+  "name": "Drawing practice",
+  "desc": "Dimensioning, title blocks and BOMs.",
+  "chapters": [
+   73
+  ]
+ },
+ {
+  "id": "k-limits",
+  "field": "cad",
+  "name": "Limits from tolerances",
+  "desc": "Max and min sizes.",
+  "chapters": [
+   53,
+   74
+  ]
+ },
+ {
+  "id": "k-fit",
+  "field": "cad",
+  "name": "ISO fits",
+  "desc": "H7/g6, H7/p6 and friends.",
+  "chapters": [
+   53,
+   55
+  ]
+ },
+ {
+  "id": "k-gdt",
+  "field": "cad",
+  "name": "GD&T symbols",
+  "desc": "Geometric tolerances and datums.",
+  "chapters": [
+   74
+  ]
+ },
+ {
+  "id": "k-thread",
+  "field": "cad",
+  "name": "Threads and holes",
+  "desc": "Tap drills, clearance holes and callouts.",
+  "chapters": [
+   55,
+   57,
+   71
+  ]
+ },
+ {
+  "id": "k-format",
+  "field": "cad",
+  "name": "File formats",
+  "desc": "STEP, STL, DXF, IGES and native files.",
+  "chapters": [
+   50,
+   61,
+   62,
+   71
+  ]
+ },
+ {
+  "id": "k-fea",
+  "field": "cad",
+  "name": "Simulation (FEA) basics",
+  "desc": "Mesh, loads, fixtures and results.",
+  "chapters": [
+   17,
+   66,
+   75
+  ]
+ },
+ {
+  "id": "k-printprep",
+  "field": "cad",
+  "name": "3D print preparation",
+  "desc": "STL export and slicing (NJIT ch.10).",
+  "chapters": [
+   60,
+   61
+  ]
+ },
+ {
+  "id": "k-fieldtool",
+  "field": "cad",
+  "name": "CAD across the fields",
+  "desc": "Which tool for which discipline?",
+  "chapters": [
+   62
+  ]
+ },
+ {
+  "id": "k-swui",
+  "field": "cad",
+  "name": "SOLIDWORKS interface",
+  "desc": "Where things live in SOLIDWORKS (NJIT ch.1).",
+  "chapters": [
+   50
+  ]
+ },
+ {
+  "id": "k-swworkflow",
+  "field": "cad",
+  "name": "NJIT project workflows",
+  "desc": "Features and steps in chapters 8–27.",
+  "chapters": [
+   76,
+   78
+  ]
+ }
+]

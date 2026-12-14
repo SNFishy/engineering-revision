@@ -1,0 +1,700 @@
+#!/usr/bin/env python3
+"""Build EngRev's vault (v/) from the chapter list, the extracted book text and the hand-written content.
+
+  python3 tools/build.py            # writes v/*.md, v/_Data/*.json and v/_manifest.json
+
+Inputs
+  tools/chapters.json               global chapter list (made by make_chapters.py)
+  tools/src/<book>.json             verbatim book text by chapter/section (made by extract.py), for licences that allow it
+  tools/src/faa_glossary.json       FAA glossary (public domain)
+  tools/content/...                 notes, cards, questions and papers written for EngRev
+  tools/templates/...               OrgChem page templates (hub pages and study tools)
+"""
+import hashlib, json, os, re, glob, shutil, datetime
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+V = os.path.join(ROOT, "v")
+T = os.path.join(ROOT, "tools")
+C = os.path.join(T, "content")
+CH = json.load(open(os.path.join(T, "chapters.json")))
+BOOKS, CHAPTERS = CH["books"], CH["chapters"]
+BYN = {c["n"]: c for c in CHAPTERS}
+NMAX = max(BYN)
+BUILT = datetime.datetime.now().strftime("%Y-%m-%d %H%M")
+
+FIELDS = [
+    ("mech", "Mechanical & Aerospace", "FAA Powerplant Handbook", "⚙️"),
+    ("civil", "Civil & Structural", "Rajan, Intermediate Structural Analysis and Design", "🏗️"),
+    ("elec", "Electrical & Electronics", "Lessons in Electric Circuits, Vol. I", "⚡"),
+    ("robo", "Robotics", "Lynch & Park, Modern Robotics", "🤖"),
+    ("cad", "CAD", "Moon, Introduction to CAD Using SOLIDWORKS (NJIT)", "📐"),
+]
+FIELD = {f[0]: f for f in FIELDS}
+def field_range(f):
+    ns = [c["n"] for c in CHAPTERS if c["field"] == f]
+    return min(ns), max(ns)
+PARTS = [[f"{FIELD[f][3]} {FIELD[f][1]} · {FIELD[f][2]}", *field_range(f)] for f, *_ in FIELDS]
+
+written = {}
+def write(rel, text):
+    p = os.path.join(V, rel)
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    if isinstance(text, (dict, list)):
+        text = json.dumps(text, ensure_ascii=False, separators=(",", ":"))
+    with open(p, "w", encoding="utf-8") as f:
+        f.write(text)
+    written[rel] = True
+
+def rd(path, default=None):
+    try:
+        return open(path, encoding="utf-8").read()
+    except FileNotFoundError:
+        return default
+
+def nn(n):
+    return f"{n:02d}"
+
+# ---------------------------------------------------------------- page pieces
+SECTIONS = ["Chapters", "Trainers", "Look Up", "3D Models", "Explore", "Exam Prep", "Progress"]
+LABEL = {"3D Models": "3D", "Exam Prep": "Exams"}
+def site(active=None):
+    out = ["[[00 Home|⚙ EngRev]]", "[[Search|Search chapters, terms, formulas…]]"]
+    for s in SECTIONS:
+        link = f"[[{s}|{LABEL.get(s, s)}]]"
+        out.append(f"**{link}**" if s == active else link)
+    return "> [!site]\n> " + " ".join(out)
+
+def dvjs(view, args=None):
+    a = "" if args is None else ", " + json.dumps(args, ensure_ascii=False)
+    return f'```dataviewjs\nif (!window.ocMathObs) {{ try {{ await dv.view("_Scripts/math"); }} catch (e) {{}} }}\nawait dv.view("_Scripts/{view}"{a})\n```'
+
+def back(crumbs):
+    return dvjs("back", {"crumbs": crumbs})
+
+def fm(**kw):
+    lines = ["---"]
+    for k, v in kw.items():
+        lines.append(f"{k}: {json.dumps(v, ensure_ascii=False)}")
+    lines.append("---")
+    return "\n".join(lines)
+
+TABS = [("Source", "Source Notes"), ("Simple", "Simple Notes"), ("Trainers", "Trainers"), ("Flashcards", "Flashcards"),
+        ("Questions", "Practice Questions"), ("Paper", "Exam Paper"), ("Defs", "Definitions"), ("Eqns", "Equations")]
+def tabs(n, active):
+    page = dict(TABS)[active] if active in dict(TABS) else active
+    out = []
+    for lab, pg in TABS:
+        out.append(f"**{lab}**" if lab == active else f"[[{nn(n)} {pg}|{lab}]]")
+    if n > 1:
+        out.append(f"[[{nn(n - 1)} {page}|◀ {n - 1}]]")
+    if n < NMAX:
+        out.append(f"[[{nn(n + 1)} {page}|{n + 1} ▶]]")
+    return "> [!tabs]\n> " + " ".join(out)
+
+def ch_head(n, active, page_key, title_suffix, lede, extra_fm=None, tags_extra=None):
+    c = BYN[n]
+    f = dict(cssclasses=["oc-page", "oc-site", "oc-book"], chapter=n, page=page_key, field=c["field"])
+    if extra_fm:
+        f.update(extra_fm)
+    f["tags"] = [f"oc/ch{nn(n)}", f"oc/{page_key}"] + (tags_extra or [])
+    return "\n\n".join([
+        fm(**f), site("Chapters"),
+        back([["00 Home", "⌂ Home"], ["Chapters", "Chapters"], [None, f"Chapter {n}"]]),
+        tabs(n, active),
+        f"# {n} · {c['title']}{title_suffix}",
+        f"> [!lede]\n> {lede}",
+    ])
+
+def callout(kind, title, body, fold=""):
+    lines = [f"> [!{kind}]{fold} {title}".rstrip()]
+    for ln in body.split("\n"):
+        lines.append("> " + ln if ln.strip() else ">")
+    return "\n".join(lines)
+
+def pagefoot(extra=None):
+    items = (extra or []) + ["[[00 Home|⌂ Home]]"]
+    return "> [!pagefoot]\n> " + " ".join(items)
+
+# ---------------------------------------------------------------- content loaders
+def load_src(book):
+    p = os.path.join(T, "src", f"{book}.json")
+    if not os.path.exists(p):
+        return {}
+    return {c["n"]: c for c in json.load(open(p, encoding="utf-8"))}
+SRC = {}
+for b, meta in BOOKS.items():
+    if meta["verbatim"]:
+        SRC.update(load_src(b))
+
+def csec(n, kind):
+    """Content for chapter n: tools/content/ch/NN.md split by '=== kind' lines, else tools/content/<kind>/NN.*"""
+    p = os.path.join(C, "ch", f"{nn(n)}.md")
+    if os.path.exists(p):
+        txt = open(p, encoding="utf-8").read()
+        parts = re.split(r"^=== *(\w+) *$", txt, flags=re.M)
+        d = {parts[i].strip(): parts[i + 1].strip("\n") for i in range(1, len(parts) - 1, 2)}
+        if kind in d:
+            return d[kind]
+    for ext in ("md", "txt"):
+        q = os.path.join(C, kind, f"{nn(n)}.{ext}")
+        if os.path.exists(q):
+            return open(q, encoding="utf-8").read()
+    return ""
+
+def parse_cards(n):
+    """cards/NN.txt: '## Group' lines and 'front::back' lines."""
+    txt = csec(n, "cards")
+    groups, cur = [], None
+    for ln in txt.split("\n"):
+        ln = ln.rstrip()
+        if not ln or ln.startswith("//"):
+            continue
+        if ln.startswith("## "):
+            cur = [ln[3:].strip(), []]
+            groups.append(cur)
+        elif "::" in ln:
+            if cur is None:
+                cur = ["Key facts", []]
+                groups.append(cur)
+            a, b = ln.split("::", 1)
+            cur[1].append((a.strip(), b.strip()))
+    return groups
+
+def parse_defs(n):
+    txt = csec(n, "defs")
+    out = []
+    for ln in txt.split("\n"):
+        if "::" in ln and not ln.startswith("//"):
+            a, b = ln.split("::", 1)
+            out.append((a.strip(), b.strip()))
+    return out
+
+def parse_eqns(n):
+    """eqns/NN.txt blocks separated by blank lines: first line name, then $$latex$$, then 'where …', then 'Use …'."""
+    txt = csec(n, "eqns")
+    out = []
+    for blk in re.split(r"\n\s*\n", txt.strip()):
+        lines = [l for l in blk.strip().split("\n") if l.strip()]
+        if len(lines) >= 2:
+            out.append((lines[0].strip(), "\n".join(lines[1:])))
+    return out
+
+QB_TYPES = {"mcq", "short", "explain", "calc", "data", "design"}
+def parse_qbank(n):
+    """qbank/NN.txt compact format:
+    @mcq 1 topic words        (type, level, topic)
+    question text (may span lines)
+    - option          (* at the end marks the right one)
+    > explanation (one or more lines)
+    @calc 2 topic
+    question … [3]
+    + mark point ✓
+    ! guidance
+    """
+    txt = csec(n, "qbank")
+    items, cur = [], None
+    def done():
+        if cur:
+            items.append(cur)
+    for ln in txt.split("\n"):
+        s = ln.rstrip()
+        if s.startswith("@"):
+            done()
+            m = re.match(r"@(\w+)\s+(\d)\s*(.*)", s)
+            t, lvl, topic = m.group(1), int(m.group(2)), m.group(3).strip()
+            cur = {"type": t, "level": lvl, "topic": topic, "q": [], "options": [], "answer": None, "ms": [], "guidance": [], "ex": []}
+        elif cur is None or not s.strip():
+            continue
+        elif s.startswith("- ") and cur["type"] == "mcq":
+            opt = s[2:].strip()
+            if opt.endswith("*"):
+                opt = opt[:-1].strip()
+                cur["answer"] = "ABCDEFGH"[len(cur["options"])]
+            cur["options"].append(opt)
+        elif s.startswith("+ "):
+            cur["ms"].append(s[2:].strip())
+        elif s.startswith("! "):
+            cur["guidance"].append(s[2:].strip())
+        elif s.startswith("> "):
+            cur["ex"].append(s[2:].strip())
+        else:
+            cur["q"].append(s.strip())
+    done()
+    out = []
+    for i, it in enumerate(items, 1):
+        q = " ".join(it["q"]).strip()
+        if it["type"] == "mcq":
+            marks = 1
+            ms = [" ".join(it["ex"])] if it["ex"] else []
+        else:
+            ms = it["ms"]
+            marks = sum(max(1, m.count("✓")) for m in ms) or 1
+            if not re.search(r"\[\d+\]\s*$", q):
+                q += f" [{marks}]"
+        if it["type"] == "mcq" and not re.search(r"\[\d+\]\s*$", q):
+            q += " [1]"
+        out.append({"id": f"q{nn(n)}-{i:03d}", "chapter": n, "topic": it["topic"], "type": it["type"], "level": it["level"], "marks": marks,
+                    "q": q, "options": it["options"] or None, "answer": it["answer"], "ms": ms, "guidance": " ".join(it["guidance"]),
+                    "mech": None, "tags": [it["topic"]] if it["topic"] else [], "title": BYN[n]["title"]})
+    return out
+
+GEN = json.load(open(os.path.join(T, "src", "generated.json"), encoding="utf-8")) if os.path.exists(os.path.join(T, "src", "generated.json")) else []
+GLOSS_FAA = json.load(open(os.path.join(T, "src", "faa_glossary.json"), encoding="utf-8")) if os.path.exists(os.path.join(T, "src", "faa_glossary.json")) else []
+
+# ---------------------------------------------------------------- FAA glossary: give each term a chapter
+def faa_term_chapters():
+    texts = {}
+    for n, c in SRC.items():
+        if BYN[n]["book"] == "faa":
+            texts[n] = " ".join(" ".join(s["lines"]) for s in c["sections"]).lower()
+    out = {}
+    for e in GLOSS_FAA:
+        t = re.sub(r"\(.*?\)", "", e["term"]).strip().lower()
+        best, score = 1, 0
+        for n, tx in texts.items():
+            k = tx.count(t) if len(t) > 3 else len(re.findall(r"\b" + re.escape(t) + r"\b", tx))
+            if k > score:
+                best, score = n, k
+        out[e["term"]] = best
+    return out
+FAA_CH = faa_term_chapters() if GLOSS_FAA and SRC else {}
+
+# ---------------------------------------------------------------- chapter pages
+def source_page(n):
+    c = BYN[n]
+    book = BOOKS[c["book"]]
+    parts = []
+    if book["verbatim"] and n in SRC:
+        secs = SRC[n]["sections"]
+        lede = "The book's own text for this chapter, section by section, with every figure."
+        hero = f"Verbatim text of {book['cite']} Book pages {c['start']}–{c['end']} of the PDF. Figures are crops of the book pages."
+    else:
+        secs = parse_source_md(n)
+        lede = "Detailed notes on this chapter of the book, in my own words, with page references."
+        hero = f"Notes on {book['cite']} PDF pages {c['start']}–{c['end']}."
+    parts.append(ch_head(n, "Source", "source", "", lede, extra_fm={"title": f"{n} {c['title']}", "pdf_pages": [c["start"], c["end"]]}, tags_extra=["oc/source"]))
+    parts.append(dvjs("e3d", {"ch": n, "strip": True}))
+    parts.append(callout("hero", f"Chapter {n} · Source Notes", hero))
+    parts.append(dvjs("readtrack", {"ch": n, "page": "Source"}))
+    parts.append(dvjs("recall", {"chapter": n}))
+    if secs:
+        parts.append("## Contents\n" + " · ".join(f"[[#{s['title']}|{short_title(s['title'])}]]" for s in secs))
+    for s in secs:
+        parts.append(f"## {s['title']}")
+        body = "\n\n".join(s["lines"])
+        parts.append(callout("sec", f"Read {short_title(s['title'])}", body, fold="-"))
+    parts.append(pagefoot([f"[[{nn(n)} Simple Notes|Simple notes →]]"]))
+    write(f"{c['folder']}/{nn(n)} Source Notes.md", "\n\n".join(parts) + "\n")
+
+def short_title(t):
+    m = re.match(r"^(\d+(\.\d+)*)\s", t)
+    return m.group(1) if m else (t if len(t) < 40 else t[:38] + "…")
+
+def parse_source_md(n):
+    txt = csec(n, "source")
+    secs = []
+    for ln in txt.split("\n"):
+        if ln.startswith("## "):
+            secs.append({"title": ln[3:].strip(), "lines": []})
+        elif secs:
+            secs[-1]["lines"].append(ln)
+        elif ln.strip():
+            secs.append({"title": "Introduction", "lines": [ln]})
+    for s in secs:
+        s["lines"] = ["\n".join(s["lines"]).strip()]
+    return secs
+
+def simple_page(n):
+    c = BYN[n]
+    body = csec(n, "simple")
+    parts = [ch_head(n, "Simple", "simple", " (simple)", f"Short notes for chapter {n}: the key ideas in plain words, then the common mistakes.", tags_extra=["oc/simple"])]
+    parts.append(dvjs("e3d", {"ch": n, "strip": True}))
+    parts.append(dvjs("readtrack", {"ch": n, "page": "Simple"}))
+    parts.append(dvjs("recall", {"chapter": n}))
+    if body:
+        parts.append(body.strip())
+    else:
+        parts.append(callout("info", "Coming soon", f"Simple notes for this chapter are being written. Read the [[{nn(n)} Source Notes|source notes]] for now."))
+    parts.append(pagefoot([f"[[{nn(n)} Source Notes|← Source notes]]", f"[[{nn(n)} Flashcards|Flashcards →]]"]))
+    write(f"{c['folder']}/{nn(n)} Simple Notes.md", "\n\n".join(parts) + "\n")
+
+def cards_for(n):
+    groups = parse_cards(n)
+    if BYN[n]["book"] == "faa":
+        g = [(e["term"], e["def"]) for e in GLOSS_FAA if FAA_CH.get(e["term"]) == n]
+        if g:
+            groups.append(["Glossary (FAA handbook)", [(f"What is meant by “{t}” (FAA glossary)?", d) for t, d in g]])
+    dfs = parse_defs(n)
+    if dfs:
+        groups.append(["Definitions", [(f"Define: {t}", d) for t, d in dfs]])
+    eqs = parse_eqns(n)
+    if eqs:
+        groups.append(["Equations", [(f"Write the equation: {nm}", re.sub(r"\s*\n\s*", " ", body.split("where")[0].split("Use")[0]).strip()) for nm, body in eqs]])
+    return groups
+
+def flashcards_page(n):
+    c = BYN[n]
+    groups = cards_for(n)
+    total = sum(len(g[1]) for g in groups)
+    parts = [ch_head(n, "Flashcards", "cards", " · Flashcards", f"{total} flashcards for chapter {n}. Rate each card and it comes back when it is due.", tags_extra=["oc/cards"])]
+    parts.append(dvjs("fcards"))
+    parts.append("> [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)")
+    for gname, cards in groups:
+        tag = re.sub(r"[^a-z0-9]+", "-", gname.lower()).strip("-")[:30] or "cards"
+        parts.append(f"## {gname}\n#flashcards/oc/ch{nn(n)}/{tag}\n" + "\n".join(f"{a}::{b}" for a, b in cards))
+    parts.append(pagefoot([f"[[{nn(n)} Practice Questions|Practice questions →]]"]))
+    write(f"{c['folder']}/{nn(n)} Flashcards.md", "\n\n".join(parts) + "\n")
+    return total
+
+def practice_items(n):
+    """Worked problems for the Practice Questions tab: hand-written (practice/NN.txt) + generated from the trainers."""
+    items = []
+    txt = csec(n, "practice")
+    for k, blk in enumerate([b for b in re.split(r"\n===+\n", txt) if b.strip()], 1):
+        q, _, a = blk.partition("\n---\n")
+        g = ""
+        m = re.match(r"^\[(.*?)\]\s*\n", q)
+        if m:
+            g, q = m.group(1), q[m.end():]
+        md = q.strip() + "\n\n" + callout("mine", "My solution", a.strip(), fold="-") + "\n"
+        items.append({"id": f"{n}-{k}", "k": "in", "g": g, "md": md})
+    for j, gq in enumerate([g for g in GEN if g.get("chapter") == n and not g.get("choices")], 1):
+        md = gq["q"] + ("\n\n" + gq["fig"] if gq.get("fig") else "") + "\n\n" + callout("mine", "My solution", f"**Answer: {gq['ans']}**\n\n{gq['ex']}", fold="-") + "\n"
+        items.append({"id": f"{n}-{len(items) + 1}", "k": "end", "g": gq["name"], "md": md})
+    return items
+
+def practice_page(n, items):
+    c = BYN[n]
+    k_in = sum(1 for i in items if i["k"] == "in")
+    parts = [ch_head(n, "Questions", "questions", " · Practice Questions", f"{len(items)} questions with worked solutions", tags_extra=["oc/questions"])]
+    parts.append(callout("about", "How this page works", f"{k_in} written problems and {len(items) - k_in} calculation problems built from the chapter's formulae. Type your answer and press **Mark my answer**: it is auto-marked against the worked solution, and you can change the mark or mark it yourself. The filter calls written problems *In-text* and calculations *End of chapter*.", fold="-"))
+    parts.append(dvjs("qflip", {"chapter": n}))
+    write(f"{c['folder']}/{nn(n)} Practice Questions.md", "\n\n".join(parts) + "\n")
+    write(f"_Data/q/{nn(n)}.json", items)
+
+def defs_page(n):
+    c = BYN[n]
+    defs = parse_defs(n)
+    if c["book"] == "faa":
+        have = {d[0].lower() for d in defs}
+        defs += [(e["term"], e["def"]) for e in GLOSS_FAA if FAA_CH.get(e["term"]) == n and e["term"].lower() not in have]
+    parts = [ch_head(n, "Defs", "defs", " · Definitions", f"Chapter {n}: {c['title']}")]
+    parts[0] = parts[0].replace('"oc-page", "oc-site", "oc-book"', '"oc-page", "oc-refcards", "oc-site", "oc-book"')
+    parts.append(callout("about", "How this page works", "All chapters together: [[All Definitions]].", fold="-"))
+    parts.append("## Definitions this chapter")
+    parts.append(dvjs("reference", {"kind": "Definitions", "chapter": True}))
+    for t, d in defs:
+        parts.append(f"### {t}\n{d}")
+    write(f"02 Definitions/{nn(n)} Definitions.md", "\n\n".join(parts) + "\n")
+    return defs
+
+def eqns_page(n):
+    c = BYN[n]
+    eqs = parse_eqns(n)
+    parts = [ch_head(n, "Eqns", "eqns", " · Equations", f"Chapter {n}: {c['title']}")]
+    parts[0] = parts[0].replace('"oc-page", "oc-site", "oc-book"', '"oc-page", "oc-refcards", "oc-site", "oc-book"')
+    parts.append(callout("about", "How this page works", "All chapters together: [[All Equations]].", fold="-"))
+    parts.append("## Equations this chapter")
+    parts.append(dvjs("reference", {"kind": "Equations", "chapter": True}))
+    if not eqs:
+        parts.append("*No formulae in this chapter yet.*")
+    for name, body in eqs:
+        parts.append(f"### {name}\n{body}")
+    write(f"03 Equations/{nn(n)} Equations.md", "\n\n".join(parts) + "\n")
+    return eqs
+
+def trainers_page(n, tids):
+    c = BYN[n]
+    parts = [ch_head(n, "Trainers", "trainers", " · Trainers", f"Trainers for chapter {n}: endless, freshly generated questions with worked answers.", tags_extra=["oc/trainers"])]
+    if tids:
+        parts.append(dvjs("etrain", {"chapter": n, "ids": tids}))
+    else:
+        parts.append(callout("info", "No trainers for this chapter yet", "Try the [[Trainers]] page, the chapter [[" + nn(n) + " Flashcards|flashcards]] or [[" + nn(n) + " Practice Questions|practice questions]]."))
+    write(f"{c['folder']}/{nn(n)} Trainers.md", "\n\n".join(parts) + "\n")
+
+# ---------------------------------------------------------------- exam papers (per chapter, built from the question bank)
+def chapter_paper(n, qb):
+    c = BYN[n]
+    code = f"ER{nn(n)}"
+    mcq = [q for q in qb if q["type"] == "mcq"][:15]
+    written = [q for q in qb if q["type"] != "mcq"]
+    gen = [g for g in GEN if g.get("chapter") == n and not g.get("choices")]
+    if len(mcq) + len(written) + len(gen) < 4:
+        return None
+    paper_rel = f"{c['folder']}/{nn(n)} Exam Paper.md"
+    ms_rel = f"{c['folder']}/{nn(n)} Mark Scheme.md"
+    qs, msA, msB, num = [], [], [], 0
+    lines = ["## Section A", "You should spend a maximum of 20 minutes on this section."]
+    for q in mcq:
+        num += 1
+        qtext = re.sub(r"\s*\[1\]\s*$", "", q["q"])
+        lines.append(f'<span class="xq">{num}</span> {qtext}')
+        lines.append("> [!mcq|c2]\n" + "\n".join(f"> - **{'ABCD'[i]}** {o}" for i, o in enumerate(q["options"][:4])))
+        lines.append('<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>')
+        qs.append([num, 1])
+        msA.append(f"| {num} | {q['answer']} | 1 | AO1.1 | {(q['ms'][0] if q['ms'] else '').replace('|', '/')} |")
+    lines.append("## Section B")
+    target = 100 - len(mcq)
+    total_b = 0
+    pool = written[:]
+    # group written questions three at a time into multi-part questions; then generated calculations
+    groups = []
+    while pool and total_b < target:
+        grp = []
+        while pool and len(grp) < 3 and total_b < target:
+            q = pool.pop(0)
+            grp.append(q); total_b += q["marks"]
+        groups.append(grp)
+    gi = 0
+    while total_b < target and gi < len(gen):
+        grp = []
+        for g in gen[gi:gi + 3]:
+            grp.append({"q": g["q"] + (("\n" + g["fig"]) if g.get("fig") else ""), "marks": 2, "ms": [f"correct method / substitution ✓", f"{g['ans']} ✓"], "guidance": "ALLOW answers within 1% and ecf from an earlier slip.", "calc": g})
+            total_b += 2
+        gi += 3
+        groups.append(grp)
+    for grp in groups:
+        num += 1
+        lines.append(f'<span class="xq">{num}</span> Answer all parts.')
+        sub = 0
+        msB.append(f"### Question {num}\n| Question | Answer | Marks | AO | Guidance |\n|---|---|---|---|---|")
+        for k, q in enumerate(grp):
+            letter = "abcdefgh"[k]
+            qt = re.sub(r"\s*\[\d+\]\s*$", "", q["q"])
+            lines.append(f'<span class="xp">({letter})</span> {qt} <span class="xm">[{q["marks"]}]</span>\n> [!answerlines|3]\n>')
+            ans = " <br> ".join(m.replace("|", "/") for m in q["ms"])
+            ao = "AO2.8" if q.get("calc") or q.get("type") == "calc" else "AO1.2"
+            msB[-1] += f"\n| {num} ({letter}) | {ans} | {q['marks']} | {ao} | {q.get('guidance', '').replace('|', '/')} |"
+            sub += q["marks"]
+        qs.append([num, sub])
+    total = sum(m for _, m in qs)
+    mins = max(30, round(total * 1.35 / 5) * 5)
+    head = "\n\n".join([
+        fm(cssclasses=["oc-paper", "oc-site", "oc-exam", "oc-xpaper"], chapter=n, page="paper", paper=code, marks=total, type="paper", markscheme=f"{nn(n)} Mark Scheme", chapters=[n], tags=["oc/paper", f"oc/ch{nn(n)}"]),
+        site("Chapters"), back([["00 Home", "⌂ Home"], ["Chapters", "Chapters"], [None, f"Chapter {n}"]]), tabs(n, "Paper"),
+        dvjs("openx", {"items": [[ms_rel, "Mark scheme", "✅"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"}),
+        callout("paper", f"{code} · EngRev practice paper", f"**Chapter {n}: {c['title']}**\nTime allowed: **{mins // 60 and str(mins // 60) + ' h ' or ''}{mins % 60} min** · Total: **{total} marks**\n\n**Instructions**\n- Answer **all** the questions.\n- Section A: write the letter of the correct answer. Section B: answer in the spaces provided.\n- The number of marks for each question is shown in brackets [ ].\n- You may use a calculator and the [[Formula and Data Sheet]].\n\nWhen you finish, mark it with [[{nn(n)} Mark Scheme]] and log your score and mistakes in [[Exam Prep]]."),
+        dvjs("timer", {"paper": paper_rel, "code": code, "mins": mins, "qs": qs}),
+        dvjs("xmark", {"paper": paper_rel, "ms": ms_rel, "code": code, "marks": total}),
+    ])
+    write(paper_rel, head + "\n\n" + "\n\n".join(lines) + "\n")
+    ms = "\n\n".join([
+        fm(cssclasses=["oc-paper", "oc-site", "oc-exam", "oc-ms"], chapter=n, page="ms", paper=code, marks=total, type="ms", tags=["oc/ms", f"oc/ch{nn(n)}"]),
+        site("Chapters"), back([["00 Home", "⌂ Home"], ["Chapters", "Chapters"], [None, f"Chapter {n}"]]), tabs(n, "Paper"),
+        dvjs("openx", {"items": [[paper_rel, "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"}),
+        callout("ms", f"{code} Mark Scheme · Chapter {n}: {c['title']}", f"Maximum mark **{total}**. AO1 = knowledge and understanding, AO2 = application, AO3 = analysis and evaluation.\n**ALLOW** = accept this alternative · **DO NOT ALLOW** = reject · **IGNORE** = neither credit nor penalise · **ecf** = error carried forward · **/** = alternative wording."),
+        "## Section A\n\n| Question | Answer | Marks | AO | Guidance |\n|---|---|---|---|---|\n" + "\n".join(msA),
+        "## Section B\n\n" + "\n\n".join(msB),
+    ])
+    write(ms_rel, ms + "\n")
+    return {"code": code, "paper": paper_rel, "ms": ms_rel, "title": f"Chapter {n}: {c['title']}", "chapter": n, "marks": total, "chapters": [n]}
+
+# ---------------------------------------------------------------- hubs and templates
+def tmpl(rel):
+    s = rd(os.path.join(T, "templates", rel))
+    s = s.replace("[[00 Home|⌬ OrgChem]] [[Search|Search chapters, reagents, molecules…]]", "[[00 Home|⚙ EngRev]] [[Search|Search chapters, terms, formulas…]]")
+    s = s.replace("OrgChem", "EngRev")
+    return s
+
+def set_subnav(s, new):
+    return re.sub(r"> \[!subnav\]\n> .*", "> [!subnav]\n> " + new, s)
+
+TRAINERS_SUB = lambda act: " ".join(f"**{l}**" if l == act else f"[[{p}|{l}]]" for p, l in [("Trainers", "Overview"), ("Spaced Review", "Spaced Review"), ("Mock Exams", "Mock Exams"), ("Redo Mistakes", "Redo Mistakes"), ("Daily 10", "Daily 10"), ("Question Bank", "Questions"), ("Chapter Questions", "Chapter Qs"), ("All Trainers", "Generators"), ("Glossary Quiz", "Glossary")])
+EXAMS_SUB = lambda act: " ".join(f"**{l}**" if l == act else f"[[{p}|{l}]]" for p, l in [("Exam Prep", "Overview"), ("University Papers", "Uni Papers"), ("Mini Papers", "Mini Papers"), ("Revision Planner", "Planner"), ("Spec Checklist", "Spec"), ("Mistake Log", "Mistake Log")])
+LOOKUP_SUB = lambda act: " ".join(f"**{l}**" if l == act else f"[[{p}|{l}]]" for p, l in [("Look Up", "Overview"), ("Spec Checklist", "Spec"), ("Formula and Data Sheet", "Data Sheet"), ("Data Book Home", "Data Book"), ("Compare Tables", "Compare"), ("Glossary", "Glossary"), ("Command Words", "Command Words"), ("Units and Conversions", "Units")])
+
+def cards(items):
+    return dvjs("cards", {"items": items})
+
+def hubs(stats):
+    q, nc, ng = stats["qbank"], stats["cards"], stats["chq"]
+    # Chapters
+    s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site", "oc-hub"], tags=["oc/hub"]), site("Chapters"), back([["00 Home", "⌂ Home"], [None, "Chapters"]]),
+        "> [!subnav]\n> **Overview** [[All Definitions|Definitions]] [[All Equations|Equations]] [[Glossary|Glossary]]",
+        "# Chapters", f"> [!lede]\n> All {len(CHAPTERS)} chapters, straight from the five textbooks. Open one to read the book, the simple notes, its trainers, flashcards, questions and paper.",
+        dvjs("chapters", {"parts": PARTS}),
+        "## Across all chapters", cards([["All Definitions", "📖", "Every definition"], ["All Equations", "🧮", "Every formula"], ["Glossary", "🔤", f"{stats['gloss']} terms A–Z"], ["Sources", "📚", "The five textbooks and their licences"]]),
+        pagefoot()])
+    write("Chapters.md", s + "\n")
+    # Trainers
+    s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site", "oc-hub"], tags=["oc/hub"]), site("Trainers"), back([["00 Home", "⌂ Home"], [None, "Trainers"]]),
+        "> [!subnav]\n> " + TRAINERS_SUB("Overview"), "# Trainers",
+        "> [!lede]\n> Every trainer and question bank in one place. Written answers are typed and auto-marked: you can always change the mark or mark it yourself.",
+        dvjs("game", {"strip": True}),
+        "## Review", cards([["Spaced Review", "🧠", "Flashcards and misses, spaced"], ["Mock Exams", "⏱️", "Timed, auto-marked, grade estimate"], ["Redo Mistakes", "🔁", "Everything you got wrong, spaced out"], ["Daily 10", "🌟", "10 questions a day"]]),
+        "## Question banks", cards([["Question Bank", "❓", f"{q:,} exam questions, typed + auto-marked"], ["Chapter Questions", "📝", f"{ng:,} worked problems, auto-marked"], ["Glossary Quiz", "🔤", "Definition → term"]]),
+        "## Trainers", cards([["All Trainers", "🎯", f"{stats['trainers']} generators, endless questions"]] + [[f"{FIELD[f][1]} Trainers", FIELD[f][3], f"{stats['tr_by_field'].get(f, 0)} trainers"] for f, *_ in FIELDS]),
+        pagefoot()])
+    write("Trainers.md", s + "\n")
+    # Look Up
+    s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site", "oc-hub"], tags=["oc/hub"]), site("Look Up"), back([["00 Home", "⌂ Home"], [None, "Look Up"]]),
+        "> [!subnav]\n> " + LOOKUP_SUB("Overview"), "# Look Up", "> [!lede]\n> Reference pages for when you need a fact, a formula or a comparison quickly.",
+        cards([["Spec Checklist", "✅", "Every book section, red/yellow/green"], ["Formula and Data Sheet", "📋", "Every formula on one page"], ["Data Book Home", "📊", "Tables of properties and constants"], ["Compare Tables", "⚖️", "Side-by-side comparisons"],
+               ["Glossary", "🔤", f"{stats['gloss']} terms A–Z"], ["Units and Conversions", "📏", "SI, imperial, prefixes"], ["Command Words", "📝", "What each one asks"], ["Engine Systems", "✈️", "Powerplant systems at a glance"],
+               ["Circuit Laws", "⚡", "Ohm, Kirchhoff, Thévenin"], ["Structural Formulas", "🏗️", "Beams, trusses, columns"], ["Robot Kinematics", "🤖", "Frames, FK, IK, Jacobians"], ["SOLIDWORKS Commands", "📐", "Every tool the book uses"], ["Sources", "📚", "The five textbooks"]]),
+        pagefoot()])
+    write("Look Up.md", s + "\n")
+    # Exam Prep
+    s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site"], tags=["oc/exam-prep"]), site("Exam Prep"), back([["00 Home", "⌂ Home"], [None, "Exam Prep"]]),
+        "> [!subnav]\n> " + EXAMS_SUB("Overview"), "# Exam Prep", f"> [!lede]\n> {stats['papers']} chapter papers, {stats['unipapers']} university papers and {stats['minis']} mini papers",
+        callout("about", "How this page works", "Type your answers straight into any paper: each part is auto-marked against the mark scheme, you can change any mark (or self-mark), and the total fills itself in. Press Save to log it here. Then log what you dropped in the [[Mistake Log]]: it rebuilds the [[Missed Topics Deck]] automatically.", fold="-"),
+        cards([["University Papers", "🎓", f"{stats['unipapers']} university papers + model answers"], ["Mini Papers", "⏱️", f"{stats['minis']} papers · 30 min, 30 marks"], ["Mock Exams", "⏱️", "Pick chapters + length, grade estimate"], ["Revision Planner", "🗓️", "Daily plan to a goal date"], ["Spec Checklist", "✅", "Red / yellow / green"], ["Formula and Data Sheet", "📋", "Allowed in every paper"]]),
+        dvjs("decks", {"silent": True}), dvjs("xmark", {"summary": True}), dvjs("exam-prep", {"papers": "all"}),
+        "## Decks\n- [[Missed Topics Deck]] – from your mistakes\n- [[Weekly Interleaved Deck]] – a new mix of chapters every week",
+        pagefoot()])
+    write("06 Exam Prep/Exam Prep.md", s + "\n")
+    # Progress, Explore, 3D from templates with tweaks
+    s = tmpl("Progress.md")
+    write("Progress.md", s)
+    s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site", "oc-hub", "oc-explore"], tags=["oc/hub"]), site("Explore"), back([["00 Home", "⌂ Home"], [None, "Explore"]]),
+        "# Explore", "> [!lede]\n> Things to play with, look at and wonder about. Every page links back to the chapter where it is taught.",
+        "## See and play", cards([["3D Models", "🧊", "Engines, beams, circuits and robots in 3D"], ["Chapter Mind Maps", "🕸️", "Each chapter on one page"], ["History Timeline", "📜", "From Watt to SOLIDWORKS"]]),
+        "## Your space", cards([["Study Ambience", "🌙", "Calm full-screen focus mode"], ["Look and Feel", "🎨", "Accent colour, text size, width"], ["Focus Timer", "⏱️", "Timed sessions"]]),
+        pagefoot()])
+    write("Explore.md", s + "\n")
+    s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site", "oc-tool"], tags=["oc/3d"]), site("3D Models"), back([["00 Home", "⌂ Home"], [None, "3D Models"]]),
+        "# 3D Models", "> [!lede]\n> Turn engines, structures, circuits and robots in 3D. Drag to rotate, scroll to zoom, and use the controls to play, slow down or step through. Every model has notes on what to notice and questions to explain it back.",
+        dvjs("e3d", {}), pagefoot()])
+    write("3D Models.md", s + "\n")
+
+def study_tools():
+    """Copy OrgChem's study tool pages, retargeting subnavs to EngRev's sections."""
+    for rel in glob.glob(os.path.join(T, "templates", "**", "*.md"), recursive=True):
+        r = os.path.relpath(rel, os.path.join(T, "templates"))
+        if os.path.dirname(r) == "":
+            continue  # hub pages are generated above
+        if r.endswith("Exam Prep.md"):
+            continue
+        s = tmpl(r)
+        name = os.path.basename(r)[:-3]
+        if "> [!subnav]" in s:
+            if re.search(r"\[\[Trainers\|Overview\]\]", s):
+                s = set_subnav(s, TRAINERS_SUB(name if name != "Question Bank" else "Questions"))
+            elif re.search(r"\[\[Exam Prep\|Overview\]\]", s):
+                lab = {"University Papers": "Uni Papers", "Mini Papers": "Mini Papers", "Revision Planner": "Planner", "Spec Checklist": "Spec", "Mistake Log": "Mistake Log"}.get(name, "")
+                s = set_subnav(s, EXAMS_SUB(lab))
+        s = s.replace("molecules", "formulas").replace("Molecules", "Formulas")
+        write(r, s)
+
+# ---------------------------------------------------------------- main
+def main():
+    # clean generated markdown (keep figures and scripts)
+    for p in glob.glob(os.path.join(V, "**", "*.md"), recursive=True):
+        os.remove(p)
+    for p in glob.glob(os.path.join(V, "_Data", "**", "*.json"), recursive=True):
+        os.remove(p)
+    chapters_json, glossary, qbank, papers = {}, [], [], []
+    trainer_map = json.load(open(os.path.join(T, "trainer_map.json"))) if os.path.exists(os.path.join(T, "trainer_map.json")) else {}
+    tot_cards = tot_chq = 0
+    for c in CHAPTERS:
+        n = c["n"]
+        source_page(n)
+        simple_page(n)
+        ncards = flashcards_page(n)
+        items = practice_items(n)
+        practice_page(n, items)
+        defs = defs_page(n)
+        eqs = eqns_page(n)
+        trainers_page(n, trainer_map.get(str(n), []))
+        qb = parse_qbank(n)
+        # generated multiple-choice and numeric items join the question bank as calc / mcq
+        for j, g in enumerate([g for g in GEN if g.get("chapter") == n], 1):
+            if g.get("choices"):
+                qb.append({"id": f"g{nn(n)}-{j:03d}", "chapter": n, "topic": g["name"], "type": "mcq", "level": 1, "marks": 1, "q": g["q"] + " [1]", "options": g["choices"][:4], "answer": "ABCD"[g["choices"][:4].index(g["ans"])] if g["ans"] in g["choices"][:4] else "A", "ms": [g["ex"]], "guidance": "", "mech": None, "tags": [g["name"]], "title": c["title"]})
+            else:
+                qb.append({"id": f"g{nn(n)}-{j:03d}", "chapter": n, "topic": g["name"], "type": "calc", "level": 2, "marks": 2, "q": g["q"] + " [2]", "options": None, "answer": None, "ms": ["correct method / substitution ✓", f"{g['ans']} ✓"], "guidance": "ALLOW answers within 1%. " + re.sub(r"<[^>]+>", "", g["ex"])[:300], "mech": None, "tags": [g["name"]], "title": c["title"]})
+        qbank += qb
+        p = chapter_paper(n, [q for q in qb if not q["id"].startswith("g")] + [q for q in qb if q["id"].startswith("g") and q["type"] == "mcq"])
+        if p:
+            papers.append(p)
+        for t, d in defs:
+            glossary.append({"id": f"{nn(n)}-{re.sub(r'[^a-z0-9]+', '-', t.lower()).strip('-')}", "chapter": n, "term": t, "def": d if len(d) < 400 else d[:397] + "…", "full": d, "link": f"{nn(n)} Definitions#{t}"})
+        tot_cards += ncards
+        tot_chq += len(items)
+        chapters_json[str(n)] = {"title": c["title"], "folder": c["folder"], "field": c["field"], "book": c["book"], "mechanisms": len(trainer_map.get(str(n), [])), "trainers": len(trainer_map.get(str(n), [])),
+                                 "cards": ncards, "questions": len(items), "book_answers": 0, "my_solutions": len(items), "definitions": len(defs), "equations": len(eqs),
+                                 "paper": bool(p), "simple": os.path.exists(os.path.join(C, "simple", f"{nn(n)}.md")), "built": BUILT}
+    write("_Data/chapters.json", chapters_json)
+    write("_Data/qbank.json", qbank)
+    write("_Data/glossary.json", glossary)
+    write("_Data/papers.json", papers)
+    uni = json.load(open(os.path.join(C, "papers", "unipapers.json"))) if os.path.exists(os.path.join(C, "papers", "unipapers.json")) else []
+    write("_Data/unipapers.json", uni)
+    write("_Data/home.json", {"mechs": 0, "mols": 0, "tables": 0, "tablesOk": 0})
+    for empty in ["mechanisms", "reagents", "reactions", "named", "molindex", "molcards", "spectro", "explore", "m3d-mols", "m3d-geo", "m3d-charges", "m3d-quiz", "mechanim", "mech-thumbs", "drills", "errors", "predict", "synth", "usynth", "uspec", "stereo", "tests", "mechwhy", "pericyclic", "databook"]:
+        write(f"_Data/{empty}.json", [] if empty not in ("uspec", "databook", "explore") else {})
+    trn = json.load(open(os.path.join(T, "src", "trainers_index.json"))) if os.path.exists(os.path.join(T, "src", "trainers_index.json")) else []
+    stats = {"qbank": len(qbank), "cards": tot_cards, "chq": tot_chq, "gloss": len(glossary), "papers": len(papers), "unipapers": len(uni), "minis": 20,
+             "trainers": len(trn), "tr_by_field": {f: sum(1 for t in trn if t["field"] == f) for f, *_ in FIELDS}}
+    hubs(stats)
+    study_tools()
+    extra_pages(stats)
+    manifest()
+    print(json.dumps(stats))
+
+def extra_pages(stats):
+    # All Definitions / All Equations
+    for kind, folder in (("Definitions", "02 Definitions"), ("Equations", "03 Equations")):
+        s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site"], tags=[f"oc/{kind.lower()}"]), site("Chapters"), back([["00 Home", "⌂ Home"], ["Chapters", "Chapters"], [None, f"All {kind}"]]),
+            "> [!subnav]\n> [[Chapters|Overview]] " + ("**Definitions** [[All Equations|Equations]]" if kind == "Definitions" else "[[All Definitions|Definitions]] **Equations**") + " [[Glossary|Glossary]]",
+            f"# All {kind}", f"> [!lede]\n> One chapter of {kind.lower()} at a time. Pick a chapter chip, or search every chapter at once.",
+            dvjs("reference", {"kind": kind}), pagefoot(["[[Chapters|← Back to Chapters]]"])])
+        write(f"{folder}/All {kind}.md", s + "\n")
+    # Sources
+    rows = "\n".join(f"| {FIELD[b['field']][1]} | {b['cite']} | {'word for word, with figures' if b['verbatim'] else 'notes in my own words'} |" for k, b in BOOKS.items())
+    s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site"], tags=["oc/sources"]), site("Look Up"), back([["00 Home", "⌂ Home"], ["Look Up", "Look Up"], [None, "Sources"]]),
+        "# Sources", "> [!lede]\n> The five textbooks behind EngRev and how each one is used.",
+        "| Field | Book | Source notes |\n|---|---|---|\n" + rows,
+        callout("info", "Why two books are not copied", "Rajan and Modern Robotics are copyrighted and do not allow copying, so their chapters have detailed notes in my own words with page references instead of the book's text. The FAA handbook is public domain, Lessons in Electric Circuits is CC BY and the NJIT book is CC BY-NC-SA, so those are reproduced word for word with their figures (NJIT material may not be used commercially)."),
+        pagefoot()])
+    write("08 Study Tools/Sources.md", s + "\n")
+    # Glossary page
+    s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site"], tags=["oc/glossary"]), site("Look Up"), back([["00 Home", "⌂ Home"], ["Look Up", "Look Up"], [None, "Glossary"]]),
+        "> [!subnav]\n> " + LOOKUP_SUB("Glossary"), "# Glossary", f"> [!lede]\n> {stats['gloss']} terms from every chapter, A–Z. Search, or quiz yourself in the [[Glossary Quiz]].",
+        dvjs("reference", {"kind": "Definitions"}), pagefoot()])
+    write("08 Study Tools/Glossary.md", s + "\n")
+    # Field trainer pages + all trainers
+    for f, name, book, em in FIELDS:
+        s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site", "oc-tool"], tags=["oc/trainers"]), site("Trainers"), back([["00 Home", "⌂ Home"], ["Trainers", "Trainers"], [None, f"{name} Trainers"]]),
+            "> [!subnav]\n> " + TRAINERS_SUB("Generators"), f"# {em} {name} Trainers", "> [!lede]\n> Pick a trainer: every round is ten freshly generated questions with worked answers.",
+            dvjs("etrain", {"field": f}), pagefoot(["[[All Trainers|← All trainers]]"])])
+        write(f"08 Study Tools/{name} Trainers.md", s + "\n")
+    s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site", "oc-tool"], tags=["oc/trainers"]), site("Trainers"), back([["00 Home", "⌂ Home"], ["Trainers", "Trainers"], [None, "All Trainers"]]),
+        "> [!subnav]\n> " + TRAINERS_SUB("Generators"), "# All Trainers", "> [!lede]\n> Every generator across the five fields. Each round is ten fresh questions with worked answers.",
+        dvjs("etrain", {}), pagefoot()])
+    write("08 Study Tools/All Trainers.md", s + "\n")
+    # Home
+    home = rd(os.path.join(C, "home.md")) or default_home(stats)
+    write("00 Home.md", home)
+
+def default_home(stats):
+    return "\n\n".join([fm(cssclasses=["oc-dash", "oc-site", "oc-home"], tags=["oc/home"]), site(None),
+        dvjs("countdown"), dvjs("continue"), dvjs("decks", {"silent": True}), dvjs("landing"),
+        "## Today", dvjs("home", {"target": 40}),
+        "## Sections", cards([["Chapters", "📚", f"{len(CHAPTERS)} chapters from 5 textbooks"], ["Trainers", "🎯", "Question banks and generators"], ["Look Up", "🔎", "Formulas, data, glossary"], ["3D Models", "🧊", "Engines, beams, robots"], ["Exam Prep", "📝", "Papers, auto-marked"], ["Progress", "🏆", "Levels, badges, stats"]]),
+        "## By field", cards([[f"{FIELD[f][1]} Trainers", FIELD[f][3], FIELD[f][2]] for f, *_ in FIELDS]),
+        pagefoot()]) + "\n"
+
+def manifest():
+    files, hs, ss, fmd = [], [], [], {}
+    for p in sorted(glob.glob(os.path.join(V, "**", "*"), recursive=True)):
+        if os.path.isdir(p) or p.endswith("_manifest.json"):
+            continue
+        rel = os.path.relpath(p, V)
+        b = open(p, "rb").read()
+        files.append(rel); hs.append(hashlib.sha1(b).hexdigest()[:10]); ss.append(len(b))
+        if rel.endswith(".md") and b.startswith(b"---"):
+            head = b.split(b"\n---", 1)[0].decode("utf-8", "replace")
+            d = {}
+            for ln in head.split("\n")[1:]:
+                if ":" in ln:
+                    k, v = ln.split(":", 1)
+                    try:
+                        d[k.strip()] = json.loads(v.strip())
+                    except Exception:
+                        d[k.strip()] = v.strip()
+            fmd[rel] = d
+    json.dump({"files": files, "h": hs, "s": ss, "fm": fmd, "built": BUILT}, open(os.path.join(V, "_manifest.json"), "w"), ensure_ascii=False, separators=(",", ":"))
+
+if __name__ == "__main__":
+    main()

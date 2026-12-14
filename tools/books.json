@@ -1,0 +1,652 @@
+{
+ "faa": {
+  "body_size": 10,
+  "body_fonts": [
+   "TimesNewRoman",
+   "Times"
+  ],
+  "heading_fonts": [
+   "Arial-Bold",
+   "Helvetica-Bold"
+  ],
+  "heading_min_delta": 0.8,
+  "columns": 2,
+  "header": 38,
+  "footer": 44,
+  "caption_re": "^Figure\\s*\\d+-\\d+",
+  "gap": 9,
+  "fig_min": [
+   45,
+   30
+  ],
+  "chapter_level": 1,
+  "zoom": 2.0,
+  "chapters": [
+   {
+    "n": 1,
+    "book": "faa",
+    "field": "mech",
+    "title": "Aircraft Engines",
+    "short": "Aircraft Engines",
+    "start": 22,
+    "end": 82,
+    "folder": "01 Chapters/01 Aircraft Engines"
+   },
+   {
+    "n": 2,
+    "book": "faa",
+    "field": "mech",
+    "title": "Engine Fuel and Fuel Metering Systems",
+    "short": "Engine Fuel and Fuel Metering Systems",
+    "start": 83,
+    "end": 128,
+    "folder": "01 Chapters/02 Engine Fuel and Fuel Metering Systems"
+   },
+   {
+    "n": 3,
+    "book": "faa",
+    "field": "mech",
+    "title": "Induction and Exhaust Systems",
+    "short": "Induction and Exhaust Systems",
+    "start": 129,
+    "end": 159,
+    "folder": "01 Chapters/03 Induction and Exhaust Systems"
+   },
+   {
+    "n": 4,
+    "book": "faa",
+    "field": "mech",
+    "title": "Engine Ignition and Electrical Systems",
+    "short": "Engine Ignition and Electrical Systems",
+    "start": 160,
+    "end": 230,
+    "folder": "01 Chapters/04 Engine Ignition and Electrical Systems"
+   },
+   {
+    "n": 5,
+    "book": "faa",
+    "field": "mech",
+    "title": "Engine Starting Systems",
+    "short": "Engine Starting Systems",
+    "start": 231,
+    "end": 246,
+    "folder": "01 Chapters/05 Engine Starting Systems"
+   },
+   {
+    "n": 6,
+    "book": "faa",
+    "field": "mech",
+    "title": "Lubrication and Cooling Systems",
+    "short": "Lubrication and Cooling Systems",
+    "start": 247,
+    "end": 286,
+    "folder": "01 Chapters/06 Lubrication and Cooling Systems"
+   },
+   {
+    "n": 7,
+    "book": "faa",
+    "field": "mech",
+    "title": "Propellers",
+    "short": "Propellers",
+    "start": 287,
+    "end": 327,
+    "folder": "01 Chapters/07 Propellers"
+   },
+   {
+    "n": 8,
+    "book": "faa",
+    "field": "mech",
+    "title": "Engine Removal and Replacement",
+    "short": "Engine Removal and Replacement",
+    "start": 328,
+    "end": 349,
+    "folder": "01 Chapters/08 Engine Removal and Replacement"
+   },
+   {
+    "n": 9,
+    "book": "faa",
+    "field": "mech",
+    "title": "Engine Fire Protection Systems",
+    "short": "Engine Fire Protection Systems",
+    "start": 350,
+    "end": 368,
+    "folder": "01 Chapters/09 Engine Fire Protection Systems"
+   },
+   {
+    "n": 10,
+    "book": "faa",
+    "field": "mech",
+    "title": "Engine Maintenance and Operation",
+    "short": "Engine Maintenance and Operation",
+    "start": 369,
+    "end": 433,
+    "folder": "01 Chapters/10 Engine Maintenance and Operation"
+   },
+   {
+    "n": 11,
+    "book": "faa",
+    "field": "mech",
+    "title": "Light-Sport Aircraft Engines",
+    "short": "Light-Sport Aircraft Engines",
+    "start": 434,
+    "end": 458,
+    "folder": "01 Chapters/11 Light-Sport Aircraft Engines"
+   }
+  ]
+ },
+ "lec": {
+  "body_size": 10,
+  "body_fonts": [
+   "CenturySchL-Roma",
+   "CenturySchL-Ital",
+   "CenturySchL-Bold",
+   "CenturySchL"
+  ],
+  "heading_fonts": [
+   "CenturySchL-Bold"
+  ],
+  "heading_min_delta": 1.5,
+  "columns": 1,
+  "header": 112,
+  "footer": 40,
+  "caption_re": "^Figure\\s*\\d",
+  "caption_any_font": true,
+  "gap": 12,
+  "fig_min": [
+   30,
+   14
+  ],
+  "chapter_level": 1,
+  "zoom": 2.0,
+  "chapters": [
+   {
+    "n": 21,
+    "book": "lec",
+    "field": "elec",
+    "title": "Basic Concepts of Electricity",
+    "short": "Basic Concepts of Electricity",
+    "start": 11,
+    "end": 44,
+    "folder": "01 Chapters/21 Basic Concepts of Electricity"
+   },
+   {
+    "n": 22,
+    "book": "lec",
+    "field": "elec",
+    "title": "Ohm's Law",
+    "short": "Ohm's Law",
+    "start": 45,
+    "end": 86,
+    "folder": "01 Chapters/22 Ohm's Law"
+   },
+   {
+    "n": 23,
+    "book": "lec",
+    "field": "elec",
+    "title": "Electrical Safety",
+    "short": "Electrical Safety",
+    "start": 87,
+    "end": 128,
+    "folder": "01 Chapters/23 Electrical Safety"
+   },
+   {
+    "n": 24,
+    "book": "lec",
+    "field": "elec",
+    "title": "Scientific Notation and Metric Prefixes",
+    "short": "Scientific Notation and Metric Prefixes",
+    "start": 129,
+    "end": 138,
+    "folder": "01 Chapters/24 Scientific Notation and Metric Prefixes"
+   },
+   {
+    "n": 25,
+    "book": "lec",
+    "field": "elec",
+    "title": "Series and Parallel Circuits",
+    "short": "Series and Parallel Circuits",
+    "start": 139,
+    "end": 180,
+    "folder": "01 Chapters/25 Series and Parallel Circuits"
+   },
+   {
+    "n": 26,
+    "book": "lec",
+    "field": "elec",
+    "title": "Divider Circuits and Kirchhoff's Laws",
+    "short": "Divider Circuits and Kirchhoff's Laws",
+    "start": 181,
+    "end": 206,
+    "folder": "01 Chapters/26 Divider Circuits and Kirchhoff's Laws"
+   },
+   {
+    "n": 27,
+    "book": "lec",
+    "field": "elec",
+    "title": "Series-parallel Combination Circuits",
+    "short": "Series-parallel Combination Circuits",
+    "start": 207,
+    "end": 244,
+    "folder": "01 Chapters/27 Series-parallel Combination Circuits"
+   },
+   {
+    "n": 28,
+    "book": "lec",
+    "field": "elec",
+    "title": "DC Metering Circuits",
+    "short": "DC Metering Circuits",
+    "start": 245,
+    "end": 310,
+    "folder": "01 Chapters/28 DC Metering Circuits"
+   },
+   {
+    "n": 29,
+    "book": "lec",
+    "field": "elec",
+    "title": "Electrical Instrumentation Signals",
+    "short": "Electrical Instrumentation Signals",
+    "start": 311,
+    "end": 338,
+    "folder": "01 Chapters/29 Electrical Instrumentation Signals"
+   },
+   {
+    "n": 30,
+    "book": "lec",
+    "field": "elec",
+    "title": "DC Network Analysis",
+    "short": "DC Network Analysis",
+    "start": 339,
+    "end": 400,
+    "folder": "01 Chapters/30 DC Network Analysis"
+   },
+   {
+    "n": 31,
+    "book": "lec",
+    "field": "elec",
+    "title": "Batteries and Power Systems",
+    "short": "Batteries and Power Systems",
+    "start": 401,
+    "end": 418,
+    "folder": "01 Chapters/31 Batteries and Power Systems"
+   },
+   {
+    "n": 32,
+    "book": "lec",
+    "field": "elec",
+    "title": "Physics of Conductors and Insulators",
+    "short": "Physics of Conductors and Insulators",
+    "start": 419,
+    "end": 448,
+    "folder": "01 Chapters/32 Physics of Conductors and Insulators"
+   },
+   {
+    "n": 33,
+    "book": "lec",
+    "field": "elec",
+    "title": "Capacitors",
+    "short": "Capacitors",
+    "start": 449,
+    "end": 470,
+    "folder": "01 Chapters/33 Capacitors"
+   },
+   {
+    "n": 34,
+    "book": "lec",
+    "field": "elec",
+    "title": "Magnetism and Electromagnetism",
+    "short": "Magnetism and Electromagnetism",
+    "start": 471,
+    "end": 490,
+    "folder": "01 Chapters/34 Magnetism and Electromagnetism"
+   },
+   {
+    "n": 35,
+    "book": "lec",
+    "field": "elec",
+    "title": "Inductors",
+    "short": "Inductors",
+    "start": 491,
+    "end": 508,
+    "folder": "01 Chapters/35 Inductors"
+   },
+   {
+    "n": 36,
+    "book": "lec",
+    "field": "elec",
+    "title": "RC and L/R Time Constants",
+    "short": "RC and L/R Time Constants",
+    "start": 509,
+    "end": 532,
+    "folder": "01 Chapters/36 RC and LR Time Constants"
+   }
+  ],
+  "body_range": [
+   9.5,
+   10.6
+  ],
+  "min_body_width": 15
+ },
+ "njit": {
+  "body_size": 10.6,
+  "body_fonts": [
+   "Calibri",
+   "SymbolMT",
+   "CourierNew",
+   "Aptos"
+  ],
+  "heading_fonts": [
+   "Aptos Display",
+   "Calibri"
+  ],
+  "heading_min_delta": 4,
+  "columns": 1,
+  "header": 40,
+  "footer": 72,
+  "caption_re": "^Figure\\s*\\d",
+  "gap": 8,
+  "fig_min": [
+   70,
+   45
+  ],
+  "chapter_level": 1,
+  "default_h": 2,
+  "zoom": 1.6,
+  "q": 68,
+  "chapters": [
+   {
+    "n": 50,
+    "book": "njit",
+    "field": "cad",
+    "title": "SOLIDWORKS UI",
+    "short": "SOLIDWORKS UI",
+    "start": 16,
+    "end": 32,
+    "folder": "01 Chapters/50 SOLIDWORKS UI"
+   },
+   {
+    "n": 51,
+    "book": "njit",
+    "field": "cad",
+    "title": "Support Mount",
+    "short": "Support Mount",
+    "start": 33,
+    "end": 62,
+    "folder": "01 Chapters/51 Support Mount"
+   },
+   {
+    "n": 52,
+    "book": "njit",
+    "field": "cad",
+    "title": "Shaft Support Bracket",
+    "short": "Shaft Support Bracket",
+    "start": 63,
+    "end": 91,
+    "folder": "01 Chapters/52 Shaft Support Bracket"
+   },
+   {
+    "n": 53,
+    "book": "njit",
+    "field": "cad",
+    "title": "Shaft Bearing Support",
+    "short": "Shaft Bearing Support",
+    "start": 92,
+    "end": 122,
+    "folder": "01 Chapters/53 Shaft Bearing Support"
+   },
+   {
+    "n": 54,
+    "book": "njit",
+    "field": "cad",
+    "title": "Pulley",
+    "short": "Pulley",
+    "start": 123,
+    "end": 142,
+    "folder": "01 Chapters/54 Pulley"
+   },
+   {
+    "n": 55,
+    "book": "njit",
+    "field": "cad",
+    "title": "Shaft",
+    "short": "Shaft",
+    "start": 143,
+    "end": 164,
+    "folder": "01 Chapters/55 Shaft"
+   },
+   {
+    "n": 56,
+    "book": "njit",
+    "field": "cad",
+    "title": "Stepped Pulley",
+    "short": "Stepped Pulley",
+    "start": 165,
+    "end": 187,
+    "folder": "01 Chapters/56 Stepped Pulley"
+   },
+   {
+    "n": 57,
+    "book": "njit",
+    "field": "cad",
+    "title": "Hexagonal Bolt",
+    "short": "Hexagonal Bolt",
+    "start": 188,
+    "end": 209,
+    "folder": "01 Chapters/57 Hexagonal Bolt"
+   },
+   {
+    "n": 58,
+    "book": "njit",
+    "field": "cad",
+    "title": "Reinforced Mounting Bracket",
+    "short": "Reinforced Mounting Bracket",
+    "start": 210,
+    "end": 252,
+    "folder": "01 Chapters/58 Reinforced Mounting Bracket"
+   },
+   {
+    "n": 59,
+    "book": "njit",
+    "field": "cad",
+    "title": "Spatial Tube Frame",
+    "short": "Spatial Tube Frame",
+    "start": 253,
+    "end": 272,
+    "folder": "01 Chapters/59 Spatial Tube Frame"
+   },
+   {
+    "n": 60,
+    "book": "njit",
+    "field": "cad",
+    "title": "From Concept to Prototype (Luggage Tag)",
+    "short": "From Concept to Prototype (Luggage Tag)",
+    "start": 273,
+    "end": 315,
+    "folder": "01 Chapters/60 From Concept to Prototype (Luggage Tag)"
+   },
+   {
+    "n": 61,
+    "book": "njit",
+    "field": "cad",
+    "title": "3D Printing with PrusaSlicer",
+    "short": "3D Printing with PrusaSlicer",
+    "start": 316,
+    "end": 335,
+    "folder": "01 Chapters/61 3D Printing with PrusaSlicer"
+   },
+   {
+    "n": 62,
+    "book": "njit",
+    "field": "cad",
+    "title": "Rendering Using SOLIDWORKS Visualize",
+    "short": "Rendering Using SOLIDWORKS Visualize",
+    "start": 336,
+    "end": 361,
+    "folder": "01 Chapters/62 Rendering Using SOLIDWORKS Visualize"
+   },
+   {
+    "n": 63,
+    "book": "njit",
+    "field": "cad",
+    "title": "Reinforced Housing",
+    "short": "Reinforced Housing",
+    "start": 362,
+    "end": 397,
+    "folder": "01 Chapters/63 Reinforced Housing"
+   },
+   {
+    "n": 64,
+    "book": "njit",
+    "field": "cad",
+    "title": "Helical Compression Spring",
+    "short": "Helical Compression Spring",
+    "start": 398,
+    "end": 422,
+    "folder": "01 Chapters/64 Helical Compression Spring"
+   },
+   {
+    "n": 65,
+    "book": "njit",
+    "field": "cad",
+    "title": "Loft with 3D Guide Curve",
+    "short": "Loft with 3D Guide Curve",
+    "start": 423,
+    "end": 460,
+    "folder": "01 Chapters/65 Loft with 3D Guide Curve"
+   },
+   {
+    "n": 66,
+    "book": "njit",
+    "field": "cad",
+    "title": "Lifting Hook with Mount Base",
+    "short": "Lifting Hook with Mount Base",
+    "start": 461,
+    "end": 503,
+    "folder": "01 Chapters/66 Lifting Hook with Mount Base"
+   },
+   {
+    "n": 67,
+    "book": "njit",
+    "field": "cad",
+    "title": "Diagonal Support Mount",
+    "short": "Diagonal Support Mount",
+    "start": 504,
+    "end": 539,
+    "folder": "01 Chapters/67 Diagonal Support Mount"
+   },
+   {
+    "n": 68,
+    "book": "njit",
+    "field": "cad",
+    "title": "Roller Support Assembly",
+    "short": "Roller Support Assembly",
+    "start": 540,
+    "end": 579,
+    "folder": "01 Chapters/68 Roller Support Assembly"
+   },
+   {
+    "n": 69,
+    "book": "njit",
+    "field": "cad",
+    "title": "Drone Arm Sub-Assembly",
+    "short": "Drone Arm Sub-Assembly",
+    "start": 580,
+    "end": 610,
+    "folder": "01 Chapters/69 Drone Arm Sub-Assembly"
+   },
+   {
+    "n": 70,
+    "book": "njit",
+    "field": "cad",
+    "title": "Drone Main Assembly",
+    "short": "Drone Main Assembly",
+    "start": 611,
+    "end": 691,
+    "folder": "01 Chapters/70 Drone Main Assembly"
+   },
+   {
+    "n": 71,
+    "book": "njit",
+    "field": "cad",
+    "title": "Using SOLIDWORKS Toolbox and McMaster",
+    "short": "Using SOLIDWORKS Toolbox and McMaster",
+    "start": 692,
+    "end": 709,
+    "folder": "01 Chapters/71 Using SOLIDWORKS Toolbox and McMaster"
+   },
+   {
+    "n": 72,
+    "book": "njit",
+    "field": "cad",
+    "title": "Top-Down Assembly Modeling",
+    "short": "Top-Down Assembly Modeling",
+    "start": 710,
+    "end": 757,
+    "folder": "01 Chapters/72 Top-Down Assembly Modeling"
+   },
+   {
+    "n": 73,
+    "book": "njit",
+    "field": "cad",
+    "title": "Assembly Drawing and BOM",
+    "short": "Assembly Drawing and BOM",
+    "start": 758,
+    "end": 785,
+    "folder": "01 Chapters/73 Assembly Drawing and BOM"
+   },
+   {
+    "n": 74,
+    "book": "njit",
+    "field": "cad",
+    "title": "Mount Block Drawing",
+    "short": "Mount Block Drawing",
+    "start": 786,
+    "end": 810,
+    "folder": "01 Chapters/74 Mount Block Drawing"
+   },
+   {
+    "n": 75,
+    "book": "njit",
+    "field": "cad",
+    "title": "Jansen Mechanism",
+    "short": "Jansen Mechanism",
+    "start": 811,
+    "end": 862,
+    "folder": "01 Chapters/75 Jansen Mechanism"
+   },
+   {
+    "n": 76,
+    "book": "njit",
+    "field": "cad",
+    "title": "Curved Support Frame Bracket",
+    "short": "Curved Support Frame Bracket",
+    "start": 863,
+    "end": 887,
+    "folder": "01 Chapters/76 Curved Support Frame Bracket"
+   },
+   {
+    "n": 77,
+    "book": "njit",
+    "field": "cad",
+    "title": "Surface Modeling (Cover)",
+    "short": "Surface Modeling (Cover)",
+    "start": 888,
+    "end": 931,
+    "folder": "01 Chapters/77 Surface Modeling (Cover)"
+   },
+   {
+    "n": 78,
+    "book": "njit",
+    "field": "cad",
+    "title": "Clutch Diaphragm Plate",
+    "short": "Clutch Diaphragm Plate",
+    "start": 932,
+    "end": 966,
+    "folder": "01 Chapters/78 Clutch Diaphragm Plate"
+   }
+  ],
+  "body_range": [
+   9.5,
+   13.5
+  ]
+ }
+}

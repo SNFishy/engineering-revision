@@ -1,0 +1,50 @@
+---
+cssclasses: ["oc-page", "oc-site", "oc-book"]
+chapter: 11
+page: "cards"
+field: "mech"
+tags: ["oc/ch11", "oc/cards", "oc/cards"]
+---
+
+> [!site]
+> [[00 Home|⚙ EngRev]] [[Search|Search chapters, terms, formulas…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Look Up|Look Up]] [[3D Models|3D]] [[Explore|Explore]] [[Exam Prep|Exams]] [[Progress|Progress]]
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters", "Chapters"], [null, "Chapter 11"]]})
+```
+
+> [!tabs]
+> [[11 Source Notes|Source]] [[11 Simple Notes|Simple]] [[11 Trainers|Trainers]] **Flashcards** [[11 Practice Questions|Questions]] [[11 Exam Paper|Paper]] [[11 Definitions|Defs]] [[11 Equations|Eqns]] [[10 Flashcards|◀ 10]] [[12 Flashcards|12 ▶]]
+
+# 11 · Light-Sport Aircraft Engines · Flashcards
+
+> [!lede]
+> 14 flashcards for chapter 11. Rate each card and it comes back when it is due.
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/fcards")
+```
+
+> [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## Glossary (FAA handbook)
+#flashcards/oc/ch11/glossary-faa-handbook
+What is meant by “AC” (FAA glossary)?::Alternating current. Electrical current in which the electrons continually change their rate of flow and periodically reverse their direction.
+What is meant by “Air cooling” (FAA glossary)?::The removal of unwanted heat from an aircraft engine by transferring the heat directly into the air flowing over the engine components.
+What is meant by “Core engine” (FAA glossary)?::The gas generator portion of a turboshaft, turboprop, or turbofan engine. The core engine consists of the portion of the compressor used to supply air for the engine operation, diffuser, combustors, and turbine(s) used to drive the compressor. The core engine provides the high-velocity gas to drive the fan and/or any free turbines that provide power for propellers, rotors, pumps, or generators.
+What is meant by “Dipstick” (FAA glossary)?::A gage, in the form of a thin metal rod, used to measure the level of liquid in a reservoir. The dipstick is pushed into the reservoir until it contacts a built-in stop; then it is removed and visually inspected. The level of liquid in the reservoir is indicated by the amount of the dipstick wet by the liquid.
+What is meant by “Dual ignition” (FAA glossary)?::An ignition system of an aircraft reciprocating engine that has two of every critical unit, including two spark plugs in each cylinder. Dual ignition provides safety in the event of one system malfunctioning, but more important, igniting the air/fuel mixture inside the cylinder at two locations provides more efficient combustion of the air/fuel mixture in the cylinder.
+What is meant by “Dyne” (FAA glossary)?::The unit of force that imparts an acceleration of one centimeter per second, per second to a mass of one gram. One dyne is equal to 2.248 ∙ 10-6 pounds.
+What is meant by “Feathering propeller” (FAA glossary)?::A controllable-pitch propeller whose blades can be moved into a high pitch angle of approximately 90º. Feathering the propeller of an inoperative engine prevents it from wind-milling and greatly decreases drag.
+What is meant by “Intercooler” (FAA glossary)?::An air-to-air heat exchanger installed between a turbosupercharger and the carburetor. Intercoolers decrease the temperature of compressed air to prevent detonation.
+What is meant by “Major alteration” (FAA glossary)?::An alteration not listed in the aircraft, aircraft engine, or propeller specifications that might appreciably affect weight, balance, structural strength, powerplant operation, flight characteristics, or other qualities affecting airworthiness; an alteration not done according to accepted practices, or one that cannot be done by elementary operations.
+What is meant by “Module (modular engine construction)” (FAA glossary)?::The method of construction for mast modern gas turbine engine. The engine is made of several modules, or units, that can be removed and replaced or serviced independent of the rest of the engine.
+What is meant by “Octane rating” (FAA glossary)?::A system used to rate the antidetonation characteristics of a reciprocating engine fuel. Fuel with an octane rating of 80 performs in a laboratory test engine the same as the fuel made of a mixture of 80% iso-octane and 20% heptanes.
+What is meant by “Plenum chamber” (FAA glossary)?::An enclosed chamber in which air can be held at a pressure slightly higher than that of the surrounding air. Plenum chambers are used to stabilize the pressure of the air before it enters a double entry centrifugal compressor.
+What is meant by “Propeller end” (FAA glossary)?::The end of a reciprocating engine to which the propeller is attached.
+What is meant by “Wrist pin” (FAA glossary)?::The hardened steel pin that attaches a piston to the small end of a connecting rod.
+
+> [!pagefoot]
+> [[11 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

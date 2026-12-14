@@ -1,0 +1,44 @@
+---
+cssclasses: ["oc-page", "oc-site", "oc-book"]
+chapter: 17
+page: "simple"
+field: "civil"
+tags: ["oc/ch17", "oc/simple", "oc/simple"]
+---
+
+> [!site]
+> [[00 Home|⚙ EngRev]] [[Search|Search chapters, terms, formulas…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Look Up|Look Up]] [[3D Models|3D]] [[Explore|Explore]] [[Exam Prep|Exams]] [[Progress|Progress]]
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters", "Chapters"], [null, "Chapter 17"]]})
+```
+
+> [!tabs]
+> [[17 Source Notes|Source]] **Simple** [[17 Trainers|Trainers]] [[17 Flashcards|Flashcards]] [[17 Practice Questions|Questions]] [[17 Exam Paper|Paper]] [[17 Definitions|Defs]] [[17 Equations|Eqns]] [[16 Simple Notes|◀ 16]] [[18 Simple Notes|18 ▶]]
+
+# 17 · Matrix Structural Analysis and the Finite Element Method (simple)
+
+> [!lede]
+> Short notes for chapter 17: the key ideas in plain words, then the common mistakes.
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/e3d", {"ch": 17, "strip": true})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/readtrack", {"ch": 17, "page": "Simple"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/recall", {"chapter": 17})
+```
+
+> [!info] Coming soon
+> Simple notes for this chapter are being written. Read the [[17 Source Notes|source notes]] for now.
+
+> [!pagefoot]
+> [[17 Source Notes|← Source notes]] [[17 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]
