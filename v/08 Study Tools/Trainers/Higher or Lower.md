@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Higher or Lower
 
 > [!lede]
-> Compare materials and values · 364 in the pool · Understanding
+> Compare materials and values · 351 in the pool · Understanding
 
 > [!about]- How this page works
 > Compare two materials or quantities from the Data Book.

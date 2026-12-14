@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Sort It
 
 > [!lede]
-> Put each item in its group · 36 in the pool · Understanding
+> Put each item in its group · 78 in the pool · Understanding
 
 > [!about]- How this page works
 > Put each item into its group, then check.
