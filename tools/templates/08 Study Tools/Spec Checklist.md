@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Exam Prep"
 # Spec Checklist
 
 > [!lede]
-> Two checklists: the **OCR spec** (153 organic learning outcomes from H432 modules 4 and 6) and the **Book spec** (every section of the textbook, with its key points and worked examples)
+> Two checklists: the **Course spec** (a learning outcome for every topic in all 78 chapters) and the **Book spec** (every section of the five source books, with its key points)
 
 > [!about]- How this page works
 > Rate each line *Not yet*, *Shaky* or *Got it*. Open a block to see its points, use *read* to jump to that section of the book, and *practise* to open the Question Bank on that chapter. Your ratings are saved separately for each tab.

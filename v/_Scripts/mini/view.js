@@ -11,11 +11,17 @@ if (typeof dv !== "undefined") {
   const autoMark = q => { const P = msPts(q), r = window.ocMark.mark(st.ans[q.id] || "", P, { q: q.q }); return { ticks: r.map(x => x.ok), got: Math.min(q.marks, P.reduce((t, p, i) => t + (r[i].ok ? p.m : 0), 0)) }; };
   const Q = (await rj("_Data/qbank.json", [])).filter(q => !q.mech && q.marks <= 4);
   const rng = s => () => { s |= 0; s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+  // 20 fixed mini papers: 1-15 are field papers (3 per field), 16-20 mix every field. Seeds above 20 are random mixes.
+  const MP_FIELDS = [["Aerospace", 1, 11, "✈️"], ["Civil", 12, 20, "🏗️"], ["Electrical", 21, 36, "⚡"], ["Robotics", 37, 49, "🤖"], ["CAD", 50, 78, "📐"]];
+  const mpInfo = s => s >= 1 && s <= 15 ? { f: MP_FIELDS[Math.floor((s - 1) / 3)], k: (s - 1) % 3 + 1 } : { f: null, k: 0 };
+  const mpTitle = s => { const i = mpInfo(s); return i.f ? `${i.f[0]} mini paper ${i.k}` : s <= 20 ? `Mixed mini paper ${s - 15}` : `Random mini paper ${s - 20}`; };
   const build = seed => { // ~6 one-mark MCQs first, then written questions; max 2 per chapter; 30 marks
-    const r = rng(seed * 7919), pool = Q.slice().sort(() => r() - .5), per = {}, out = []; let m = 0;
+    const i = mpInfo(seed), inF = q => !i.f || (q.chapter >= i.f[1] && q.chapter <= i.f[2]);
+    const r = rng(seed * 7919), hand = q => !String(q.id).startsWith("g"), pool = Q.filter(inF).sort(() => r() - .5).sort((a, b) => (hand(b) - hand(a)) * (r() < .75 ? 1 : 0)), per = {}, out = []; let m = 0;
+    const cap = i.f ? 3 : 2;
     const take = q => { per[q.chapter] = (per[q.chapter] || 0) + 1; out.push(q); m += q.marks; };
     for (const q of pool) { if (out.length >= 6) break; if (q.type === "mcq" && (per[q.chapter] || 0) < 1) take(q); }
-    for (const q of pool) { if (m >= 30) break; if (out.includes(q) || q.type === "mcq" || (per[q.chapter] || 0) >= 2 || m + q.marks > 30) continue; take(q); }
+    for (const q of pool) { if (m >= 30) break; if (out.includes(q) || q.type === "mcq" || (per[q.chapter] || 0) >= cap || m + q.marks > 30) continue; take(q); }
     for (const q of pool) { if (m >= 30) break; if (!out.includes(q) && m + q.marks <= 30) take(q); }
     return out;
   };
@@ -29,14 +35,21 @@ if (typeof dv !== "undefined") {
     if (!st.seed) { // lobby
       const hist = Object.entries(R).sort((a, b) => b[1].t - a[1].t);
       const lob = box.createDiv({ cls: "mp-lobby" });
-      lob.innerHTML = `<div class="mp-hero"><div class="mp-clock">30<small>min</small></div><div><b>Mixed mini-paper</b><span>30 marks from across all 78 chapters: a short multiple-choice section, then written answers. Timed, then auto-marked against the mark scheme; you can change any mark.</span></div></div>`;
+      lob.innerHTML = `<div class="mp-hero"><div class="mp-clock">30<small>min</small></div><div><b>20 mini papers</b><span>Each is 30 marks in 30 minutes: a short multiple-choice section, then written answers. Papers 1–15 cover one field each, 16–20 mix all five. Type your answers: they are auto-marked against the mark scheme, and you can change any mark or mark it yourself.</span></div></div>`;
+      const grid = lob.createDiv({ cls: "mp-grid" });
+      for (let s = 1; s <= 20; s++) {
+        const i = mpInfo(s), x = R[s], pct = x ? Math.round(100 * x.got / x.of) : null;
+        const t = grid.createEl("button", { cls: "mp-tile" + (x ? " is-done" : "") });
+        t.innerHTML = `<span class="mp-tn">${s}</span><b>${i.f ? i.f[3] + " " + i.f[0] : "🔀 Mixed"}</b><em>${i.f ? "Paper " + i.k + " of 3" : "All fields"}</em>${x ? `<div class="mp-bar"><i style="width:${pct}%"></i></div><small>${x.got}/${x.of} · ${pct}%</small>` : `<small>Not sat yet</small>`}`;
+        t.onclick = () => { st = { seed: s, start: Date.now(), ans: {}, marks: {}, done: false }; save(); draw(); };
+      }
       const go = lob.createDiv({ cls: "mp-go" });
-      const nb = go.createEl("button", { cls: "mp-main", text: "▶ Start a new mini-paper" });
-      nb.onclick = () => { let s = 1; while (R[s]) s++; st = { seed: s, start: Date.now(), ans: {}, marks: {}, done: false }; save(); draw(); };
+      const nb = go.createEl("button", { cls: "mp-main", text: "🎲 Random extra paper" });
+      nb.onclick = () => { let s = 21; while (R[s]) s++; st = { seed: s, start: Date.now(), ans: {}, marks: {}, done: false }; save(); draw(); };
       if (hist.length) {
         const best = Math.max(...hist.map(([, x]) => x.got / x.of)), avg = hist.reduce((t, [, x]) => t + x.got / x.of, 0) / hist.length;
         const hs = lob.createDiv({ cls: "ot-panel mp-hist" });
-        hs.innerHTML = `<div class="ot-k">Your mini-papers · ${hist.length} sat · average ${Math.round(100 * avg)}% · best ${Math.round(100 * best)}%</div>` + hist.slice(0, 12).map(([s, x]) => `<div class="mp-h"><span>Paper ${s}</span><div class="mp-bar"><i style="width:${Math.round(100 * x.got / x.of)}%"></i></div><b>${x.got}/${x.of}</b><em>${new Date(x.t).toLocaleDateString(undefined, { day: "numeric", month: "short" })} · ${Math.round(x.secs / 60)} min</em><button data-s="${s}">Redo</button></div>`).join("");
+        hs.innerHTML = `<div class="ot-k">Your mini papers · ${hist.length} sat · average ${Math.round(100 * avg)}% · best ${Math.round(100 * best)}%</div>` + hist.slice(0, 12).map(([s, x]) => `<div class="mp-h"><span>${mpTitle(Number(s))}</span><div class="mp-bar"><i style="width:${Math.round(100 * x.got / x.of)}%"></i></div><b>${x.got}/${x.of}</b><em>${new Date(x.t).toLocaleDateString(undefined, { day: "numeric", month: "short" })} · ${Math.round(x.secs / 60)} min</em><button data-s="${s}">Redo</button></div>`).join("");
         hs.querySelectorAll("button[data-s]").forEach(b => b.onclick = () => { st = { seed: Number(b.dataset.s), start: Date.now(), ans: {}, marks: {}, done: false }; save(); draw(); });
       }
       return;
@@ -47,7 +60,7 @@ if (typeof dv !== "undefined") {
     const clock = head.createDiv({ cls: "mp-timer" });
     const upd = () => { const s = st.done ? (st.secs || 0) : left(); clock.setText(st.done ? `Finished in ${Math.round(s / 60)} min` : `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")} left`); clock.toggleClass("is-low", !st.done && s < 300); };
     upd(); if (!st.done) tick = setInterval(() => { if (!box.isConnected) { clearInterval(tick); return; } upd(); }, 1000);
-    head.createDiv({ cls: "mp-title", text: `Mini-paper ${st.seed} · ${P.length} questions · ${total} marks` });
+    head.createDiv({ cls: "mp-title", text: `${mpTitle(st.seed)} · ${P.length} questions · ${total} marks` });
     const quit = head.createEl("button", { text: st.done ? "Back to papers" : "Abandon" }); quit.onclick = () => { st = { seed: 0 }; save(); draw(); };
     P.forEach((q, i) => {
       const card = box.createDiv({ cls: "mp-q" });
@@ -87,7 +100,7 @@ if (typeof dv !== "undefined") {
         sv.onclick = async () => {
           const R2 = await rj(MP_RES, {}); R2[st.seed] = { t: Date.now(), got, of: total, secs: st.secs }; await wj(MP_RES, R2);
           const A = await rj("_Data/activity.json", []); for (const q of P) A.push({ t: Date.now(), k: "mini", s: (st.marks[q.id] || 0) / q.marks, c: q.chapter }); await wj("_Data/activity.json", A.slice(-20000));
-          new Notice(`Mini-paper ${st.seed} saved: ${got}/${total}`); st = { seed: 0 }; save(); draw();
+          new Notice(`${mpTitle(st.seed)} saved: ${got}/${total}`); st = { seed: 0 }; save(); draw();
         };
       }
     }

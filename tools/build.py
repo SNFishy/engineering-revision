@@ -503,6 +503,8 @@ TRAINERS_SUB = lambda act: " ".join(f"**{l}**" if l == act else f"[[{p}|{l}]]" f
 EXAMS_SUB = lambda act: " ".join(f"**{l}**" if l == act else f"[[{p}|{l}]]" for p, l in [("Exam Prep", "Overview"), ("University Papers", "Uni Papers"), ("Mini Papers", "Mini Papers"), ("Revision Planner", "Planner"), ("Spec Checklist", "Spec"), ("Mistake Log", "Mistake Log")])
 LOOKUP_SUB = lambda act: " ".join(f"**{l}**" if l == act else f"[[{p}|{l}]]" for p, l in [("Look Up", "Overview"), ("Spec Checklist", "Spec"), ("Formula and Data Sheet", "Data Sheet"), ("Data Book Home", "Data Book"), ("Compare Tables", "Compare"), ("Glossary", "Glossary"), ("Command Words", "Command Words"), ("Units and Conversions", "Units")])
 
+EXPLORE_SUB = lambda act: " ".join(f"**{l}**" if l == act else f"[[{p}|{l}]]" for p, l in [("Explore", "Overview"), ("3D Models", "3D Models"), ("Chapter Mind Maps", "Mind Maps"), ("History Timeline", "History"), ("Study Ambience", "Ambience"), ("Look and Feel", "Settings")])
+
 def cards(items):
     return dvjs("cards", {"items": items})
 
@@ -570,11 +572,229 @@ def study_tools():
         if "> [!subnav]" in s:
             if re.search(r"\[\[Trainers\|Overview\]\]", s):
                 s = set_subnav(s, TRAINERS_SUB(name if name != "Question Bank" else "Questions"))
+            elif re.search(r"\[\[Explore\|Overview\]\]", s):
+                s = set_subnav(s, EXPLORE_SUB({"Study Ambience": "Ambience", "Look and Feel": "Settings", "Chapter Mind Maps": "Mind Maps", "History Timeline": "History"}.get(name, "")))
+            elif re.search(r"\[\[Look Up\|Overview\]\]", s):
+                s = set_subnav(s, LOOKUP_SUB(name))
             elif re.search(r"\[\[Exam Prep\|Overview\]\]", s):
                 lab = {"University Papers": "Uni Papers", "Mini Papers": "Mini Papers", "Revision Planner": "Planner", "Spec Checklist": "Spec", "Mistake Log": "Mistake Log"}.get(name, "")
                 s = set_subnav(s, EXAMS_SUB(lab))
         s = s.replace("molecules", "formulas").replace("Molecules", "Formulas")
         write(r, s)
+
+
+# ---------------------------------------------------------------- university-style papers
+UNI_DIR = "06 Exam Prep/University Papers"
+def uni_papers(qbank):
+    """15 university-style papers: three per field (two halves of the field + one synoptic), 100 marks each, auto-markable."""
+    import random
+    out, k = [], 0
+    for f, fname, book, icon in FIELDS:
+        chs = [c["n"] for c in CHAPTERS if c["field"] == f]
+        half = (len(chs) + 1) // 2
+        groups = [("Part 1", chs[:half]), ("Part 2", chs[half:]), ("Synoptic", chs)]
+        used = set()
+        for gi, (label, gch) in enumerate(groups):
+            k += 1
+            rnd = random.Random(1000 + k)
+            code = f"U{k:02d}"
+            paper_rel, ms_rel = f"{UNI_DIR}/{code} University Paper.md", f"{UNI_DIR}/{code} Model Answers.md"
+            pool = [q for q in qbank if q["chapter"] in gch and q["id"] not in used]
+            hand = lambda q: not q["id"].startswith("g")
+            # Section A: 15 MCQs, round-robin across chapters, hand-written first
+            by = {n: [q for q in pool if q["chapter"] == n and q["type"] == "mcq"] for n in gch}
+            for n in by:
+                rnd.shuffle(by[n]); by[n].sort(key=lambda q: not hand(q))
+            mcq, order = [], gch[:]
+            rnd.shuffle(order)
+            while len(mcq) < 15 and any(by[n] for n in order):
+                for n in order:
+                    if by[n] and len(mcq) < 15:
+                        mcq.append(by[n].pop(0))
+            # Section B: structured questions, one chapter per question, ~85 marks
+            wr = {n: [q for q in pool if q["chapter"] == n and q["type"] != "mcq" and hand(q)] for n in gch}
+            gen = {n: [q for q in pool if q["chapter"] == n and q["type"] == "calc" and not hand(q)] for n in gch}
+            for n in gch:
+                rnd.shuffle(wr[n]); rnd.shuffle(gen[n])
+            groups_b, total_b, order = [], 0, gch[:]
+            rnd.shuffle(order)
+            while total_b < 85:
+                progressed = False
+                for n in order:
+                    if total_b >= 85:
+                        break
+                    parts, sub = [], 0
+                    while wr[n] and len(parts) < 3 and sub < 12:
+                        q = wr[n].pop(0); parts.append(q); sub += q["marks"]
+                    while gen[n] and len(parts) < 4 and sub < 8:
+                        q = gen[n].pop(0); parts.append(q); sub += q["marks"]
+                    if parts:
+                        if total_b + sub > 85:  # trim the last question to land on 100
+                            while parts and total_b + sub > 85:
+                                sub -= parts.pop()["marks"]
+                            if not parts:
+                                continue
+                        groups_b.append((n, parts)); total_b += sub; progressed = True
+                if not progressed:
+                    break
+            if total_b < 85 and groups_b:  # top up to exactly 100 with a short item if one fits
+                rem = 85 - total_b
+                cands = [q for n in gch for q in wr[n] + gen[n] if q["marks"] <= rem]
+                cands.sort(key=lambda q: -q["marks"])
+                for q in cands:
+                    if q["marks"] <= 85 - total_b:
+                        groups_b.append((q["chapter"], [q])); total_b += q["marks"]
+                        for n in gch:
+                            if q in wr[n]: wr[n].remove(q)
+                            if q in gen[n]: gen[n].remove(q)
+                    if total_b >= 85:
+                        break
+            extra = [q for n in order for q in by[n]][:max(0, 85 - total_b)]
+            mcq += extra  # still short of 100: a few more one-mark questions in Section A
+            for q in mcq:
+                used.add(q["id"])
+            for _, parts in groups_b:
+                for q in parts:
+                    used.add(q["id"])
+            # Section C: extension problems from the hand-written practice sets (not in the 100)
+            ext = []
+            for n in gch:
+                ext += [(n, it) for it in practice_items(n) if it["k"] == "in"]
+            rnd.shuffle(ext)
+            ext = ext[:3]
+            # ---- write the paper
+            lines, qs, msA, msB, num = ["## Section A", f"You should spend a maximum of 20 minutes on this section. Each of the {len(mcq)} questions is worth 1 mark."], [], [], [], 0
+            for q in mcq:
+                num += 1
+                qtext = re.sub(r"\s*\[1\]\s*$", "", q["q"])
+                lines.append(f'<span class="xq">{num}</span> {qtext} <span class="xch">Ch {q["chapter"]}</span>')
+                lines.append("> [!mcq|c2]\n" + "\n".join(f"> - **{'ABCD'[i]}** {o}" for i, o in enumerate(q["options"][:4])))
+                lines.append('<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>')
+                qs.append([num, 1])
+                msA.append(f"| {num} | **{q['answer']}** | 1 | AO1.1 | {(q['ms'][0] if q['ms'] else '').replace('|', '/')} |")
+            lines.append("## Section B\nAnswer **all** questions. Show your working: method marks are given even if the final answer is wrong (ecf).")
+            for n, parts in groups_b:
+                num += 1
+                lines.append(f'<span class="xq">{num}</span> **{BYN[n]["short"] if BYN[n].get("short") else BYN[n]["title"]}** (Chapter {n})')
+                msB.append(f"### Question {num} · Chapter {n}: {BYN[n]['title']}\n| Question | Answer | Marks | AO | Guidance |\n|---|---|---|---|---|")
+                sub = 0
+                for j, q in enumerate(parts):
+                    letter = "abcdefgh"[j]
+                    qt = re.sub(r"\s*\[\d+\]\s*$", "", q["q"])
+                    lines.append(f'<span class="xp">({letter})</span> {qt} <span class="xm">[{q["marks"]}]</span>\n> [!answerlines|{min(8, 2 + q["marks"])}]\n>')
+                    ans = " <br> ".join(m.replace("|", "/") for m in q["ms"])
+                    ao = "AO2.8" if q["type"] == "calc" else ("AO3.1" if q["type"] in ("explain", "design") else "AO1.2")
+                    msB[-1] += f"\n| {num} ({letter}) | {ans} | {q['marks']} | {ao} | {q.get('guidance', '').replace('|', '/')} |"
+                    sub += q["marks"]
+                qs.append([num, sub])
+            total = sum(m for _, m in qs)
+            msC = []
+            if ext:
+                lines.append("## Section C · University extension\nNot part of the marks or the timer. Answer in full sentences and full working, then compare with the model answers.")
+                for j, (n, it) in enumerate(ext, 1):
+                    body = it["md"].split("> [!mine]")[0].strip()
+                    sol = it["md"][it["md"].find("> [!mine]"):].strip() if "> [!mine]" in it["md"] else ""
+                    lines.append(f'<span class="xq">C{j}</span> *(Chapter {n}{": " + it["g"] if it["g"] else ""})* {body}\n> [!answerlines|6]\n>')
+                    msC.append(f"### C{j} · Chapter {n}\n{body}\n\n" + sol.replace("> [!mine]- My solution", "> [!ms]- Model answer"))
+            mins = 180 if total >= 95 else max(60, round(total * 1.8 / 5) * 5)
+            title = f"{fname} · {label}"
+            ch_txt = f"Chapters {gch[0]}–{gch[-1]}"
+            head = "\n\n".join([
+                fm(cssclasses=["oc-paper", "oc-site", "oc-exam", "oc-xpaper"], page="paper", paper=code, marks=total, type="unipaper", markscheme=f"{code} Model Answers", chapters=gch, tags=["oc/unipaper"]),
+                site("Exam Prep"), back([["00 Home", "⌂ Home"], ["Exam Prep", "Exams"], ["University Papers", "Uni Papers"], [None, code]]),
+                dvjs("openx", {"items": [[ms_rel, "Model answers", "✅"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"}),
+                callout("paper", f"{code} · University-style examination in {fname}", f"**{label}: {ch_txt}** · source: *{book}*\nDuration: **{mins // 60} h{(' ' + str(mins % 60) + ' min') if mins % 60 else ''}** · Sections A and B: **{total} marks** · Section C: extension (not in the total)\n\n**Instructions to candidates**\n- Answer **all** questions in Sections A and B.\n- **Section A** ({len(mcq)} marks): choose one answer for each question.\n- **Section B** ({total - len(mcq)} marks): structured questions. Show all working and state units.\n- **Section C**: longer university-level problems on the same material, for stretch.\n- The number of marks for each part is shown in brackets [ ]. Calculators and the [[Formula and Data Sheet]] are permitted.\n\nType your answers into the boxes: the paper marks itself against the [[{code} Model Answers|model answers]]. You can change any mark, or switch to self-marking."),
+                dvjs("timer", {"paper": paper_rel, "code": code, "mins": mins, "qs": qs}),
+                dvjs("xmark", {"paper": paper_rel, "ms": ms_rel, "code": code, "marks": total}),
+            ])
+            write(paper_rel, head + "\n\n" + "\n\n".join(lines) + "\n")
+            ms = "\n\n".join([
+                fm(cssclasses=["oc-paper", "oc-site", "oc-exam", "oc-ms"], page="ms", paper=code, marks=total, type="unimarkscheme", tags=["oc/unimarkscheme"]),
+                site("Exam Prep"), back([["00 Home", "⌂ Home"], ["Exam Prep", "Exams"], ["University Papers", "Uni Papers"], [None, f"{code} Model Answers"]]),
+                dvjs("openx", {"items": [[paper_rel, "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"}),
+                callout("ms", f"{code} Model Answers · {title}", f"Sections A and B: maximum **{total} marks**. Each ✓ is one mark.\n**ecf** = error carried forward: a later mark can still be earned using an earlier wrong value correctly. **/** separates equally good wordings. **ALLOW** answers within 1% for calculations.\nQuestions: [[{code} University Paper]]."),
+                "## Section A\n\n| Question | Answer | Marks | AO | Reasoning |\n|---|---|---|---|---|\n" + "\n".join(msA),
+                "## Section B\n\n" + "\n\n".join(msB),
+            ] + (["## Section C · Extension model answers\n\n" + "\n\n".join(msC)] if msC else []))
+            write(ms_rel, ms + "\n")
+            out.append({"code": code, "paper": paper_rel, "ms": ms_rel, "title": title, "chapter": gch[0], "marks": total, "chapters": gch, "field": f})
+    return out
+
+
+# ---------------------------------------------------------------- Look Up pages, formula sheet and spec checklists
+def strip_md(t):
+    t = re.sub(r"\[\[[^\]|]*\|([^\]]*)\]\]", r"\1", t)
+    t = re.sub(r"\[\[([^\]]*)\]\]", r"\1", t)
+    t = re.sub(r"!\[\[[^\]]*\]\]", "", t)
+    t = t.replace("**", "").replace("*", "")
+    return t.strip()
+
+def lookup_page(name, body, rel=None):
+    s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-tool", "oc-site"], tags=["oc/lookup"]), site("Look Up"), back([["00 Home", "⌂ Home"], ["Look Up", "Look Up"], [None, name]]),
+        "> [!subnav]\n> " + LOOKUP_SUB({"Spec Checklist": "Spec", "Formula and Data Sheet": "Data Sheet", "Data Book Home": "Data Book", "Compare Tables": "Compare", "Units and Conversions": "Units"}.get(name, name)),
+        body.strip(), pagefoot(["[[Look Up|← Back to Look Up]]"])])
+    write(rel or f"08 Study Tools/{name}.md", s + "\n")
+
+def lookup_pages():
+    for p in sorted(glob.glob(os.path.join(T, "lookup", "*.md"))):
+        lookup_page(os.path.basename(p)[:-3], rd(p))
+    # Formula and Data Sheet: every chapter's equations, grouped by field, folded per chapter
+    parts = ["# Formula and Data Sheet", "> [!lede]\n> Every formula from all 78 chapters, grouped by field. Open a chapter to see its formulae; constants and material data are in the [[Data Book Home|Data Book]].",
+             callout("about", "How this page works", "Each block is one chapter's formula list, taken from its Equations page. Use the search box on [[All Equations]] to find a formula by name. Values for g, E, ρ and so on are in the [[Data Book Home|Data Book]]; conversions are in [[Units and Conversions]].", fold="-")]
+    for f, fname, book, icon in FIELDS:
+        parts.append(f"## {icon} {fname}")
+        for c in CHAPTERS:
+            if c["field"] != f:
+                continue
+            eqs = parse_eqns(c["n"])
+            if not eqs:
+                continue
+            body = "\n\n".join(f"**{name}**\n{b.strip()}" for name, b in eqs)
+            parts.append(callout("sec", f"Ch {c['n']} · {c['title']} ({len(eqs)})", body, fold="-"))
+    lookup_page("Formula and Data Sheet", "\n\n".join(parts))
+
+def spec_data():
+    """Course spec (learning outcomes from each chapter's Simple Notes) and Book spec (every section of each source)."""
+    mods = []
+    for c in CHAPTERS:
+        n, body = c["n"], csec(n := c["n"], "simple")
+        pts = []
+        for m in re.finditer(r"^## (.+?)\n(.*?)(?=^## |^> \[!mistake|\Z)", body, re.S | re.M):
+            head = strip_md(m.group(1))
+            first = next((strip_md(l[2:]) for l in m.group(2).splitlines() if re.match(r"^(- |\d+\. )", l)), "")
+            first = re.sub(r"^\d+\.\s*", "", first)
+            pts.append({"id": f"{nn(n)}.{len(pts) + 1}", "text": head + (": " + first if first else ""), "chapters": [n], "links": [{"ch": n, "t": c["title"]}]})
+        if pts:
+            mods.append({"id": f"{FIELD[c['field']][3]} {nn(n)}", "title": c["title"], "verified": True, "points": pts})
+    write("_Data/spec.json", {"source": "EngRev course specification (learning outcomes from each chapter's notes)", "verified": True, "modules": mods})
+    chs = []
+    srcs = {}
+    for b in ("faa", "lec", "njit"):
+        fp = os.path.join(T, "src", f"{b}.json")
+        if os.path.exists(fp):
+            for x in json.load(open(fp)):
+                srcs[x["n"]] = x
+    for c in CHAPTERS:
+        n, secs = c["n"], []
+        if n in srcs:
+            for k, sec in enumerate(srcs[n]["sections"], 1):
+                lines = [strip_md(l) for l in sec["lines"] if not l.startswith("![[") and len(l) > 50]
+                items = []
+                for l in lines[:4]:
+                    first = re.split(r"(?<=[.!?])\s", l, maxsplit=1)[0]
+                    items.append({"t": first if len(first) < 90 else first[:87] + "…", "d": l if len(l) < 400 else l[:397] + "…", "id": f"{n}.{k}.{len(items) + 1}"})
+                if items or sec["title"].strip():
+                    secs.append({"id": f"{n}.{k}", "t": strip_md(sec["title"]), "items": items})
+        else:
+            for k, m in enumerate(re.finditer(r"^## (.+?)\n(.*?)(?=^## |\Z)", csec(n, "source"), re.S | re.M), 1):
+                items = []
+                for l in m.group(2).splitlines():
+                    if l.startswith("- "):
+                        d = strip_md(l[2:])
+                        items.append({"t": d if len(d) < 90 else d[:87] + "…", "d": d, "id": f"{n}.{k}.{len(items) + 1}"})
+                secs.append({"id": f"{n}.{k}", "t": strip_md(m.group(1)), "items": items})
+        chs.append({"n": n, "t": c["title"], "secs": secs})
+    write("_Data/book-spec.json", {"chapters": chs})
 
 # ---------------------------------------------------------------- main
 def main():
@@ -613,21 +833,40 @@ def main():
         tot_chq += len(items)
         chapters_json[str(n)] = {"title": c["title"], "folder": c["folder"], "field": c["field"], "book": c["book"], "mechanisms": len(trainer_map.get(str(n), [])), "trainers": len(trainer_map.get(str(n), [])),
                                  "cards": ncards, "questions": len(items), "book_answers": 0, "my_solutions": len(items), "definitions": len(defs), "equations": len(eqs),
-                                 "paper": bool(p), "simple": os.path.exists(os.path.join(C, "simple", f"{nn(n)}.md")), "built": BUILT}
+                                 "paper": bool(p), "simple": bool(csec(n, "simple").strip()), "built": BUILT}
     write("_Data/chapters.json", chapters_json)
     write("_Data/qbank.json", qbank)
     write("_Data/glossary.json", glossary)
     write("_Data/papers.json", papers)
-    uni = json.load(open(os.path.join(C, "papers", "unipapers.json"))) if os.path.exists(os.path.join(C, "papers", "unipapers.json")) else []
+    uni = uni_papers(qbank)
     write("_Data/unipapers.json", uni)
     write("_Data/home.json", {"mechs": 0, "mols": 0, "tables": 0, "tablesOk": 0})
     for empty in ["mechanisms", "reagents", "reactions", "named", "molindex", "molcards", "spectro", "explore", "m3d-mols", "m3d-geo", "m3d-charges", "m3d-quiz", "mechanim", "mech-thumbs", "drills", "errors", "predict", "synth", "usynth", "uspec", "stereo", "tests", "mechwhy", "pericyclic", "databook"]:
         write(f"_Data/{empty}.json", [] if empty not in ("uspec", "databook", "explore") else {})
+    mind = {}
+    for c in CHAPTERS:
+        n, body = c["n"], csec(c["n"], "simple")
+        br = []
+        for m in re.finditer(r"^## (.+?)\n(.*?)(?=^## |^> \[!mistake|\Z)", body, re.S | re.M):
+            h = m.group(1).strip()
+            pts = [strip_md(l[2:]) for l in m.group(2).splitlines() if l.startswith("- ")]
+            leaves = re.findall(r"\[\[[^\]|]*\|([^\]]+)\]\]", m.group(2))
+            leaves = list(dict.fromkeys(leaves))[:3] or [p[:40] for p in pts[:2]]
+            br.append({"t": re.sub(r"\s*\(.*?\)\s*$", "", h), "h": h, "leaves": leaves, "pts": pts})
+        fl = [x for x in CHAPTERS if x["field"] == c["field"]]
+        i = [x["n"] for x in fl].index(n)
+        links = [{"n": x["n"], "t": x["title"], "why": why} for x, why in ((fl[i - 1] if i else None, "the previous chapter in this field"), (fl[i + 1] if i + 1 < len(fl) else None, "the next chapter in this field")) if x]
+        if br:
+            mind[str(n)] = {"title": c["title"], "page": f"{nn(n)} Simple Notes", "branches": br, "links": links}
+    motd = [{"name": g["term"], "blurb": g["def"], "ch": g["chapter"], "sdf": None} for g in glossary if len(g["def"]) > 40]
+    write("_Data/explore.json", {"timeline": json.load(open(os.path.join(T, "timeline.json"))), "mind": mind, "motd": motd})
     trn = json.load(open(os.path.join(T, "src", "trainers_index.json"))) if os.path.exists(os.path.join(T, "src", "trainers_index.json")) else []
     stats = {"qbank": len(qbank), "cards": tot_cards, "chq": tot_chq, "gloss": len(glossary), "papers": len(papers), "unipapers": len(uni), "minis": 20,
              "trainers": len(trn), "tr_by_field": {f: sum(1 for t in trn if t["field"] == f) for f, *_ in FIELDS}}
     hubs(stats)
     study_tools()
+    lookup_pages()
+    spec_data()
     extra_pages(stats)
     manifest()
     print(json.dumps(stats))

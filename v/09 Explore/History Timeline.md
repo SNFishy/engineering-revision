@@ -12,12 +12,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Explore", 
 ```
 
 > [!subnav]
-> [[Explore|Overview]] [[Periodic Table|Elements]] [[pKa Ladder|pKa]] [[Colour from Conjugation|Colour]] [[Substitution or Elimination|SN/E]] [[Energy Profile Builder|Energy]] [[Chirality in Real Life|Chirality]] [[Molecule Collection|Collection]] [[Chapter Mind Maps|Mind Maps]] **History**
+> [[Explore|Overview]] [[3D Models|3D Models]] [[Chapter Mind Maps|Mind Maps]] **History** [[Study Ambience|Ambience]] [[Look and Feel|Settings]]
 
 # History Timeline
 
 > [!lede]
-> Two hundred years of organic chemistry, each step linked to the chapter where you learn it.
+> From Watt's steam engine to SOLIDWORKS: the milestones behind the five fields, each linked to the chapter where you learn it.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }

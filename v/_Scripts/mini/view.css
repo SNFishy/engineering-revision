@@ -28,3 +28,11 @@
 .mp-foot { display: flex; gap: 14px; align-items: center; justify-content: center; padding: 10px 0; } .mp-score { font-size: 1.2em; font-weight: 800; }
 .mp-pt { display: flex; gap: 8px; align-items: flex-start; } .mp-pt .mp-md p { margin: 2px 0; }
 .mp-pbox { flex: 0 0 18px; font-weight: 700; color: #fb7185; } .mp-pt.is-on .mp-pbox { color: #4ade80; }
+
+.mp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin: 14px 0; }
+.mp-tile { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 12px 12px 10px; height: auto; border-radius: 14px; border: 1px solid var(--background-modifier-border); background: var(--background-secondary); text-align: left; cursor: pointer; transition: transform .12s, border-color .12s; }
+.mp-tile:hover { transform: translateY(-2px); border-color: #f5c542; }
+.mp-tile.is-done { background: linear-gradient(135deg, rgba(74,222,128,.10), transparent), var(--background-secondary); }
+.mp-tile .mp-tn { position: absolute; top: 8px; right: 10px; font-size: 1.4em; font-weight: 800; opacity: .25; }
+.mp-tile b { font-size: .95em; } .mp-tile em { font-style: normal; font-size: .78em; color: var(--text-muted); }
+.mp-tile small { font-size: .75em; color: var(--text-muted); margin-top: 4px; } .mp-tile .mp-bar { width: 100%; margin-top: 6px; }

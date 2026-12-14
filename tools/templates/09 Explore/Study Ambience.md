@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Explore", 
 # Study Ambience
 
 > [!lede]
-> A calm full-screen study screen: focus timer, a slowly turning molecule and soft background sound.
+> A calm full-screen study screen: focus timer, a slowly turning model and soft background sound.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }

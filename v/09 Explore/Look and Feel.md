@@ -12,7 +12,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Explore", 
 ```
 
 > [!subnav]
-> [[Explore|Overview]] [[Periodic Table|Elements]] [[pKa Ladder|pKa]] [[Colour from Conjugation|Colour]] [[Substitution or Elimination|SN/E]] [[Energy Profile Builder|Energy]] [[Chirality in Real Life|Chirality]] [[Molecule Collection|Collection]] [[Chapter Mind Maps|Mind Maps]] **Settings**
+> [[Explore|Overview]] [[3D Models|3D Models]] [[Chapter Mind Maps|Mind Maps]] [[History Timeline|History]] [[Study Ambience|Ambience]] **Settings**
 
 # Look and Feel
 

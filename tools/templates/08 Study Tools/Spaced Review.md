@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Spaced Review
 
 > [!lede]
-> Mechanisms, reagents and every question you got wrong, on one spaced schedule
+> Flashcards, definitions and every question you got wrong, on one spaced schedule
 
 > [!about]- How this page works
 > Each card comes back just before you would forget it. Recall the answer first, then press Show answer and rate yourself honestly: **Again** brings it back in 10 minutes, **Hard**, **Good** and **Easy** push it further out each time. Questions you drop marks on (Question Bank, Daily 10, mock exams, past papers, the Mistake Log) join the *Missed questions* deck automatically. Keys: Space to show, 1–4 to rate.

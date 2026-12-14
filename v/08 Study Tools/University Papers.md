@@ -17,10 +17,10 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Exam Prep"
 # University-Style Papers
 
 > [!lede]
-> 36 university-style papers, one per chapter plus 5 synoptic, each with full model answers
+> 15 university-style papers, three per field, each 100 marks with full model answers
 
 > [!about]- How this page works
-> Each paper keeps the same Section A and B questions as the A-level paper for that chapter, rewritten as a university exam: every multiple-choice answer comes with its reasoning, and the mark scheme is written as model answers with plain-English marking notes. Section C adds university-level questions (mechanism explanations, multi-step synthesis, structure from spectra, orbital arguments), every one answerable from the book. Do a paper, tick the next Redo box and type your score (like 62 or 62/100); scores count in your stats. The original A-level papers are on the [[Exam Prep]] page.
+> Each field has three papers: Part 1 and Part 2 split the field's chapters in half, and the Synoptic paper mixes the whole field. Section A is multiple choice, Section B is structured written and calculation questions, and Section C is university extension problems with worked model answers. Type your answers into the paper: it marks itself against the model answers, and you can change any mark or mark it yourself.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }

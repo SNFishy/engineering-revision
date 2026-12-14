@@ -1,10 +1,10 @@
 // Study ambience screen.  await dv.view("_Scripts/ambience")
-// A calm full-screen study mode: a slowly turning molecule, a focus timer, a soft background sound (made in the
-// browser, no files) and a new molecule fact every few minutes.
+// A calm full-screen study mode: a key term to think about, a focus timer, a soft background sound (made in the
+// browser, no files) and a new key term every few minutes.
 if (typeof dv !== "undefined") {
   await dv.view("_Scripts/m3lib"); await dv.view("_Scripts/exlib");
   const X = window.ocEx, D = await X.data();
-  const facts = D.motd.map(m => ({ t: m.name, d: m.blurb, sdf: m.sdf, ch: m.ch }));
+  const facts = (D.motd || []).map(m => ({ t: m.name, d: m.blurb, sdf: m.sdf, ch: m.ch }));
   const root = dv.container.createDiv({ cls: "ex am" });
   let fi = Math.floor(Math.random() * facts.length), mode = 25, left = 25 * 60, run = false, tick = null, onBreak = false, rounds = 0;
   root.innerHTML = `<div class="am-scr"><div class="am-bg"></div><div class="am-3d"></div>
@@ -12,7 +12,7 @@ if (typeof dv !== "undefined") {
     <div class="am-mid"><div class="am-lab">Focus</div><div class="am-time">25:00</div>
       <div class="am-ctl"><button class="am-b am-go">▶ Start</button><button class="am-b am-rs">↺</button><button class="am-b am-m" data-m="25">25 / 5</button><button class="am-b am-m" data-m="50">50 / 10</button></div>
       <div class="am-rounds"></div></div>
-    <div class="am-fact"><div class="am-fk">Molecule</div><div class="am-ft"></div><div class="am-fd"></div></div></div>
+    <div class="am-fact"><div class="am-fk">Key term</div><div class="am-ft"></div><div class="am-fd"></div></div></div>
     <div class="ex-note">Tip: press Full screen, then Esc to leave. The timer also counts your rounds today on this screen. Sounds are generated live (filtered noise), not recordings.</div>`;
   const scr = root.querySelector(".am-scr");
   const st = X.stage(root.querySelector(".am-3d"), 520);
@@ -20,7 +20,7 @@ if (typeof dv !== "undefined") {
   const show = async () => {
     const f = facts[fi % facts.length];
     root.querySelector(".am-ft").textContent = f.t; root.querySelector(".am-fd").textContent = f.d;
-    const v = await st.show(f.sdf, { style: "ball", z: 0.85, spin: false });
+    const v = f.sdf ? await st.show(f.sdf, { style: "ball", z: 0.85, spin: false }) : null;
     if (v) { try { v.setBackgroundColor(0x000000, 0); } catch (e) {} if (!document.body.classList.contains("oc-lk-still")) v.spin("y", 0.25); }
   };
   const paint = () => {

@@ -28,7 +28,7 @@ if (typeof dv !== "undefined") {
   const draw = () => {
     const groups = T[tab], all = groups.flatMap(itemsOf), cnt = k => all.filter(i => (R[tab][i.id] || {}).r === k).length, un = all.length - cnt(1) - cnt(2) - cnt(3);
     const pct = Math.round(100 * cnt(3) / (all.length || 1));
-    let h = `<div class="sc2-tabs">${[["ocr", "OCR spec", T.ocr.flatMap(itemsOf).length], ["book", "Book spec", T.book.flatMap(itemsOf).length]].map(([k, t, n]) => `<button class="sc2-tab ${tab === k ? "is-on" : ""}" data-t="${k}">${t}<span>${n}</span></button>`).join("")}</div>`;
+    let h = `<div class="sc2-tabs">${[["ocr", "Course spec", T.ocr.flatMap(itemsOf).length], ["book", "Book spec", T.book.flatMap(itemsOf).length]].map(([k, t, n]) => `<button class="sc2-tab ${tab === k ? "is-on" : ""}" data-t="${k}">${t}<span>${n}</span></button>`).join("")}</div>`;
     h += `<div class="sc2-sum"><div class="sc2-ring" style="--p:${pct}"><b>${pct}%</b><span>green</span></div><div class="sc2-sumr">${bar(all, 10)}
       <div class="sc2-legend"><span><i style="background:${SC_COL[3]}"></i>${cnt(3)} green</span><span><i style="background:${SC_COL[2]}"></i>${cnt(2)} yellow</span><span><i style="background:${SC_COL[1]}"></i>${cnt(1)} red</span><span><i class="o"></i>${un} unrated</span></div>
       <div class="sc2-tools"><input class="sc2-q" type="search" placeholder="Search ${tab === "ocr" ? "spec points" : "topics"}…" value="${scEsc(q)}">${[["all", "All"], ["todo", "Unrated"], ["weak", "Red + yellow"]].map(([k, t]) => `<button class="sc2-chip ${filt === k ? "is-on" : ""}" data-f="${k}">${t}</button>`).join("")}<button class="sc2-chip sc2-x">${open[tab].size ? "Collapse all" : "Expand all"}</button></div></div></div>`;
@@ -54,8 +54,8 @@ if (typeof dv !== "undefined") {
       h += `</div>`;
     }
     h += `</div>`;
-    h += tab === "ocr" ? (!OCR.verified ? `<div class="sc2-note">Paraphrased from the OCR H432 specification. Check the exact wording against the official document.</div>` : "")
-      : `<div class="sc2-note">Every numbered section of the textbook, with its key points taken from the Simple Notes and the book's worked examples. Sections with no separate points are rated as a whole.</div>`;
+    h += tab === "ocr" ? (!OCR.verified ? `<div class="sc2-note">Learning outcomes for every chapter, one per topic in its Simple Notes.</div>` : "")
+      : `<div class="sc2-note">Every section of the five source books, with its key points. Sections with no separate points are rated as a whole.</div>`;
     root.innerHTML = h;
     root.querySelectorAll("[data-t]").forEach(b => b.onclick = () => { tab = b.dataset.t; localStorage.setItem("oc-sc-tab", JSON.stringify(tab)); q = ""; draw(); });
     root.querySelectorAll("[data-f]").forEach(b => b.onclick = () => { filt = b.dataset.f; localStorage.setItem("oc-sc-f", JSON.stringify(filt)); draw(); });

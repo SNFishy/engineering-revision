@@ -12,12 +12,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Look Up", 
 ```
 
 > [!subnav]
-> [[Look Up|Overview]] [[Spec Checklist|Spec]] [[Molecule Index|Formulas]] [[Formula and Data Sheet|Data Sheet]] [[Data Book Home|Data Book]] [[Reagents|Reagents]] [[Reaction Map|Reaction Map]] [[Named Reactions|Named]] **Search**
+> [[Look Up|Overview]] [[Spec Checklist|Spec]] [[Formula and Data Sheet|Data Sheet]] [[Data Book Home|Data Book]] [[Compare Tables|Compare]] [[Glossary|Glossary]] [[Command Words|Command Words]] [[Units and Conversions|Units]]
 
 # Search
 
 > [!lede]
-> Find any chapter, reagent, molecule, mechanism, definition, Data Book table or page.
+> Find any chapter, definition, formula, trainer, Data Book table or page.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }

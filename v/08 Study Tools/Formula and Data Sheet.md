@@ -1,6 +1,6 @@
 ---
-cssclasses: ["oc-wide", "oc-tool", "oc-print", "oc-site"]
-tags: ["oc/study-tools"]
+cssclasses: ["oc-wide", "oc-tool", "oc-site"]
+tags: ["oc/lookup"]
 ---
 
 > [!site]
@@ -12,329 +12,787 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Look Up", 
 ```
 
 > [!subnav]
-> [[Look Up|Overview]] [[Spec Checklist|Spec]] [[Molecule Index|Formulas]] **Data Sheet** [[Data Book Home|Data Book]] [[Reagents|Reagents]] [[Reaction Map|Reaction Map]] [[Named Reactions|Named]]
+> [[Look Up|Overview]] [[Spec Checklist|Spec]] **Data Sheet** [[Data Book Home|Data Book]] [[Compare Tables|Compare]] [[Glossary|Glossary]] [[Command Words|Command Words]] [[Units and Conversions|Units]]
 
 # Formula and Data Sheet
 
 > [!lede]
-> Every formula, constant and table you need on one page: IR, NMR, mass spec, UV, pKa ladder, bond enthalpies and reaction conditions
+> Every formula from all 78 chapters, grouped by field. Open a chapter to see its formulae; constants and material data are in the [[Data Book Home|Data Book]].
 
 > [!about]- How this page works
-> Print it with *Export to PDF* (it switches to a light, compact layout). Values marked *gen* are general knowledge, not from the book or Data Book. In the exam, use the data printed on the paper.
+> Each block is one chapter's formula list, taken from its Equations page. Use the search box on [[All Equations]] to find a formula by name. Values for g, E, ρ and so on are in the [[Data Book Home|Data Book]]; conversions are in [[Units and Conversions]].
 
-A dense sheet of the numbers and formulae used in organic calculations and spectroscopy, designed to print on 3–4 A4 pages. Every value is checked against its source.
+## ⚙️ Mechanical & Aerospace
 
-> [!why]- Where the numbers come from
-> **DB T*x.y*** = Nuffield Data Book table (see [[Data Book Home]]). **Bk** = OpenStax *Organic Chemistry* (McMurry): a table (e.g. Bk T12.1), figure (Bk F13.18) or chapter text (Bk ch17). **Eq ch*n*** = that chapter's Equations page. **gen** = standard value that is *not* in either source, so check it against your exam board's data sheet. In an exam, **always use the data printed on the paper**. OCR quotes its own IR table and bond enthalpies, and these can differ slightly from the values here.
+> [!sec]- Ch 1 · Aircraft Engines (4)
+> **PLANK formula**
+> $$\text{ihp} = \frac{P\,L\,A\,N\,K}{33\,000}$$
+> where $P$ IMEP (psi), $L$ stroke (ft), $A$ piston area (in²), $N$ power strokes per minute per cylinder (rpm/2), $K$ cylinders.
+> Use to find indicated horsepower.
+>
+> **Compression ratio**
+> $$CR = \frac{V_{swept} + V_{clearance}}{V_{clearance}}$$
+> where volumes in any unit.
+> Use for engine geometry.
+>
+> **Mechanical efficiency**
+> $$\eta_m = \frac{\text{bhp}}{\text{ihp}}$$
+> where both in hp.
+> Use to find friction losses.
+>
+> **Gas turbine thrust**
+> $$F = \frac{W_a}{g}\,(V_2 - V_1)$$
+> where $W_a$ air weight flow, $V_1$ inlet, $V_2$ exhaust velocity.
+> Use for basic jet thrust.
 
-## 1. Constants and conversions
+> [!sec]- Ch 2 · Engine Fuel and Fuel Metering Systems (2)
+> **Fuel/air ratio**
+> $$\text{F/A} = \frac{\dot m_{fuel}}{\dot m_{air}}$$
+> where flows by weight.
+> Use to describe mixture strength.
+>
+> **Venturi pressure drop (Bernoulli)**
+> $$p_1 - p_2 = \tfrac12\rho\,(v_2^2 - v_1^2)$$
+> where $v_2$ throat velocity.
+> Use for the suction that meters fuel.
 
-| Quantity | Value to use |
-|---|---|
-| Avogadro constant $N_A$ | $6.02\times10^{23}\ \text{mol}^{-1}$ |
-| Gas constant $R$ | $8.314\ \text{J K}^{-1}\text{mol}^{-1}$ |
-| Planck constant $h$ | $6.63\times10^{-34}\ \text{J s}$ |
-| Speed of light $c$ | $3.00\times10^{8}\ \text{m s}^{-1}$ |
-| Boltzmann constant $k_B$ | $1.38\times10^{-23}\ \text{J K}^{-1}$ |
-| Atomic mass unit, 1 u | $1.661\times10^{-27}$ kg |
-| Molar gas volume at RTP (298 K, 101 kPa) | **24.0 dm³ mol⁻¹** |
-| Ionic product of water $K_w$ (298 K) | $1.00\times10^{-14}\ \text{mol}^2\text{dm}^{-6}$, p$K_w$ = 14.0 |
-| $N_A hc$ (photon energy per mole) | $0.1196\ \text{J m mol}^{-1}$, which is $0.01196\ \text{kJ mol}^{-1}$ per cm⁻¹ |
-| $RT\ln 10$ at 298 K | 5.71 kJ mol⁻¹ (each factor of 10 in $K$) |
+> [!sec]- Ch 3 · Induction and Exhaust Systems (1)
+> **Pressure ratio (boost)**
+> $$PR = \frac{p_{manifold}}{p_{ambient}}$$
+> where absolute pressures.
+> Use to compare boost with ambient pressure.
 
-**Conversions:** 1 dm³ = 1000 cm³ = 10⁻³ m³ · 1 nm = 10⁻⁹ m · 1 Å = 10⁻¹⁰ m · 0 °C = 273.15 K · 1 atm = 101 325 Pa · 1 cal = 4.184 J · 1 eV = 1.602 × 10⁻¹⁹ J · 1 D (debye) = 3.336 × 10⁻³⁰ C m · kJ → J: × 1000 (convert Δ*S* to kJ before combining it with Δ*H*). (DB T1.5, T1.1, T1.6)
+> [!sec]- Ch 4 · Engine Ignition and Electrical Systems (2)
+> **Transformer action in the magneto coil**
+> $$\frac{V_s}{V_p} \approx \frac{N_s}{N_p}$$
+> where $N$ turns on secondary and primary.
+> Use to see why the secondary gives thousands of volts.
+>
+> **Exciter energy**
+> $$W = \tfrac12 C V^2$$
+> where $C$ storage capacitance, $V$ charging voltage.
+> Use to estimate igniter spark energy (joules).
 
-## 2. Calculation formulae
+> [!sec]- Ch 5 · Engine Starting Systems (1)
+> **Starter power**
+> $$P = T\omega = T\cdot\frac{2\pi N}{60}$$
+> where $T$ torque (N·m), $N$ rpm.
+> Use to estimate cranking power.
 
-| Quantity | Formula | Symbols and units |
-|---|---|---|
-| Amount | $n=\dfrac{m}{M},\ \ n=cV,\ \ n=\dfrac{V_\text{gas}}{24.0}$ | $n$ mol; $m$ g; $M$ g mol⁻¹; $c$ mol dm⁻³; $V$ dm³ |
-| Ideal gas | $pV=nRT$ | $p$ Pa; $V$ m³; $T$ K |
-| % yield | $\dfrac{n_\text{actual}}{n_\text{theoretical}}\times100$ | $n$ mol (from the limiting reagent) |
-| Atom economy | $\dfrac{M_r(\text{desired product})}{\sum M_r(\text{reactants})}\times100$ | $M_r$ from the balanced equation |
-| Empirical → molecular formula | divide % by $A_r$ → simplest ratio; $k=\dfrac{M_r}{M_r(\text{EF})}$ | $k$ a whole number |
-| $A_r$ from isotopes | $A_r=\dfrac{\sum m_i\times\%_i}{100}$ | $m_i$ isotope mass (u) |
-| Degree of unsaturation | $\text{DoU}=\dfrac{2C+2+N-H-X}{2}$ | count atoms; ignore O and S; X = halogen |
-| Δ*H* from bond enthalpies | $\Delta H=\sum E(\text{broken})-\sum E(\text{made})$ | $E$ kJ mol⁻¹ (gas phase, mean values) |
-| Gibbs | $\Delta G=\Delta H-T\Delta S$; feasible if $\Delta G<0$; $T=\Delta H/\Delta S$ when $\Delta G=0$ | Δ*H*, Δ*G* kJ mol⁻¹; Δ*S* **kJ** K⁻¹ mol⁻¹ |
-| Δ*G*° and *K* | $\Delta G^\circ=-RT\ln K$, $K=e^{-\Delta G^\circ/RT}$ | Δ*G*° **J** mol⁻¹; $R$ 8.314; $T$ K |
-| *K*a, p*K*a, pH | $K_a=\dfrac{[\text{H}^+][\text{A}^-]}{[\text{HA}]}$, p$K_a=-\log K_a$, pH $=-\log[\text{H}^+]$ | concentrations mol dm⁻³ |
-| Weak acid pH | $[\text{H}^+]\approx\sqrt{K_a[\text{HA}]}$ | assumes little dissociation |
-| Henderson–Hasselbalch | pH $=$ p$K_a+\log\dfrac{[\text{A}^-]}{[\text{HA}]}$ | half-ionised when pH = p*K*a |
-| Equilibrium constant | $K_c=\dfrac{[\text{C}]^c[\text{D}]^d}{[\text{A}]^a[\text{B}]^b}$ | at equilibrium; units cancel or are mol dm⁻³ to a power |
-| Enantiomeric excess | $\%\,ee=\dfrac{\lvert n_R-n_S\rvert}{n_R+n_S}\times100=\dfrac{[\alpha]_\text{obs}}{[\alpha]_\text{pure}}\times100$ | = % major − % minor |
-| Specific rotation | $[\alpha]_D=\dfrac{\alpha}{l\times c}$ | α degrees; $l$ **dm**; $c$ g cm⁻³ |
-| Stereoisomers | max $=2^n$ | $n$ = number of stereocentres (fewer if a meso form exists) |
-| *R*f (TLC) | $R_f=\dfrac{\text{distance moved by spot}}{\text{distance moved by solvent front}}$ | both measured from the baseline; 0–1, no unit |
-| Beer–Lambert | $A=\log\dfrac{I_0}{I}=\varepsilon cl$ | ε dm³ mol⁻¹ cm⁻¹; $c$ mol dm⁻³; $l$ cm |
-| Photon energy | $E=h\nu=\dfrac{hc}{\lambda}$; per mole $E=\dfrac{N_Ahc}{\lambda}=\dfrac{0.1196}{\lambda}$ | $E$ J (J mol⁻¹); λ m; ν Hz |
-| Wave / wavenumber | $c=\lambda\nu$, $\tilde\nu=\dfrac{1}{\lambda(\text{cm})}$, $E=0.01196\,\tilde\nu$ kJ mol⁻¹ | $\tilde\nu$ cm⁻¹ |
-| Chemical shift | $\delta=\dfrac{\text{shift from TMS (Hz)}}{\text{spectrometer frequency (MHz)}}$; $J(\text{Hz})=\Delta\delta\times\text{MHz}$ | δ ppm |
-| Nominal mass and *m*/*z* | $m/z=\dfrac{\text{mass of ion}}{\text{charge}}$; fragment = $M^+$ − neutral lost | use whole-number masses (C 12, H 1, O 16, N 14) |
-| Carbon count from M+1 | $n_\text{C}\approx\dfrac{I_{M+1}}{I_M}\times\dfrac{100}{1.1}$ | heights as %; ¹³C is 1.10 % |
-| Exact mass | $\sum n_im_i$ with ¹H 1.00783, ¹²C 12.00000, ¹⁴N 14.00307, ¹⁶O 15.99491 | u |
-| Rate equations | S<sub>N</sub>2: rate $=k[\text{RX}][\text{Nu}^-]$; S<sub>N</sub>1/E1: rate $=k[\text{RX}]$ | rate mol dm⁻³ s⁻¹; *k* dm³ mol⁻¹ s⁻¹ (2nd order) or s⁻¹ (1st order) |
-| Arrhenius | $k=Ae^{-E_a/RT}$, $\ln k=\ln A-\dfrac{E_a}{RT}$ | $E_a$ J mol⁻¹ |
+> [!sec]- Ch 6 · Lubrication and Cooling Systems (1)
+> **Heat removed by oil**
+> $$\dot Q = \dot m\,c_p\,\Delta T$$
+> where $\dot m$ mass flow, $c_p$ specific heat, $\Delta T$ temperature rise.
+> Use to size oil coolers.
 
-> [!list]- Worked examples
-> - **Amount:** 480 cm³ H₂ = 0.480/24.0 = 0.020 mol, so 0.010 mol of alkene has 2 C=C
-> - **Ideal gas:** 0.0100 mol, 298 K, 100 kPa → $V$ = 2.48 × 10⁻⁴ m³ (248 cm³)
-> - **% yield:** 0.100 mol butan-1-ol → 10.96 g C₄H₉Br (0.0800 mol) = 80.0 %
-> - **Atom economy:** aspirin from ethanoic anhydride: 180.2/(138.1 + 102.1) = 75.0 %
-> - **Empirical → molecular formula:** 83.3 % C, 16.7 % H → 6.94 : 16.7 = 5 : 12; $M_r$ 72 → C₅H₁₂
-> - **$A_r$ from isotopes:** C: (12.000 × 98.89 + 13.003 × 1.11)/100 = 12.01
-> - **Degree of unsaturation:** C₆H₆ → 4 (ring + 3 C=C); C₁₀H₁₆O → 3
-> - **Δ*H* from bond enthalpies:** C₂H₄ + H₂: (612 + 436) − (347 + 2 × 413) = −125 kJ mol⁻¹
-> - **Gibbs:** ethene + HBr: −84 − 298(−0.132) = −44.7 kJ mol⁻¹
-> - **Δ*G*° and *K*:** $K=7.1\times10^{7}$ at 298 K → −44.8 kJ mol⁻¹
-> - ***K*a, p*K*a, pH:** CH₃COOH *K*a 1.7 × 10⁻⁵ → p*K*a 4.77 (DB T6.5: 4.8)
-> - **Weak acid pH:** 0.050 M HCOOH (p*K*a 3.75): [H⁺] = 2.98 × 10⁻³, pH 2.53
-> - **Henderson–Hasselbalch:** CH₃COOH at pH 7.3: [A⁻]/[HA] = 10^2.54 ≈ 350
-> - **Equilibrium constant:** esterification $K_c=\dfrac{[\text{ester}][\text{H}_2\text{O}]}{[\text{acid}][\text{alcohol}]}$
-> - **Enantiomeric excess:** 98.7 % *S* + 1.3 % *R* → 97.4 % ee
-> - **Specific rotation:** α = +0.66°, 1 dm, 0.020 g cm⁻³ → +33
-> - **Stereoisomers:** 2 centres → up to 4
-> - ***R*f (TLC):** 3.0 cm / 7.5 cm = 0.40
-> - **Beer–Lambert:** β-carotene: 0.37/(138 000 × 1.0) = 2.7 × 10⁻⁶ mol dm⁻³
-> - **Photon energy:** λ 217 nm → 5.51 × 10⁵ J mol⁻¹ = 551 kJ mol⁻¹
-> - **Wave / wavenumber:** C=O at 1715 cm⁻¹ → 20.5 kJ mol⁻¹; 2.5 μm → 4000 cm⁻¹
-> - **Chemical shift:** 1454 Hz at 200 MHz → 7.27 (CHCl₃)
-> - **Nominal mass and *m*/*z*:** hexane 86 − 29 = 57
-> - **Carbon count from M+1:** benzene: M+1 = 6 × 1.1 ≈ 6.6 % of M
-> - **Exact mass:** C₄H₈O 72.0575 vs C₅H₁₂ 72.0939
-> - **Rate equations:** S<sub>N</sub>2: doubling [Nu⁻] doubles the rate
-> - **Arrhenius:** $E_a$ ≈ 50 kJ mol⁻¹: +10 K near 298 K roughly doubles *k*
+> [!sec]- Ch 7 · Propellers (3)
+> **Geometric pitch**
+> $$\text{GP} = 2\pi r\tan\beta$$
+> where $r$ blade station radius, $\beta$ blade angle.
+> Use to relate blade angle and pitch at a station.
+>
+> **Propeller efficiency**
+> $$\eta_p = \frac{\text{thp}}{\text{shp}} = \frac{T\,V}{P_{shaft}}$$
+> where $T$ thrust, $V$ airspeed.
+> Use to compare useful power with shaft power.
+>
+> **Tip speed**
+> $$v_{tip} = \sqrt{(\pi D N/60)^2 + V^2}$$
+> where $D$ diameter (m), $N$ rpm, $V$ airspeed.
+> Use to check tip Mach number.
 
-## 3. Infrared absorptions
+> [!sec]- Ch 8 · Engine Removal and Replacement (1)
+> **Centre of gravity after engine removal**
+> $$x_{CG} = \frac{\sum W_i x_i}{\sum W_i}$$
+> where $W_i$ weights, $x_i$ arms from datum.
+> Use to see why the CG moves aft when the engine is removed.
 
-T3.3 intensities: s strong, m medium, w weak, v variable, sh sharp, b broad. The fingerprint region is below 1500 cm⁻¹ (Bk ch12).
+> [!sec]- Ch 9 · Engine Fire Protection Systems (1)
+> **Bottle pressure check (ideal gas trend)**
+> $$\frac{p_1}{T_1} = \frac{p_2}{T_2}$$
+> where absolute temperatures.
+> Use to see why bottle pressure limits depend on temperature.
 
-| Bond | Where found | DB T3.3 / cm⁻¹ (intensity) | Appearance |
-|---|---|---|---|
-| O–H | alcohol, phenol (H-bonded) | 3750–3200 (v, b) † | strong, **broad** |
-| O–H | alcohol (not H-bonded, dilute) | 3650–3590 (v, sh) | sharp |
-| O–H | carboxylic acid | 3300–2500 (w) † | strong, **very broad**, overlaps C–H |
-| N–H | amine | 3500–3300 (m) | medium; 1° amine shows two peaks (gen) |
-| N–H | amide | 3500–3140 (m) | medium |
-| ≡C–H | alkyne | 3300 (s) | strong, sharp |
-| =C–H | alkene | 3095–3010 (m) | medium |
-| C–H | arene | 3030 (v) | weak |
-| C–H | alkane | 2962–2853 (m–s) | medium–strong |
-| C–H | aldehyde CHO | 2900–2820 and 2775–2700 (w) | two weak peaks |
-| C≡N | nitrile | 2260–2215 (m) | medium, sharp |
-| C≡C | alkyne | 2260–2100 (v, m) | medium–weak |
-| C=O | acid anhydride | 1850–1800 **and** 1790–1740 (s) | two strong peaks |
-| C=O | acyl chloride | 1795 (s); acyl bromide 1810 | strong |
-| C=O | ester, saturated | 1750–1735 (s); aryl ester 1730–1717 | strong |
-| C=O | aldehyde, saturated | 1740–1720 (s) | strong |
-| C=O | ketone | aryl alkyl 1700–1680 (s) | strong |
-| C=O | carboxylic acid | 1725–1700 (s); aryl 1700–1680 | strong, with the broad O–H |
-| C=O | amide | 1700–1630 (s) | strong |
-| C=C | alkene | 1669–1645 (v) | medium (weak if symmetrical) |
-| C=C | arene ring | 1600, 1580, 1500, 1450 | medium, several peaks |
-| N=O | nitro NO₂ | — | strong |
-| C–O | alcohol, ether | — | strong |
-| C–O | ester | ethanoates 1250–1230; methanoates 1200–1180; propanoates etc. 1200–1150; benzoates 1310–1250 and 1150–1100 (s) | strong |
-| C–N | amine | — | medium |
-| C–F / C–Cl / C–Br / C–I | haloalkane | 1400–1000 / 800–600 / 600–500 / ≈500 (s) | strong (fingerprint) |
-| C–H bend | substituted arene | 880–700 (v) | strong |
+> [!sec]- Ch 10 · Engine Maintenance and Operation (1)
+> **Leak-down percentage**
+> $$\text{Leakage}\,\% = \frac{p_{in} - p_{cyl}}{p_{in}}\times100$$
+> where $p_{in}$ regulated pressure (80 psi), $p_{cyl}$ cylinder pressure.
+> Use to judge cylinder condition (e.g. 80/72 ⇒ 10%).
 
-† T3.3 issue notes: the intensities of the three O–H rows were assigned "by chemical sense", and the H-bonded upper limit of 3750 is above the free O–H band. Use the **book** range and appearance for O–H.
+> [!sec]- Ch 11 · Light-Sport Aircraft Engines (2)
+> **Premix ratio**
+> $$V_{oil} = \frac{V_{fuel}}{R}$$
+> where $R$ is the ratio (e.g. 50 for 50:1).
+> Use to mix two-stroke fuel.
+>
+> **Gear reduction**
+> $$N_{prop} = \frac{N_{engine}}{\text{gear ratio}}$$
+> where e.g. ratio 2.43 for a Rotax 912.
+> Use to find propeller rpm.
 
-**C=O shifts (Eq ch19):** conjugation lowers ν̃ by 25–30 cm⁻¹. A 5-membered ring ketone raises it by about 35 cm⁻¹.
+## 🏗️ Civil & Structural
 
-## 4. NMR
+> [!sec]- Ch 12 · Introduction to Structural Analysis and Design (1)
+> **Factored design condition**
+> $$\phi R_n \ge \sum \gamma_i Q_i$$
+> where $\phi$ resistance factor, $R_n$ nominal resistance, $\gamma_i$ load factors, $Q_i$ loads.
+> Use as the general form of LRFD checks.
 
-### ¹H chemical shifts (δ / ppm from TMS)
-The ranges come from Bk T13.3, because the T3.4 shift chart was graphical and its ranges were not recovered. T3.4 does give single reference values, shown in the Check column.
+> [!sec]- Ch 13 · Equilibrium, Determinacy and Statically Determinate Structures (4)
+> **Equilibrium in a plane**
+> $$\sum F_x = 0 \qquad \sum F_y = 0 \qquad \sum M = 0$$
+> where moments may be taken about any point.
+> Use to find reactions and internal forces.
+>
+> **Truss determinacy**
+> $$m + r \;\gtreqless\; 2j$$
+> where $m$ members, $r$ reactions, $j$ joints.
+> Use to classify planar trusses.
+>
+> **Load–shear–moment relationships**
+> $$\frac{dV}{dx} = -w \qquad \frac{dM}{dx} = V$$
+> where $w$ distributed load (down positive).
+> Use to draw shear and moment diagrams.
+>
+> **Standard maximum moments**
+> $$M_{UDL} = \frac{wL^2}{8} \qquad M_{P,mid} = \frac{PL}{4} \qquad M_{cant} = PL$$
+> where simply supported unless stated.
+> Use for quick checks.
 
-| Proton | Environment | δ / ppm |
-|---|---|---|
-| Si(CH₃)₄ | TMS reference | 0 |
-| R–CH₃ | alkyl, primary | 0.7–1.3 |
-| R–CH₂–R | alkyl, secondary | 1.2–1.6 |
-| R₃C–H | alkyl, tertiary | 1.4–1.8 |
-| C=C–C–H | allylic | 1.6–2.2 |
-| O=C–C–H | next to C=O (methyl ketone) | 2.0–2.4 |
-| N–CH₃ | *N*-methyl | 2.2–2.6 |
-| Ar–CH₃ | benzylic methyl | 2.4–2.7 |
-| ≡C–H | alkynyl | 2.5–3.0 |
-| H–C–Hal | haloalkane | 2.5–4.0 |
-| epoxide ring H |  | 2.5–3.5 |
-| R–O–**H** | alcohol | 2.5–5.0 |
-| H–C–O | alcohol, ether, ester (O side) | 3.3–4.5 |
-| Ar–O–**H** | phenol | 3–8 |
-| H–C=C | vinylic | 4.5–6.5 |
-| Ar–H | aromatic | 6.5–8.0 |
-| R–CHO | aldehyde | 9.7–10.0 |
-| R–COO**H** | carboxylic acid | 11.0–12.0 |
+> [!sec]- Ch 14 · Structural Design Fundamentals: Materials, Stresses and Loads (8)
+> **Hooke's law**
+> $$\sigma = E\varepsilon \qquad \tau = G\gamma \qquad G = \frac{E}{2(1+\nu)}$$
+> where $E$ Young's modulus, $G$ shear modulus, $\nu$ Poisson's ratio.
+> Use in the linear elastic range.
+>
+> **Axial member**
+> $$\sigma = \frac{P}{A} \qquad \delta = \frac{PL}{AE}$$
+> where $P$ axial force, $L$ length.
+> Use for ties, struts, truss members.
+>
+> **Flexure and beam shear**
+> $$\sigma = \frac{My}{I} \qquad \tau = \frac{VQ}{Ib}$$
+> where $y$ distance from neutral axis, $Q$ first moment of area above the cut, $b$ width at the cut.
+> Use for beams.
+>
+> **Torsion**
+> $$\tau = \frac{Tr}{J} \qquad \phi = \frac{TL}{GJ}$$
+> where $J = \pi d^4/32$ for a solid shaft.
+> Use for circular shafts.
+>
+> **Principal stresses**
+> $$\sigma_{1,2} = \frac{\sigma_x+\sigma_y}{2} \pm \sqrt{\left(\frac{\sigma_x-\sigma_y}{2}\right)^2+\tau_{xy}^2}$$
+> where plane stress.
+> Use before applying a failure criterion.
+>
+> **von Mises**
+> $$\sigma_{vm} = \sqrt{\sigma_1^2 - \sigma_1\sigma_2 + \sigma_2^2}$$
+> where plane stress principal values.
+> Use for ductile yielding.
+>
+> **Euler buckling**
+> $$P_{cr} = \frac{\pi^2 EI}{(KL)^2}$$
+> where $K$ effective length factor.
+> Use for slender columns.
+>
+> **LRFD**
+> $$1.2D + 1.6L \le \phi R_n$$
+> where $D$ dead, $L$ live, $\phi$ resistance factor.
+> Use for strength design.
 
-**Ring H of C₆H₅–Y (DB T3.4, ortho/meta/para):** –NH₂ 6.5/7.0/6.6 · –OH 6.8/7.1/6.9 · –CH₃ 7.1/7.2/7.1 · –Cl 7.2/7.3/7.3 · –CHO 7.8/7.5/7.6 · –COOH 8.1/7.4/7.5 · –NO₂ 8.2/7.4/7.6. Electron donors shield the ring H (lower δ) and electron acceptors deshield it (higher δ).
+> [!sec]- Ch 15 · Deflections and Energy Methods (4)
+> **Moment–curvature**
+> $$EI\frac{d^2v}{dx^2} = M(x)$$
+> where $v$ deflection, $EI$ flexural rigidity.
+> Use by integrating twice.
+>
+> **Standard deflections**
+> $$\delta_{UDL} = \frac{5wL^4}{384EI} \quad \delta_{P} = \frac{PL^3}{48EI} \quad \delta_{cant,P} = \frac{PL^3}{3EI} \quad \delta_{cant,w} = \frac{wL^4}{8EI}$$
+> where first two simply supported, mid-span.
+> Use for serviceability checks.
+>
+> **Strain energy**
+> $$U = \sum\frac{N^2L}{2AE} + \int\frac{M^2}{2EI}dx$$
+> where axial and bending parts.
+> Use with Castigliano.
+>
+> **Unit load method**
+> $$\Delta = \int\frac{Mm}{EI}dx \qquad \Delta = \sum\frac{NnL}{AE}$$
+> where $m, n$ from a unit load.
+> Use for beams/frames and trusses.
 
-**O–H and N–H** protons exchange rapidly, so they usually do not split their neighbours. Shaking the sample with **D₂O** makes the O–H signal disappear (Bk ch17).
+> [!sec]- Ch 16 · Statically Indeterminate Structures: Force and Slope-Deflection Methods (4)
+> **Compatibility (one redundant)**
+> $$\Delta_{10} + f_{11}R_1 = 0$$
+> where $\Delta_{10}$ displacement of primary structure under loads.
+> Use in the force method.
+>
+> **Flexibility matrix**
+> $$[f]\{R\} = -\{\Delta_0\}, \qquad f_{ij} = f_{ji}$$
+> where several redundants.
+> Use for higher degrees.
+>
+> **Slope-deflection**
+> $$M_{AB} = \frac{2EI}{L}(2\theta_A + \theta_B - 3\psi) + FEM_{AB}$$
+> where $\psi = \Delta/L$.
+> Use for beams and frames.
+>
+> **Fixed-end moments**
+> $$FEM_{UDL} = \frac{wL^2}{12} \qquad FEM_{P,mid} = \frac{PL}{8}$$
+> where fixed–fixed member.
+> Use in slope-deflection and moment distribution.
 
-### ¹³C chemical shifts (δ / ppm)
-Values are read off the bar chart in Bk F13.18 (±2 ppm) and cross-checked against the chapter text. Overall: sp³ C 0–90, sp² C 110–220 (Bk ch13).
+> [!sec]- Ch 17 · Matrix Structural Analysis and the Finite Element Method (4)
+> **Global system**
+> $$[K]\{D\} = \{F\}$$
+> where $K$ stiffness, $D$ displacements, $F$ loads.
+> Use after assembly and boundary conditions.
+>
+> **Truss element (local)**
+> $$k = \frac{AE}{L}\begin{bmatrix}1&-1\\-1&1\end{bmatrix}$$
+> where axial DOFs only.
+> Use for bar elements.
+>
+> **Truss member force**
+> $$N = \frac{AE}{L}\left[c(u_2-u_1) + s(v_2-v_1)\right]$$
+> where $c=\cos\theta$, $s=\sin\theta$.
+> Use after solving displacements.
+>
+> **Potential energy**
+> $$\Pi = \tfrac12 \{D\}^T[K]\{D\} - \{D\}^T\{F\}$$
+> where stationary ⇒ $KD = F$.
+> Use to derive element equations.
 
-| Carbon | δ / ppm |
-|---|---|
-| C=O aldehyde, ketone | 190–215 |
-| C=O acid, ester, amide, acyl chloride, anhydride | 160–185 |
-| C=C alkene | 107–149 |
-| aromatic C | 110–140 |
-| C≡N | 114–131 |
-| C≡C | 77–97 |
-| C–O (alcohol, ether, ester) | 49–86 |
-| C–N | 44–76 |
-| C–Hal | 11–76 |
-| CH (alkyl) | 36–60 |
-| CH₂ (alkyl) | 26–49 |
-| CH₃ (alkyl) | 8–26 |
+> [!sec]- Ch 18 · Modelling Structures for Computer Analysis (3)
+> **Single-DOF natural frequency**
+> $$\omega = \sqrt{\frac{k}{m}} \qquad f = \frac{\omega}{2\pi} \qquad T = \frac{1}{f}$$
+> where $k$ stiffness, $m$ mass.
+> Use for quick dynamic checks.
+>
+> **Modal eigenproblem**
+> $$\left([K] - \omega^2[M]\right)\{\phi\} = 0$$
+> where $M$ mass matrix.
+> Use for natural frequencies.
+>
+> **Buckling eigenproblem**
+> $$\left([K] + \lambda[K_G]\right)\{\phi\} = 0$$
+> where $K_G$ geometric stiffness.
+> Use for critical load factor.
 
-### Splitting, integration and coupling
-- **n + 1 rule:** an H with *n* equivalent neighbouring H (on adjacent C) gives *n* + 1 lines. Equivalent H do not split each other, and H more than two carbons apart usually do not couple (Bk ch13).
-- **Multiplets (Bk T13.4):** 0 → singlet 1 · 1 → doublet 1:1 · 2 → triplet 1:2:1 · 3 → quartet 1:3:3:1 · 4 → quintet 1:4:6:4:1 · 6 → septet 1:6:15:20:15:6:1 (Pascal's triangle).
-- **Two different sets** (*n*, *m*) with different *J*: (*n* + 1)(*m* + 1) lines, e.g. a doublet of doublets (Eq ch13).
-- **Coupling constant *J*:** usually 0–18 Hz. Open-chain H–C–C–H is 6–8 Hz (typically 7 Hz). Coupled partners share the same *J*, and *J* does not depend on the spectrometer field (Bk ch13). In the book's examples, *trans* vinylic H–C=C–H is 12–16 Hz. *cis* vinylic is about 6–12 Hz (gen).
-- **Integration:** the ratio of peak areas gives the ratio of H atoms. Scale it to the H count from the molecular formula (Eq ch13).
+> [!sec]- Ch 19 · Optimum Structural Design (4)
+> **Standard optimisation problem**
+> $$\min f(\mathbf{x}) \text{ s.t. } g_j(\mathbf{x}) \le 0,\; \mathbf{x}_L \le \mathbf{x} \le \mathbf{x}_U$$
+> where $\mathbf x$ design variables.
+> Use to state any design problem.
+>
+> **Kuhn–Tucker conditions**
+> $$\nabla f + \sum_j \lambda_j\nabla g_j = 0,\quad \lambda_j \ge 0,\quad \lambda_j g_j = 0$$
+> where $\lambda_j$ Lagrange multipliers.
+> Use to test optimality.
+>
+> **Fully stressed design**
+> $$A^{(k+1)} = A^{(k)}\frac{\sigma^{(k)}}{\sigma_{allow}}$$
+> where iteration k.
+> Use for truss sizing.
+>
+> **Truss weight**
+> $$W = \rho\sum A_i L_i$$
+> where $\rho$ density.
+> Use as objective.
 
-## 5. Mass spectrometry
+> [!sec]- Ch 20 · Programming the Finite Element Method (2)
+> **Element length and cosines**
+> $$L = \sqrt{(x_j-x_i)^2 + (y_j-y_i)^2},\quad c = \frac{x_j-x_i}{L},\quad s = \frac{y_j-y_i}{L}$$
+> where nodes i and j.
+> Use for each element.
+>
+> **Semi-bandwidth (2 DOF/node)**
+> $$b = 2\,(\max|n_j - n_i| + 1)$$
+> where $n$ node numbers.
+> Use to judge node numbering.
 
-**Molecular ion M⁺** = the highest *m*/*z* peak (apart from the isotope peaks). The **base peak** is the tallest peak (100 %). **Nitrogen rule:** an odd *M*<sub>r</sub> means an odd number of N atoms (Bk ch12). **M+1** gives the number of carbons (§2).
+## ⚡ Electrical & Electronics
 
-| Halogens present | Pattern |
-|---|---|
-| 1 Cl (³⁵Cl 75.8 %, ³⁷Cl 24.2 %) | M : M+2 ≈ **3 : 1** |
-| 1 Br (⁷⁹Br 50.7 %, ⁸¹Br 49.3 %) | M : M+2 ≈ **1 : 1** |
-| 2 Cl | M : M+2 : M+4 ≈ 9 : 6 : 1 |
-| 2 Br | 1 : 2 : 1 |
-| 1 Cl + 1 Br | ≈ 3 : 4 : 1 |
+> [!sec]- Ch 21 · Basic Concepts of Electricity (2)
+> **Current as rate of charge flow**
+> $$I = \frac{Q}{t}$$
+> where $I$ current (A), $Q$ charge (C), $t$ time (s).
+> Use to convert between charge and current.
+>
+> **Voltage as energy per charge**
+> $$V = \frac{E}{Q}$$
+> where $V$ voltage (V), $E$ energy (J), $Q$ charge (C).
+> Use to find the energy delivered to charge moving through a voltage.
 
-| *m*/*z* | Ion | Typical origin |
-|---|---|---|
-| 15 | CH₃⁺ | methyl group |
-| 29 | C₂H₅⁺ or CHO⁺ | ethyl; aldehyde. Base peak of propane |
-| 31 | CH₂=OH⁺ | α-cleavage of a primary alcohol RCH₂OH |
-| 43 | C₃H₇⁺ or CH₃CO⁺ | propyl; methyl ketone (acylium ion) |
-| 45 | COOH⁺ | carboxylic acid |
-| 57 | C₄H₉⁺ or C₂H₅CO⁺ | *tert*-butyl (base peak of 2,2-dimethylpropane); hexane |
-| 71 | C₅H₁₁⁺ | alkanes (hexane M − 15) |
-| 77 | C₆H₅⁺ | phenyl |
-| 91 | C₇H₇⁺ | benzyl or tropylium ion, from C₆H₅CH₂– compounds |
-| 105 | C₆H₅CO⁺ | benzoyl (phenyl ketones; butyrophenone α-cleavage) |
+> [!sec]- Ch 22 · Ohm's Law (3)
+> **Ohm's law**
+> $$E = IR \qquad I = \frac{E}{R} \qquad R = \frac{E}{I}$$
+> where $E$ voltage (V), $I$ current (A), $R$ resistance (Ω).
+> Use for any linear resistance when two of the three are known.
+>
+> **Electrical power**
+> $$P = IE = I^2R = \frac{E^2}{R}$$
+> where $P$ power (W).
+> Use the form that contains the two quantities you know.
+>
+> **Energy from power**
+> $$W = Pt$$
+> where $W$ energy (J or kWh), $t$ time (s or h).
+> Use to cost electricity: kWh × price per kWh.
 
-**Common neutral losses:** M − 15 (CH₃) · M − 17 (OH, gen) · M − 18 (H₂O, from alcohols) · M − 28 (C₂H₄ by McLafferty rearrangement; CO, gen) · M − 29 (C₂H₅ or CHO) · M − 31 (OCH₃, gen) · M − 43 (C₃H₇ or CH₃CO) · M − 45 (OC₂H₅ or COOH, gen). **α-cleavage** breaks the C–C bond next to O, N or C=O. In the **McLafferty rearrangement**, a ketone or aldehyde with a γ-H loses an alkene (Bk ch12).
+> [!sec]- Ch 23 · Electrical Safety (1)
+> **Body current**
+> $$I_{body} = \frac{E}{R_{body}}$$
+> where $E$ contact voltage (V), $R_{body}$ body plus contact resistance (Ω).
+> Use to estimate shock current; wet skin can make $R$ very small.
 
-## 6. UV–visible
+> [!sec]- Ch 24 · Scientific Notation and Metric Prefixes (1)
+> **Multiplying and dividing powers of ten**
+> $$(a\times10^m)(b\times10^n) = ab\times10^{m+n} \qquad \frac{a\times10^m}{b\times10^n} = \frac{a}{b}\times10^{m-n}$$
+> where $a, b$ coefficients, $m, n$ exponents.
+> Use for quick estimates and checking calculator answers.
 
-Organic UV range: 200–400 nm (598–299 kJ mol⁻¹); visible: 400–800 nm. The absorption is a π → π* (HOMO → LUMO) transition. More conjugation gives a smaller gap and a longer λmax. A compound with about 8 or more conjugated C=C bonds is coloured, and it shows the complementary colour of the light it absorbs (Bk ch14).
+> [!sec]- Ch 25 · Series and Parallel Circuits (3)
+> **Series resistance**
+> $$R_T = R_1 + R_2 + \cdots + R_n$$
+> where $R_T$ total resistance (Ω).
+> Use for components in one path; the current is common.
+>
+> **Parallel resistance**
+> $$\frac{1}{R_T} = \frac{1}{R_1} + \frac{1}{R_2} + \cdots \qquad R_T = \frac{R_1R_2}{R_1+R_2}$$
+> where branches share one voltage.
+> Use for branches across the same two points.
+>
+> **Conductance**
+> $$G = \frac{1}{R} \qquad G_T = G_1 + G_2 + \cdots \text{ (parallel)}$$
+> where $G$ in siemens.
+> Use to simplify parallel calculations.
 
-| Compound | λmax / nm |
-|---|---|
-| buta-1,3-diene | 217 |
-| 2-methylbuta-1,3-diene | 220 |
-| but-3-en-2-one (conjugated enone) | 219 |
-| 2,3-dimethylbuta-1,3-diene | 226 |
-| 2,5-dimethylhexa-2,4-diene | 240 |
-| benzene | 254 (Bk P14-65 quotes 204 for the stronger band) |
-| cyclohexa-1,3-diene | 256 |
-| hexa-1,3,5-triene | 258 |
-| octa-1,3,5,7-tetraene | 290 |
-| vitamin A (ε 50 100) | 325 |
-| β-carotene (11 conjugated C=C, ε 138 000) | 455 (absorbs blue, looks orange) |
+> [!sec]- Ch 26 · Divider Circuits and Kirchhoff's Laws (3)
+> **Voltage divider**
+> $$E_n = E_T\,\frac{R_n}{R_T}$$
+> where $E_n$ voltage across $R_n$, $R_T$ total series resistance.
+> Use for unloaded series resistor chains.
+>
+> **Current divider**
+> $$I_n = I_T\,\frac{R_T}{R_n} \qquad I_1 = I_T\,\frac{R_2}{R_1+R_2}$$
+> where $R_T$ total parallel resistance.
+> Use to split a known total current between parallel branches.
+>
+> **Kirchhoff's laws**
+> $$\sum_{\text{loop}} E = 0 \qquad \sum_{\text{node}} I = 0$$
+> where signs follow a chosen direction.
+> Use to write equations for any circuit.
 
-**Woodward–Fieser (simplified form, as given in the book):** $\lambda_\text{max}\approx217+5\times(\text{alkyl groups on the diene})+30\text{ to }40\times(\text{extra conjugated C=C})$ nm. Example: 2,3-dimethylbutadiene 217 + 10 = 227 (observed 226). The book gives no homoannular/heteroannular parent values or other full Woodward–Fieser increments, so they are not listed here (Eq ch14).
+> [!sec]- Ch 27 · Series-parallel Combination Circuits (1)
+> **Reduction steps**
+> $$R_{s} = R_a + R_b \qquad R_{p} = \frac{R_aR_b}{R_a+R_b}$$
+> where groups are collapsed one at a time.
+> Use repeatedly until one equivalent resistance remains.
 
-## 7. p*K*a ladder (298 K, water)
+> [!sec]- Ch 28 · DC Metering Circuits (3)
+> **Voltmeter multiplier**
+> $$R_{mult} = \frac{E_{FS}}{I_{FSD}} - R_{coil}$$
+> where $E_{FS}$ full-scale voltage, $I_{FSD}$ movement full-scale current, $R_{coil}$ coil resistance.
+> Use to design a voltmeter range.
+>
+> **Ammeter shunt**
+> $$R_{shunt} = \frac{I_{FSD}R_{coil}}{I_{FS} - I_{FSD}}$$
+> where $I_{FS}$ desired full-scale current.
+> Use to design an ammeter range.
+>
+> **Wheatstone bridge balance**
+> $$\frac{R_1}{R_2} = \frac{R_3}{R_x} \;\Rightarrow\; R_x = \frac{R_2R_3}{R_1}$$
+> where the null detector reads zero.
+> Use to find an unknown resistance precisely.
 
-Smaller p*K*a = stronger acid. An acid is deprotonated by the conjugate base of any acid with a **higher** p*K*a. For bases, use the p*K*a of the conjugate acid: a higher value means a stronger base.
+> [!sec]- Ch 29 · Electrical Instrumentation Signals (3)
+> **4–20 mA scaling**
+> $$\% = \frac{I - 4}{16}\times100 \qquad I = 4 + 16\,\frac{\%}{100}$$
+> where $I$ loop current (mA).
+> Use to convert between loop current and percentage of range.
+>
+> **Strain gauge**
+> $$\frac{\Delta R}{R} = GF\cdot\varepsilon$$
+> where $GF$ gauge factor (≈ 2), $\varepsilon$ strain.
+> Use to find resistance change from strain.
+>
+> **pH electrode**
+> $$E \approx 59\text{ mV}\times(7 - \text{pH}) \text{ at } 25^\circ\text{C}$$
+> where $E$ electrode voltage.
+> Use to estimate probe output.
 
-| p*K*a | Acid (the H lost is in bold) | Conjugate base |
-|---|---|---|
-| 60 | alkane C**H**₄ | CH₃⁻ |
-| 44 | alkene H₂C=C**H**₂ | vinyl anion |
-| 36 | N**H**₃; (i-Pr)₂N**H** | NH₂⁻; LDA anion |
-| 30 | *N*,*N*-dialkylamide α-H | enolate |
-| 25 | alkyne HC≡C**H**; ester α-H; nitrile α-H | acetylide; enolates |
-| 19 (19.3) | ketone α-H, CH₃COC**H**₃ | enolate |
-| 18 | (CH₃)₃CO**H** | *tert*-butoxide |
-| 17 | aldehyde α-H | enolate |
-| 16 | CH₃CH₂O**H**, CH₃O**H** | alkoxide |
-| 15.74 | **H**₂O | HO⁻ |
-| 13 | diester CH₂(CO₂R)₂ α-H | enolate |
-| 11 | 3-keto ester α-H | enolate |
-| 10.8 | C₄H₉N**H**₃⁺ (alkylammonium) | C₄H₉NH₂ |
-| 10.3 | **H**CO₃⁻ | CO₃²⁻ |
-| 9.9 | C₆H₅O**H** (*K*a 1.28 × 10⁻¹⁰) | phenoxide |
-| 9.3 | N**H**₄⁺ (*K*a 5.6 × 10⁻¹⁰) | NH₃ |
-| 9.3 | **H**CN (*K*a 4.9 × 10⁻¹⁰) | CN⁻ |
-| 9 | 1,3-diketone α-H | enolate |
-| 6.4 | H₂O + CO₂ ("carbonic acid") | HCO₃⁻ |
-| 5.25 | pyridinium | pyridine |
-| 4.9 | CH₃CH₂COO**H** | propanoate |
-| 4.8 | CH₃COO**H** (*K*a 1.7 × 10⁻⁵) | ethanoate |
-| 4.6 | C₆H₅N**H**₃⁺ | phenylamine |
-| 4.2 | C₆H₅COO**H** | benzoate |
-| 3.8 | HCOO**H** | methanoate |
-| 2.9 | CH₂ClCOO**H** | chloroethanoate |
-| 2.1 | H₃PO₄ | H₂PO₄⁻ |
-| 1.3 | CHCl₂COO**H** | dichloroethanoate |
-| 0.7 | CCl₃COO**H** | trichloroethanoate |
-| −1.4 | HNO₃ | NO₃⁻ |
-| −7.0 | HCl | Cl⁻ |
-| "very large" *K*a | H₂SO₄ → HSO₄⁻ (HSO₄⁻ itself is p*K*a 2.0) | HSO₄⁻ |
+> [!sec]- Ch 30 · DC Network Analysis (4)
+> **Millman's theorem**
+> $$V = \frac{\sum E_n/R_n}{\sum 1/R_n}$$
+> where each branch has source $E_n$ in series with $R_n$.
+> Use for parallel source branches.
+>
+> **Thévenin and Norton**
+> $$I_L = \frac{E_{Th}}{R_{Th}+R_L} \qquad E_{Th} = I_N R_N \qquad R_N = R_{Th}$$
+> where $R_L$ load resistance.
+> Use to find load current for any load quickly.
+>
+> **Maximum power transfer**
+> $$P_{max} = \frac{E_{Th}^2}{4R_{Th}} \quad\text{when } R_L = R_{Th}$$
+> where $P_{max}$ largest load power.
+> Use to size a load for maximum power.
+>
+> **Delta to star**
+> $$R_a = \frac{R_{ab}R_{ac}}{R_{ab}+R_{bc}+R_{ca}}$$
+> where $R_a$ is the star arm at terminal a.
+> Use to simplify bridge networks.
 
-Rough guide by class: RCOOH ≈ 5 · phenol ≈ 10 · ROH 16–18 · RNH₃⁺ ≈ 10.6 · ArNH₃⁺ ≈ 4.6 · amide N not basic (Bk ch10, ch17, ch24). **Test:** RCOOH (4–5) fizzes with NaHCO₃ because carbonic acid is 6.4. Phenol (9.9) does not fizz.
+> [!sec]- Ch 31 · Batteries and Power Systems (3)
+> **Terminal voltage**
+> $$V = E - Ir$$
+> where $E$ open-circuit EMF, $I$ load current, $r$ internal resistance.
+> Use to find voltage under load.
+>
+> **Capacity and run time**
+> $$t \approx \frac{C_{Ah}}{I}$$
+> where $C_{Ah}$ capacity (A·h), $I$ current (A).
+> Use for a rough run-time estimate (less at high currents).
+>
+> **Stored energy**
+> $$W = V\times C_{Ah}$$
+> where $W$ in W·h.
+> Use to compare batteries.
 
-## 8. Average bond enthalpies (DB T4.6, 298 K, gas)
+> [!sec]- Ch 32 · Physics of Conductors and Insulators (3)
+> **Resistance from resistivity**
+> $$R = \frac{\rho L}{A}$$
+> where $\rho$ resistivity (Ω·m), $L$ length (m), $A$ area (m²).
+> Use to find wire resistance; 1 mm² = 10⁻⁶ m².
+>
+> **Temperature coefficient**
+> $$R_T = R_{ref}\left[1 + \alpha\,(T - T_{ref})\right]$$
+> where $\alpha$ per °C.
+> Use to correct resistance for temperature.
+>
+> **Breakdown voltage**
+> $$V_{bd} = E_{bd}\times d$$
+> where $E_{bd}$ dielectric strength (kV/mm), $d$ thickness (mm).
+> Use to estimate insulation limits.
 
-*E* in kJ mol⁻¹, length *L* in nm. "avg" is the mean value for organic compounds. Other entries are for the molecule named.
+> [!sec]- Ch 33 · Capacitors (5)
+> **Capacitance**
+> $$C = \frac{Q}{V}$$
+> where $Q$ charge (C), $V$ voltage (V).
+> Use to relate charge and voltage.
+>
+> **Capacitor current**
+> $$i = C\,\frac{dv}{dt}$$
+> where $dv/dt$ rate of change of voltage (V/s).
+> Use for current with a changing voltage.
+>
+> **Parallel-plate capacitance**
+> $$C = \frac{\varepsilon_0\varepsilon_r A}{d}$$
+> where $A$ plate area (m²), $d$ gap (m).
+> Use to see what sets capacitance.
+>
+> **Stored energy**
+> $$W = \tfrac12 CV^2$$
+> where $W$ energy (J).
+> Use for energy in a charged capacitor.
+>
+> **Series and parallel**
+> $$C_{par} = C_1 + C_2 \qquad \frac{1}{C_{ser}} = \frac{1}{C_1} + \frac{1}{C_2}$$
+> where combinations reverse the resistor rules.
+> Use to combine capacitors.
 
-| Bond | *E* | *L* | | Bond | *E* | *L* |
-|---|---|---|---|---|---|---|
-| C–H (avg) | 413 | 0.108 | | H–H | 435.9 | 0.074 |
-| C–H (CH₄) | 435 | 0.109 | | O–H (H₂O) | 464 | 0.096 |
-| C–C (avg) | 347 | 0.154 | | N–H (NH₃) | 391 | 0.101 |
-| C=C (avg) | 612 | 0.134 | | H–Cl | 432.0 | 0.127 |
-| C≡C (avg) | 838 | 0.120 | | H–Br | 366.3 | 0.141 |
-| C–O (avg) | 358 | 0.143 | | H–I | 298.3 | 0.161 |
-| C=O (aldehydes) | 736 | 0.122 | | Cl–Cl | 243.4 | 0.199 |
-| C=O (ketones) | 749 | 0.122 | | Br–Br | 192.9 | 0.228 |
-| C=O (CO₂) | 805 | 0.116 | | I–I | 151.2 | 0.267 |
-| C–N (avg) | 286 | 0.147 | | O=O | 498.3 | 0.121 |
-| C=N (avg) | 615 | 0.130 | | N≡N | 945.4 | 0.110 |
-| C≡N (avg) | 887 | 0.116 | | O–O (H₂O₂) | 144 | 0.148 |
-| C–F (avg) | 467 | 0.138 | | C–Cl (avg) | 346 | 0.177 |
-| C–Br (avg) | 290 | 0.194 | | C–I (avg) | 228 | 0.214 |
+> [!sec]- Ch 34 · Magnetism and Electromagnetism (3)
+> **Magnetic circuit**
+> $$\mathcal{F} = NI \qquad \Phi = \frac{\mathcal{F}}{\mathcal{R}} \qquad B = \frac{\Phi}{A} \qquad H = \frac{NI}{l}$$
+> where $N$ turns, $l$ path length (m), $A$ area (m²).
+> Use like Ohm's law for magnetic circuits.
+>
+> **Permeability**
+> $$\mu = \frac{B}{H} = \mu_0\mu_r$$
+> where $\mu_0 = 4\pi\times10^{-7}$ H/m.
+> Use to relate field intensity and flux density.
+>
+> **Faraday's law**
+> $$v = N\,\frac{d\Phi}{dt}$$
+> where $v$ induced voltage (V).
+> Use for induced voltage from changing flux.
 
-Weakest C–X bond is C–I, so iodoalkanes are hydrolysed fastest (see [[Trends]]). Mean bond enthalpies give only approximate Δ*H*, because the real value depends on the molecule.
+> [!sec]- Ch 35 · Inductors (4)
+> **Inductor voltage**
+> $$v = L\,\frac{di}{dt}$$
+> where $L$ inductance (H), $di/dt$ rate of change of current (A/s).
+> Use for the voltage across a coil.
+>
+> **Inductance of a coil**
+> $$L = \frac{N^2\mu A}{l}$$
+> where $N$ turns, $\mu$ permeability, $A$ area, $l$ length.
+> Use to see what sets inductance.
+>
+> **Stored energy**
+> $$W = \tfrac12 L I^2$$
+> where $W$ energy (J).
+> Use for energy in an inductor.
+>
+> **Series and parallel inductors**
+> $$L_{ser} = L_1 + L_2 \qquad \frac{1}{L_{par}} = \frac{1}{L_1} + \frac{1}{L_2}$$
+> where there is no mutual coupling.
+> Use to combine inductors.
 
-## 9. Reaction conditions to recall (OCR A-level)
+> [!sec]- Ch 36 · RC and L/R Time Constants (3)
+> **Time constants**
+> $$\tau_{RC} = RC \qquad \tau_{RL} = \frac{L}{R}$$
+> where $\tau$ seconds.
+> Use to find how fast a transient happens.
+>
+> **Universal time constant formula**
+> $$x(t) = x_{start} + (x_{final} - x_{start})\left(1 - e^{-t/\tau}\right)$$
+> where $x$ any voltage or current.
+> Use for any first-order RC or RL transient.
+>
+> **Solving for time**
+> $$t = \tau\,\ln\frac{x_{final} - x_{start}}{x_{final} - x(t)}$$
+> where the logarithm is natural.
+> Use to find when a value is reached.
 
-| # | Conversion | Reagent(s) | Conditions | Type |
-|---|---|---|---|---|
-| 1 | alkane → haloalkane | Cl₂ or Br₂ | UV light | radical substitution |
-| 2 | alkene → alkane | H₂ | Ni catalyst, ≈150 °C | addition (hydrogenation) |
-| 3 | alkene → alcohol | H₂O(g), steam | H₃PO₄ catalyst, ≈300 °C, 60–70 atm | electrophilic addition (hydration) |
-| 4 | alkene → (di)haloalkane | Br₂, or HBr / HCl | room temperature (Br₂ decolourised = test for C=C) | electrophilic addition |
-| 5 | haloalkane → alcohol | NaOH(aq) | heat under reflux | nucleophilic substitution (hydrolysis) |
-| 6 | haloalkane hydrolysis rates | AgNO₃(aq) + ethanol | water bath ≈50 °C; AgCl white, AgBr cream, AgI yellow | nucleophilic substitution |
-| 7 | haloalkane → nitrile (+1 C) | KCN or NaCN | ethanol, heat under reflux | nucleophilic substitution |
-| 8 | haloalkane → amine | excess NH₃ | in ethanol, heat (sealed tube) | nucleophilic substitution |
-| 9 | 1° alcohol → aldehyde | K₂Cr₂O₇ / dil. H₂SO₄ | heat, **distil** the product off as it forms; orange → green | oxidation |
-| 10 | 1° alcohol → carboxylic acid; 2° → ketone | K₂Cr₂O₇ / dil. H₂SO₄ (excess for the acid) | heat under **reflux** (3° alcohols are not oxidised) | oxidation |
-| 11 | alcohol → alkene | conc. H₂SO₄ or conc. H₃PO₄ | heat | elimination (dehydration) |
-| 12 | alcohol → bromoalkane | NaBr + conc. H₂SO₄ (makes HBr in situ) | heat under reflux | substitution |
-| 13 | aldehyde/ketone → alcohol | NaBH₄ | aqueous or methanol solution, room temperature, then acidify | nucleophilic addition (reduction) |
-| 14 | aldehyde/ketone → hydroxynitrile (+1 C) | NaCN(aq) + H₂SO₄(aq) (HCN in situ) | room temperature | nucleophilic addition |
-| 15 | carboxylic acid + alcohol → ester | conc. H₂SO₄ catalyst | heat under reflux (reversible) | esterification |
-| 16 | ester → acid + alcohol, or carboxylate | dil. HCl/H₂SO₄, **or** NaOH(aq) | heat under reflux (acid: reversible; alkali: goes to completion) | hydrolysis |
-| 17 | nitrile → carboxylic acid / amine | dil. HCl(aq) / H₂ + Ni (or LiAlH₄) | reflux / heat with catalyst | hydrolysis / reduction |
-| 18 | benzene → nitrobenzene | conc. HNO₃ + conc. H₂SO₄ (makes NO₂⁺) | ≤ 50–55 °C (avoids dinitration) | electrophilic substitution |
-| 19 | benzene → halo-, alkyl- or acylbenzene | Br₂ / Cl₂ or RCl or RCOCl + halogen carrier (FeBr₃, AlCl₃) | room temperature, anhydrous. Phenol + Br₂(aq) needs **no** carrier → 2,4,6-tribromophenol (white precipitate) | electrophilic substitution |
-| 20 | nitrobenzene → phenylamine | Sn + conc. HCl, then NaOH(aq) | heat under reflux | reduction |
+## 🤖 Robotics
 
-Also: acyl chloride + alcohol / phenol / NH₃ / amine reacts at **room temperature** (ester or amide, + HCl), while acid anhydrides need warming (Eq ch21). Tests: 2,4-DNP gives an orange precipitate with C=O. Tollens' reagent (warm) gives a silver mirror with aldehydes only. Conditions are cross-checked with [[Reagents]].
+> [!sec]- Ch 37 · Preview (1)
+> **Joint freedoms**
+> $$f_R = f_P = f_H = 1,\quad f_C = f_U = 2,\quad f_S = 3$$
+> where R revolute, P prismatic, H helical, C cylindrical, U universal, S spherical.
+> Use in Grübler's formula.
+
+> [!sec]- Ch 38 · Configuration Space (2)
+> **Grübler's formula**
+> $$\text{dof} = m(N - 1 - J) + \sum_{i=1}^{J} f_i$$
+> where $m=3$ planar, 6 spatial; N links incl. ground; J joints.
+> Use for mechanism mobility.
+>
+> **Pfaffian constraint**
+> $$A(\theta)\,\dot\theta = 0$$
+> where $A$ constraint matrix.
+> Use for velocity constraints.
+
+> [!sec]- Ch 39 · Rigid-Body Motions (5)
+> **Rotation matrix properties**
+> $$R^TR = I,\quad \det R = 1,\quad R^{-1} = R^T$$
+> where $R \in SO(3)$.
+> Use to check and invert orientations.
+>
+> **Rodrigues' formula**
+> $$e^{[\hat\omega]\theta} = I + \sin\theta[\hat\omega] + (1-\cos\theta)[\hat\omega]^2$$
+> where $\hat\omega$ unit axis.
+> Use to build rotations from axis-angle.
+>
+> **Transform inverse**
+> $$T = \begin{bmatrix}R&p\\0&1\end{bmatrix},\quad T^{-1} = \begin{bmatrix}R^T&-R^Tp\\0&1\end{bmatrix}$$
+> where $T \in SE(3)$.
+> Use to change reference frames.
+>
+> **Twist adjoint**
+> $$\mathcal V_a = [\mathrm{Ad}_{T_{ab}}]\mathcal V_b,\quad [\mathrm{Ad}_T] = \begin{bmatrix}R&0\\ [p]R & R\end{bmatrix}$$
+> where $[p]$ skew matrix of p.
+> Use to change twist frames.
+>
+> **Power**
+> $$P = \mathcal V^T\mathcal F$$
+> where twist and wrench in the same frame.
+> Use for statics and wrench transforms.
+
+> [!sec]- Ch 40 · Forward Kinematics (4)
+> **Space PoE**
+> $$T(\theta) = e^{[\mathcal S_1]\theta_1}e^{[\mathcal S_2]\theta_2}\cdots e^{[\mathcal S_n]\theta_n}M$$
+> where $\mathcal S_i$ in space frame at home.
+> Use for FK.
+>
+> **Body PoE**
+> $$T(\theta) = M e^{[\mathcal B_1]\theta_1}\cdots e^{[\mathcal B_n]\theta_n}$$
+> where $\mathcal B_i = [\mathrm{Ad}_{M^{-1}}]\mathcal S_i$.
+> Use for FK in end-effector frame.
+>
+> **Revolute screw axis**
+> $$\mathcal S = \begin{bmatrix}\omega\\ -\omega\times q\end{bmatrix}$$
+> where $q$ point on axis.
+> Use to build PoE.
+>
+> **Planar 2R**
+> $$x = L_1c_1 + L_2c_{12},\quad y = L_1s_1 + L_2s_{12}$$
+> where $c_{12} = \cos(\theta_1+\theta_2)$.
+> Use for quick FK.
+
+> [!sec]- Ch 41 · Velocity Kinematics and Statics (4)
+> **Velocity kinematics**
+> $$\mathcal V = J(\theta)\dot\theta$$
+> where $J$ is 6×n.
+> Use for end-effector velocity.
+>
+> **Statics**
+> $$\tau = J^T(\theta)\mathcal F$$
+> where $\mathcal F$ end-effector wrench.
+> Use for force control and payload torques.
+>
+> **Planar 2R Jacobian**
+> $$J = \begin{bmatrix}-L_1s_1 - L_2s_{12} & -L_2s_{12}\\ L_1c_1 + L_2c_{12} & L_2c_{12}\end{bmatrix},\quad \det J = L_1L_2 s_2$$
+> where tip position only.
+> Use for 2R arms.
+>
+> **Manipulability**
+> $$\mu_1 = \sqrt{\frac{\lambda_{max}}{\lambda_{min}}},\quad \mu_3 = \sqrt{\det(JJ^T)}$$
+> where eigenvalues of $JJ^T$.
+> Use to rate configurations.
+
+> [!sec]- Ch 42 · Inverse Kinematics (3)
+> **2R inverse kinematics**
+> $$\cos\theta_2 = \frac{x^2+y^2-L_1^2-L_2^2}{2L_1L_2},\quad \theta_1 = \text{atan2}(y,x) - \text{atan2}(L_2s_2, L_1+L_2c_2)$$
+> where two signs of $\theta_2$.
+> Use for planar arms.
+>
+> **Newton–Raphson**
+> $$\theta^{k+1} = \theta^k + J^\dagger(\theta^k)\mathcal V_b$$
+> where $[\mathcal V_b] = \log(T_{sb}^{-1}T_{sd})$.
+> Use for numerical IK.
+>
+> **Pseudoinverse**
+> $$J^\dagger = J^T(JJ^T)^{-1}$$
+> where J has full row rank.
+> Use for redundant robots.
+
+> [!sec]- Ch 43 · Kinematics of Closed Chains (2)
+> **Stewart platform leg length**
+> $$l_i = \left\| p + R\,b_i - a_i \right\|$$
+> where $a_i$ base point, $b_i$ platform point.
+> Use for parallel IK.
+>
+> **Parallel statics**
+> $$\mathcal F = J^{-T}\tau$$
+> where $\tau$ leg forces.
+> Use for platform loads.
+
+> [!sec]- Ch 44 · Dynamics of Open Chains (4)
+> **Euler–Lagrange**
+> $$\tau_i = \frac{d}{dt}\frac{\partial\mathcal L}{\partial\dot\theta_i} - \frac{\partial\mathcal L}{\partial\theta_i}$$
+> where $\mathcal L = K - P$.
+> Use to derive equations of motion.
+>
+> **Robot dynamics**
+> $$\tau = M(\theta)\ddot\theta + c(\theta,\dot\theta) + g(\theta)$$
+> where $M$ mass matrix.
+> Use for control and simulation.
+>
+> **Euler's rotation equation**
+> $$m = \mathcal I\dot\omega + \omega\times\mathcal I\omega$$
+> where body frame at CoM.
+> Use for single rigid bodies.
+>
+> **Gearing**
+> $$\tau_{out} = G\tau_m,\quad \omega_{out} = \omega_m/G,\quad I_{refl} = G^2I_{rotor}$$
+> where $G$ gear ratio.
+> Use for actuator sizing.
+
+> [!sec]- Ch 45 · Trajectory Generation (3)
+> **Cubic time scaling**
+> $$s(t) = 3\left(\frac{t}{T}\right)^2 - 2\left(\frac{t}{T}\right)^3,\quad \dot s_{max} = \frac{3}{2T},\quad \ddot s_{max} = \frac{6}{T^2}$$
+> where rest to rest.
+> Use for simple point-to-point moves.
+>
+> **Quintic time scaling**
+> $$s(t) = 10\tau^3 - 15\tau^4 + 6\tau^5,\quad \tau = t/T$$
+> where zero end velocity and acceleration.
+> Use for smooth moves.
+>
+> **Trapezoidal profile**
+> $$T = \frac{a + v^2}{va}$$
+> where s from 0 to 1, requires $v^2/a \le 1$.
+> Use for industrial motion.
+
+> [!sec]- Ch 46 · Motion Planning (2)
+> **A* evaluation**
+> $$f(n) = g(n) + h(n)$$
+> where $h$ admissible heuristic.
+> Use for optimal graph search.
+>
+> **Potential field**
+> $$P(q) = P_{att}(q) + P_{rep}(q),\quad \dot q = -\nabla P(q)$$
+> where $P_{att} = \tfrac12 k\|q-q_{goal}\|^2$.
+> Use for reactive planning.
+
+> [!sec]- Ch 47 · Robot Control (5)
+> **Second-order error dynamics**
+> $$\ddot\theta_e + K_d\dot\theta_e + K_p\theta_e = 0,\quad \omega_n = \sqrt{K_p},\quad \zeta = \frac{K_d}{2\sqrt{K_p}}$$
+> where unit inertia.
+> Use to choose gains.
+>
+> **Overshoot and settling**
+> $$M_p = e^{-\pi\zeta/\sqrt{1-\zeta^2}},\quad t_s \approx \frac{4}{\zeta\omega_n}$$
+> where underdamped.
+> Use to meet specs.
+>
+> **PID**
+> $$\tau = K_p\theta_e + K_i\int\theta_e\,dt + K_d\dot\theta_e$$
+> where joint error.
+> Use for joint control.
+>
+> **Computed torque**
+> $$\tau = \hat M(\theta)\left(\ddot\theta_d + K_p\theta_e + K_d\dot\theta_e\right) + \hat h(\theta,\dot\theta)$$
+> where model estimates.
+> Use for high-performance tracking.
+>
+> **Impedance**
+> $$M\ddot x + B\dot x + Kx = f_{ext}$$
+> where virtual parameters.
+> Use for safe contact.
+
+> [!sec]- Ch 48 · Grasping and Manipulation (2)
+> **Coulomb friction**
+> $$|f_t| \le \mu f_n$$
+> where sliding at equality.
+> Use for contact forces.
+>
+> **Friction cone half-angle**
+> $$\alpha = \tan^{-1}\mu$$
+> where $\mu$ friction coefficient.
+> Use to sketch cones.
+
+> [!sec]- Ch 49 · Wheeled Mobile Robots (3)
+> **Unicycle**
+> $$\dot x = v\cos\phi,\quad \dot y = v\sin\phi,\quad \dot\phi = \omega$$
+> where $v$ forward speed.
+> Use for nonholonomic robots.
+>
+> **Differential drive**
+> $$v = \frac{r}{2}(u_R + u_L),\quad \omega = \frac{r}{2d}(u_R - u_L)$$
+> where $u$ wheel angular speeds, $2d$ wheel separation.
+> Use for diff-drive bases.
+>
+> **Odometry increment**
+> $$\Delta s = \frac r2(\Delta\theta_R + \Delta\theta_L),\quad \Delta\phi = \frac{r}{2d}(\Delta\theta_R - \Delta\theta_L)$$
+> where encoder increments.
+> Use for dead reckoning.
+
+## 📐 CAD
+
+> [!sec]- Ch 56 · Stepped Pulley (1)
+> **Belt speed ratio**
+> $$\frac{N_2}{N_1} = \frac{D_1}{D_2}$$
+> where $N$ speed (rpm), $D$ pitch diameter.
+> Use to choose pulley steps.
+
+> [!sec]- Ch 57 · Hexagonal Bolt (1)
+> **Hexagon across corners**
+> $$AC = \frac{AF}{\cos 30^\circ} = 1.155\,AF$$
+> where $AF$ across flats.
+> Use for hex sizes.
+
+> [!sec]- Ch 64 · Helical Compression Spring (2)
+> **Helical spring stiffness**
+> $$k = \frac{Gd^4}{8D^3n}$$
+> where $d$ wire diameter, $D$ mean coil diameter, $n$ active coils, $G$ shear modulus.
+> Use to size springs.
+>
+> **Spring index**
+> $$C = \frac{D}{d}$$
+> where usually 4–12.
+> Use to check manufacturability.
 
 > [!pagefoot]
 > [[Look Up|← Back to Look Up]] [[00 Home|⌂ Home]]

@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Explore", 
 # History Timeline
 
 > [!lede]
-> Two hundred years of organic chemistry, each step linked to the chapter where you learn it.
+> From Watt's steam engine to SOLIDWORKS: the milestones behind the five fields, each linked to the chapter where you learn it.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }

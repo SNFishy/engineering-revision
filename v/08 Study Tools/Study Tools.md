@@ -19,25 +19,25 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 ## Question banks
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/cards", {"items": [["Question Bank", "❓", "341 exam questions, typed + auto-marked"], ["Chapter Questions", "📝", "1,956 book problems, auto-marked"], ["Mechanism Why Questions", "🧠", "159 explain-why, auto-marked"], ["Synthesis Problems", "🧪", "500 multi-step routes"], ["Spectroscopy Problems", "📈", "500 structures from spectra"], ["Daily 10", "🌟", "10 questions a day"]]})
+await dv.view("_Scripts/cards", {"items": [["Question Bank", "❓", "Thousands of exam questions, typed + auto-marked"], ["Chapter Questions", "📝", "Worked problems for every chapter"], ["Daily 10", "🌟", "10 questions a day"], ["Glossary Quiz", "🔤", "Definition → term"]]})
 ```
 
 ## Trainers
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/cards", {"items": [["Mechanism Drills", "🎯", "Curly-arrow practice"], ["Mechanism Player", "▶️", "Watch step by step"], ["Arrow Error Spotter", "🔍", "Spot the wrong arrow"], ["Predict the Product", "🔮", "Reagents → product"], ["Synthesis Puzzles", "🧩", "Complete the route"], ["Stereo Trainer", "🪞", "R/S, E/Z, chirality"], ["Spectroscopy Trainer", "📈", "Unknowns from spectra"], ["Chemical Tests", "🧫", "Unknowns from tests"], ["Glossary Quiz", "🔤", "Definition → term"]]})
+await dv.view("_Scripts/cards", {"items": [["All Trainers", "🎯", "197 generators, endless questions"], ["Spaced Review", "🧠", "Flashcards on a spaced schedule"], ["Mock Exams", "⏱️", "Timed, auto-marked"], ["Redo Mistakes", "🔁", "Everything you got wrong"]]})
 ```
 
 ## University level
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/cards", {"items": [["University Papers", "🎓", "36 papers + model answers"], ["Pericyclic Reactions", "🔄", "Frontier orbitals + practice"], ["University Sources", "🎓", "MIT, NC State, LibreTexts"]]})
+await dv.view("_Scripts/cards", {"items": [["University Papers", "🎓", "15 papers + model answers"], ["Mini Papers", "⏱️", "20 papers · 30 min, 30 marks"], ["Sources", "📚", "The five textbooks"]]})
 ```
 
 ## Look up
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/cards", {"items": [["Spec Checklist", "✅", "OCR spec + book, red/yellow/green"], ["Molecule Index", "🧊", "Every molecule A–Z, with 3D"], ["Compare Tables", "⚖️", "Side-by-side"], ["Reaction Map", "🗺️", "All reactions linked"], ["Reagents", "🧪", "What each one does"], ["Named Reactions", "🏷️", "86 reactions A–Z"], ["Trends", "📐", "Trends explained"], ["Practicals", "⚗️", "Organic techniques"], ["Required Practicals", "🧫", "PAG 1–12"], ["Spectra Library", "📈", "IR, NMR, MS spectra"], ["Formula and Data Sheet", "📋", "Formulae and data"], ["Command Words", "📝", "What each one asks"], ["Data Book Home", "📊", "Nuffield tables"]]})
+await dv.view("_Scripts/cards", {"items": [["Spec Checklist", "✅", "Course spec + book spec"], ["Formula and Data Sheet", "📋", "Every formula"], ["Data Book Home", "📊", "Constants and materials"], ["Compare Tables", "⚖️", "Side-by-side"], ["Command Words", "📝", "What each one asks"], ["Units and Conversions", "📏", "SI and imperial"]]})
 ```
 
 ## Progress

@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Look Up", 
 # Search
 
 > [!lede]
-> Find any chapter, reagent, molecule, mechanism, definition, Data Book table or page.
+> Find any chapter, definition, formula, trainer, Data Book table or page.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
