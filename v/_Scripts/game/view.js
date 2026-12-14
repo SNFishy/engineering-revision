@@ -8,11 +8,11 @@ const GM_TITLES = [[0, "Apprentice"], [5, "Lab Technician"], [10, "Synthetic Che
 const GM_PRESTIGE = new Set(["time", "focus", "days", "qbank", "drills", "errors", "stereo", "predict", "synth", "recall", "papers", "daily", "perfect", "quests", "srs", "drawmech", "mocks"]);
 const GM_QUESTS = [
   ["qb30", "❓", "Answer 30 Question Bank questions", w => w.cnt("qbank"), 30], ["dy5", "🌟", "Finish 5 Daily 10s", w => w.daily, 5], ["dr40", "🎯", "Answer 40 trainer questions", w => w.cnt("trainer"), 40],
-  ["fo180", "⏱️", "Focus for 3 hours", w => w.focus, 180], ["pa1", "📝", "Sit a timed paper", w => w.cnt("paper"), 1], ["sx25", "🪞", "Get 25 stereo answers right", w => w.ok("stereo"), 25],
-  ["sy10", "🧩", "Solve 10 synthesis puzzles", w => w.ok("synth"), 10], ["pp15", "🔮", "Predict 15 products correctly", w => w.ok("predict"), 15], ["gl20", "🔤", "Get 20 glossary terms right", w => w.ok("glossary"), 20],
-  ["er20", "🔍", "Judge 20 arrow-error steps correctly", w => w.ok("errors"), 20], ["d5", "📆", "Study on 5 different days", w => w.days, 5], ["sp20", "✅", "Rate 20 spec points", w => w.spec, 20],
-  ["ct8", "🧫", "Identify 8 unknowns from tests", w => w.ok("tests"), 8], ["rc15", "🧠", "Answer 15 recall checks", w => w.cnt("recall"), 15],
-  ["sr30", "🔁", "Review 30 spaced-review cards", w => w.cnt("srs"), 30], ["dm15", "✍️", "Answer 15 trainer questions in a row", w => w.cnt("trainer"), 15], ["mk1", "⏱️", "Sit a mock exam", w => w.cnt("mock"), 1]];
+  ["fo180", "⏱️", "Focus for 3 hours", w => w.focus, 180], ["pa1", "📝", "Sit a timed paper", w => w.cnt("paper"), 1], ["tr25", "🎯", "Get 25 trainer answers right", w => w.ok("trainer"), 25],
+  ["mp1", "⏱️", "Sit a mini paper", w => w.cnt("mini"), 1], ["qf15", "📝", "Mark 15 practice questions", w => w.cnt("qflip"), 15], ["gl20", "🔤", "Get 20 glossary terms right", w => w.ok("glossary"), 20],
+  ["qb20", "❓", "Get 20 Question Bank answers right", w => w.ok("qbank"), 20], ["d5", "📆", "Study on 5 different days", w => w.days, 5], ["sp20", "✅", "Rate 20 spec points", w => w.spec, 20],
+  ["tr60", "🎯", "Answer 60 trainer questions", w => w.cnt("trainer"), 60], ["rc15", "🧠", "Answer 15 recall checks", w => w.cnt("recall"), 15],
+  ["sr30", "🔁", "Review 30 spaced-review cards", w => w.cnt("srs"), 30], ["dm15", "✍️", "Answer 15 trainer questions", w => w.cnt("trainer"), 15], ["mk1", "⏱️", "Sit a mock exam", w => w.cnt("mock"), 1]];
 const gmEsc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const gmNum = s => { const t = String(s == null ? "" : s).trim(), f = t.match(/^(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)/); if (f) return 100 * f[1] / f[2]; const p = t.match(/^(\d+(?:\.\d+)?)\s*%?$/); return p ? Number(p[1]) : null; };
 const gmYMD = t => { const d = new Date(t); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
@@ -80,17 +80,17 @@ async function gmCompute() {
   // tiered badges (value minus prestige base)
   const raw = [["time", "⏳", "Time studied", hours, [1, 5, 15, 40, 100], "h", "Time"], ["focus", "⏱️", "Focus sessions", V.focus.length, [1, 10, 30, 75, 150], "", "Time"],
     ["streak", "🔥", "Best study streak", best, [3, 7, 14, 30, 60], " days", "Time"], ["days", "📆", "Days studied", dayset.size, [5, 20, 50, 100, 200], " days", "Time"],
-    ["mastery", "👑", "Chapters at gold or better", CH.filter(c => c.met >= 3).length, [1, 5, 10, 20, 31], "", "Chapters"],
+    ["mastery", "👑", "Chapters at gold or better", CH.filter(c => c.met >= 3).length, [1, 10, 25, 50, 78], "", "Chapters"],
     ["qbank", "❓", "Question Bank answers", cnt("qbank"), [25, 75, 150, 250, 400], "", "Skills"], ["drills", "🎯", "Trainer questions answered", Math.max(cnt("trainer"), vals(V["drill-results"]).reduce((s, r) => s + (r.n || 0), 0)), [25, 100, 300, 600, 1000], "", "Skills"],
-    ["errors", "🔍", "Arrow errors judged right", okc("errors"), [10, 50, 150, 400, 800], "", "Skills"], ["stereo", "🪞", "Stereo answers right", okc("stereo"), [10, 50, 150, 300, 600], "", "Skills"],
-    ["spectro", "📈", "Spectroscopy unknowns tried", Object.keys(V["spectro-results"]).length, [3, 10, 25, 50, 73], "", "Skills"], ["tests", "🧫", "Chemical tests solved", vals(V["tests-results"]).filter(r => r.ok).length, [3, 10, 25, 40, 49], "", "Skills"],
+    ["errors", "🎯", "Trainer answers right", okc("trainer"), [10, 50, 150, 400, 800], "", "Skills"], ["stereo", "📝", "Practice questions marked", cnt("qflip"), [10, 50, 150, 300, 600], "", "Skills"],
+    ["spectro", "⏱️", "Mini papers sat", cnt("mini"), [1, 5, 10, 15, 20], "", "Exams"], ["tests", "❓", "Question Bank answers right", okc("qbank"), [10, 50, 150, 300, 600], "", "Skills"],
     ["glossary", "🔤", "Glossary terms known", vals(V["glossary-results"]).filter(r => r.last_s === 1).length, [25, 100, 300, 600, 1000], "", "Skills"],
-    ["predict", "🔮", "Products predicted", okc("predict"), [5, 25, 75, 150, 300], "", "Skills"], ["synth", "🧩", "Synthesis routes solved", okc("synth"), [5, 20, 50, 100, 200], "", "Skills"],
+    
     ["cards", "🃏", "Flashcards learned", learned, [50, 250, 750, 1500, 3000], "", "Skills"], ["recall", "🧠", "Recall checks answered", recallN, [10, 50, 150, 300, 600], "", "Skills"],
     ["srs", "🔁", "Spaced reviews done", cnt("srs"), [25, 100, 300, 700, 1500], "", "Skills"], ["drawmech", "✍️", "Flashcards reviewed", cnt("srs"), [10, 50, 150, 400, 800], "", "Skills"],
     ["mocks", "⏱️", "Mock exams sat", cnt("mock"), [1, 3, 8, 15, 30], "", "Exams"], ["papers", "📝", "Papers sat", paperEntries.length, [1, 3, 8, 15, 25], "", "Exams"], ["paperbest", "🏆", "Best paper score", papersBest, [40, 55, 70, 80, 90], "%", "Exams"],
     ["daily", "🌟", "Daily 10s completed", dailyDone.length, [1, 7, 20, 50, 100], "", "Exams"], ["perfect", "💯", "Perfect Daily 10s", perfect, [1, 3, 10, 25, 50], "", "Exams"],
-    ["spec", "✅", "Spec points rated green", specGreen, [10, 40, 80, 120, specAll], "", "Exams"], ["teach", "🗣️", "Teach-backs written", Object.keys(V.teachback).length, [1, 5, 10, 20, 31], "", "Exams"],
+    ["spec", "✅", "Spec points rated green", specGreen, [10, 40, 80, 120, specAll], "", "Exams"], ["teach", "🗣️", "Teach-backs written", Object.keys(V.teachback).length, [1, 5, 15, 40, 78], "", "Exams"],
     ["quests", "🗺️", "Quest weeks completed", questWeeks, [1, 4, 10, 20, 40], "", "Quests"], ["seasons", "🎄", "Seasonal challenges won", seasonsWon, [1, 3, 6, 9, 12], "", "Quests"]];
   const B = raw.map(([key, icon, name, v0, th, unit, group]) => { const pr = PR[key] || { n: 0, base: 0 }; const v = Math.max(0, v0 - pr.base); const tier = th.filter(x => v >= x).length;
     return { key, icon, name, v, total: v0, th, unit, group, tier, next: th[tier], stars: pr.n, canPrestige: GM_PRESTIGE.has(key) && tier === 5 }; });
