@@ -20,9 +20,9 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 43 · Kinematics of Closed Chains · Trainers
 
 > [!lede]
-> Trainers for chapter 43: endless, freshly generated questions with worked answers.
+> 40 trainers for chapter 43, in four sets of ten: recall, exam practice, calculate and apply, understand. Each round is auto-marked and you can always mark it yourself.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/etrain", {"chapter": 43, "ids": ["r-grubler", "r-dofquiz"]})
+await dv.view("_Scripts/ctrain", {"chapter": 43, "ids": ["r-grubler", "r-dofquiz"]})
 ```

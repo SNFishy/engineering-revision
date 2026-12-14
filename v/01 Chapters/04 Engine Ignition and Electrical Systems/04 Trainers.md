@@ -20,9 +20,9 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 4 · Engine Ignition and Electrical Systems · Trainers
 
 > [!lede]
-> Trainers for chapter 4: endless, freshly generated questions with worked answers.
+> 40 trainers for chapter 4, in four sets of ten: recall, exam practice, calculate and apply, understand. Each round is auto-marked and you can always mark it yourself.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/etrain", {"chapter": 4, "ids": ["m-sparks", "e-ohm", "e-transformer"]})
+await dv.view("_Scripts/ctrain", {"chapter": 4, "ids": ["m-sparks", "e-ohm", "e-transformer"]})
 ```

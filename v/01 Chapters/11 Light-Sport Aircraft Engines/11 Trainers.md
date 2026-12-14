@@ -20,9 +20,9 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 11 · Light-Sport Aircraft Engines · Trainers
 
 > [!lede]
-> Trainers for chapter 11: endless, freshly generated questions with worked answers.
+> 40 trainers for chapter 11, in four sets of ten: recall, exam practice, calculate and apply, understand. Each round is auto-marked and you can always mark it yourself.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/etrain", {"chapter": 11, "ids": ["m-cg", "m-wingload", "m-otto", "m-displacement", "m-energy"]})
+await dv.view("_Scripts/ctrain", {"chapter": 11, "ids": ["m-cg", "m-wingload", "m-otto", "m-displacement", "m-energy"]})
 ```

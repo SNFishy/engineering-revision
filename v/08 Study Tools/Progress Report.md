@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Progress",
 # Weekly Progress Report
 
 > [!lede]
-> What you did this week compared with last week, across flashcards, papers, questions, drills and every trainer
+> What you did this week compared with last week, across flashcards, papers, questions and every trainer
 
 > [!about]- How this page works
 > It is worked out each time you open it, and a daily snapshot is saved so it can show trends over time. Open it on a Sunday to plan the week.

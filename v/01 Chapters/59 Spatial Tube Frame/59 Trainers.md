@@ -20,9 +20,9 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 59 · Spatial Tube Frame · Trainers
 
 > [!lede]
-> Trainers for chapter 59: endless, freshly generated questions with worked answers.
+> 40 trainers for chapter 59, in four sets of ten: recall, exam practice, calculate and apply, understand. Each round is auto-marked and you can always mark it yourself.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/etrain", {"chapter": 59, "ids": ["k-modeltype", "k-intentquiz"]})
+await dv.view("_Scripts/ctrain", {"chapter": 59, "ids": ["k-modeltype", "k-intentquiz"]})
 ```

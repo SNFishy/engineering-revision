@@ -405,12 +405,36 @@ def eqns_page(n):
 
 def trainers_page(n, tids):
     c = BYN[n]
-    parts = [ch_head(n, "Trainers", "trainers", " · Trainers", f"Trainers for chapter {n}: endless, freshly generated questions with worked answers.", tags_extra=["oc/trainers"])]
-    if tids:
-        parts.append(dvjs("etrain", {"chapter": n, "ids": tids}))
-    else:
-        parts.append(callout("info", "No trainers for this chapter yet", "Try the [[Trainers]] page, the chapter [[" + nn(n) + " Flashcards|flashcards]] or [[" + nn(n) + " Practice Questions|practice questions]]."))
+    parts = [ch_head(n, "Trainers", "trainers", " · Trainers", f"40 trainers for chapter {n}, in four sets of ten: recall, exam practice, calculate and apply, understand. Each round is auto-marked and you can always mark it yourself.", tags_extra=["oc/trainers"])]
+    parts.append(dvjs("ctrain", {"chapter": n, "ids": tids}))
     write(f"{c['folder']}/{nn(n)} Trainers.md", "\n\n".join(parts) + "\n")
+
+def ct_data(n, defs, eqs):
+    """_Data/ct/NN.json: everything the 40 chapter trainers (ctrain view) draw on."""
+    cards = [[a, b, g] for g, cs in cards_for(n) for a, b in cs]
+    body = csec(n, "simple")
+    notes, mistakes, oneline = [], [], ""
+    m = re.search(r"> \[!oneline\][^\n]*\n> (.+)", body)
+    if m:
+        oneline = strip_md(m.group(1))
+    for m in re.finditer(r"^## (.+?)\n(.*?)(?=^## |^> \[!mistake|\Z)", body, re.S | re.M):
+        bl = [re.sub(r"\[\[[^\]|]*\|([^\]]*)\]\]", r"\1", l[2:]).replace("**", "").strip() for l in m.group(2).splitlines() if l.startswith("- ")]
+        bl = [re.sub(r"\[\[([^\]]*)\]\]", r"\1", b) for b in bl if b]
+        if bl:
+            notes.append({"h": re.sub(r"\s*\(.*?\)\s*$", "", m.group(1).strip()), "b": bl})
+    m = re.search(r"> \[!mistake\][^\n]*\n((?:>.*\n?)+)", body)
+    if m:
+        mistakes = [strip_md(l[4:]) for l in m.group(1).splitlines() if l.startswith("> - ")]
+    eq = []
+    for name, b in eqs:
+        tex = re.search(r"\$\$(.+?)\$\$", b, re.S)
+        where = re.search(r"^where (.+)$", b, re.M)
+        use = re.search(r"^Use (.+)$", b, re.M)
+        syms = re.findall(r"\$([^$]+)\$\s+([^,.$;]{3,60})", where.group(1)) if where else []
+        eq.append({"n": name, "tex": tex.group(1).strip() if tex else "", "use": ("Use " + use.group(1)) if use else "", "syms": [[a, b.strip()] for a, b in syms]})
+    gen = [{"q": g["q"], "num": g.get("num"), "unit": g.get("unit", ""), "ans": g["ans"], "ex": g.get("ex", ""), "choices": g.get("choices"), "t": g["name"]} for g in GEN if g.get("chapter") == n]
+    write(f"_Data/ct/{nn(n)}.json", {"n": n, "title": BYN[n]["title"], "field": BYN[n]["field"], "cards": cards, "defs": [[a, b if len(b) < 300 else b[:297] + "…"] for a, b in defs],
+                                     "eqns": eq, "notes": notes, "mistakes": mistakes, "oneline": oneline, "gen": gen})
 
 # ---------------------------------------------------------------- exam papers (per chapter, built from the question bank)
 def chapter_paper(n, qb):
@@ -521,11 +545,12 @@ def hubs(stats):
     # Trainers
     s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site", "oc-hub"], tags=["oc/hub"]), site("Trainers"), back([["00 Home", "⌂ Home"], [None, "Trainers"]]),
         "> [!subnav]\n> " + TRAINERS_SUB("Overview"), "# Trainers",
-        "> [!lede]\n> Every trainer and question bank in one place. Written answers are typed and auto-marked: you can always change the mark or mark it yourself.",
+        "> [!lede]\n> Every trainer and question bank in one place. Each chapter has 40 trainers in four sets of ten: recall, exam practice, calculate and apply, and understand. Written answers are auto-marked and you can always mark them yourself.",
         dvjs("game", {"strip": True}),
+        "## Chapter trainers · 40 per chapter", dvjs("ctrain", {"hub": True}),
         "## Review", cards([["Spaced Review", "🧠", "Flashcards and misses, spaced"], ["Mock Exams", "⏱️", "Timed, auto-marked, grade estimate"], ["Redo Mistakes", "🔁", "Everything you got wrong, spaced out"], ["Daily 10", "🌟", "10 questions a day"]]),
         "## Question banks", cards([["Question Bank", "❓", f"{q:,} exam questions, typed + auto-marked"], ["Chapter Questions", "📝", f"{ng:,} worked problems, auto-marked"], ["Glossary Quiz", "🔤", "Definition → term"]]),
-        "## Trainers", cards([["All Trainers", "🎯", f"{stats['trainers']} generators, endless questions"]] + [[f"{FIELD[f][1]} Trainers", FIELD[f][3], f"{stats['tr_by_field'].get(f, 0)} trainers"] for f, *_ in FIELDS]),
+        "## Endless generators", cards([["All Trainers", "🎯", f"{stats['trainers']} generators, endless questions"]] + [[f"{FIELD[f][1]} Trainers", FIELD[f][3], f"{stats['tr_by_field'].get(f, 0)} trainers"] for f, *_ in FIELDS]),
         pagefoot()])
     write("Trainers.md", s + "\n")
     # Look Up
@@ -816,6 +841,7 @@ def main():
         defs = defs_page(n)
         eqs = eqns_page(n)
         trainers_page(n, trainer_map.get(str(n), []))
+        ct_data(n, defs, eqs)
         qb = parse_qbank(n)
         # generated multiple-choice and numeric items join the question bank as calc / mcq
         for j, g in enumerate([g for g in GEN if g.get("chapter") == n], 1):
@@ -831,7 +857,7 @@ def main():
             glossary.append({"id": f"{nn(n)}-{re.sub(r'[^a-z0-9]+', '-', t.lower()).strip('-')}", "chapter": n, "term": t, "def": d if len(d) < 400 else d[:397] + "…", "full": d, "link": f"{nn(n)} Definitions#{t}"})
         tot_cards += ncards
         tot_chq += len(items)
-        chapters_json[str(n)] = {"title": c["title"], "folder": c["folder"], "field": c["field"], "book": c["book"], "mechanisms": len(trainer_map.get(str(n), [])), "trainers": len(trainer_map.get(str(n), [])),
+        chapters_json[str(n)] = {"title": c["title"], "folder": c["folder"], "field": c["field"], "book": c["book"], "mechanisms": 40, "trainers": 40, "generators": len(trainer_map.get(str(n), [])),
                                  "cards": ncards, "questions": len(items), "book_answers": 0, "my_solutions": len(items), "definitions": len(defs), "equations": len(eqs),
                                  "paper": bool(p), "simple": bool(csec(n, "simple").strip()), "built": BUILT}
     write("_Data/chapters.json", chapters_json)

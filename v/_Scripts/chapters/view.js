@@ -26,7 +26,7 @@ if (typeof dv !== "undefined") {
       for (const n of ns) {
         const c = chapters[n], d = done(n), p = papers.find(x => x.chapter === n), sc = p ? Object.values(P[p.paper] || {}).map(x => num(x && x.s)).filter(v => v != null) : [];
         const best = sc.length ? Math.round(Math.max(...sc)) : null;
-        h += `<div class="cp-card ${d === 6 ? "is-done" : ""}"><div class="cp-top" data-l="${nn(n)} Simple Notes"><span class="cp-ring" title="${d} of 6 steps ticked">${ring(d / 6)}<b>${n}</b></span><div class="cp-tt"><b>${esc(c.title)}</b><em>${c.mechanisms} mechanisms · ${c.cards} cards · ${c.questions} questions</em></div>${best != null ? `<span class="cp-best" title="Best paper score">${best}%</span>` : ""}</div>
+        h += `<div class="cp-card ${d === 6 ? "is-done" : ""}"><div class="cp-top" data-l="${nn(n)} Simple Notes"><span class="cp-ring" title="${d} of 6 steps ticked">${ring(d / 6)}<b>${n}</b></span><div class="cp-tt"><b>${esc(c.title)}</b><em>${c.trainers || c.mechanisms} trainers · ${c.cards} cards · ${c.questions} questions</em></div>${best != null ? `<span class="cp-best" title="Best paper score">${best}%</span>` : ""}</div>
           <div class="cp-steps">${CP_COLS.map(col => `<a class="cp-s ${T[`${nn(n)}|${col}`] ? "is-on" : ""}" data-l="${nn(n)} ${CP_PAGE[col]}" title="${CP_PAGE[col]}">${T[`${nn(n)}|${col}`] ? "✓ " : ""}${col}</a>`).join("")}</div>
 </div>`;
       }

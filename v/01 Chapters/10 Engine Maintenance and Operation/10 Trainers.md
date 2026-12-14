@@ -20,9 +20,9 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 10 · Engine Maintenance and Operation · Trainers
 
 > [!lede]
-> Trainers for chapter 10: endless, freshly generated questions with worked answers.
+> 40 trainers for chapter 10, in four sets of ten: recall, exam practice, calculate and apply, understand. Each round is auto-marked and you can always mark it yourself.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/etrain", {"chapter": 10, "ids": ["m-fatigue", "m-stress", "m-strain", "m-fos", "m-bending", "m-secmom", "m-natfreq", "m-suvat"]})
+await dv.view("_Scripts/ctrain", {"chapter": 10, "ids": ["m-fatigue", "m-stress", "m-strain", "m-fos", "m-bending", "m-secmom", "m-natfreq", "m-suvat"]})
 ```

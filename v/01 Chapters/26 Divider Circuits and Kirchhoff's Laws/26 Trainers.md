@@ -20,9 +20,9 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 26 · Divider Circuits and Kirchhoff's Laws · Trainers
 
 > [!lede]
-> Trainers for chapter 26: endless, freshly generated questions with worked answers.
+> 40 trainers for chapter 26, in four sets of ten: recall, exam practice, calculate and apply, understand. Each round is auto-marked and you can always mark it yourself.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/etrain", {"chapter": 26, "ids": ["e-divider", "e-kcl", "e-wheatstone"]})
+await dv.view("_Scripts/ctrain", {"chapter": 26, "ids": ["e-divider", "e-kcl", "e-wheatstone"]})
 ```

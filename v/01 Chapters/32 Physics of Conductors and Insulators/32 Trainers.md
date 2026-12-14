@@ -20,9 +20,9 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 32 · Physics of Conductors and Insulators · Trainers
 
 > [!lede]
-> Trainers for chapter 32: endless, freshly generated questions with worked answers.
+> 40 trainers for chapter 32, in four sets of ten: recall, exam practice, calculate and apply, understand. Each round is auto-marked and you can always mark it yourself.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/etrain", {"chapter": 32, "ids": ["e-resistivity", "e-awg", "e-cabledrop", "e-trace", "e-pcbquiz", "e-rectifier", "e-zener", "e-bjt"]})
+await dv.view("_Scripts/ctrain", {"chapter": 32, "ids": ["e-resistivity", "e-awg", "e-cabledrop", "e-trace", "e-pcbquiz", "e-rectifier", "e-zener", "e-bjt"]})
 ```

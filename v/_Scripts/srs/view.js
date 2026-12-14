@@ -1,4 +1,4 @@
-// Spaced review beyond flashcards: mechanisms, reagents and every question you got wrong, on one SM-2 style schedule.
+// Spaced review beyond flashcards: key terms, formulas and every question you got wrong, on one SM-2 style schedule.
 //   await dv.view("_Scripts/srs")               -> the review page
 //   await dv.view("_Scripts/srs", {lib: true})  -> only defines window.ocSRS (used by the countdown and progress panels)
 // Schedule: _Data/srs.json {id: {d: due (ms), i: interval days, e: ease %, n: reviews, l: lapses, t: last review, ok: good reviews}}
@@ -13,19 +13,19 @@ if (typeof dv !== "undefined") {
   const ymd = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
   const endOfToday = () => { const d = new Date(); d.setHours(23, 59, 59, 999); return d.getTime(); };
   const hash = s => { let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0; return (h >>> 0).toString(36); };
-  const DECKS = { m: ["Mechanisms", "⚙️"], r: ["Reagents", "🧪"], x: ["Missed questions", "🔁"] };
+  const DECKS = { m: ["Key terms", "🔤"], x: ["Missed questions", "🔁"] };
 
   if (!window.ocSRS) {
     // ------------------------------------------------------------------ library
     const items = async () => {
-      const [mechs, anim, reag, auto, manual] = await Promise.all([rj("_Data/mechanisms.json", []), rj("_Data/mechanim.json", []), rj("_Data/reagents.json", []), rj("_Data/auto-mistakes.json", []), rj("_Data/mistakes.json", [])]);
-      const A = {}; for (const a of anim) A[a.id] = a;
+      const [gloss, auto, manual, ctm] = await Promise.all([rj("_Data/glossary.json", []), rj("_Data/auto-mistakes.json", []), rj("_Data/mistakes.json", []), rj("_Data/ctmiss.json", {})]);
       const out = [];
-      for (const m of mechs) { const a = A[m.id]; out.push({ id: "m:" + m.id, deck: "m", ch: m.chapter, m, a }); }
-      for (const r of reag) out.push({ id: "r:" + r.id, deck: "r", ch: (r.chapters || [])[0] || null, r });
+      for (const g of gloss) out.push({ id: "m:" + g.id, deck: "m", ch: g.chapter, m: g });
       const seen = new Set();
       for (const x of auto) { if (!x || !x.q) continue; const id = "x:" + hash(x.q); if (seen.has(id)) continue; seen.add(id); out.push({ id, deck: "x", ch: x.c || null, x: { q: x.q, a: x.a, src: x.src, t: x.t } }); }
       for (const x of manual) { if (!x || !x.q) continue; const id = "x:" + hash(x.q); if (seen.has(id)) continue; seen.add(id); out.push({ id, deck: "x", ch: x.chapter || null, x: { q: x.q + (x.wrong ? `\n\n*You wrote:* ${x.wrong}` : ""), a: x.right || "", src: "Mistake Log" + (x.paper ? " · " + x.paper : ""), t: x.t } }); }
+      for (const [c, list] of Object.entries(ctm)) for (const it of list) { if (!it || !it.q) continue; const id = "x:" + hash(it.q); if (seen.has(id)) continue; seen.add(id);
+        const a = it.type === "mc" ? it.choices[it.ans] : it.type === "text" ? (it.accept || [])[0] : it.type === "num" ? `${+Number(it.a).toPrecision(3)} ${it.unit || ""}` : (it.points || []).join("\n"); out.push({ id, deck: "x", ch: +c, x: { q: String(it.q).replace(/<[^>]+>/g, " "), a: String(a || "").replace(/<[^>]+>/g, " ") + (it.ex ? "\n\n" + String(it.ex).replace(/<[^>]+>/g, " ") : ""), src: "Chapter trainers", t: 0 } }); }
       return out;
     };
     const load = async () => ({ items: await items(), S: await rj(SRS_FILE, {}) });
@@ -99,31 +99,11 @@ if (typeof dv !== "undefined") {
       head.querySelector(".srs-pn").onchange = e => { cfg.per = Number(e.target.value); saveCfg(); build(); pick(); };
     };
     const front = it => {
-      if (it.deck === "m") {
-        const m = it.m;
-        return `<div class="srs-kind">⚙️ Mechanism · Chapter ${m.chapter}${m.section ? " · " + srsEsc(m.section) : ""}</div><div class="srs-q">${srsEsc(m.name)}</div>
-          <div class="srs-meta">${(m.reagents || []).length ? `<span><b>Reagents</b> ${srsEsc(m.reagents.join(", "))}</span>` : ""}${m.conditions ? `<span><b>Conditions</b> ${srsEsc(m.conditions)}</span>` : ""}${(m.type || []).length ? `<span><b>Type</b> ${srsEsc(m.type.join(", "))}</span>` : ""}</div>
-          <div class="srs-ask">Recall the overall equation and the curly arrows of each step (${m.steps} step${m.steps === 1 ? "" : "s"}). Sketch it on paper, then check.</div>`;
-      }
-      if (it.deck === "r") {
-        const r = it.r;
-        return `<div class="srs-kind">🧪 Reagent · ${srsEsc(r.category || "")}</div><div class="srs-q">${srsEsc(r.name)} <span class="srs-f">${srsEsc(r.formula || "")}</span></div>
-          <div class="srs-ask">What does it do, what does it leave alone, and under what conditions?</div>`;
-      }
+      if (it.deck === "m") return `<div class="srs-kind">🔤 Key term · Chapter ${it.m.chapter}</div><div class="srs-q">${srsEsc(it.m.term)}</div><div class="srs-ask">Say what it means, then check.</div>`;
       return `<div class="srs-kind">🔁 You missed this${it.x.src ? " · " + srsEsc(it.x.src) : ""}${it.ch ? " · Chapter " + it.ch : ""}</div><div class="srs-q srs-q-x">${rich(it.x.q)}</div><div class="srs-ask">Answer it in your head (or on paper), then check.</div>`;
     };
     const back = it => {
-      if (it.deck === "m") {
-        const m = it.m, a = it.a;
-        let h = m.overall ? `<div class="srs-ov">${srsEsc(m.overall)}</div>` : "";
-        if (a && a.steps) h += `<div class="srs-steps">${a.steps.map((s, i) => `<figure><img src="${res(s[0])}" loading="lazy"><figcaption><b>Step ${i + 1}.</b> ${srsEsc(s[1])}</figcaption></figure>`).join("")}</div>`;
-        h += `<div class="ot-row"><a class="ot-link srs-open" data-l="${srsEsc(m.page)}">Open in ${srsEsc(m.page)} ›</a>${a ? `<a class="ot-link srs-draw" data-id="${srsEsc(m.id)}">Draw the arrows ›</a>` : ""}</div>`;
-        return h;
-      }
-      if (it.deck === "r") {
-        const r = it.r;
-        return `<ul class="srs-does">${(r.does || []).map(d => `<li>${srsEsc(d)}</li>`).join("")}</ul>${(r.leaves_alone || []).length ? `<div class="srs-sub"><b>Leaves alone:</b> ${srsEsc(r.leaves_alone.join("; "))}</div>` : ""}${r.conditions ? `<div class="srs-sub"><b>Conditions:</b> ${srsEsc(r.conditions)}</div>` : ""}${r.watch_out ? `<div class="srs-sub srs-warn"><b>Watch out:</b> ${srsEsc(r.watch_out)}</div>` : ""}`;
-      }
+      if (it.deck === "m") return `<div class="srs-ans">${srsEsc(it.m.full || it.m.def)}</div><div class="ot-row"><a class="ot-link srs-open" data-l="${srsEsc(it.m.link.split("#")[0])}">Open the definitions ›</a></div>`;
       return `<div class="srs-ans">${rich(it.x.a || "(no answer saved)")}</div>`;
     };
     const pick = () => { cur = queue.shift() || null; shown = false; draw(); };
@@ -132,7 +112,7 @@ if (typeof dv !== "undefined") {
       if (!cur) {
         const nextDue = Object.entries(S).filter(([id]) => pool().some(p => p.id === id)).map(([, s]) => s.d).filter(d => d > Date.now()).sort((a, b) => a - b)[0];
         card.innerHTML = `<div class="srs-empty"><div class="srs-big">${done ? "🎉" : "✅"}</div><b>${done ? `Done for now: ${done} card${done === 1 ? "" : "s"} reviewed.` : "Nothing due here right now."}</b><div class="ot-muted">${nextDue ? "Next card due " + new Date(nextDue).toLocaleString(undefined, { weekday: "short", hour: "2-digit", minute: "2-digit" }) + "." : ""} ${L.newLeft(cfg.per) ? "" : "You have used today's new cards: raise “New a day” for more."}</div>
-          <div class="ot-row" style="justify-content:center;margin-top:10px"><a class="ot-link" data-l="Draw the Mechanism">Draw a mechanism ›</a><a class="ot-link" data-l="Mock Exams">Take a mock exam ›</a></div></div>`;
+          <div class="ot-row" style="justify-content:center;margin-top:10px"><a class="ot-link" data-l="Trainers">Open the trainers ›</a><a class="ot-link" data-l="Mock Exams">Take a mock exam ›</a></div></div>`;
         bindLinks(); return;
       }
       const s = S[cur.id];

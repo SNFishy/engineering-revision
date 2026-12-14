@@ -17,11 +17,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], [null, "Trai
 # Trainers
 
 > [!lede]
-> Every trainer and question bank in one place. Written answers are typed and auto-marked: you can always change the mark or mark it yourself.
+> Every trainer and question bank in one place. Each chapter has 40 trainers in four sets of ten: recall, exam practice, calculate and apply, and understand. Written answers are auto-marked and you can always mark them yourself.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/game", {"strip": true})
+```
+
+## Chapter trainers · 40 per chapter
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/ctrain", {"hub": true})
 ```
 
 ## Review
@@ -38,7 +45,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/cards", {"items": [["Question Bank", "❓", "4,160 exam questions, typed + auto-marked"], ["Chapter Questions", "📝", "3,007 worked problems, auto-marked"], ["Glossary Quiz", "🔤", "Definition → term"]]})
 ```
 
-## Trainers
+## Endless generators
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }

@@ -20,9 +20,9 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 14 · Structural Design Fundamentals: Materials, Stresses and Loads · Trainers
 
 > [!lede]
-> Trainers for chapter 14: endless, freshly generated questions with worked answers.
+> 40 trainers for chapter 14, in four sets of ten: recall, exam practice, calculate and apply, understand. Each round is auto-marked and you can always mark it yourself.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/etrain", {"chapter": 14, "ids": ["c-ulsload", "c-wind", "c-lrfd", "c-euler", "c-slender", "c-steelbend", "c-bearing", "c-rcbeam", "c-cover", "m-stress", "m-strain", "m-bending", "m-secmom"]})
+await dv.view("_Scripts/ctrain", {"chapter": 14, "ids": ["c-ulsload", "c-wind", "c-lrfd", "c-euler", "c-slender", "c-steelbend", "c-bearing", "c-rcbeam", "c-cover", "m-stress", "m-strain", "m-bending", "m-secmom"]})
 ```

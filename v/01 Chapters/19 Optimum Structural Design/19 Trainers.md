@@ -20,9 +20,9 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 19 · Optimum Structural Design · Trainers
 
 > [!lede]
-> Trainers for chapter 19: endless, freshly generated questions with worked answers.
+> 40 trainers for chapter 19, in four sets of ten: recall, exam practice, calculate and apply, understand. Each round is auto-marked and you can always mark it yourself.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/etrain", {"chapter": 19, "ids": ["c-span-depth", "c-footing", "c-effstress", "c-rankine", "c-manning", "c-rational", "c-gradient", "c-superelev", "c-stopping", "c-steelbend", "c-rcbeam"]})
+await dv.view("_Scripts/ctrain", {"chapter": 19, "ids": ["c-span-depth", "c-footing", "c-effstress", "c-rankine", "c-manning", "c-rational", "c-gradient", "c-superelev", "c-stopping", "c-steelbend", "c-rcbeam"]})
 ```

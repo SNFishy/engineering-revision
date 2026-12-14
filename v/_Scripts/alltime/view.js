@@ -1,9 +1,7 @@
 // All-time stats. Needs, on the same page and first: dv.view("_Scripts/decks", {silent:true}); dv.view("_Scripts/game", {silent:true})
 // Reads the progress files only; never writes anything.
-const AT_TOOLS = [["cards", "🃏", "Flashcard reviews"], ["qbank", "❓", "Question bank"], ["daily", "🌟", "Daily 10 answers"], ["drills", "🎯", "Mechanism drills"], ["errors", "🔍", "Arrow errors"],
-  ["predict", "🔮", "Predict the product"], ["synth", "🧩", "Synthesis puzzles"], ["stereo", "🪞", "Stereo trainer"], ["spectro", "📈", "Spectroscopy"], ["tests", "🧫", "Chemical tests"],
-  ["glossary", "🔤", "Glossary"], ["recall", "🧠", "Recall checks"], ["mini", "⏱️", "Mini-paper marks"], ["paper", "📝", "Papers"], ["srs", "🔁", "Spaced review"], ["drawmech", "✍️", "Mechanisms drawn"], ["mock", "⏱️", "Mock exams"],
-  ["chq", "📝", "Chapter questions"], ["mechwhy", "🧠", "Mechanism why"], ["usynth", "🧪", "Synthesis problems"], ["uspec", "📈", "Spectroscopy problems"], ["peri", "🔄", "Pericyclic practice"], ["redo", "🔁", "Mistakes redone"], ["m3d", "🧊", "3D models"]];
+const AT_TOOLS = [["trainer", "🎯", "Trainers"], ["cards", "🃏", "Flashcards reviewed"], ["qbank", "❓", "Question bank"], ["daily", "🌟", "Daily 10 answers"], ["chq", "📝", "Practice questions"], ["mini", "⏱️", "Mini papers"], ["paper", "📝", "Exam papers"],
+  ["mock", "⏱️", "Mock exams"], ["srs", "🔁", "Spaced review"], ["redo", "🔁", "Mistakes redone"], ["glossary", "🔤", "Glossary quiz"], ["recall", "🧠", "Recall checks"], ["m3d", "🧊", "3D models"]];
 const atEsc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 if (typeof dv !== "undefined") {
   const ad = app.vault.adapter;
@@ -98,8 +96,8 @@ if (typeof dv !== "undefined") {
   // ---- Questions: every question bank and trainer, all time; click one for the breakdown, then open it
   const drawQ = async () => {
     qpane.innerHTML = `<div class="ot-muted">Loading every question bank…</div>`;
-    const F = ["mechwhy.json", "usynth.json", "uspec.json", "pericyclic.json", "mechwhy-results.json", "usynth-results.json", "uspec-results.json", "peri-results.json", "chq-results.json", "questions.json", "mini-results.json",
-      "papers.json", "unipapers.json", "drills.json", "predict.json", "synth.json", "stereo.json", "errors.json", "spectro.json", "tests.json", "glossary.json"];
+    const F = ["chq-results.json", "questions.json", "mini-results.json",
+      "papers.json", "unipapers.json", "glossary.json"];
     const V = {}; (await Promise.all(F.map(f => rj("_Data/" + f, null)))).forEach((v, i) => V[F[i]] = v);
     const len = v => Array.isArray(v) ? v.length : v && (v.qs || v.probs) ? (v.qs || v.probs).length : null;
     const last = arr => arr.length ? Math.max(...arr) : null;
@@ -115,19 +113,8 @@ if (typeof dv !== "undefined") {
       const done = Object.values(T).reduce((s, x) => s + Object.keys(x).length, 0), g = rs.reduce((s, r) => s + r.got, 0), o = rs.reduce((s, r) => s + r.of, 0);
       const det = chs.map(c => { const r2 = Object.entries(R).filter(([id]) => id.split("-")[0] === String(c)).map(([, r]) => r), gg = r2.reduce((s, r) => s + r.got, 0), oo = r2.reduce((s, r) => s + r.of, 0); return [`Ch ${c} · ${(chapters[c] || {}).title || ""}`, Object.keys(T[c] || {}).length, (chapters[c] || {}).questions || 0, oo ? gg / oo : null, `${(chapters[c] || {}).folder}/${String(c).padStart(2, "0")} Practice Questions`]; });
       B.push({ i: "📝", t: "Chapter Questions", p: "Chapter Questions", d: `book problems · ${rs.length} auto-marked`, tried: done, tot, acc: o ? g / o : null, n: past.filter(e => e.k === "chq").length, last: last(rs.map(r => r.t || 0)), det }); }
-    // Mechanism why
-    { const D = V["mechwhy.json"] || { qs: [] }, R = V["mechwhy-results.json"] || {}, rs = Object.values(R), g = rs.reduce((s, r) => s + r.got, 0), o = rs.reduce((s, r) => s + r.of, 0);
-      B.push({ i: "🧠", t: "Mechanism Why Questions", p: "Mechanism Why Questions", d: "explain why, 5 levels", tried: rs.length, tot: len(D), acc: o ? g / o : null, n: past.filter(e => e.k === "mechwhy").length, last: last(rs.map(r => r.t || 0)), det: lvBars(D.qs, R, r => r.of ? r.got / r.of : 0) }); }
-    // Synthesis + spectroscopy problems (latest result 0/1/2)
-    for (const [f, rf, i, t, k, d] of [["usynth.json", "usynth-results.json", "🧪", "Synthesis Problems", "usynth", "multi-step routes, 5 levels"], ["uspec.json", "uspec-results.json", "📈", "Spectroscopy Problems", "uspec", "structures from spectra, 5 levels"]]) {
-      const D = V[f] || { probs: [] }, R = V[rf] || {}, rs = Object.values(R);
-      B.push({ i, t, p: t, d, tried: rs.length, tot: len(D), acc: rs.length ? rs.reduce((s, r) => s + r.last / 2, 0) / rs.length : null, n: past.filter(e => e.k === k).length, last: last(rs.map(r => r.t || 0)), det: lvBars(D.probs, R, r => r.last / 2) });
-    }
-    // Pericyclic practice
-    { const D = V["pericyclic.json"] || { qs: [] }, R = V["peri-results.json"] || {}, rs = Object.values(R), g = rs.reduce((s, r) => s + r.got, 0), o = rs.reduce((s, r) => s + r.of, 0);
-      B.push({ i: "🔄", t: "Pericyclic practice", p: "Pericyclic Reactions", d: "frontier orbitals, 5 levels", tried: rs.length, tot: len(D), acc: o ? g / o : null, n: past.filter(e => e.k === "peri").length, last: last(rs.map(r => r.t || 0)), det: lvBars(D.qs, R, r => r.of ? r.got / r.of : 0) }); }
     // Exam papers (A-level) and University papers: scores typed in the Redo boxes (_Data/exam-prep.json)
-    for (const [f, i, t, p, d] of [["papers.json", "📝", "Exam papers (A-level)", "Exam Prep", "100-mark papers, Redo 1–5"], ["unipapers.json", "🎓", "University papers", "University Papers", "university-style papers + model answers"]]) {
+    for (const [f, i, t, p, d] of [["papers.json", "📝", "Chapter exam papers", "Exam Prep", "one paper per chapter, Redo 1–5"], ["unipapers.json", "🎓", "University papers", "University Papers", "university-style papers + model answers"]]) {
       const L = V[f] || [], EP = ep.papers || {};
       const per = L.map(x => { const g = Object.values(EP[x.paper] || {}).filter(y => y && y.t); const sc = g.map(y => { const m = String(y.s || "").match(/(\d+(?:\.\d+)?)\s*(?:\/\s*(\d+))?/); return m ? (m[2] ? m[1] / m[2] : m[1] / 100) : null; }).filter(v => v != null); return { x, n: g.length, best: sc.length ? Math.max(...sc) : null, last: g.length ? Math.max(...g.map(y => y.t)) : null }; });
       const tried = per.filter(r => r.n), sc = tried.map(r => r.best).filter(v => v != null);
@@ -137,13 +124,14 @@ if (typeof dv !== "undefined") {
     // Mini papers
     { const R = V["mini-results.json"] || {}, rs = Object.values(R), g = rs.reduce((s, r) => s + r.got, 0), o = rs.reduce((s, r) => s + r.of, 0);
       B.push({ i: "⏱️", t: "Mini Papers", p: "Mini Papers", d: "30-mark timed papers", tried: rs.length, tot: null, unit: "papers", acc: o ? g / o : null, n: rs.length, last: last(rs.map(r => r.t || 0)) }); }
-    // Mechanism drills
-    { const R = dr, rs = Object.values(R), ok = rs.reduce((s, r) => s + (r.ok || 0) + 0.5 * (r.part || 0), 0), n = rs.reduce((s, r) => s + (r.n || 0), 0);
-      B.push({ i: "🎯", t: "Mechanism Drills", p: "Mechanism Drills", d: "curly-arrow steps", tried: rs.length, tot: len(V["drills.json"]), acc: n ? ok / n : null, n, last: last(rs.map(r => r.last || 0)) }); }
+    // Chapter trainers (40 per chapter) and endless generators
+    { const R = (await rj("_Data/ctrain.json", {})), rs = Object.values(R), ok = rs.reduce((s, r) => s + (r.ok || 0), 0), n = rs.reduce((s, r) => s + (r.n || 0), 0);
+      const det = chs.map(c => { const r2 = Object.entries(R).filter(([id]) => +id.split(":")[0] === +c).map(([, r]) => r), o2 = r2.reduce((s, r) => s + r.ok, 0), n2 = r2.reduce((s, r) => s + r.n, 0); return [`Ch ${c} · ${(chapters[c] || {}).title || ""}`, r2.length, 40, n2 ? o2 / n2 : null]; });
+      B.push({ i: "🎯", t: "Chapter Trainers", p: "Trainers", d: "40 per chapter: recall, exam, calculate, understand", tried: rs.length, tot: chs.length * 40, acc: n ? ok / n : null, n, last: last(rs.map(r => r.last || 0)), det }); }
+    { const R = (await rj("_Data/etrain.json", {})), rs = Object.values(R), ok = rs.reduce((s, r) => s + (r.ok || 0), 0), n = rs.reduce((s, r) => s + (r.n || 0), 0);
+      B.push({ i: "⚙️", t: "Endless Generators", p: "All Trainers", d: "freshly generated calculations", tried: rs.length, tot: null, unit: "generators", acc: n ? ok / n : null, n, last: last(rs.map(r => r.last || 0)) }); }
     // activity-only trainers
-    for (const [k, i, t, p, f, d] of [["daily", "🌟", "Daily 10", "Daily 10", null, "answers"], ["predict", "🔮", "Predict the Product", "Predict the Product", "predict.json", "reactions"], ["synth", "🧩", "Synthesis Puzzles", "Synthesis Puzzles", "synth.json", "routes"],
-      ["errors", "🔍", "Arrow Error Spotter", "Arrow Error Spotter", "errors.json", "steps"], ["stereo", "🪞", "Stereo Trainer", "Stereo Trainer", "stereo.json", "questions"], ["spectro", "📈", "Spectroscopy Trainer", "Spectroscopy Trainer", "spectro.json", "unknowns"],
-      ["tests", "🧫", "Chemical Tests", "Chemical Tests", "tests.json", "unknowns"], ["glossary", "🔤", "Glossary Quiz", "Glossary Quiz", "glossary.json", "terms"]]) {
+    for (const [k, i, t, p, f, d] of [["daily", "🌟", "Daily 10", "Daily 10", null, "answers"], ["glossary", "🔤", "Glossary Quiz", "Glossary Quiz", "glossary.json", "terms"]]) {
       const a = tool(k), x = past.filter(e => e.k === k);
       B.push({ i, t, p, d: f ? `${(len(V[f]) || 0).toLocaleString()} ${d} in the pool` : "ten a day", tried: a.n, tot: null, unit: "answered", acc: a.acc, n: a.n, last: last(x.map(e => e.t)) });
     }
@@ -154,7 +142,7 @@ if (typeof dv !== "undefined") {
       <div class="at-qn"><b>${b.tried.toLocaleString()}</b>${b.tot ? `<small>/ ${b.tot.toLocaleString()}</small>` : `<small>${b.unit || ""}</small>`}</div>
       <div class="at-qb">${b.tot ? `<div class="at-bar"><i style="width:${Math.min(100, Math.round(100 * b.tried / b.tot))}%"></i></div>` : ""}</div>
       <div class="at-qa" style="color:${col(b.acc)}">${pc(b.acc)}</div><span class="at-qx">${b.det ? "▾" : "›"}</span></div><div class="at-qd" hidden></div></div>`).join("")}</div>
-      <p class="ot-muted at-note">Accuracy is from your latest go at each question (marks gained ÷ marks available; for synthesis and spectroscopy problems Got it = 100%, Partly = 50%; for papers, your best score on each paper). Click a row for its breakdown.</p>`;
+      <p class="ot-muted at-note">Accuracy is from your latest go at each question (marks gained ÷ marks available; for papers, your best score on each paper). Click a row for its breakdown.</p>`;
     qpane.innerHTML = q;
     qpane.querySelectorAll(".at-q").forEach(el => {
       const b = B[Number(el.dataset.j)], d = el.querySelector(".at-qd");

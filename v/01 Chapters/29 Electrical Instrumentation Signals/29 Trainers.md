@@ -20,9 +20,9 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 29 · Electrical Instrumentation Signals · Trainers
 
 > [!lede]
-> Trainers for chapter 29: endless, freshly generated questions with worked answers.
+> 40 trainers for chapter 29, in four sets of ten: recall, exam practice, calculate and apply, understand. Each round is auto-marked and you can always mark it yourself.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/etrain", {"chapter": 29, "ids": ["e-420", "e-adc", "e-binary", "e-hex", "e-twos", "e-gates", "e-boolean", "e-opamp"]})
+await dv.view("_Scripts/ctrain", {"chapter": 29, "ids": ["e-420", "e-adc", "e-binary", "e-hex", "e-twos", "e-gates", "e-boolean", "e-opamp"]})
 ```

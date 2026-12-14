@@ -62,7 +62,7 @@ if (typeof dv !== "undefined") {
       const ch = chapters[nextCh], nn = hmNN(nextCh);
       h += `<div class="hm-card hm-next"><div class="hm-k">Next chapter</div><div class="hm-t"><span class="hm-n">${nextCh}</span>${hmEsc(ch.title)}</div>
         <div class="hm-steps">${HM_COLS.map(col => `<a class="hm-step ${T[`${nn}|${col}`] ? "is-on" : ""}" data-link="${nn} ${HM_PAGE[col]}">${T[`${nn}|${col}`] ? "✓ " : ""}${col}</a>`).join("")}</div>
-        <div class="hm-sub">${ch.mechanisms} mechanisms · ${ch.cards} cards · ${ch.questions} questions</div></div>`;
+        <div class="hm-sub">${ch.trainers || ch.mechanisms} trainers · ${ch.cards} cards · ${ch.questions} questions</div></div>`;
     } else h += `<div class="hm-card hm-next"><div class="hm-k">Next chapter</div><div class="hm-t">Every chapter ticked 🎉</div></div>`;
     h += `<div class="hm-card"><div class="hm-k">Weakest chapters (best paper score)</div>${weakest.length ? weakest.map(p => `<a class="hm-weak" data-path="${hmEsc(p.paper)}"><span>${hmEsc(p.code)}</span><em>${hmEsc(p.title.replace(/^Chapter \d+:\s*/, ""))}</em><b style="--p:${best[p.paper]}%">${Math.round(best[p.paper])}%</b></a>`).join("") : `<div class="hm-empty">No scores yet. Do a paper, then type your mark on the Exam Prep page.</div>`}</div>`;
     h += `</div>`;

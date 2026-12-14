@@ -1,8 +1,7 @@
 // Weekly progress report.  await dv.view("_Scripts/decks", {silent: true}); await dv.view("_Scripts/progress")
 // Reads every progress file (never writes them) and keeps one snapshot a day in _Data/progress-log.json.
-const PR_TOOLS = [["cards", "🃏", "Flashcards reviewed"], ["qbank", "❓", "Question bank"], ["drills", "🎯", "Mechanism drills"], ["errors", "🔍", "Arrow errors"], ["stereo", "🪞", "Stereo trainer"],
-  ["spectro", "📈", "Spectroscopy"], ["tests", "🧫", "Chemical tests"], ["glossary", "🔤", "Glossary"], ["recall", "🧠", "Recall checks"], ["paper", "📝", "Papers"],
-  ["chq", "📝", "Chapter questions"], ["mechwhy", "🧠", "Mechanism why"], ["usynth", "🧪", "Synthesis problems"], ["uspec", "📈", "Spectroscopy problems"], ["peri", "🔄", "Pericyclic practice"], ["redo", "🔁", "Mistakes redone"], ["predict", "🔮", "Predict the product"], ["synth", "🧩", "Synthesis puzzles"], ["mini", "⏱️", "Mini-paper marks"], ["m3d", "🧊", "3D models"], ["srs", "🔁", "Spaced review"], ["drawmech", "✍️", "Mechanisms drawn"], ["mock", "⏱️", "Mock exams"]];
+const PR_TOOLS = [["trainer", "🎯", "Trainers"], ["cards", "🃏", "Flashcards reviewed"], ["qbank", "❓", "Question bank"], ["daily", "🌟", "Daily 10 answers"], ["chq", "📝", "Practice questions"], ["mini", "⏱️", "Mini papers"], ["paper", "📝", "Exam papers"],
+  ["mock", "⏱️", "Mock exams"], ["srs", "🔁", "Spaced review"], ["redo", "🔁", "Mistakes redone"], ["glossary", "🔤", "Glossary quiz"], ["recall", "🧠", "Recall checks"], ["m3d", "🧊", "3D models"]];
 const prEsc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const prYMD = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 if (typeof dv !== "undefined") {
@@ -46,11 +45,11 @@ if (typeof dv !== "undefined") {
   const touched = new Set(Object.keys(byCh).map(Number)), untouched = Object.keys(chapters).map(Number).filter(c => !touched.has(c));
   h += `<div class="pr-two"><div class="ot-panel"><div class="ot-k">Chapters this week (3+ answers)</div>${chRows.length ? chRows.map(([c, v, n]) => `<a class="pr-ch" data-l="${String(c).padStart(2, "0")} Simple Notes"><span>${c}</span><em>${prEsc((chapters[c] || {}).title || "")}</em><div class="ot-bar"><i style="width:${Math.round(100 * v)}%;background:${v >= .75 ? "#2dd4bf" : v >= .5 ? "#f5c542" : "#fb7185"}"></i></div><b>${pc(v)}</b><small>${n}</small></a>`).join("") : `<div class="ot-muted">Nothing scored this week yet.</div>`}</div>
     <div class="ot-panel"><div class="ot-k">For next week</div><ul class="pr-todo">${[
-      chRows.length ? `Revisit <b>chapter ${chRows[0][0]}</b> (${pc(chRows[0][1])} this week): redo its drills and question bank items.` : "",
+      chRows.length ? `Revisit <b>chapter ${chRows[0][0]}</b> (${pc(chRows[0][1])} this week): redo its trainers and question bank items.` : "",
       cardStat.due ? `Clear <b>${cardStat.due}</b> due flashcards (about ${Math.ceil(cardStat.due * 8 / 60)} min).` : "",
       !sum("paper", wk0).n ? "Sit one timed paper in exam-day mode." : "",
       !sum("qbank", wk0).n ? "Do 10 question-bank questions from this week's chapters." : "",
-      !sum("errors", wk0).n && !sum("drills", wk0).n ? "Do 15 minutes of mechanism drills or arrow-error spotting." : "",
+      !sum("trainer", wk0).n ? "Do 15 minutes of chapter trainers: one recall set and one calculation set." : "",
       untouched.length ? `Not touched this week: ch ${untouched.slice(0, 8).join(", ")}${untouched.length > 8 ? "…" : ""}.` : "",
       Object.keys(tb).length < Object.keys(chapters).length ? "Write a teach-back for one chapter you finished." : ""].filter(Boolean).slice(0, 5).map(x => `<li>${x}</li>`).join("")}</ul></div></div>`;
   // 12-week calendar

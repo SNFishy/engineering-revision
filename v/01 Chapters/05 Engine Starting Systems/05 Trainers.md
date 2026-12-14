@@ -20,9 +20,9 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 5 · Engine Starting Systems · Trainers
 
 > [!lede]
-> Trainers for chapter 5: endless, freshly generated questions with worked answers.
+> 40 trainers for chapter 5, in four sets of ten: recall, exam practice, calculate and apply, understand. Each round is auto-marked and you can always mark it yourself.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/etrain", {"chapter": 5, "ids": ["m-gears", "m-rotdyn", "m-momentum", "m-shaftpower"]})
+await dv.view("_Scripts/ctrain", {"chapter": 5, "ids": ["m-gears", "m-rotdyn", "m-momentum", "m-shaftpower"]})
 ```

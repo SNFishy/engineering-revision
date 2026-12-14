@@ -20,9 +20,9 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 44 · Dynamics of Open Chains · Trainers
 
 > [!lede]
-> Trainers for chapter 44: endless, freshly generated questions with worked answers.
+> 40 trainers for chapter 44, in four sets of ten: recall, exam practice, calculate and apply, understand. Each round is auto-marked and you can always mark it yourself.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/etrain", {"chapter": 44, "ids": ["r-torque", "r-gearmotor", "r-stepper", "r-leadscrew"]})
+await dv.view("_Scripts/ctrain", {"chapter": 44, "ids": ["r-torque", "r-gearmotor", "r-stepper", "r-leadscrew"]})
 ```

@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Progress",
 # Weak Spots
 
 > [!lede]
-> Where you lose marks, from your papers, drills, recall checks, spectroscopy and mistake log
+> Where you lose marks, from your papers, trainers, recall checks and mistake log
 
 > [!about]- How this page works
 > Red cells are your weakest areas, and grey cells have no data yet. Click a chapter to open it. The *Focus next* list at the top combines every measure.

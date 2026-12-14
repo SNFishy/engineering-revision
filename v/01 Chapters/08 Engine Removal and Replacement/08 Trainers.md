@@ -20,9 +20,9 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 8 · Engine Removal and Replacement · Trainers
 
 > [!lede]
-> Trainers for chapter 8: endless, freshly generated questions with worked answers.
+> 40 trainers for chapter 8, in four sets of ten: recall, exam practice, calculate and apply, understand. Each round is auto-marked and you can always mark it yourself.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/etrain", {"chapter": 8, "ids": ["m-moment", "m-cg", "m-resolve", "m-friction"]})
+await dv.view("_Scripts/ctrain", {"chapter": 8, "ids": ["m-moment", "m-cg", "m-resolve", "m-friction"]})
 ```

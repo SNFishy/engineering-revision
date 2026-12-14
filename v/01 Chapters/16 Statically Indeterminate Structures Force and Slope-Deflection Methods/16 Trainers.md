@@ -20,9 +20,9 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 16 · Statically Indeterminate Structures: Force and Slope-Deflection Methods · Trainers
 
 > [!lede]
-> Trainers for chapter 16: endless, freshly generated questions with worked answers.
+> 40 trainers for chapter 16, in four sets of ten: recall, exam practice, calculate and apply, understand. Each round is auto-marked and you can always mark it yourself.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/etrain", {"chapter": 16, "ids": ["c-slopedef", "c-contraflexure", "c-cantilever"]})
+await dv.view("_Scripts/ctrain", {"chapter": 16, "ids": ["c-slopedef", "c-contraflexure", "c-cantilever"]})
 ```

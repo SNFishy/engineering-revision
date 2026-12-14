@@ -20,9 +20,9 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 49 · Wheeled Mobile Robots · Trainers
 
 > [!lede]
-> Trainers for chapter 49: endless, freshly generated questions with worked answers.
+> 40 trainers for chapter 49, in four sets of ten: recall, exam practice, calculate and apply, understand. Each round is auto-marked and you can always mark it yourself.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/etrain", {"chapter": 49, "ids": ["r-diffdrive", "r-odometry", "r-wheel", "r-battery", "r-holonomic"]})
+await dv.view("_Scripts/ctrain", {"chapter": 49, "ids": ["r-diffdrive", "r-odometry", "r-wheel", "r-battery", "r-holonomic"]})
 ```

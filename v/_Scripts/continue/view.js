@@ -6,10 +6,8 @@ if (typeof dv !== "undefined") {
   const SKIP = /^(00 Home|Chapters|Practise|Trainers|University|Look Up|Progress|Search)\.md$|^_|\.(json|canvas)$/;
   const recent = (app.workspace.getLastOpenFiles ? app.workspace.getLastOpenFiles() : []).filter(p => !SKIP.test(p.split("/").pop()) && !p.startsWith("_") && app.vault.getAbstractFileByPath(p));
   const act = await rj("_Data/activity.json", []);
-  const KIND = { qbank: ["Question Bank", "questions"], chq: ["Chapter Questions", "chapter questions"], redo: ["Redo Mistakes", "redo mistakes"], peri: ["Pericyclic Reactions", "pericyclic practice"], daily: ["Daily 10", "Daily 10"], m3d: ["3D Models", "3D models"], drills: ["Mechanism Drills", "mechanism drills"], errors: ["Arrow Error Spotter", "arrow errors"], predict: ["Predict the Product", "predict the product"],
-    synth: ["Synthesis Puzzles", "synthesis puzzles"], stereo: ["Stereo Trainer", "stereo"], spectro: ["Spectroscopy Trainer", "spectroscopy"], tests: ["Chemical Tests", "chemical tests"], glossary: ["Glossary Quiz", "glossary"],
-    mini: ["Mini Papers", "a mini-paper"], paper: ["Exam Prep", "exam papers"],
-    usynth: ["Synthesis Problems", "synthesis problems"], uspec: ["Spectroscopy Problems", "spectroscopy problems"], mechwhy: ["Mechanism Why Questions", "mechanism why questions"] };
+  const KIND = { trainer: ["Trainers", "trainers"], qbank: ["Question Bank", "questions"], chq: ["Chapter Questions", "practice questions"], redo: ["Redo Mistakes", "redo mistakes"], daily: ["Daily 10", "Daily 10"], m3d: ["3D Models", "3D models"],
+    glossary: ["Glossary Quiz", "glossary"], mini: ["Mini Papers", "a mini paper"], paper: ["Exam Prep", "exam papers"], srs: ["Spaced Review", "spaced review"], mock: ["Mock Exams", "a mock exam"] };
   const last = [...act].reverse().find(a => KIND[a.k]);
   const ago = t => { const m = Math.round((Date.now() - t) / 6e4); return m < 60 ? `${m} min ago` : m < 1440 ? `${Math.round(m / 60)} h ago` : `${Math.round(m / 1440)} d ago`; };
   const left = app.workspace.leftSplit;
@@ -19,7 +17,7 @@ if (typeof dv !== "undefined") {
   let h = `<div class="oc-cont-l"><span class="oc-cont-k">Continue</span>`;
   if (recent.length) h += `<a class="oc-cont-main" data-p="${esc(recent[0])}"><b>${esc(name(recent[0]))}</b><em>${esc(where(recent[0]))}</em></a>` + recent.slice(1, 4).map(p => `<a class="oc-cont-chip" data-p="${esc(p)}">${esc(name(p))}</a>`).join("");
   else h += `<span class="oc-cont-none">Nothing opened yet. Start with Chapter 1 or the Daily 10.</span>`;
-  if (last) h += `<a class="oc-cont-chip is-act" data-l="${esc(KIND[last.k][0])}" data-c="${last.k === "qbank" && last.c ? last.c : ""}">Last practice: ${esc(KIND[last.k][1])}${last.c ? ` · ch ${esc(last.c)}` : ""} <small>${ago(last.t)}</small></a>`;
+  if (last) h += `<a class="oc-cont-chip is-act" data-l="${esc(last.k === "trainer" && last.c ? String(last.c).padStart(2, "0") + " Trainers" : KIND[last.k][0])}" data-c="${last.k === "qbank" && last.c ? last.c : ""}">Last practice: ${esc(KIND[last.k][1])}${last.c ? ` · ch ${esc(last.c)}` : ""} <small>${ago(last.t)}</small></a>`;
   h += `</div>`;
   if (left) h += `<button class="oc-cont-side" title="Show or hide the left sidebar. Obsidian remembers your choice. To use a key instead, set one for Toggle left sidebar in Settings, Hotkeys.">${left.collapsed ? "Show sidebar" : "Hide sidebar"}</button>`;
   bar.innerHTML = h;
