@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[66 Source Notes|Source]] [[66 Simple Notes|Simple]] **Trainers** [[66 Flashcards|Flashcards]] [[66 Practice Questions|Questions]] [[66 Exam Paper|Paper]] [[66 Definitions|Defs]] [[66 Equations|Eqns]] [[65 Trainers|◀ 65]] [[67 Trainers|67 ▶]]
+> [[66 Source Notes|Source]] [[66 Simple Notes|Simple]] **Trainers** [[66 Derivations|Derivs]] [[66 Flashcards|Flashcards]] [[66 Practice Questions|Questions]] [[66 Exam Paper|Paper]] [[66 Definitions|Defs]] [[66 Equations|Eqns]] [[65 Trainers|◀ 65]] [[67 Trainers|67 ▶]]
 
 # 66 · Lifting Hook with Mount Base · Trainers
 

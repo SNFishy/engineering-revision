@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[11 Source Notes|Source]] [[11 Simple Notes|Simple]] [[11 Trainers|Trainers]] [[11 Flashcards|Flashcards]] [[11 Practice Questions|Questions]] [[11 Exam Paper|Paper]] **Defs** [[11 Equations|Eqns]] [[10 Definitions|◀ 10]] [[12 Definitions|12 ▶]]
+> [[11 Source Notes|Source]] [[11 Simple Notes|Simple]] [[11 Trainers|Trainers]] [[11 Derivations|Derivs]] [[11 Flashcards|Flashcards]] [[11 Practice Questions|Questions]] [[11 Exam Paper|Paper]] **Defs** [[11 Equations|Eqns]] [[10 Definitions|◀ 10]] [[12 Definitions|12 ▶]]
 
 # 11 · Light-Sport Aircraft Engines · Definitions
 

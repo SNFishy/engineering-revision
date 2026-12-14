@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> **Source** [[01 Simple Notes|Simple]] [[01 Trainers|Trainers]] [[01 Flashcards|Flashcards]] [[01 Practice Questions|Questions]] [[01 Exam Paper|Paper]] [[01 Definitions|Defs]] [[01 Equations|Eqns]] [[02 Source Notes|2 ▶]]
+> **Source** [[01 Simple Notes|Simple]] [[01 Trainers|Trainers]] [[01 Derivations|Derivs]] [[01 Flashcards|Flashcards]] [[01 Practice Questions|Questions]] [[01 Exam Paper|Paper]] [[01 Definitions|Defs]] [[01 Equations|Eqns]] [[02 Source Notes|2 ▶]]
 
 # 1 · Aircraft Engines
 

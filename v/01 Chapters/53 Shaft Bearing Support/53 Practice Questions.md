@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[53 Source Notes|Source]] [[53 Simple Notes|Simple]] [[53 Trainers|Trainers]] [[53 Flashcards|Flashcards]] **Questions** [[53 Exam Paper|Paper]] [[53 Definitions|Defs]] [[53 Equations|Eqns]] [[52 Practice Questions|◀ 52]] [[54 Practice Questions|54 ▶]]
+> [[53 Source Notes|Source]] [[53 Simple Notes|Simple]] [[53 Trainers|Trainers]] [[53 Derivations|Derivs]] [[53 Flashcards|Flashcards]] **Questions** [[53 Exam Paper|Paper]] [[53 Definitions|Defs]] [[53 Equations|Eqns]] [[52 Practice Questions|◀ 52]] [[54 Practice Questions|54 ▶]]
 
 # 53 · Shaft Bearing Support · Practice Questions
 

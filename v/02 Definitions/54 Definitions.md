@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[54 Source Notes|Source]] [[54 Simple Notes|Simple]] [[54 Trainers|Trainers]] [[54 Flashcards|Flashcards]] [[54 Practice Questions|Questions]] [[54 Exam Paper|Paper]] **Defs** [[54 Equations|Eqns]] [[53 Definitions|◀ 53]] [[55 Definitions|55 ▶]]
+> [[54 Source Notes|Source]] [[54 Simple Notes|Simple]] [[54 Trainers|Trainers]] [[54 Derivations|Derivs]] [[54 Flashcards|Flashcards]] [[54 Practice Questions|Questions]] [[54 Exam Paper|Paper]] **Defs** [[54 Equations|Eqns]] [[53 Definitions|◀ 53]] [[55 Definitions|55 ▶]]
 
 # 54 · Pulley · Definitions
 

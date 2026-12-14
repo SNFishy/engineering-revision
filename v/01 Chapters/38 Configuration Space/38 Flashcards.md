@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[38 Source Notes|Source]] [[38 Simple Notes|Simple]] [[38 Trainers|Trainers]] **Flashcards** [[38 Practice Questions|Questions]] [[38 Exam Paper|Paper]] [[38 Definitions|Defs]] [[38 Equations|Eqns]] [[37 Flashcards|◀ 37]] [[39 Flashcards|39 ▶]]
+> [[38 Source Notes|Source]] [[38 Simple Notes|Simple]] [[38 Trainers|Trainers]] [[38 Derivations|Derivs]] **Flashcards** [[38 Practice Questions|Questions]] [[38 Exam Paper|Paper]] [[38 Definitions|Defs]] [[38 Equations|Eqns]] [[37 Flashcards|◀ 37]] [[39 Flashcards|39 ▶]]
 
 # 38 · Configuration Space · Flashcards
 

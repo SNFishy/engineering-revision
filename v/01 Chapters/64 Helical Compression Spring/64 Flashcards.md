@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[64 Source Notes|Source]] [[64 Simple Notes|Simple]] [[64 Trainers|Trainers]] **Flashcards** [[64 Practice Questions|Questions]] [[64 Exam Paper|Paper]] [[64 Definitions|Defs]] [[64 Equations|Eqns]] [[63 Flashcards|◀ 63]] [[65 Flashcards|65 ▶]]
+> [[64 Source Notes|Source]] [[64 Simple Notes|Simple]] [[64 Trainers|Trainers]] [[64 Derivations|Derivs]] **Flashcards** [[64 Practice Questions|Questions]] [[64 Exam Paper|Paper]] [[64 Definitions|Defs]] [[64 Equations|Eqns]] [[63 Flashcards|◀ 63]] [[65 Flashcards|65 ▶]]
 
 # 64 · Helical Compression Spring · Flashcards
 

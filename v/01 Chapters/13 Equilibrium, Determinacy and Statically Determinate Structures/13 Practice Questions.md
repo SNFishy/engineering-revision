@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[13 Source Notes|Source]] [[13 Simple Notes|Simple]] [[13 Trainers|Trainers]] [[13 Flashcards|Flashcards]] **Questions** [[13 Exam Paper|Paper]] [[13 Definitions|Defs]] [[13 Equations|Eqns]] [[12 Practice Questions|◀ 12]] [[14 Practice Questions|14 ▶]]
+> [[13 Source Notes|Source]] [[13 Simple Notes|Simple]] [[13 Trainers|Trainers]] [[13 Derivations|Derivs]] [[13 Flashcards|Flashcards]] **Questions** [[13 Exam Paper|Paper]] [[13 Definitions|Defs]] [[13 Equations|Eqns]] [[12 Practice Questions|◀ 12]] [[14 Practice Questions|14 ▶]]
 
 # 13 · Equilibrium, Determinacy and Statically Determinate Structures · Practice Questions
 

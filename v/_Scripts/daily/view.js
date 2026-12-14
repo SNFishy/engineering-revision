@@ -12,7 +12,7 @@ if (typeof dv !== "undefined") {
   const rich = s => dyEsc(s).replace(/@@img:(.+?)\|(.*?)@@/g, (_, p) => `<img class="dy-inl" src="${img(p)}">`).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
   const root = dv.container.createDiv({ cls: "ot dy" });
   root.createDiv({ cls: "ot-muted", text: "Loading today's questions…" });
-  const [qb, gl, sx, ct, pp, sy, nr, act] = await Promise.all(["qbank", "glossary", "stereo", "tests", "predict", "synth", "named"].map(n => rj(`_Data/${n}.json`, [])).concat([rj("_Data/activity.json", [])]));
+  const [qb, gl, sx, ct, pp, sy, nr, act] = await Promise.all(["qbank", "glossary", "tr/t-tf", "tr/t-concept", "tr/t-numeric", "synth", "named"].map(n => rj(`_Data/${n}.json`, [])).concat([rj("_Data/activity.json", [])]));
   const m3q = await rj("_Data/m3d-quiz.json", { chiral: [], name: [] }), m3s = st => st.replace(/\((?:\d+[a-z]?)?[RS](?:,\s*\d*[a-z]?[RS])*\)-?/g, "").replace(/\b[RS]-/g, "");
   const m3items = [...(m3q.chiral || []).map(r => ({ kind: "rs", r })), ...(m3q.name || []).map(r => ({ kind: "name", r }))];
   const today = dyYMD(new Date()), rnd = dyRng(Number(today.replace(/-/g, "")));
@@ -37,7 +37,10 @@ if (typeof dv !== "undefined") {
     },
     nr: r => { const o = shuf([r, ...shuf(nr.filter(x => x.id !== r.id && x.kind === r.kind)).slice(0, 3)]); return { src: "Named reactions", ch: (r.chapters || [])[0], prompt: `<b>Which named reaction or rule?</b><br>${dyEsc(r.what)}`, opts: o.map(x => ({ t: dyEsc(x.name) })), ans: o.indexOf(r), explain: dyEsc(r.example), mq: r.what, ma: r.name }; },
   };
-  const plan = [["qb", qb.filter(q => q.type === "mcq" && q.options), 7, q => q.chapter], ["gl", gl, 3, g => g.chapter]];
+  const TF = (sx && sx.items) || [], CC = (ct && ct.items) || [];
+  mk.tf = x => ({ src: "True or false", ch: x.c, prompt: `<b>True or false?</b><br>${rich(x.s)}`, opts: [{ t: "True" }, { t: "False" }], ans: x.t ? 0 : 1, explain: rich(x.ex || ""), mq: "True or false: " + x.s, ma: (x.t ? "True. " : "False. ") + (x.ex || "") });
+  mk.cc = x => { const o = shuf(x.opts.map((t, i) => ({ t, ok: i === x.ans }))); return { src: "Concept check", ch: x.c, prompt: rich(x.q), opts: o.map(y => ({ t: rich(y.t) })), ans: o.findIndex(y => y.ok), explain: rich(x.ex || ""), mq: x.q, ma: x.opts[x.ans] }; };
+  const plan = [["qb", qb.filter(q => q.type === "mcq" && q.options), 4, q => q.chapter], ["gl", gl, 2, g => g.chapter], ["tf", TF, 2, x => x.c], ["cc", CC, 2, x => x.c]];
   const items = shuf(plan.flatMap(([k, arr, n, f]) => pick(arr, n, f).map(x => mk[k](x))));
   let D = await rj(DY_FILE, {}); const T = D[today] = D[today] || { ans: {}, n: items.length };
   let i = Math.min(Object.keys(T.ans).length, items.length - 1);

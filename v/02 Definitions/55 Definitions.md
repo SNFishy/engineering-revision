@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[55 Source Notes|Source]] [[55 Simple Notes|Simple]] [[55 Trainers|Trainers]] [[55 Flashcards|Flashcards]] [[55 Practice Questions|Questions]] [[55 Exam Paper|Paper]] **Defs** [[55 Equations|Eqns]] [[54 Definitions|◀ 54]] [[56 Definitions|56 ▶]]
+> [[55 Source Notes|Source]] [[55 Simple Notes|Simple]] [[55 Trainers|Trainers]] [[55 Derivations|Derivs]] [[55 Flashcards|Flashcards]] [[55 Practice Questions|Questions]] [[55 Exam Paper|Paper]] **Defs** [[55 Equations|Eqns]] [[54 Definitions|◀ 54]] [[56 Definitions|56 ▶]]
 
 # 55 · Shaft · Definitions
 

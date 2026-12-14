@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[09 Source Notes|Source]] [[09 Simple Notes|Simple]] **Trainers** [[09 Flashcards|Flashcards]] [[09 Practice Questions|Questions]] [[09 Exam Paper|Paper]] [[09 Definitions|Defs]] [[09 Equations|Eqns]] [[08 Trainers|◀ 8]] [[10 Trainers|10 ▶]]
+> [[09 Source Notes|Source]] [[09 Simple Notes|Simple]] **Trainers** [[09 Derivations|Derivs]] [[09 Flashcards|Flashcards]] [[09 Practice Questions|Questions]] [[09 Exam Paper|Paper]] [[09 Definitions|Defs]] [[09 Equations|Eqns]] [[08 Trainers|◀ 8]] [[10 Trainers|10 ▶]]
 
 # 9 · Engine Fire Protection Systems · Trainers
 

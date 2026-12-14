@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[43 Source Notes|Source]] [[43 Simple Notes|Simple]] [[43 Trainers|Trainers]] [[43 Flashcards|Flashcards]] [[43 Practice Questions|Questions]] [[43 Exam Paper|Paper]] **Defs** [[43 Equations|Eqns]] [[42 Definitions|◀ 42]] [[44 Definitions|44 ▶]]
+> [[43 Source Notes|Source]] [[43 Simple Notes|Simple]] [[43 Trainers|Trainers]] [[43 Derivations|Derivs]] [[43 Flashcards|Flashcards]] [[43 Practice Questions|Questions]] [[43 Exam Paper|Paper]] **Defs** [[43 Equations|Eqns]] [[42 Definitions|◀ 42]] [[44 Definitions|44 ▶]]
 
 # 43 · Kinematics of Closed Chains · Definitions
 

@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[40 Source Notes|Source]] [[40 Simple Notes|Simple]] [[40 Trainers|Trainers]] [[40 Flashcards|Flashcards]] [[40 Practice Questions|Questions]] [[40 Exam Paper|Paper]] **Defs** [[40 Equations|Eqns]] [[39 Definitions|◀ 39]] [[41 Definitions|41 ▶]]
+> [[40 Source Notes|Source]] [[40 Simple Notes|Simple]] [[40 Trainers|Trainers]] [[40 Derivations|Derivs]] [[40 Flashcards|Flashcards]] [[40 Practice Questions|Questions]] [[40 Exam Paper|Paper]] **Defs** [[40 Equations|Eqns]] [[39 Definitions|◀ 39]] [[41 Definitions|41 ▶]]
 
 # 40 · Forward Kinematics · Definitions
 

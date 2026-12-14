@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[06 Source Notes|Source]] [[06 Simple Notes|Simple]] [[06 Trainers|Trainers]] [[06 Flashcards|Flashcards]] [[06 Practice Questions|Questions]] [[06 Exam Paper|Paper]] **Defs** [[06 Equations|Eqns]] [[05 Definitions|◀ 5]] [[07 Definitions|7 ▶]]
+> [[06 Source Notes|Source]] [[06 Simple Notes|Simple]] [[06 Trainers|Trainers]] [[06 Derivations|Derivs]] [[06 Flashcards|Flashcards]] [[06 Practice Questions|Questions]] [[06 Exam Paper|Paper]] **Defs** [[06 Equations|Eqns]] [[05 Definitions|◀ 5]] [[07 Definitions|7 ▶]]
 
 # 6 · Lubrication and Cooling Systems · Definitions
 

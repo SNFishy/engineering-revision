@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[70 Source Notes|Source]] [[70 Simple Notes|Simple]] [[70 Trainers|Trainers]] **Flashcards** [[70 Practice Questions|Questions]] [[70 Exam Paper|Paper]] [[70 Definitions|Defs]] [[70 Equations|Eqns]] [[69 Flashcards|◀ 69]] [[71 Flashcards|71 ▶]]
+> [[70 Source Notes|Source]] [[70 Simple Notes|Simple]] [[70 Trainers|Trainers]] [[70 Derivations|Derivs]] **Flashcards** [[70 Practice Questions|Questions]] [[70 Exam Paper|Paper]] [[70 Definitions|Defs]] [[70 Equations|Eqns]] [[69 Flashcards|◀ 69]] [[71 Flashcards|71 ▶]]
 
 # 70 · Drone Main Assembly · Flashcards
 

@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> **Source** [[75 Simple Notes|Simple]] [[75 Trainers|Trainers]] [[75 Flashcards|Flashcards]] [[75 Practice Questions|Questions]] [[75 Exam Paper|Paper]] [[75 Definitions|Defs]] [[75 Equations|Eqns]] [[74 Source Notes|◀ 74]] [[76 Source Notes|76 ▶]]
+> **Source** [[75 Simple Notes|Simple]] [[75 Trainers|Trainers]] [[75 Derivations|Derivs]] [[75 Flashcards|Flashcards]] [[75 Practice Questions|Questions]] [[75 Exam Paper|Paper]] [[75 Definitions|Defs]] [[75 Equations|Eqns]] [[74 Source Notes|◀ 74]] [[76 Source Notes|76 ▶]]
 
 # 75 · Jansen Mechanism
 

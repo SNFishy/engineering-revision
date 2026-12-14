@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[76 Source Notes|Source]] [[76 Simple Notes|Simple]] **Trainers** [[76 Flashcards|Flashcards]] [[76 Practice Questions|Questions]] [[76 Exam Paper|Paper]] [[76 Definitions|Defs]] [[76 Equations|Eqns]] [[75 Trainers|◀ 75]] [[77 Trainers|77 ▶]]
+> [[76 Source Notes|Source]] [[76 Simple Notes|Simple]] **Trainers** [[76 Derivations|Derivs]] [[76 Flashcards|Flashcards]] [[76 Practice Questions|Questions]] [[76 Exam Paper|Paper]] [[76 Definitions|Defs]] [[76 Equations|Eqns]] [[75 Trainers|◀ 75]] [[77 Trainers|77 ▶]]
 
 # 76 · Curved Support Frame Bracket · Trainers
 

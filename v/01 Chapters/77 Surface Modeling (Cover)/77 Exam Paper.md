@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[77 Source Notes|Source]] [[77 Simple Notes|Simple]] [[77 Trainers|Trainers]] [[77 Flashcards|Flashcards]] [[77 Practice Questions|Questions]] **Paper** [[77 Definitions|Defs]] [[77 Equations|Eqns]] [[76 Exam Paper|◀ 76]] [[78 Exam Paper|78 ▶]]
+> [[77 Source Notes|Source]] [[77 Simple Notes|Simple]] [[77 Trainers|Trainers]] [[77 Derivations|Derivs]] [[77 Flashcards|Flashcards]] [[77 Practice Questions|Questions]] **Paper** [[77 Definitions|Defs]] [[77 Equations|Eqns]] [[76 Exam Paper|◀ 76]] [[78 Exam Paper|78 ▶]]
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }

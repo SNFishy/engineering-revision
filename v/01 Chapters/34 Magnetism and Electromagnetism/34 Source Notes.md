@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> **Source** [[34 Simple Notes|Simple]] [[34 Trainers|Trainers]] [[34 Flashcards|Flashcards]] [[34 Practice Questions|Questions]] [[34 Exam Paper|Paper]] [[34 Definitions|Defs]] [[34 Equations|Eqns]] [[33 Source Notes|◀ 33]] [[35 Source Notes|35 ▶]]
+> **Source** [[34 Simple Notes|Simple]] [[34 Trainers|Trainers]] [[34 Derivations|Derivs]] [[34 Flashcards|Flashcards]] [[34 Practice Questions|Questions]] [[34 Exam Paper|Paper]] [[34 Definitions|Defs]] [[34 Equations|Eqns]] [[33 Source Notes|◀ 33]] [[35 Source Notes|35 ▶]]
 
 # 34 · Magnetism and Electromagnetism
 

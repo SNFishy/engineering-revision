@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[42 Source Notes|Source]] [[42 Simple Notes|Simple]] **Trainers** [[42 Flashcards|Flashcards]] [[42 Practice Questions|Questions]] [[42 Exam Paper|Paper]] [[42 Definitions|Defs]] [[42 Equations|Eqns]] [[41 Trainers|◀ 41]] [[43 Trainers|43 ▶]]
+> [[42 Source Notes|Source]] [[42 Simple Notes|Simple]] **Trainers** [[42 Derivations|Derivs]] [[42 Flashcards|Flashcards]] [[42 Practice Questions|Questions]] [[42 Exam Paper|Paper]] [[42 Definitions|Defs]] [[42 Equations|Eqns]] [[41 Trainers|◀ 41]] [[43 Trainers|43 ▶]]
 
 # 42 · Inverse Kinematics · Trainers
 

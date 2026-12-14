@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[62 Source Notes|Source]] **Simple** [[62 Trainers|Trainers]] [[62 Flashcards|Flashcards]] [[62 Practice Questions|Questions]] [[62 Exam Paper|Paper]] [[62 Definitions|Defs]] [[62 Equations|Eqns]] [[61 Simple Notes|◀ 61]] [[63 Simple Notes|63 ▶]]
+> [[62 Source Notes|Source]] **Simple** [[62 Trainers|Trainers]] [[62 Derivations|Derivs]] [[62 Flashcards|Flashcards]] [[62 Practice Questions|Questions]] [[62 Exam Paper|Paper]] [[62 Definitions|Defs]] [[62 Equations|Eqns]] [[61 Simple Notes|◀ 61]] [[63 Simple Notes|63 ▶]]
 
 # 62 · Rendering Using SOLIDWORKS Visualize (simple)
 

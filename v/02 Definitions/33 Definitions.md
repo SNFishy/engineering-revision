@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[33 Source Notes|Source]] [[33 Simple Notes|Simple]] [[33 Trainers|Trainers]] [[33 Flashcards|Flashcards]] [[33 Practice Questions|Questions]] [[33 Exam Paper|Paper]] **Defs** [[33 Equations|Eqns]] [[32 Definitions|◀ 32]] [[34 Definitions|34 ▶]]
+> [[33 Source Notes|Source]] [[33 Simple Notes|Simple]] [[33 Trainers|Trainers]] [[33 Derivations|Derivs]] [[33 Flashcards|Flashcards]] [[33 Practice Questions|Questions]] [[33 Exam Paper|Paper]] **Defs** [[33 Equations|Eqns]] [[32 Definitions|◀ 32]] [[34 Definitions|34 ▶]]
 
 # 33 · Capacitors · Definitions
 

@@ -12,7 +12,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], [null, "Chap
 ```
 
 > [!subnav]
-> **Overview** [[All Definitions|Definitions]] [[All Equations|Equations]] [[Glossary|Glossary]]
+> **Overview** [[All Definitions|Definitions]] [[All Equations|Equations]] [[Derivation Index|Derivations]] [[Glossary|Glossary]]
 
 # Chapters
 
@@ -28,7 +28,7 @@ await dv.view("_Scripts/chapters", {"parts": [["⚙️ Mechanical & Aerospace ·
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/cards", {"items": [["All Definitions", "📖", "Every definition"], ["All Equations", "🧮", "Every formula"], ["Glossary", "🔤", "1184 terms A–Z"], ["Sources", "📚", "The five textbooks and their licences"]]})
+await dv.view("_Scripts/cards", {"items": [["All Definitions", "📖", "Every definition"], ["All Equations", "🧮", "Every formula"], ["Derivation Index", "✍️", "53 derivations and methods"], ["Glossary", "🔤", "1184 terms A–Z"], ["Sources", "📚", "The five textbooks and their licences"]]})
 ```
 
 > [!pagefoot]

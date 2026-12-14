@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[22 Source Notes|Source]] [[22 Simple Notes|Simple]] **Trainers** [[22 Flashcards|Flashcards]] [[22 Practice Questions|Questions]] [[22 Exam Paper|Paper]] [[22 Definitions|Defs]] [[22 Equations|Eqns]] [[21 Trainers|◀ 21]] [[23 Trainers|23 ▶]]
+> [[22 Source Notes|Source]] [[22 Simple Notes|Simple]] **Trainers** [[22 Derivations|Derivs]] [[22 Flashcards|Flashcards]] [[22 Practice Questions|Questions]] [[22 Exam Paper|Paper]] [[22 Definitions|Defs]] [[22 Equations|Eqns]] [[21 Trainers|◀ 21]] [[23 Trainers|23 ▶]]
 
 # 22 · Ohm's Law · Trainers
 

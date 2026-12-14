@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[30 Source Notes|Source]] [[30 Simple Notes|Simple]] [[30 Trainers|Trainers]] [[30 Flashcards|Flashcards]] [[30 Practice Questions|Questions]] [[30 Exam Paper|Paper]] **Defs** [[30 Equations|Eqns]] [[29 Definitions|◀ 29]] [[31 Definitions|31 ▶]]
+> [[30 Source Notes|Source]] [[30 Simple Notes|Simple]] [[30 Trainers|Trainers]] [[30 Derivations|Derivs]] [[30 Flashcards|Flashcards]] [[30 Practice Questions|Questions]] [[30 Exam Paper|Paper]] **Defs** [[30 Equations|Eqns]] [[29 Definitions|◀ 29]] [[31 Definitions|31 ▶]]
 
 # 30 · DC Network Analysis · Definitions
 

@@ -16,6 +16,13 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], [null, "Expl
 > [!lede]
 > Things to play with, look at and wonder about. Every page links back to the chapter where it is taught.
 
+## Labs
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/cards", {"items": [["Engine Lab", "🔥", "Otto and Brayton cycles"], ["Flight Lab", "✈️", "Lift, drag and propeller thrust"], ["Beam Lab", "🏗️", "A loaded beam"], ["Circuit Lab", "⚡", "Series and parallel resistors, dividers and an RC charging curve, live."], ["Robot Arm Lab", "🤖", "A planar 2R arm"], ["Control Lab", "🎛️", "PD control of a joint"], ["Gear and Spring Lab", "⚙️", "Pulley and gear ratios, and spring stiffness from wire and coil sizes."]]})
+```
+
 ## See and play
 
 ```dataviewjs

@@ -11,10 +11,10 @@ if (typeof dv !== "undefined") {
   const autoMark = q => { const P = msPts(q), r = window.ocMark.mark(st.ans[q.id] || "", P, { q: q.q }); return { ticks: r.map(x => x.ok), got: Math.min(q.marks, P.reduce((t, p, i) => t + (r[i].ok ? p.m : 0), 0)) }; };
   const Q = (await rj("_Data/qbank.json", [])).filter(q => !q.mech && q.marks <= 4);
   const rng = s => () => { s |= 0; s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
-  // 20 fixed mini papers: 1-15 are field papers (3 per field), 16-20 mix every field. Seeds above 20 are random mixes.
+  // 50 fixed mini papers: 1-40 are field papers (8 per field), 41-50 mix every field. Seeds above 50 are random mixes.
   const MP_FIELDS = [["Aerospace", 1, 11, "✈️"], ["Civil", 12, 20, "🏗️"], ["Electrical", 21, 36, "⚡"], ["Robotics", 37, 49, "🤖"], ["CAD", 50, 78, "📐"]];
-  const mpInfo = s => s >= 1 && s <= 15 ? { f: MP_FIELDS[Math.floor((s - 1) / 3)], k: (s - 1) % 3 + 1 } : { f: null, k: 0 };
-  const mpTitle = s => { const i = mpInfo(s); return i.f ? `${i.f[0]} mini paper ${i.k}` : s <= 20 ? `Mixed mini paper ${s - 15}` : `Random mini paper ${s - 20}`; };
+  const mpInfo = s => s >= 1 && s <= 40 ? { f: MP_FIELDS[Math.floor((s - 1) / 8)], k: (s - 1) % 8 + 1 } : { f: null, k: 0 };
+  const mpTitle = s => { const i = mpInfo(s); return i.f ? `${i.f[0]} mini paper ${i.k}` : s <= 50 ? `Mixed mini paper ${s - 40}` : `Random mini paper ${s - 50}`; };
   const build = seed => { // ~6 one-mark MCQs first, then written questions; max 2 per chapter; 30 marks
     const i = mpInfo(seed), inF = q => !i.f || (q.chapter >= i.f[1] && q.chapter <= i.f[2]);
     const r = rng(seed * 7919), hand = q => !String(q.id).startsWith("g"), pool = Q.filter(inF).sort(() => r() - .5).sort((a, b) => (hand(b) - hand(a)) * (r() < .75 ? 1 : 0)), per = {}, out = []; let m = 0;
@@ -35,17 +35,17 @@ if (typeof dv !== "undefined") {
     if (!st.seed) { // lobby
       const hist = Object.entries(R).sort((a, b) => b[1].t - a[1].t);
       const lob = box.createDiv({ cls: "mp-lobby" });
-      lob.innerHTML = `<div class="mp-hero"><div class="mp-clock">30<small>min</small></div><div><b>20 mini papers</b><span>Each is 30 marks in 30 minutes: a short multiple-choice section, then written answers. Papers 1–15 cover one field each, 16–20 mix all five. Type your answers: they are auto-marked against the mark scheme, and you can change any mark or mark it yourself.</span></div></div>`;
+      lob.innerHTML = `<div class="mp-hero"><div class="mp-clock">30<small>min</small></div><div><b>50 mini papers</b><span>Each is 30 marks in 30 minutes: a short multiple-choice section, then written answers. Papers 1–40 cover one field each (eight per field), 41–50 mix all five. Type your answers: they are auto-marked against the mark scheme, and you can change any mark or mark it yourself.</span></div></div>`;
       const grid = lob.createDiv({ cls: "mp-grid" });
-      for (let s = 1; s <= 20; s++) {
+      for (let s = 1; s <= 50; s++) {
         const i = mpInfo(s), x = R[s], pct = x ? Math.round(100 * x.got / x.of) : null;
         const t = grid.createEl("button", { cls: "mp-tile" + (x ? " is-done" : "") });
-        t.innerHTML = `<span class="mp-tn">${s}</span><b>${i.f ? i.f[3] + " " + i.f[0] : "🔀 Mixed"}</b><em>${i.f ? "Paper " + i.k + " of 3" : "All fields"}</em>${x ? `<div class="mp-bar"><i style="width:${pct}%"></i></div><small>${x.got}/${x.of} · ${pct}%</small>` : `<small>Not sat yet</small>`}`;
+        t.innerHTML = `<span class="mp-tn">${s}</span><b>${i.f ? i.f[3] + " " + i.f[0] : "🔀 Mixed"}</b><em>${i.f ? "Paper " + i.k + " of 8" : "All fields"}</em>${x ? `<div class="mp-bar"><i style="width:${pct}%"></i></div><small>${x.got}/${x.of} · ${pct}%</small>` : `<small>Not sat yet</small>`}`;
         t.onclick = () => { st = { seed: s, start: Date.now(), ans: {}, marks: {}, done: false }; save(); draw(); };
       }
       const go = lob.createDiv({ cls: "mp-go" });
       const nb = go.createEl("button", { cls: "mp-main", text: "🎲 Random extra paper" });
-      nb.onclick = () => { let s = 21; while (R[s]) s++; st = { seed: s, start: Date.now(), ans: {}, marks: {}, done: false }; save(); draw(); };
+      nb.onclick = () => { let s = 51; while (R[s]) s++; st = { seed: s, start: Date.now(), ans: {}, marks: {}, done: false }; save(); draw(); };
       if (hist.length) {
         const best = Math.max(...hist.map(([, x]) => x.got / x.of)), avg = hist.reduce((t, [, x]) => t + x.got / x.of, 0) / hist.length;
         const hs = lob.createDiv({ cls: "ot-panel mp-hist" });

@@ -12,7 +12,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], [null, "Look
 ```
 
 > [!subnav]
-> **Overview** [[Spec Checklist|Spec]] [[Formula and Data Sheet|Data Sheet]] [[Data Book Home|Data Book]] [[Compare Tables|Compare]] [[Glossary|Glossary]] [[Command Words|Command Words]] [[Units and Conversions|Units]]
+> **Overview** [[Spec Checklist|Spec]] [[Formula and Data Sheet|Data Sheet]] [[Data Book|Data Book]] [[Engineering Data Sheet|Exam Sheet]] [[Compare Tables|Compare]] [[Glossary|Glossary]] [[Command Words|Command Words]] [[Units and Conversions|Units]]
 
 # Look Up
 
@@ -21,7 +21,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], [null, "Look
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/cards", {"items": [["Spec Checklist", "✅", "Every book section, red/yellow/green"], ["Formula and Data Sheet", "📋", "Every formula on one page"], ["Data Book Home", "📊", "Tables of properties and constants"], ["Compare Tables", "⚖️", "Side-by-side comparisons"], ["Glossary", "🔤", "1184 terms A–Z"], ["Units and Conversions", "📏", "SI, imperial, prefixes"], ["Command Words", "📝", "What each one asks"], ["Engine Systems", "✈️", "Powerplant systems at a glance"], ["Circuit Laws", "⚡", "Ohm, Kirchhoff, Thévenin"], ["Structural Formulas", "🏗️", "Beams, trusses, columns"], ["Robot Kinematics", "🤖", "Frames, FK, IK, Jacobians"], ["SOLIDWORKS Commands", "📐", "Every tool the book uses"], ["Sources", "📚", "The five textbooks"]]})
+await dv.view("_Scripts/cards", {"items": [["Spec Checklist", "✅", "Every book section, red/yellow/green"], ["Formula and Data Sheet", "📋", "Every formula on one page"], ["Data Book", "📊", "Constants, materials, electrical data, atmosphere"], ["Engineering Data Sheet", "🧾", "The sheet allowed in every paper"], ["Compare Tables", "⚖️", "Side-by-side comparisons"], ["Glossary", "🔤", "1184 terms A–Z"], ["Units and Conversions", "📏", "SI, imperial, prefixes"], ["Command Words", "📝", "What each one asks"], ["Engine Systems", "✈️", "Powerplant systems at a glance"], ["Circuit Laws", "⚡", "Ohm, Kirchhoff, Thévenin"], ["Structural Formulas", "🏗️", "Beams, trusses, columns"], ["Robot Kinematics", "🤖", "Frames, FK, IK, Jacobians"], ["SOLIDWORKS Commands", "📐", "Every tool the book uses"], ["Sources", "📚", "The five textbooks"]]})
 ```
 
 > [!pagefoot]

@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[03 Source Notes|Source]] [[03 Simple Notes|Simple]] [[03 Trainers|Trainers]] [[03 Flashcards|Flashcards]] [[03 Practice Questions|Questions]] [[03 Exam Paper|Paper]] [[03 Definitions|Defs]] **Eqns** [[02 Equations|◀ 2]] [[04 Equations|4 ▶]]
+> [[03 Source Notes|Source]] [[03 Simple Notes|Simple]] [[03 Trainers|Trainers]] [[03 Derivations|Derivs]] [[03 Flashcards|Flashcards]] [[03 Practice Questions|Questions]] [[03 Exam Paper|Paper]] [[03 Definitions|Defs]] **Eqns** [[02 Equations|◀ 2]] [[04 Equations|4 ▶]]
 
 # 3 · Induction and Exhaust Systems · Equations
 

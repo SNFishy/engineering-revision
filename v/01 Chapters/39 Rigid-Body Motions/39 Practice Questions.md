@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[39 Source Notes|Source]] [[39 Simple Notes|Simple]] [[39 Trainers|Trainers]] [[39 Flashcards|Flashcards]] **Questions** [[39 Exam Paper|Paper]] [[39 Definitions|Defs]] [[39 Equations|Eqns]] [[38 Practice Questions|◀ 38]] [[40 Practice Questions|40 ▶]]
+> [[39 Source Notes|Source]] [[39 Simple Notes|Simple]] [[39 Trainers|Trainers]] [[39 Derivations|Derivs]] [[39 Flashcards|Flashcards]] **Questions** [[39 Exam Paper|Paper]] [[39 Definitions|Defs]] [[39 Equations|Eqns]] [[38 Practice Questions|◀ 38]] [[40 Practice Questions|40 ▶]]
 
 # 39 · Rigid-Body Motions · Practice Questions
 

@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[65 Source Notes|Source]] [[65 Simple Notes|Simple]] [[65 Trainers|Trainers]] [[65 Flashcards|Flashcards]] [[65 Practice Questions|Questions]] [[65 Exam Paper|Paper]] [[65 Definitions|Defs]] **Eqns** [[64 Equations|◀ 64]] [[66 Equations|66 ▶]]
+> [[65 Source Notes|Source]] [[65 Simple Notes|Simple]] [[65 Trainers|Trainers]] [[65 Derivations|Derivs]] [[65 Flashcards|Flashcards]] [[65 Practice Questions|Questions]] [[65 Exam Paper|Paper]] [[65 Definitions|Defs]] **Eqns** [[64 Equations|◀ 64]] [[66 Equations|66 ▶]]
 
 # 65 · Loft with 3D Guide Curve · Equations
 

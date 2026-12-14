@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[20 Source Notes|Source]] [[20 Simple Notes|Simple]] [[20 Trainers|Trainers]] [[20 Flashcards|Flashcards]] [[20 Practice Questions|Questions]] [[20 Exam Paper|Paper]] **Defs** [[20 Equations|Eqns]] [[19 Definitions|◀ 19]] [[21 Definitions|21 ▶]]
+> [[20 Source Notes|Source]] [[20 Simple Notes|Simple]] [[20 Trainers|Trainers]] [[20 Derivations|Derivs]] [[20 Flashcards|Flashcards]] [[20 Practice Questions|Questions]] [[20 Exam Paper|Paper]] **Defs** [[20 Equations|Eqns]] [[19 Definitions|◀ 19]] [[21 Definitions|21 ▶]]
 
 # 20 · Programming the Finite Element Method · Definitions
 

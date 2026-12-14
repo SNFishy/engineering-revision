@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[73 Source Notes|Source]] [[73 Simple Notes|Simple]] [[73 Trainers|Trainers]] **Flashcards** [[73 Practice Questions|Questions]] [[73 Exam Paper|Paper]] [[73 Definitions|Defs]] [[73 Equations|Eqns]] [[72 Flashcards|◀ 72]] [[74 Flashcards|74 ▶]]
+> [[73 Source Notes|Source]] [[73 Simple Notes|Simple]] [[73 Trainers|Trainers]] [[73 Derivations|Derivs]] **Flashcards** [[73 Practice Questions|Questions]] [[73 Exam Paper|Paper]] [[73 Definitions|Defs]] [[73 Equations|Eqns]] [[72 Flashcards|◀ 72]] [[74 Flashcards|74 ▶]]
 
 # 73 · Assembly Drawing and BOM · Flashcards
 

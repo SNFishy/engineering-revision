@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[63 Source Notes|Source]] [[63 Simple Notes|Simple]] [[63 Trainers|Trainers]] [[63 Flashcards|Flashcards]] [[63 Practice Questions|Questions]] [[63 Exam Paper|Paper]] **Defs** [[63 Equations|Eqns]] [[62 Definitions|◀ 62]] [[64 Definitions|64 ▶]]
+> [[63 Source Notes|Source]] [[63 Simple Notes|Simple]] [[63 Trainers|Trainers]] [[63 Derivations|Derivs]] [[63 Flashcards|Flashcards]] [[63 Practice Questions|Questions]] [[63 Exam Paper|Paper]] **Defs** [[63 Equations|Eqns]] [[62 Definitions|◀ 62]] [[64 Definitions|64 ▶]]
 
 # 63 · Reinforced Housing · Definitions
 

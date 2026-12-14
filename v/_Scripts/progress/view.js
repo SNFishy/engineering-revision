@@ -1,7 +1,6 @@
 // Weekly progress report.  await dv.view("_Scripts/decks", {silent: true}); await dv.view("_Scripts/progress")
 // Reads every progress file (never writes them) and keeps one snapshot a day in _Data/progress-log.json.
-const PR_TOOLS = [["trainer", "🎯", "Trainers"], ["cards", "🃏", "Flashcards reviewed"], ["qbank", "❓", "Question bank"], ["daily", "🌟", "Daily 10 answers"], ["chq", "📝", "Practice questions"], ["mini", "⏱️", "Mini papers"], ["paper", "📝", "Exam papers"],
-  ["mock", "⏱️", "Mock exams"], ["srs", "🔁", "Spaced review"], ["redo", "🔁", "Mistakes redone"], ["glossary", "🔤", "Glossary quiz"], ["recall", "🧠", "Recall checks"], ["m3d", "🧊", "3D models"]];
+const PR_TOOLS = [["trainer", "🎯", "Chapter trainers"], ["cards", "🃏", "Flashcards reviewed"], ["recall", "🧠", "Recall checks"], ["t-flip", "🃏", "Flashcard Flip"], ["glossary", "🔤", "Glossary Quiz"], ["t-define", "📖", "Define It"], ["t-eqrecall", "🧮", "Equation Recall"], ["t-symbols", "🔣", "Symbols and Units"], ["t-constants", "📋", "Constants and Data"], ["t-bodies", "🔩", "Materials and Components"], ["t-cloze", "✏️", "Fill the Gap"], ["t-tf", "⚖️", "True or False"], ["t-speed", "⚡", "Speed Round"], ["t-why", "🧠", "Explain Why"], ["t-concept", "💡", "Concept Check"], ["t-oddone", "🧩", "Odd One Out"], ["t-classify", "🗂️", "Sort It"], ["t-order", "🔢", "Put It in Order"], ["t-cause", "🔗", "Cause and Effect"], ["t-mistake", "🔍", "Spot the Mistake"], ["t-higher", "📊", "Higher or Lower"], ["t-derive", "✍️", "Build the Derivation"], ["t-teach", "🗣️", "Teach It Back"], ["t-numeric", "🔢", "Numeric Drill"], ["t-kepler", "🔥", "Engines and Thermodynamics"], ["t-gravity", "✈️", "Fluids, Flight and Dynamics"], ["t-tides", "🏗️", "Structures and Loads"], ["t-radiation", "⚡", "Circuits and Electronics"], ["t-interior", "🤖", "Robots and Mechatronics"], ["t-plasma", "📐", "Design and CAD"], ["t-units", "📏", "Units and Conversions"], ["t-rearrange", "🔀", "Rearrange It"], ["t-scaling", "📈", "Scaling Laws"], ["qbank", "❓", "Question Bank"], ["chq", "📝", "Chapter Questions"], ["daily", "🌟", "Daily 10"], ["mini", "⏱️", "Mini Papers"], ["mock", "🕐", "Mock Exams"], ["paper", "📄", "Past Papers"], ["srs", "🔁", "Spaced Review"], ["redo", "♻️", "Redo Mistakes"], ["t-command", "🗝️", "Command Words"], ["t-examiner", "🖊️", "Mark It Yourself"]];
 const prEsc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const prYMD = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 if (typeof dv !== "undefined") {
@@ -45,11 +44,11 @@ if (typeof dv !== "undefined") {
   const touched = new Set(Object.keys(byCh).map(Number)), untouched = Object.keys(chapters).map(Number).filter(c => !touched.has(c));
   h += `<div class="pr-two"><div class="ot-panel"><div class="ot-k">Chapters this week (3+ answers)</div>${chRows.length ? chRows.map(([c, v, n]) => `<a class="pr-ch" data-l="${String(c).padStart(2, "0")} Simple Notes"><span>${c}</span><em>${prEsc((chapters[c] || {}).title || "")}</em><div class="ot-bar"><i style="width:${Math.round(100 * v)}%;background:${v >= .75 ? "#2dd4bf" : v >= .5 ? "#f5c542" : "#fb7185"}"></i></div><b>${pc(v)}</b><small>${n}</small></a>`).join("") : `<div class="ot-muted">Nothing scored this week yet.</div>`}</div>
     <div class="ot-panel"><div class="ot-k">For next week</div><ul class="pr-todo">${[
-      chRows.length ? `Revisit <b>chapter ${chRows[0][0]}</b> (${pc(chRows[0][1])} this week): redo its trainers and question bank items.` : "",
+      chRows.length ? `Revisit <b>chapter ${chRows[0][0]}</b> (${pc(chRows[0][1])} this week): redo its drills and question bank items.` : "",
       cardStat.due ? `Clear <b>${cardStat.due}</b> due flashcards (about ${Math.ceil(cardStat.due * 8 / 60)} min).` : "",
       !sum("paper", wk0).n ? "Sit one timed paper in exam-day mode." : "",
       !sum("qbank", wk0).n ? "Do 10 question-bank questions from this week's chapters." : "",
-      !sum("trainer", wk0).n ? "Do 15 minutes of chapter trainers: one recall set and one calculation set." : "",
+      !sum("t-numeric", wk0).n ? "Do 15 minutes of the Numeric Drill." : "",
       untouched.length ? `Not touched this week: ch ${untouched.slice(0, 8).join(", ")}${untouched.length > 8 ? "…" : ""}.` : "",
       Object.keys(tb).length < Object.keys(chapters).length ? "Write a teach-back for one chapter you finished." : ""].filter(Boolean).slice(0, 5).map(x => `<li>${x}</li>`).join("")}</ul></div></div>`;
   // 12-week calendar

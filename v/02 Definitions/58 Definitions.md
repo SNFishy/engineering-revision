@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[58 Source Notes|Source]] [[58 Simple Notes|Simple]] [[58 Trainers|Trainers]] [[58 Flashcards|Flashcards]] [[58 Practice Questions|Questions]] [[58 Exam Paper|Paper]] **Defs** [[58 Equations|Eqns]] [[57 Definitions|◀ 57]] [[59 Definitions|59 ▶]]
+> [[58 Source Notes|Source]] [[58 Simple Notes|Simple]] [[58 Trainers|Trainers]] [[58 Derivations|Derivs]] [[58 Flashcards|Flashcards]] [[58 Practice Questions|Questions]] [[58 Exam Paper|Paper]] **Defs** [[58 Equations|Eqns]] [[57 Definitions|◀ 57]] [[59 Definitions|59 ▶]]
 
 # 58 · Reinforced Mounting Bracket · Definitions
 

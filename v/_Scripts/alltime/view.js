@@ -1,7 +1,6 @@
 // All-time stats. Needs, on the same page and first: dv.view("_Scripts/decks", {silent:true}); dv.view("_Scripts/game", {silent:true})
 // Reads the progress files only; never writes anything.
-const AT_TOOLS = [["trainer", "🎯", "Trainers"], ["cards", "🃏", "Flashcards reviewed"], ["qbank", "❓", "Question bank"], ["daily", "🌟", "Daily 10 answers"], ["chq", "📝", "Practice questions"], ["mini", "⏱️", "Mini papers"], ["paper", "📝", "Exam papers"],
-  ["mock", "⏱️", "Mock exams"], ["srs", "🔁", "Spaced review"], ["redo", "🔁", "Mistakes redone"], ["glossary", "🔤", "Glossary quiz"], ["recall", "🧠", "Recall checks"], ["m3d", "🧊", "3D models"]];
+const AT_TOOLS = [["trainer", "🎯", "Chapter trainers"], ["cards", "🃏", "Flashcard reviews"], ["recall", "🧠", "Recall checks"], ["t-flip", "🃏", "Flashcard Flip"], ["glossary", "🔤", "Glossary Quiz"], ["t-define", "📖", "Define It"], ["t-eqrecall", "🧮", "Equation Recall"], ["t-symbols", "🔣", "Symbols and Units"], ["t-constants", "📋", "Constants and Data"], ["t-bodies", "🔩", "Materials and Components"], ["t-cloze", "✏️", "Fill the Gap"], ["t-tf", "⚖️", "True or False"], ["t-speed", "⚡", "Speed Round"], ["t-why", "🧠", "Explain Why"], ["t-concept", "💡", "Concept Check"], ["t-oddone", "🧩", "Odd One Out"], ["t-classify", "🗂️", "Sort It"], ["t-order", "🔢", "Put It in Order"], ["t-cause", "🔗", "Cause and Effect"], ["t-mistake", "🔍", "Spot the Mistake"], ["t-higher", "📊", "Higher or Lower"], ["t-derive", "✍️", "Build the Derivation"], ["t-teach", "🗣️", "Teach It Back"], ["t-numeric", "🔢", "Numeric Drill"], ["t-kepler", "🔥", "Engines and Thermodynamics"], ["t-gravity", "✈️", "Fluids, Flight and Dynamics"], ["t-tides", "🏗️", "Structures and Loads"], ["t-radiation", "⚡", "Circuits and Electronics"], ["t-interior", "🤖", "Robots and Mechatronics"], ["t-plasma", "📐", "Design and CAD"], ["t-units", "📏", "Units and Conversions"], ["t-rearrange", "🔀", "Rearrange It"], ["t-scaling", "📈", "Scaling Laws"], ["qbank", "❓", "Question Bank"], ["chq", "📝", "Chapter Questions"], ["daily", "🌟", "Daily 10"], ["mini", "⏱️", "Mini Papers"], ["mock", "🕐", "Mock Exams"], ["paper", "📄", "Past Papers"], ["srs", "🔁", "Spaced Review"], ["redo", "♻️", "Redo Mistakes"], ["t-command", "🗝️", "Command Words"], ["t-examiner", "🖊️", "Mark It Yourself"]];
 const atEsc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 if (typeof dv !== "undefined") {
   const ad = app.vault.adapter;
@@ -96,8 +95,8 @@ if (typeof dv !== "undefined") {
   // ---- Questions: every question bank and trainer, all time; click one for the breakdown, then open it
   const drawQ = async () => {
     qpane.innerHTML = `<div class="ot-muted">Loading every question bank…</div>`;
-    const F = ["chq-results.json", "questions.json", "mini-results.json",
-      "papers.json", "unipapers.json", "glossary.json"];
+    const F = ["mechwhy.json", "usynth.json", "uspec.json", "pericyclic.json", "mechwhy-results.json", "usynth-results.json", "uspec-results.json", "peri-results.json", "chq-results.json", "questions.json", "mini-results.json",
+      "papers.json", "unipapers.json", "pastpapers.json", "glossary.json", "trainers.json", "tr-results.json"];
     const V = {}; (await Promise.all(F.map(f => rj("_Data/" + f, null)))).forEach((v, i) => V[F[i]] = v);
     const len = v => Array.isArray(v) ? v.length : v && (v.qs || v.probs) ? (v.qs || v.probs).length : null;
     const last = arr => arr.length ? Math.max(...arr) : null;
@@ -114,7 +113,7 @@ if (typeof dv !== "undefined") {
       const det = chs.map(c => { const r2 = Object.entries(R).filter(([id]) => id.split("-")[0] === String(c)).map(([, r]) => r), gg = r2.reduce((s, r) => s + r.got, 0), oo = r2.reduce((s, r) => s + r.of, 0); return [`Ch ${c} · ${(chapters[c] || {}).title || ""}`, Object.keys(T[c] || {}).length, (chapters[c] || {}).questions || 0, oo ? gg / oo : null, `${(chapters[c] || {}).folder}/${String(c).padStart(2, "0")} Practice Questions`]; });
       B.push({ i: "📝", t: "Chapter Questions", p: "Chapter Questions", d: `book problems · ${rs.length} auto-marked`, tried: done, tot, acc: o ? g / o : null, n: past.filter(e => e.k === "chq").length, last: last(rs.map(r => r.t || 0)), det }); }
     // Exam papers (A-level) and University papers: scores typed in the Redo boxes (_Data/exam-prep.json)
-    for (const [f, i, t, p, d] of [["papers.json", "📝", "Chapter exam papers", "Exam Prep", "one paper per chapter, Redo 1–5"], ["unipapers.json", "🎓", "University papers", "University Papers", "university-style papers + model answers"]]) {
+    for (const [f, i, t, p, d] of [["pastpapers.json", "📝", "Past papers", "Past Papers", "40 papers with mark schemes"], ["papers.json", "📄", "Chapter papers", "Exam Prep", "one paper per chapter"], ["unipapers.json", "🎓", "University papers", "University Papers", "papers with model answers"]]) {
       const L = V[f] || [], EP = ep.papers || {};
       const per = L.map(x => { const g = Object.values(EP[x.paper] || {}).filter(y => y && y.t); const sc = g.map(y => { const m = String(y.s || "").match(/(\d+(?:\.\d+)?)\s*(?:\/\s*(\d+))?/); return m ? (m[2] ? m[1] / m[2] : m[1] / 100) : null; }).filter(v => v != null); return { x, n: g.length, best: sc.length ? Math.max(...sc) : null, last: g.length ? Math.max(...g.map(y => y.t)) : null }; });
       const tried = per.filter(r => r.n), sc = tried.map(r => r.best).filter(v => v != null);
@@ -130,10 +129,11 @@ if (typeof dv !== "undefined") {
       B.push({ i: "🎯", t: "Chapter Trainers", p: "Trainers", d: "40 per chapter: recall, exam, calculate, understand", tried: rs.length, tot: chs.length * 40, acc: n ? ok / n : null, n, last: last(rs.map(r => r.last || 0)), det }); }
     { const R = (await rj("_Data/etrain.json", {})), rs = Object.values(R), ok = rs.reduce((s, r) => s + (r.ok || 0), 0), n = rs.reduce((s, r) => s + (r.n || 0), 0);
       B.push({ i: "⚙️", t: "Endless Generators", p: "All Trainers", d: "freshly generated calculations", tried: rs.length, tot: null, unit: "generators", acc: n ? ok / n : null, n, last: last(rs.map(r => r.last || 0)) }); }
-    // activity-only trainers
-    for (const [k, i, t, p, f, d] of [["daily", "🌟", "Daily 10", "Daily 10", null, "answers"], ["glossary", "🔤", "Glossary Quiz", "Glossary Quiz", "glossary.json", "terms"]]) {
-      const a = tool(k), x = past.filter(e => e.k === k);
-      B.push({ i, t, p, d: f ? `${(len(V[f]) || 0).toLocaleString()} ${d} in the pool` : "ten a day", tried: a.n, tot: null, unit: "answered", acc: a.acc, n: a.n, last: last(x.map(e => e.t)) });
+    // every trainer (activity + per-question results)
+    for (const tr of (V["trainers.json"] || [])) {
+      if (["qbank", "chq", "mini", "paper", "mock"].includes(tr.k)) continue;
+      const a = tool(tr.k), x = past.filter(e => e.k === tr.k), R = (V["tr-results.json"] || {})[tr.k] || {};
+      B.push({ i: tr.i, t: tr.t, p: tr.p, d: tr.n ? `${tr.n.toLocaleString()} in the pool · ${tr.g}` : tr.d, tried: tr.n ? Object.keys(R).length : a.n, tot: tr.n || null, unit: "answered", acc: a.acc, n: a.n, last: last(x.map(e => e.t)) });
     }
     const tq = B.filter(b => b.tot && !b.pp).reduce((s, b) => s + b.tot, 0), tt = B.filter(b => b.tot && !b.pp).reduce((s, b) => s + Math.min(b.tried, b.tot), 0), tn = B.reduce((s, b) => s + (b.n || 0), 0);
     const col = v => v == null ? "var(--text-faint)" : v >= .75 ? "#2dd4bf" : v >= .5 ? "#f5c542" : "#fb7185";
@@ -142,7 +142,7 @@ if (typeof dv !== "undefined") {
       <div class="at-qn"><b>${b.tried.toLocaleString()}</b>${b.tot ? `<small>/ ${b.tot.toLocaleString()}</small>` : `<small>${b.unit || ""}</small>`}</div>
       <div class="at-qb">${b.tot ? `<div class="at-bar"><i style="width:${Math.min(100, Math.round(100 * b.tried / b.tot))}%"></i></div>` : ""}</div>
       <div class="at-qa" style="color:${col(b.acc)}">${pc(b.acc)}</div><span class="at-qx">${b.det ? "▾" : "›"}</span></div><div class="at-qd" hidden></div></div>`).join("")}</div>
-      <p class="ot-muted at-note">Accuracy is from your latest go at each question (marks gained ÷ marks available; for papers, your best score on each paper). Click a row for its breakdown.</p>`;
+      <p class="ot-muted at-note">Accuracy is from your latest go at each question (marks gained ÷ marks available; for sorting and ordering trainers a partly right answer counts 50%; for papers, your best score on each paper). Click a row for its breakdown.</p>`;
     qpane.innerHTML = q;
     qpane.querySelectorAll(".at-q").forEach(el => {
       const b = B[Number(el.dataset.j)], d = el.querySelector(".at-qd");

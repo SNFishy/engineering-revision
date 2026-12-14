@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[71 Source Notes|Source]] [[71 Simple Notes|Simple]] [[71 Trainers|Trainers]] [[71 Flashcards|Flashcards]] **Questions** [[71 Exam Paper|Paper]] [[71 Definitions|Defs]] [[71 Equations|Eqns]] [[70 Practice Questions|◀ 70]] [[72 Practice Questions|72 ▶]]
+> [[71 Source Notes|Source]] [[71 Simple Notes|Simple]] [[71 Trainers|Trainers]] [[71 Derivations|Derivs]] [[71 Flashcards|Flashcards]] **Questions** [[71 Exam Paper|Paper]] [[71 Definitions|Defs]] [[71 Equations|Eqns]] [[70 Practice Questions|◀ 70]] [[72 Practice Questions|72 ▶]]
 
 # 71 · Using SOLIDWORKS Toolbox and McMaster · Practice Questions
 

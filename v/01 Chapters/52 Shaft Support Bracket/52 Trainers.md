@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[52 Source Notes|Source]] [[52 Simple Notes|Simple]] **Trainers** [[52 Flashcards|Flashcards]] [[52 Practice Questions|Questions]] [[52 Exam Paper|Paper]] [[52 Definitions|Defs]] [[52 Equations|Eqns]] [[51 Trainers|◀ 51]] [[53 Trainers|53 ▶]]
+> [[52 Source Notes|Source]] [[52 Simple Notes|Simple]] **Trainers** [[52 Derivations|Derivs]] [[52 Flashcards|Flashcards]] [[52 Practice Questions|Questions]] [[52 Exam Paper|Paper]] [[52 Definitions|Defs]] [[52 Equations|Eqns]] [[51 Trainers|◀ 51]] [[53 Trainers|53 ▶]]
 
 # 52 · Shaft Support Bracket · Trainers
 

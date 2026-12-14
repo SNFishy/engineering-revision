@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[21 Source Notes|Source]] [[21 Simple Notes|Simple]] [[21 Trainers|Trainers]] **Flashcards** [[21 Practice Questions|Questions]] [[21 Exam Paper|Paper]] [[21 Definitions|Defs]] [[21 Equations|Eqns]] [[20 Flashcards|◀ 20]] [[22 Flashcards|22 ▶]]
+> [[21 Source Notes|Source]] [[21 Simple Notes|Simple]] [[21 Trainers|Trainers]] [[21 Derivations|Derivs]] **Flashcards** [[21 Practice Questions|Questions]] [[21 Exam Paper|Paper]] [[21 Definitions|Defs]] [[21 Equations|Eqns]] [[20 Flashcards|◀ 20]] [[22 Flashcards|22 ▶]]
 
 # 21 · Basic Concepts of Electricity · Flashcards
 

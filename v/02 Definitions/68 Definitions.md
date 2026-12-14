@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[68 Source Notes|Source]] [[68 Simple Notes|Simple]] [[68 Trainers|Trainers]] [[68 Flashcards|Flashcards]] [[68 Practice Questions|Questions]] [[68 Exam Paper|Paper]] **Defs** [[68 Equations|Eqns]] [[67 Definitions|◀ 67]] [[69 Definitions|69 ▶]]
+> [[68 Source Notes|Source]] [[68 Simple Notes|Simple]] [[68 Trainers|Trainers]] [[68 Derivations|Derivs]] [[68 Flashcards|Flashcards]] [[68 Practice Questions|Questions]] [[68 Exam Paper|Paper]] **Defs** [[68 Equations|Eqns]] [[67 Definitions|◀ 67]] [[69 Definitions|69 ▶]]
 
 # 68 · Roller Support Assembly · Definitions
 

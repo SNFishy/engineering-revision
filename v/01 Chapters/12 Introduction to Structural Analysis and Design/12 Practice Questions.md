@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[12 Source Notes|Source]] [[12 Simple Notes|Simple]] [[12 Trainers|Trainers]] [[12 Flashcards|Flashcards]] **Questions** [[12 Exam Paper|Paper]] [[12 Definitions|Defs]] [[12 Equations|Eqns]] [[11 Practice Questions|◀ 11]] [[13 Practice Questions|13 ▶]]
+> [[12 Source Notes|Source]] [[12 Simple Notes|Simple]] [[12 Trainers|Trainers]] [[12 Derivations|Derivs]] [[12 Flashcards|Flashcards]] **Questions** [[12 Exam Paper|Paper]] [[12 Definitions|Defs]] [[12 Equations|Eqns]] [[11 Practice Questions|◀ 11]] [[13 Practice Questions|13 ▶]]
 
 # 12 · Introduction to Structural Analysis and Design · Practice Questions
 

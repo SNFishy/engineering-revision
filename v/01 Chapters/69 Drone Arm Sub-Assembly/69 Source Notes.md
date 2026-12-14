@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> **Source** [[69 Simple Notes|Simple]] [[69 Trainers|Trainers]] [[69 Flashcards|Flashcards]] [[69 Practice Questions|Questions]] [[69 Exam Paper|Paper]] [[69 Definitions|Defs]] [[69 Equations|Eqns]] [[68 Source Notes|◀ 68]] [[70 Source Notes|70 ▶]]
+> **Source** [[69 Simple Notes|Simple]] [[69 Trainers|Trainers]] [[69 Derivations|Derivs]] [[69 Flashcards|Flashcards]] [[69 Practice Questions|Questions]] [[69 Exam Paper|Paper]] [[69 Definitions|Defs]] [[69 Equations|Eqns]] [[68 Source Notes|◀ 68]] [[70 Source Notes|70 ▶]]
 
 # 69 · Drone Arm Sub-Assembly
 

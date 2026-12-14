@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[28 Source Notes|Source]] [[28 Simple Notes|Simple]] [[28 Trainers|Trainers]] **Flashcards** [[28 Practice Questions|Questions]] [[28 Exam Paper|Paper]] [[28 Definitions|Defs]] [[28 Equations|Eqns]] [[27 Flashcards|◀ 27]] [[29 Flashcards|29 ▶]]
+> [[28 Source Notes|Source]] [[28 Simple Notes|Simple]] [[28 Trainers|Trainers]] [[28 Derivations|Derivs]] **Flashcards** [[28 Practice Questions|Questions]] [[28 Exam Paper|Paper]] [[28 Definitions|Defs]] [[28 Equations|Eqns]] [[27 Flashcards|◀ 27]] [[29 Flashcards|29 ▶]]
 
 # 28 · DC Metering Circuits · Flashcards
 

@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[41 Source Notes|Source]] [[41 Simple Notes|Simple]] **Trainers** [[41 Flashcards|Flashcards]] [[41 Practice Questions|Questions]] [[41 Exam Paper|Paper]] [[41 Definitions|Defs]] [[41 Equations|Eqns]] [[40 Trainers|◀ 40]] [[42 Trainers|42 ▶]]
+> [[41 Source Notes|Source]] [[41 Simple Notes|Simple]] **Trainers** [[41 Derivations|Derivs]] [[41 Flashcards|Flashcards]] [[41 Practice Questions|Questions]] [[41 Exam Paper|Paper]] [[41 Definitions|Defs]] [[41 Equations|Eqns]] [[40 Trainers|◀ 40]] [[42 Trainers|42 ▶]]
 
 # 41 · Velocity Kinematics and Statics · Trainers
 

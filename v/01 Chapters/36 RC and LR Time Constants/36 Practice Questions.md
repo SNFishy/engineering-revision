@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[36 Source Notes|Source]] [[36 Simple Notes|Simple]] [[36 Trainers|Trainers]] [[36 Flashcards|Flashcards]] **Questions** [[36 Exam Paper|Paper]] [[36 Definitions|Defs]] [[36 Equations|Eqns]] [[35 Practice Questions|◀ 35]] [[37 Practice Questions|37 ▶]]
+> [[36 Source Notes|Source]] [[36 Simple Notes|Simple]] [[36 Trainers|Trainers]] [[36 Derivations|Derivs]] [[36 Flashcards|Flashcards]] **Questions** [[36 Exam Paper|Paper]] [[36 Definitions|Defs]] [[36 Equations|Eqns]] [[35 Practice Questions|◀ 35]] [[37 Practice Questions|37 ▶]]
 
 # 36 · RC and L/R Time Constants · Practice Questions
 

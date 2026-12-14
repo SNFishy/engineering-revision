@@ -9,7 +9,7 @@ if (typeof dv !== "undefined") {
   const box = dv.container.createDiv({ cls: "ot cd" });
   try { await dv.view("_Scripts/srs", { lib: true }); } catch (e) {}
   const draw = async () => {
-    const [plan, act, chapters, mocks, dm] = await Promise.all([rj("_Data/plan.json", {}), rj("_Data/activity.json", []), rj("_Data/chapters.json", {}), rj("_Data/mocks.json", []), rj("_Data/drawmech.json", {})]);
+    const [plan, act, chapters, mocks, dm] = await Promise.all([rj("_Data/plan.json", {}), rj("_Data/activity.json", []), rj("_Data/chapters.json", {}), rj("_Data/mocks.json", []), rj("_Data/tr-results.json", {}).then(r => r["t-derive"] || {})]);
     const day0 = new Date(); day0.setHours(0, 0, 0, 0); const t0 = day0.getTime();
     const srs = window.ocSRS ? await window.ocSRS.summary() : null;
     // ---- days left
@@ -29,7 +29,7 @@ if (typeof dv !== "undefined") {
     const todo = [
       srs ? { ok: srs.due === 0 && srsToday > 0, l: "Spaced Review", t: srs.due ? `Spaced review: ${srs.due} due` : srsToday ? `Spaced review done (${srsToday})` : `Spaced review: ${srs.newLeft} new cards`, i: "🔁" } : null,
       { ok: daily, l: "Daily 10", t: daily ? "Daily 10 done" : "Daily 10 questions", i: "🌟" },
-      { ok: dmToday >= 3, l: "Draw the Mechanism", t: `Draw 3 mechanism steps (${Math.min(3, dmToday)}/3)`, i: "✍️" },
+      { ok: dmToday >= 3, l: "Build the Derivation", t: `Build 3 derivations (${Math.min(3, dmToday)}/3)`, i: "✍️" },
       { ok: mockWeek, l: "Mock Exams", t: mockWeek ? `Mock this week: ${lastMock.got}/${lastMock.of} (${lastMock.grade})` : "Sit a timed mock this week", i: "⏱️" },
       left != null && left >= 0 ? { ok: false, l: "Study Plan", t: "Today's Study Plan step", i: "🗓️" } : null
     ].filter(Boolean);

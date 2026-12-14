@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[32 Source Notes|Source]] [[32 Simple Notes|Simple]] [[32 Trainers|Trainers]] [[32 Flashcards|Flashcards]] [[32 Practice Questions|Questions]] [[32 Exam Paper|Paper]] [[32 Definitions|Defs]] **Eqns** [[31 Equations|◀ 31]] [[33 Equations|33 ▶]]
+> [[32 Source Notes|Source]] [[32 Simple Notes|Simple]] [[32 Trainers|Trainers]] [[32 Derivations|Derivs]] [[32 Flashcards|Flashcards]] [[32 Practice Questions|Questions]] [[32 Exam Paper|Paper]] [[32 Definitions|Defs]] **Eqns** [[31 Equations|◀ 31]] [[33 Equations|33 ▶]]
 
 # 32 · Physics of Conductors and Insulators · Equations
 

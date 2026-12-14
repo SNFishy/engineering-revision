@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[16 Source Notes|Source]] [[16 Simple Notes|Simple]] [[16 Trainers|Trainers]] [[16 Flashcards|Flashcards]] **Questions** [[16 Exam Paper|Paper]] [[16 Definitions|Defs]] [[16 Equations|Eqns]] [[15 Practice Questions|◀ 15]] [[17 Practice Questions|17 ▶]]
+> [[16 Source Notes|Source]] [[16 Simple Notes|Simple]] [[16 Trainers|Trainers]] [[16 Derivations|Derivs]] [[16 Flashcards|Flashcards]] **Questions** [[16 Exam Paper|Paper]] [[16 Definitions|Defs]] [[16 Equations|Eqns]] [[15 Practice Questions|◀ 15]] [[17 Practice Questions|17 ▶]]
 
 # 16 · Statically Indeterminate Structures: Force and Slope-Deflection Methods · Practice Questions
 

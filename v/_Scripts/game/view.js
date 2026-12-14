@@ -4,15 +4,17 @@
 //   await dv.view("_Scripts/game", {panel: "overview" | "quests"})
 // Reads progress files only. Writes _Data/badges.json (unlock history + prestige) and daily PBs are derived.
 const GM_TIERS = [["Bronze", "#cd7f32", "#8a5523"], ["Silver", "#d9dde3", "#8e96a3"], ["Gold", "#f5c542", "#b8860b"], ["Platinum", "#a5f3fc", "#5aa9b8"], ["Diamond", "#f5c542", "#7c3aed"]];
-const GM_TITLES = [[0, "Apprentice"], [5, "Lab Technician"], [10, "Synthetic Chemist"], [15, "Mechanism Master"], [20, "Professor"], [30, "Nobel Laureate"]];
-const GM_PRESTIGE = new Set(["time", "focus", "days", "qbank", "drills", "errors", "stereo", "predict", "synth", "recall", "papers", "daily", "perfect", "quests", "srs", "drawmech", "mocks"]);
+const GM_TITLES = [[0, "Apprentice"], [5, "Lab Technician"], [10, "Design Engineer"], [15, "Chartered Engineer"], [20, "Professor"], [30, "Chief Engineer"]];
+const GM_PRESTIGE = new Set(["time", "focus", "days", "qbank", "recallg", "underg", "calcg", "examg", "recall", "papers", "daily", "perfect", "quests", "srs", "derive", "mocks", "glossary", "cards"]);
+const GM_GROUPS = {"Recall": ["t-flip", "glossary", "t-define", "t-eqrecall", "t-symbols", "t-constants", "t-bodies", "t-cloze", "t-tf", "t-speed"], "Understanding": ["t-why", "t-concept", "t-oddone", "t-classify", "t-order", "t-cause", "t-mistake", "t-higher", "t-derive", "t-teach"], "Calculation": ["t-numeric", "t-kepler", "t-gravity", "t-tides", "t-radiation", "t-interior", "t-plasma", "t-units", "t-rearrange", "t-scaling"], "Exam Practice": ["qbank", "chq", "daily", "mini", "mock", "paper", "srs", "redo", "t-command", "t-examiner"]};
 const GM_QUESTS = [
-  ["qb30", "❓", "Answer 30 Question Bank questions", w => w.cnt("qbank"), 30], ["dy5", "🌟", "Finish 5 Daily 10s", w => w.daily, 5], ["dr40", "🎯", "Answer 40 trainer questions", w => w.cnt("trainer"), 40],
-  ["fo180", "⏱️", "Focus for 3 hours", w => w.focus, 180], ["pa1", "📝", "Sit a timed paper", w => w.cnt("paper"), 1], ["tr25", "🎯", "Get 25 trainer answers right", w => w.ok("trainer"), 25],
-  ["mp1", "⏱️", "Sit a mini paper", w => w.cnt("mini"), 1], ["qf15", "📝", "Mark 15 practice questions", w => w.cnt("qflip"), 15], ["gl20", "🔤", "Get 20 glossary terms right", w => w.ok("glossary"), 20],
-  ["qb20", "❓", "Get 20 Question Bank answers right", w => w.ok("qbank"), 20], ["d5", "📆", "Study on 5 different days", w => w.days, 5], ["sp20", "✅", "Rate 20 spec points", w => w.spec, 20],
-  ["tr60", "🎯", "Answer 60 trainer questions", w => w.cnt("trainer"), 60], ["rc15", "🧠", "Answer 15 recall checks", w => w.cnt("recall"), 15],
-  ["sr30", "🔁", "Review 30 spaced-review cards", w => w.cnt("srs"), 30], ["dm15", "✍️", "Answer 15 trainer questions", w => w.cnt("trainer"), 15], ["mk1", "⏱️", "Sit a mock exam", w => w.cnt("mock"), 1]];
+  ["qb30", "❓", "Answer 30 Question Bank questions", w => w.cnt("qbank"), 30], ["dy5", "🌟", "Finish 5 Daily 10s", w => w.daily, 5], ["nd30", "🔢", "Get 30 Numeric Drill answers right", w => w.ok("t-numeric"), 30],
+  ["fo180", "⏱️", "Focus for 3 hours", w => w.focus, 180], ["pa1", "📝", "Sit a timed paper", w => w.cnt("paper"), 1], ["tf40", "⚖️", "Get 40 True or False right", w => w.ok("t-tf"), 40],
+  ["wy10", "🧠", "Write 10 Explain Why answers", w => w.cnt("t-why"), 10], ["kp15", "🔥", "Solve 15 engine and thermodynamics problems", w => w.ok("t-kepler"), 15], ["gl20", "🔤", "Get 20 glossary terms right", w => w.ok("glossary"), 20],
+  ["or10", "🔢", "Put 10 sequences in order", w => w.ok("t-order"), 10], ["d5", "📆", "Study on 5 different days", w => w.days, 5], ["sp20", "✅", "Rate 20 spec points", w => w.spec, 20],
+  ["dv8", "✍️", "Build 8 derivations", w => w.cnt("t-derive"), 8], ["ct40", "🎯", "Answer 40 chapter-trainer questions", w => w.cnt("trainer"), 40], ["rc15", "🧠", "Answer 15 recall checks", w => w.cnt("recall"), 15],
+  ["sr30", "🔁", "Review 30 spaced-review cards", w => w.cnt("srs"), 30], ["mn2", "⏱️", "Mark 2 mini papers", w => w.cnt("mini"), 2], ["mk1", "⏱️", "Sit a mock exam", w => w.cnt("mock"), 1],
+  ["rg50", "🃏", "Answer 50 recall-trainer questions", w => GM_GROUPS.Recall.reduce((s, k) => s + w.cnt(k), 0), 50], ["cg25", "🧮", "Get 25 calculations right", w => GM_GROUPS.Calculation.reduce((s, k) => s + w.ok(k), 0), 25]];
 const gmEsc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const gmNum = s => { const t = String(s == null ? "" : s).trim(), f = t.match(/^(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)/); if (f) return 100 * f[1] / f[2]; const p = t.match(/^(\d+(?:\.\d+)?)\s*%?$/); return p ? Number(p[1]) : null; };
 const gmYMD = t => { const d = new Date(t); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
@@ -81,13 +83,13 @@ async function gmCompute() {
   const raw = [["time", "⏳", "Time studied", hours, [1, 5, 15, 40, 100], "h", "Time"], ["focus", "⏱️", "Focus sessions", V.focus.length, [1, 10, 30, 75, 150], "", "Time"],
     ["streak", "🔥", "Best study streak", best, [3, 7, 14, 30, 60], " days", "Time"], ["days", "📆", "Days studied", dayset.size, [5, 20, 50, 100, 200], " days", "Time"],
     ["mastery", "👑", "Chapters at gold or better", CH.filter(c => c.met >= 3).length, [1, 10, 25, 50, 78], "", "Chapters"],
-    ["qbank", "❓", "Question Bank answers", cnt("qbank"), [25, 75, 150, 250, 400], "", "Skills"], ["drills", "🎯", "Trainer questions answered", Math.max(cnt("trainer"), vals(V["drill-results"]).reduce((s, r) => s + (r.n || 0), 0)), [25, 100, 300, 600, 1000], "", "Skills"],
-    ["errors", "🎯", "Trainer answers right", okc("trainer"), [10, 50, 150, 400, 800], "", "Skills"], ["stereo", "📝", "Practice questions marked", cnt("qflip"), [10, 50, 150, 300, 600], "", "Skills"],
-    ["spectro", "⏱️", "Mini papers sat", cnt("mini"), [1, 5, 10, 15, 20], "", "Exams"], ["tests", "❓", "Question Bank answers right", okc("qbank"), [10, 50, 150, 300, 600], "", "Skills"],
-    ["glossary", "🔤", "Glossary terms known", vals(V["glossary-results"]).filter(r => r.last_s === 1).length, [25, 100, 300, 600, 1000], "", "Skills"],
-    
+    ["qbank", "❓", "Question Bank answers", cnt("qbank"), [25, 75, 150, 250, 400], "", "Skills"], ["drills", "🎯", "Mechanism steps drilled", Math.max(cnt("drills"), vals(V["drill-results"]).reduce((s, r) => s + (r.n || 0), 0)), [25, 100, 300, 600, 1000], "", "Skills"],
+    ["recallg", "🃏", "Recall trainer answers", GM_GROUPS.Recall.reduce((s, k) => s + cnt(k), 0), [25, 100, 300, 700, 1500], "", "Skills"], ["underg", "💡", "Understanding answers right", GM_GROUPS.Understanding.reduce((s, k) => s + okc(k), 0), [10, 50, 150, 400, 800], "", "Skills"],
+    ["calcg", "🧮", "Calculations right", GM_GROUPS.Calculation.reduce((s, k) => s + okc(k), 0), [10, 50, 150, 400, 800], "", "Skills"], ["examg", "📝", "Exam-practice answers", GM_GROUPS["Exam Practice"].reduce((s, k) => s + cnt(k), 0), [25, 100, 300, 600, 1000], "", "Skills"],
+    ["glossary", "🔤", "Glossary terms known", vals(V["glossary-results"]).filter(r => r.last_s === 1).length, [25, 100, 200, 300, 400], "", "Skills"],
+    ["derive", "✍️", "Derivations built", okc("t-derive"), [3, 10, 25, 50, 100], "", "Skills"], ["speed", "⚡", "Speed-round answers right", okc("t-speed"), [10, 50, 150, 300, 600], "", "Skills"],
     ["cards", "🃏", "Flashcards learned", learned, [50, 250, 750, 1500, 3000], "", "Skills"], ["recall", "🧠", "Recall checks answered", recallN, [10, 50, 150, 300, 600], "", "Skills"],
-    ["srs", "🔁", "Spaced reviews done", cnt("srs"), [25, 100, 300, 700, 1500], "", "Skills"], ["drawmech", "✍️", "Flashcards reviewed", cnt("srs"), [10, 50, 150, 400, 800], "", "Skills"],
+    ["srs", "🔁", "Spaced reviews done", cnt("srs"), [25, 100, 300, 700, 1500], "", "Skills"],
     ["mocks", "⏱️", "Mock exams sat", cnt("mock"), [1, 3, 8, 15, 30], "", "Exams"], ["papers", "📝", "Papers sat", paperEntries.length, [1, 3, 8, 15, 25], "", "Exams"], ["paperbest", "🏆", "Best paper score", papersBest, [40, 55, 70, 80, 90], "%", "Exams"],
     ["daily", "🌟", "Daily 10s completed", dailyDone.length, [1, 7, 20, 50, 100], "", "Exams"], ["perfect", "💯", "Perfect Daily 10s", perfect, [1, 3, 10, 25, 50], "", "Exams"],
     ["spec", "✅", "Spec points rated green", specGreen, [10, 40, 80, 120, specAll], "", "Exams"], ["teach", "🗣️", "Teach-backs written", Object.keys(V.teachback).length, [1, 5, 15, 40, 78], "", "Exams"],
@@ -104,7 +106,7 @@ async function gmCompute() {
     ["weekend", "🏖️", "Weekend warrior", "Study on a Saturday and the Sunday after", wkends], ["comeback", "🔁", "Comeback", "Return after 7+ days off", gaps.some(g => g >= 7)],
     ["marathon", "🏃", "Marathon", "3 hours of focus in one day", Object.values(byDayF).some(m => m >= 180)], ["allround", "🎨", "All-rounder", "Use 8 different trainers in one week", toolsWeek >= 8],
     ["first", "📝", "First paper", "Sit your first timed paper", paperEntries.length > 0], ["ace", "🎯", "Ace", "Score 90%+ on a paper", papersBest >= 90],
-    ["synoptic", "🧬", "Synoptic", "Score a synoptic paper", paperEntries.some(x => /Synoptic/.test(x.p))], ["perfect1", "💎", "Flawless", "A perfect Daily 10", perfect > 0],
+    ["synoptic", "🧩", "Full course", "Score a full past paper", paperEntries.some(x => /Past Papers\//.test(x.p))], ["perfect1", "💎", "Flawless", "A perfect Daily 10", perfect > 0],
     ["specall", "📋", "Spec surveyor", "Rate every spec point", Object.keys(V["spec-ratings"]).length >= specAll], ["allch", "🌍", "Full circle", "Every chapter at bronze or better", CH.every(c => c.met >= 1)],
     ["questwk", "🗺️", "Questing", "Complete all three weekly quests", questWeeks > 0], ["sprint", "🏁", "Sprinter", "Hit 20 days of an exam sprint", !!(sprint && sprint.hit >= 20)]]
     .map(([k, i, n, d, ok]) => ({ k, icon: i, name: n, desc: d, ok }));

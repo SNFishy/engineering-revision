@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[31 Source Notes|Source]] [[31 Simple Notes|Simple]] [[31 Trainers|Trainers]] **Flashcards** [[31 Practice Questions|Questions]] [[31 Exam Paper|Paper]] [[31 Definitions|Defs]] [[31 Equations|Eqns]] [[30 Flashcards|◀ 30]] [[32 Flashcards|32 ▶]]
+> [[31 Source Notes|Source]] [[31 Simple Notes|Simple]] [[31 Trainers|Trainers]] [[31 Derivations|Derivs]] **Flashcards** [[31 Practice Questions|Questions]] [[31 Exam Paper|Paper]] [[31 Definitions|Defs]] [[31 Equations|Eqns]] [[30 Flashcards|◀ 30]] [[32 Flashcards|32 ▶]]
 
 # 31 · Batteries and Power Systems · Flashcards
 

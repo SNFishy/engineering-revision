@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[51 Source Notes|Source]] [[51 Simple Notes|Simple]] [[51 Trainers|Trainers]] [[51 Flashcards|Flashcards]] [[51 Practice Questions|Questions]] [[51 Exam Paper|Paper]] [[51 Definitions|Defs]] **Eqns** [[50 Equations|◀ 50]] [[52 Equations|52 ▶]]
+> [[51 Source Notes|Source]] [[51 Simple Notes|Simple]] [[51 Trainers|Trainers]] [[51 Derivations|Derivs]] [[51 Flashcards|Flashcards]] [[51 Practice Questions|Questions]] [[51 Exam Paper|Paper]] [[51 Definitions|Defs]] **Eqns** [[50 Equations|◀ 50]] [[52 Equations|52 ▶]]
 
 # 51 · Support Mount · Equations
 

@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[37 Source Notes|Source]] **Simple** [[37 Trainers|Trainers]] [[37 Flashcards|Flashcards]] [[37 Practice Questions|Questions]] [[37 Exam Paper|Paper]] [[37 Definitions|Defs]] [[37 Equations|Eqns]] [[36 Simple Notes|◀ 36]] [[38 Simple Notes|38 ▶]]
+> [[37 Source Notes|Source]] **Simple** [[37 Trainers|Trainers]] [[37 Derivations|Derivs]] [[37 Flashcards|Flashcards]] [[37 Practice Questions|Questions]] [[37 Exam Paper|Paper]] [[37 Definitions|Defs]] [[37 Equations|Eqns]] [[36 Simple Notes|◀ 36]] [[38 Simple Notes|38 ▶]]
 
 # 37 · Preview (simple)
 

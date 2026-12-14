@@ -1,4 +1,4 @@
-// Spaced review beyond flashcards: key terms, formulas and every question you got wrong, on one SM-2 style schedule.
+// Spaced review beyond flashcards: equations, definitions and every question you got wrong, on one SM-2 style schedule.
 //   await dv.view("_Scripts/srs")               -> the review page
 //   await dv.view("_Scripts/srs", {lib: true})  -> only defines window.ocSRS (used by the countdown and progress panels)
 // Schedule: _Data/srs.json {id: {d: due (ms), i: interval days, e: ease %, n: reviews, l: lapses, t: last review, ok: good reviews}}
@@ -13,14 +13,16 @@ if (typeof dv !== "undefined") {
   const ymd = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
   const endOfToday = () => { const d = new Date(); d.setHours(23, 59, 59, 999); return d.getTime(); };
   const hash = s => { let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0; return (h >>> 0).toString(36); };
-  const DECKS = { m: ["Key terms", "🔤"], x: ["Missed questions", "🔁"] };
+  const DECKS = { m: ["Equations", "🧮"], r: ["Definitions", "📖"], x: ["Missed questions", "🔁"] };
 
   if (!window.ocSRS) {
     // ------------------------------------------------------------------ library
     const items = async () => {
-      const [gloss, auto, manual, ctm] = await Promise.all([rj("_Data/glossary.json", []), rj("_Data/auto-mistakes.json", []), rj("_Data/mistakes.json", []), rj("_Data/ctmiss.json", {})]);
+      const [mechs, anim, reag, auto, manual, ctm] = await Promise.all([rj("_Data/equations.json", []), Promise.resolve([]), rj("_Data/glossary.json", []), rj("_Data/auto-mistakes.json", []), rj("_Data/mistakes.json", []), rj("_Data/ctmiss.json", {})]);
+      const A = {}; for (const a of anim) A[a.id] = a;
       const out = [];
-      for (const g of gloss) out.push({ id: "m:" + g.id, deck: "m", ch: g.chapter, m: g });
+      for (const m of mechs) { const a = A[m.id]; out.push({ id: "m:" + m.id, deck: "m", ch: m.chapter, m, a }); }
+      for (const r of reag) out.push({ id: "r:" + r.id, deck: "r", ch: r.chapter || null, r });
       const seen = new Set();
       for (const x of auto) { if (!x || !x.q) continue; const id = "x:" + hash(x.q); if (seen.has(id)) continue; seen.add(id); out.push({ id, deck: "x", ch: x.c || null, x: { q: x.q, a: x.a, src: x.src, t: x.t } }); }
       for (const x of manual) { if (!x || !x.q) continue; const id = "x:" + hash(x.q); if (seen.has(id)) continue; seen.add(id); out.push({ id, deck: "x", ch: x.chapter || null, x: { q: x.q + (x.wrong ? `\n\n*You wrote:* ${x.wrong}` : ""), a: x.right || "", src: "Mistake Log" + (x.paper ? " · " + x.paper : ""), t: x.t } }); }
@@ -99,11 +101,25 @@ if (typeof dv !== "undefined") {
       head.querySelector(".srs-pn").onchange = e => { cfg.per = Number(e.target.value); saveCfg(); build(); pick(); };
     };
     const front = it => {
-      if (it.deck === "m") return `<div class="srs-kind">🔤 Key term · Chapter ${it.m.chapter}</div><div class="srs-q">${srsEsc(it.m.term)}</div><div class="srs-ask">Say what it means, then check.</div>`;
+      if (it.deck === "m") {
+        const m = it.m;
+        return `<div class="srs-kind">🧮 Equation · Chapter ${m.chapter}</div><div class="srs-q">${srsEsc(m.name)}</div><div class="srs-ask">Write the equation and say what each symbol means and its unit. Then check.</div>`;
+      }
+      if (it.deck === "r") {
+        const r = it.r;
+        return `<div class="srs-kind">📖 Definition · Chapter ${r.chapter}</div><div class="srs-q">${srsEsc(r.term)}</div><div class="srs-ask">Define it in one or two sentences, then check.</div>`;
+      }
       return `<div class="srs-kind">🔁 You missed this${it.x.src ? " · " + srsEsc(it.x.src) : ""}${it.ch ? " · Chapter " + it.ch : ""}</div><div class="srs-q srs-q-x">${rich(it.x.q)}</div><div class="srs-ask">Answer it in your head (or on paper), then check.</div>`;
     };
     const back = it => {
-      if (it.deck === "m") return `<div class="srs-ans">${srsEsc(it.m.full || it.m.def)}</div><div class="ot-row"><a class="ot-link srs-open" data-l="${srsEsc(it.m.link.split("#")[0])}">Open the definitions ›</a></div>`;
+      if (it.deck === "m") {
+        const m = it.m, K = s => { try { return window.katex ? katex.renderToString(s, { throwOnError: false, displayMode: true }) : srsEsc(s); } catch (e) { return srsEsc(s); } };
+        return `<div class="srs-ov">${K(m.latex)}</div>${m.where ? `<div class="srs-sub">${srsEsc(m.where)}</div>` : ""}${m.use ? `<div class="srs-sub">${srsEsc(m.use)}</div>` : ""}<div class="ot-row"><a class="ot-link srs-open" data-l="${srsEsc(m.page + "#" + m.name)}">Open in ${srsEsc(m.page)} ›</a></div>`;
+      }
+      if (it.deck === "r") {
+        const r = it.r;
+        return `<div class="srs-sub">${srsEsc(r.def)}</div><div class="ot-row"><a class="ot-link srs-open" data-l="${srsEsc(r.link)}">Open in definitions ›</a></div>`;
+      }
       return `<div class="srs-ans">${rich(it.x.a || "(no answer saved)")}</div>`;
     };
     const pick = () => { cur = queue.shift() || null; shown = false; draw(); };
@@ -112,7 +128,7 @@ if (typeof dv !== "undefined") {
       if (!cur) {
         const nextDue = Object.entries(S).filter(([id]) => pool().some(p => p.id === id)).map(([, s]) => s.d).filter(d => d > Date.now()).sort((a, b) => a - b)[0];
         card.innerHTML = `<div class="srs-empty"><div class="srs-big">${done ? "🎉" : "✅"}</div><b>${done ? `Done for now: ${done} card${done === 1 ? "" : "s"} reviewed.` : "Nothing due here right now."}</b><div class="ot-muted">${nextDue ? "Next card due " + new Date(nextDue).toLocaleString(undefined, { weekday: "short", hour: "2-digit", minute: "2-digit" }) + "." : ""} ${L.newLeft(cfg.per) ? "" : "You have used today's new cards: raise “New a day” for more."}</div>
-          <div class="ot-row" style="justify-content:center;margin-top:10px"><a class="ot-link" data-l="Trainers">Open the trainers ›</a><a class="ot-link" data-l="Mock Exams">Take a mock exam ›</a></div></div>`;
+          <div class="ot-row" style="justify-content:center;margin-top:10px"><a class="ot-link" data-l="Build the Derivation">Build a derivation ›</a><a class="ot-link" data-l="Mock Exams">Take a mock exam ›</a></div></div>`;
         bindLinks(); return;
       }
       const s = S[cur.id];

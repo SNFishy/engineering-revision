@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[07 Source Notes|Source]] [[07 Simple Notes|Simple]] [[07 Trainers|Trainers]] [[07 Flashcards|Flashcards]] [[07 Practice Questions|Questions]] [[07 Exam Paper|Paper]] **Defs** [[07 Equations|Eqns]] [[06 Definitions|◀ 6]] [[08 Definitions|8 ▶]]
+> [[07 Source Notes|Source]] [[07 Simple Notes|Simple]] [[07 Trainers|Trainers]] [[07 Derivations|Derivs]] [[07 Flashcards|Flashcards]] [[07 Practice Questions|Questions]] [[07 Exam Paper|Paper]] **Defs** [[07 Equations|Eqns]] [[06 Definitions|◀ 6]] [[08 Definitions|8 ▶]]
 
 # 7 · Propellers · Definitions
 

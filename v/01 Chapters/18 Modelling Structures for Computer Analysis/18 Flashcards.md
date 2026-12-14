@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[18 Source Notes|Source]] [[18 Simple Notes|Simple]] [[18 Trainers|Trainers]] **Flashcards** [[18 Practice Questions|Questions]] [[18 Exam Paper|Paper]] [[18 Definitions|Defs]] [[18 Equations|Eqns]] [[17 Flashcards|◀ 17]] [[19 Flashcards|19 ▶]]
+> [[18 Source Notes|Source]] [[18 Simple Notes|Simple]] [[18 Trainers|Trainers]] [[18 Derivations|Derivs]] **Flashcards** [[18 Practice Questions|Questions]] [[18 Exam Paper|Paper]] [[18 Definitions|Defs]] [[18 Equations|Eqns]] [[17 Flashcards|◀ 17]] [[19 Flashcards|19 ▶]]
 
 # 18 · Modelling Structures for Computer Analysis · Flashcards
 

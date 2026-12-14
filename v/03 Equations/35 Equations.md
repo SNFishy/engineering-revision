@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[35 Source Notes|Source]] [[35 Simple Notes|Simple]] [[35 Trainers|Trainers]] [[35 Flashcards|Flashcards]] [[35 Practice Questions|Questions]] [[35 Exam Paper|Paper]] [[35 Definitions|Defs]] **Eqns** [[34 Equations|◀ 34]] [[36 Equations|36 ▶]]
+> [[35 Source Notes|Source]] [[35 Simple Notes|Simple]] [[35 Trainers|Trainers]] [[35 Derivations|Derivs]] [[35 Flashcards|Flashcards]] [[35 Practice Questions|Questions]] [[35 Exam Paper|Paper]] [[35 Definitions|Defs]] **Eqns** [[34 Equations|◀ 34]] [[36 Equations|36 ▶]]
 
 # 35 · Inductors · Equations
 

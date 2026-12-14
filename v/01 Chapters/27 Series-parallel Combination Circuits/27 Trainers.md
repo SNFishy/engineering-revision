@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[27 Source Notes|Source]] [[27 Simple Notes|Simple]] **Trainers** [[27 Flashcards|Flashcards]] [[27 Practice Questions|Questions]] [[27 Exam Paper|Paper]] [[27 Definitions|Defs]] [[27 Equations|Eqns]] [[26 Trainers|◀ 26]] [[28 Trainers|28 ▶]]
+> [[27 Source Notes|Source]] [[27 Simple Notes|Simple]] **Trainers** [[27 Derivations|Derivs]] [[27 Flashcards|Flashcards]] [[27 Practice Questions|Questions]] [[27 Exam Paper|Paper]] [[27 Definitions|Defs]] [[27 Equations|Eqns]] [[26 Trainers|◀ 26]] [[28 Trainers|28 ▶]]
 
 # 27 · Series-parallel Combination Circuits · Trainers
 

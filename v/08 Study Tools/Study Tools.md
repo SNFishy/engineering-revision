@@ -31,7 +31,7 @@ await dv.view("_Scripts/cards", {"items": [["All Trainers", "🎯", "197 generat
 ## University level
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/cards", {"items": [["University Papers", "🎓", "15 papers + model answers"], ["Mini Papers", "⏱️", "20 papers · 30 min, 30 marks"], ["Sources", "📚", "The five textbooks"]]})
+await dv.view("_Scripts/cards", {"items": [["University Papers", "🎓", "15 papers + model answers"], ["Past Papers", "📝", "40 full papers + mark schemes"], ["Mini Papers", "⏱️", "50 papers · 30 min, 30 marks"], ["Sources", "📚", "The five textbooks"]]})
 ```
 
 ## Look up

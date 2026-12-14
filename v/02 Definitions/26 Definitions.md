@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[26 Source Notes|Source]] [[26 Simple Notes|Simple]] [[26 Trainers|Trainers]] [[26 Flashcards|Flashcards]] [[26 Practice Questions|Questions]] [[26 Exam Paper|Paper]] **Defs** [[26 Equations|Eqns]] [[25 Definitions|◀ 25]] [[27 Definitions|27 ▶]]
+> [[26 Source Notes|Source]] [[26 Simple Notes|Simple]] [[26 Trainers|Trainers]] [[26 Derivations|Derivs]] [[26 Flashcards|Flashcards]] [[26 Practice Questions|Questions]] [[26 Exam Paper|Paper]] **Defs** [[26 Equations|Eqns]] [[25 Definitions|◀ 25]] [[27 Definitions|27 ▶]]
 
 # 26 · Divider Circuits and Kirchhoff's Laws · Definitions
 

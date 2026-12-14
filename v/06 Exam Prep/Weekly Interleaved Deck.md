@@ -13,7 +13,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Exam Prep"
 ```
 
 > [!subnav]
-> [[Exam Prep|Overview]] [[University Papers|Uni Papers]] [[Mini Papers|Mini Papers]] [[Revision Planner|Planner]] [[Spec Checklist|Spec]] [[Mistake Log|Mistake Log]]
+> [[Exam Prep|Overview]] [[Past Papers|Past Papers]] [[University Papers|Uni Papers]] [[Mini Papers|Mini Papers]] [[Revision Planner|Planner]] [[Spec Checklist|Spec]] [[Mistake Log|Mistake Log]]
 
 # Weekly Interleaved Deck
 

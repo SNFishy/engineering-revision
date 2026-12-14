@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[44 Source Notes|Source]] [[44 Simple Notes|Simple]] **Trainers** [[44 Flashcards|Flashcards]] [[44 Practice Questions|Questions]] [[44 Exam Paper|Paper]] [[44 Definitions|Defs]] [[44 Equations|Eqns]] [[43 Trainers|◀ 43]] [[45 Trainers|45 ▶]]
+> [[44 Source Notes|Source]] [[44 Simple Notes|Simple]] **Trainers** [[44 Derivations|Derivs]] [[44 Flashcards|Flashcards]] [[44 Practice Questions|Questions]] [[44 Exam Paper|Paper]] [[44 Definitions|Defs]] [[44 Equations|Eqns]] [[43 Trainers|◀ 43]] [[45 Trainers|45 ▶]]
 
 # 44 · Dynamics of Open Chains · Trainers
 

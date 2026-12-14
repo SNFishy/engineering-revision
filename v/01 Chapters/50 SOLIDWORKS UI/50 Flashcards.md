@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[50 Source Notes|Source]] [[50 Simple Notes|Simple]] [[50 Trainers|Trainers]] **Flashcards** [[50 Practice Questions|Questions]] [[50 Exam Paper|Paper]] [[50 Definitions|Defs]] [[50 Equations|Eqns]] [[49 Flashcards|◀ 49]] [[51 Flashcards|51 ▶]]
+> [[50 Source Notes|Source]] [[50 Simple Notes|Simple]] [[50 Trainers|Trainers]] [[50 Derivations|Derivs]] **Flashcards** [[50 Practice Questions|Questions]] [[50 Exam Paper|Paper]] [[50 Definitions|Defs]] [[50 Equations|Eqns]] [[49 Flashcards|◀ 49]] [[51 Flashcards|51 ▶]]
 
 # 50 · SOLIDWORKS UI · Flashcards
 

@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[48 Source Notes|Source]] [[48 Simple Notes|Simple]] [[48 Trainers|Trainers]] [[48 Flashcards|Flashcards]] [[48 Practice Questions|Questions]] [[48 Exam Paper|Paper]] **Defs** [[48 Equations|Eqns]] [[47 Definitions|◀ 47]] [[49 Definitions|49 ▶]]
+> [[48 Source Notes|Source]] [[48 Simple Notes|Simple]] [[48 Trainers|Trainers]] [[48 Derivations|Derivs]] [[48 Flashcards|Flashcards]] [[48 Practice Questions|Questions]] [[48 Exam Paper|Paper]] **Defs** [[48 Equations|Eqns]] [[47 Definitions|◀ 47]] [[49 Definitions|49 ▶]]
 
 # 48 · Grasping and Manipulation · Definitions
 

@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[47 Source Notes|Source]] [[47 Simple Notes|Simple]] **Trainers** [[47 Flashcards|Flashcards]] [[47 Practice Questions|Questions]] [[47 Exam Paper|Paper]] [[47 Definitions|Defs]] [[47 Equations|Eqns]] [[46 Trainers|◀ 46]] [[48 Trainers|48 ▶]]
+> [[47 Source Notes|Source]] [[47 Simple Notes|Simple]] **Trainers** [[47 Derivations|Derivs]] [[47 Flashcards|Flashcards]] [[47 Practice Questions|Questions]] [[47 Exam Paper|Paper]] [[47 Definitions|Defs]] [[47 Equations|Eqns]] [[46 Trainers|◀ 46]] [[48 Trainers|48 ▶]]
 
 # 47 · Robot Control · Trainers
 

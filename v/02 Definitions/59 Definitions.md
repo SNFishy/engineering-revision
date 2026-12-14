@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[59 Source Notes|Source]] [[59 Simple Notes|Simple]] [[59 Trainers|Trainers]] [[59 Flashcards|Flashcards]] [[59 Practice Questions|Questions]] [[59 Exam Paper|Paper]] **Defs** [[59 Equations|Eqns]] [[58 Definitions|◀ 58]] [[60 Definitions|60 ▶]]
+> [[59 Source Notes|Source]] [[59 Simple Notes|Simple]] [[59 Trainers|Trainers]] [[59 Derivations|Derivs]] [[59 Flashcards|Flashcards]] [[59 Practice Questions|Questions]] [[59 Exam Paper|Paper]] **Defs** [[59 Equations|Eqns]] [[58 Definitions|◀ 58]] [[60 Definitions|60 ▶]]
 
 # 59 · Spatial Tube Frame · Definitions
 

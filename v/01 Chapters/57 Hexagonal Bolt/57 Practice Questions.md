@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[57 Source Notes|Source]] [[57 Simple Notes|Simple]] [[57 Trainers|Trainers]] [[57 Flashcards|Flashcards]] **Questions** [[57 Exam Paper|Paper]] [[57 Definitions|Defs]] [[57 Equations|Eqns]] [[56 Practice Questions|◀ 56]] [[58 Practice Questions|58 ▶]]
+> [[57 Source Notes|Source]] [[57 Simple Notes|Simple]] [[57 Trainers|Trainers]] [[57 Derivations|Derivs]] [[57 Flashcards|Flashcards]] **Questions** [[57 Exam Paper|Paper]] [[57 Definitions|Defs]] [[57 Equations|Eqns]] [[56 Practice Questions|◀ 56]] [[58 Practice Questions|58 ▶]]
 
 # 57 · Hexagonal Bolt · Practice Questions
 

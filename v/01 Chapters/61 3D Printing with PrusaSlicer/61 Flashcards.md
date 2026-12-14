@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[61 Source Notes|Source]] [[61 Simple Notes|Simple]] [[61 Trainers|Trainers]] **Flashcards** [[61 Practice Questions|Questions]] [[61 Exam Paper|Paper]] [[61 Definitions|Defs]] [[61 Equations|Eqns]] [[60 Flashcards|◀ 60]] [[62 Flashcards|62 ▶]]
+> [[61 Source Notes|Source]] [[61 Simple Notes|Simple]] [[61 Trainers|Trainers]] [[61 Derivations|Derivs]] **Flashcards** [[61 Practice Questions|Questions]] [[61 Exam Paper|Paper]] [[61 Definitions|Defs]] [[61 Equations|Eqns]] [[60 Flashcards|◀ 60]] [[62 Flashcards|62 ▶]]
 
 # 61 · 3D Printing with PrusaSlicer · Flashcards
 

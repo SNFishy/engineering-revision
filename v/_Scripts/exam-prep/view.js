@@ -115,13 +115,14 @@ if (typeof dv !== "undefined") {
     };
   } else {
     const fixed = opts.papers && opts.papers !== "all" ? opts.papers : null;
-    const uni = opts.src === "uni";
-    let plist = []; try { plist = JSON.parse(await ad.read(uni ? "_Data/unipapers.json" : "_Data/papers.json")); } catch (e) {}
+    const uni = opts.src === "uni", past = opts.src === "past";
+    let plist = []; try { plist = JSON.parse(await ad.read(uni ? "_Data/unipapers.json" : past ? "_Data/pastpapers.json" : "_Data/papers.json")); } catch (e) {}
+    if (past) plist = plist.map(p => Object.assign({}, p, { chapter: (p.chapters || [])[0] }));
     if (uni) plist = plist.map(p => Object.assign({}, p, { title: p.title.replace(/^Synoptic Paper \d+: /, "") }));
     const rowsBy = epPapers(plist);
     let tab = fixed || "all";
     data.meta = data.meta || {}; let changed = false;
-    if (!uni) for (const m of EP_MODULES) { const v = rowsBy[m.code].length * EP_REDOS; if (!data.meta[m.code] || data.meta[m.code].papers !== v) { data.meta[m.code] = Object.assign({}, data.meta[m.code], { papers: v }); changed = true; } }
+    if (!uni && !past) for (const m of EP_MODULES) { const v = rowsBy[m.code].length * EP_REDOS; if (!data.meta[m.code] || data.meta[m.code].papers !== v) { data.meta[m.code] = Object.assign({}, data.meta[m.code], { papers: v }); changed = true; } }
     if (changed) await save(data);
     draw = () => {
       box.innerHTML = epRenderPapers(rowsBy, data, tab, fixed);

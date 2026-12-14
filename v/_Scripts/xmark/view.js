@@ -113,7 +113,7 @@ if (typeof dv !== "undefined") {
   const txtOf = (code, key) => { try { return localStorage.getItem(AK(code, key)) || ""; } catch (e) { return ""; } };
   if (!window.ocMark || (window.ocMark.v || 0) < 3) { try { await dv.view("_Scripts/automark"); } catch (e) {} }
   const pct = (g, of) => of ? Math.round(100 * g / of) : 0;
-  const allPapers = async () => [...(await rj("_Data/papers.json", [])), ...(await rj("_Data/unipapers.json", []))];
+  const allPapers = async () => [...(await rj("_Data/papers.json", [])), ...(await rj("_Data/unipapers.json", [])), ...(await rj("_Data/pastpapers.json", []))];
 
   if (o.lib) { /* window.ocMS only */ }
   else if (o.summary) {

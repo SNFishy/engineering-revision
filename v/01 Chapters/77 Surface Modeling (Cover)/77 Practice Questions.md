@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[77 Source Notes|Source]] [[77 Simple Notes|Simple]] [[77 Trainers|Trainers]] [[77 Flashcards|Flashcards]] **Questions** [[77 Exam Paper|Paper]] [[77 Definitions|Defs]] [[77 Equations|Eqns]] [[76 Practice Questions|◀ 76]] [[78 Practice Questions|78 ▶]]
+> [[77 Source Notes|Source]] [[77 Simple Notes|Simple]] [[77 Trainers|Trainers]] [[77 Derivations|Derivs]] [[77 Flashcards|Flashcards]] **Questions** [[77 Exam Paper|Paper]] [[77 Definitions|Defs]] [[77 Equations|Eqns]] [[76 Practice Questions|◀ 76]] [[78 Practice Questions|78 ▶]]
 
 # 77 · Surface Modeling (Cover) · Practice Questions
 

@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[49 Source Notes|Source]] **Simple** [[49 Trainers|Trainers]] [[49 Flashcards|Flashcards]] [[49 Practice Questions|Questions]] [[49 Exam Paper|Paper]] [[49 Definitions|Defs]] [[49 Equations|Eqns]] [[48 Simple Notes|◀ 48]] [[50 Simple Notes|50 ▶]]
+> [[49 Source Notes|Source]] **Simple** [[49 Trainers|Trainers]] [[49 Derivations|Derivs]] [[49 Flashcards|Flashcards]] [[49 Practice Questions|Questions]] [[49 Exam Paper|Paper]] [[49 Definitions|Defs]] [[49 Equations|Eqns]] [[48 Simple Notes|◀ 48]] [[50 Simple Notes|50 ▶]]
 
 # 49 · Wheeled Mobile Robots (simple)
 

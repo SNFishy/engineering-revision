@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> **Source** [[67 Simple Notes|Simple]] [[67 Trainers|Trainers]] [[67 Flashcards|Flashcards]] [[67 Practice Questions|Questions]] [[67 Exam Paper|Paper]] [[67 Definitions|Defs]] [[67 Equations|Eqns]] [[66 Source Notes|◀ 66]] [[68 Source Notes|68 ▶]]
+> **Source** [[67 Simple Notes|Simple]] [[67 Trainers|Trainers]] [[67 Derivations|Derivs]] [[67 Flashcards|Flashcards]] [[67 Practice Questions|Questions]] [[67 Exam Paper|Paper]] [[67 Definitions|Defs]] [[67 Equations|Eqns]] [[66 Source Notes|◀ 66]] [[68 Source Notes|68 ▶]]
 
 # 67 · Diagonal Support Mount
 

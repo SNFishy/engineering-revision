@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[30 Source Notes|Source]] [[30 Simple Notes|Simple]] **Trainers** [[30 Flashcards|Flashcards]] [[30 Practice Questions|Questions]] [[30 Exam Paper|Paper]] [[30 Definitions|Defs]] [[30 Equations|Eqns]] [[29 Trainers|◀ 29]] [[31 Trainers|31 ▶]]
+> [[30 Source Notes|Source]] [[30 Simple Notes|Simple]] **Trainers** [[30 Derivations|Derivs]] [[30 Flashcards|Flashcards]] [[30 Practice Questions|Questions]] [[30 Exam Paper|Paper]] [[30 Definitions|Defs]] [[30 Equations|Eqns]] [[29 Trainers|◀ 29]] [[31 Trainers|31 ▶]]
 
 # 30 · DC Network Analysis · Trainers
 

@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[56 Source Notes|Source]] [[56 Simple Notes|Simple]] [[56 Trainers|Trainers]] [[56 Flashcards|Flashcards]] **Questions** [[56 Exam Paper|Paper]] [[56 Definitions|Defs]] [[56 Equations|Eqns]] [[55 Practice Questions|◀ 55]] [[57 Practice Questions|57 ▶]]
+> [[56 Source Notes|Source]] [[56 Simple Notes|Simple]] [[56 Trainers|Trainers]] [[56 Derivations|Derivs]] [[56 Flashcards|Flashcards]] **Questions** [[56 Exam Paper|Paper]] [[56 Definitions|Defs]] [[56 Equations|Eqns]] [[55 Practice Questions|◀ 55]] [[57 Practice Questions|57 ▶]]
 
 # 56 · Stepped Pulley · Practice Questions
 

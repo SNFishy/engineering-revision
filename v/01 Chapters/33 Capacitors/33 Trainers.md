@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[33 Source Notes|Source]] [[33 Simple Notes|Simple]] **Trainers** [[33 Flashcards|Flashcards]] [[33 Practice Questions|Questions]] [[33 Exam Paper|Paper]] [[33 Definitions|Defs]] [[33 Equations|Eqns]] [[32 Trainers|◀ 32]] [[34 Trainers|34 ▶]]
+> [[33 Source Notes|Source]] [[33 Simple Notes|Simple]] **Trainers** [[33 Derivations|Derivs]] [[33 Flashcards|Flashcards]] [[33 Practice Questions|Questions]] [[33 Exam Paper|Paper]] [[33 Definitions|Defs]] [[33 Equations|Eqns]] [[32 Trainers|◀ 32]] [[34 Trainers|34 ▶]]
 
 # 33 · Capacitors · Trainers
 

@@ -12,7 +12,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Look Up", 
 ```
 
 > [!subnav]
-> [[Look Up|Overview]] [[Spec Checklist|Spec]] [[Formula and Data Sheet|Data Sheet]] [[Data Book Home|Data Book]] **Compare** [[Glossary|Glossary]] [[Command Words|Command Words]] [[Units and Conversions|Units]]
+> [[Look Up|Overview]] [[Spec Checklist|Spec]] [[Formula and Data Sheet|Data Sheet]] [[Data Book|Data Book]] [[Engineering Data Sheet|Exam Sheet]] **Compare** [[Glossary|Glossary]] [[Command Words|Command Words]] [[Units and Conversions|Units]]
 
 # Compare Tables
 > [!lede]

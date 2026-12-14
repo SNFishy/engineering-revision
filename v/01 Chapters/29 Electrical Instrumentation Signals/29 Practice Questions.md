@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[29 Source Notes|Source]] [[29 Simple Notes|Simple]] [[29 Trainers|Trainers]] [[29 Flashcards|Flashcards]] **Questions** [[29 Exam Paper|Paper]] [[29 Definitions|Defs]] [[29 Equations|Eqns]] [[28 Practice Questions|◀ 28]] [[30 Practice Questions|30 ▶]]
+> [[29 Source Notes|Source]] [[29 Simple Notes|Simple]] [[29 Trainers|Trainers]] [[29 Derivations|Derivs]] [[29 Flashcards|Flashcards]] **Questions** [[29 Exam Paper|Paper]] [[29 Definitions|Defs]] [[29 Equations|Eqns]] [[28 Practice Questions|◀ 28]] [[30 Practice Questions|30 ▶]]
 
 # 29 · Electrical Instrumentation Signals · Practice Questions
 

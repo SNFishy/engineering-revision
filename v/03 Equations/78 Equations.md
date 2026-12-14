@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[78 Source Notes|Source]] [[78 Simple Notes|Simple]] [[78 Trainers|Trainers]] [[78 Flashcards|Flashcards]] [[78 Practice Questions|Questions]] [[78 Exam Paper|Paper]] [[78 Definitions|Defs]] **Eqns** [[77 Equations|◀ 77]]
+> [[78 Source Notes|Source]] [[78 Simple Notes|Simple]] [[78 Trainers|Trainers]] [[78 Derivations|Derivs]] [[78 Flashcards|Flashcards]] [[78 Practice Questions|Questions]] [[78 Exam Paper|Paper]] [[78 Definitions|Defs]] **Eqns** [[77 Equations|◀ 77]]
 
 # 78 · Clutch Diaphragm Plate · Equations
 

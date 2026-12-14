@@ -10,7 +10,7 @@ Inputs
   tools/content/...                 notes, cards, questions and papers written for EngRev
   tools/templates/...               OrgChem page templates (hub pages and study tools)
 """
-import hashlib, json, os, re, glob, shutil, datetime
+import hashlib, json, os, re, glob, shutil, datetime, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 V = os.path.join(ROOT, "v")
@@ -78,7 +78,7 @@ def fm(**kw):
     lines.append("---")
     return "\n".join(lines)
 
-TABS = [("Source", "Source Notes"), ("Simple", "Simple Notes"), ("Trainers", "Trainers"), ("Flashcards", "Flashcards"),
+TABS = [("Source", "Source Notes"), ("Simple", "Simple Notes"), ("Trainers", "Trainers"), ("Derivs", "Derivations"), ("Flashcards", "Flashcards"),
         ("Questions", "Practice Questions"), ("Paper", "Exam Paper"), ("Defs", "Definitions"), ("Eqns", "Equations")]
 def tabs(n, active):
     page = dict(TABS)[active] if active in dict(TABS) else active
@@ -524,8 +524,8 @@ def set_subnav(s, new):
     return re.sub(r"> \[!subnav\]\n> .*", "> [!subnav]\n> " + new, s)
 
 TRAINERS_SUB = lambda act: " ".join(f"**{l}**" if l == act else f"[[{p}|{l}]]" for p, l in [("Trainers", "Overview"), ("Spaced Review", "Spaced Review"), ("Mock Exams", "Mock Exams"), ("Build the Derivation", "Build the Derivation"), ("Redo Mistakes", "Redo Mistakes"), ("Daily 10", "Daily 10"), ("Question Bank", "Questions"), ("Chapter Questions", "Chapter Qs"), ("Numeric Drill", "Numeric Drill"), ("Flashcard Flip", "Flip")])
-EXAMS_SUB = lambda act: " ".join(f"**{l}**" if l == act else f"[[{p}|{l}]]" for p, l in [("Exam Prep", "Overview"), ("University Papers", "Uni Papers"), ("Mini Papers", "Mini Papers"), ("Revision Planner", "Planner"), ("Spec Checklist", "Spec"), ("Mistake Log", "Mistake Log")])
-LOOKUP_SUB = lambda act: " ".join(f"**{l}**" if l == act else f"[[{p}|{l}]]" for p, l in [("Look Up", "Overview"), ("Spec Checklist", "Spec"), ("Formula and Data Sheet", "Data Sheet"), ("Data Book Home", "Data Book"), ("Compare Tables", "Compare"), ("Glossary", "Glossary"), ("Command Words", "Command Words"), ("Units and Conversions", "Units")])
+EXAMS_SUB = lambda act: " ".join(f"**{l}**" if l == act else f"[[{p}|{l}]]" for p, l in [("Exam Prep", "Overview"), ("Past Papers", "Past Papers"), ("University Papers", "Uni Papers"), ("Mini Papers", "Mini Papers"), ("Revision Planner", "Planner"), ("Spec Checklist", "Spec"), ("Mistake Log", "Mistake Log")])
+LOOKUP_SUB = lambda act: " ".join(f"**{l}**" if l == act else f"[[{p}|{l}]]" for p, l in [("Look Up", "Overview"), ("Spec Checklist", "Spec"), ("Formula and Data Sheet", "Data Sheet"), ("Data Book", "Data Book"), ("Engineering Data Sheet", "Exam Sheet"), ("Compare Tables", "Compare"), ("Glossary", "Glossary"), ("Command Words", "Command Words"), ("Units and Conversions", "Units")])
 
 EXPLORE_SUB = lambda act: " ".join(f"**{l}**" if l == act else f"[[{p}|{l}]]" for p, l in [("Explore", "Overview"), ("3D Models", "3D Models"), ("Chapter Mind Maps", "Mind Maps"), ("History Timeline", "History"), ("Study Ambience", "Ambience"), ("Look and Feel", "Settings")])
 
@@ -536,10 +536,10 @@ def hubs(stats):
     q, nc, ng = stats["qbank"], stats["cards"], stats["chq"]
     # Chapters
     s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site", "oc-hub"], tags=["oc/hub"]), site("Chapters"), back([["00 Home", "⌂ Home"], [None, "Chapters"]]),
-        "> [!subnav]\n> **Overview** [[All Definitions|Definitions]] [[All Equations|Equations]] [[Glossary|Glossary]]",
+        "> [!subnav]\n> **Overview** [[All Definitions|Definitions]] [[All Equations|Equations]] [[Derivation Index|Derivations]] [[Glossary|Glossary]]",
         "# Chapters", f"> [!lede]\n> All {len(CHAPTERS)} chapters, straight from the five textbooks. Open one to read the book, the simple notes, its trainers, flashcards, questions and paper.",
         dvjs("chapters", {"parts": PARTS}),
-        "## Across all chapters", cards([["All Definitions", "📖", "Every definition"], ["All Equations", "🧮", "Every formula"], ["Glossary", "🔤", f"{stats['gloss']} terms A–Z"], ["Sources", "📚", "The five textbooks and their licences"]]),
+        "## Across all chapters", cards([["All Definitions", "📖", "Every definition"], ["All Equations", "🧮", "Every formula"], ["Derivation Index", "✍️", f"{stats['derivations']} derivations and methods"], ["Glossary", "🔤", f"{stats['gloss']} terms A–Z"], ["Sources", "📚", "The five textbooks and their licences"]]),
         pagefoot()])
     write("Chapters.md", s + "\n")
     # Trainers (AstroPhys / OrgChem layout: 40 trainers, ten for each way of revising)
@@ -559,16 +559,16 @@ def hubs(stats):
     # Look Up
     s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site", "oc-hub"], tags=["oc/hub"]), site("Look Up"), back([["00 Home", "⌂ Home"], [None, "Look Up"]]),
         "> [!subnav]\n> " + LOOKUP_SUB("Overview"), "# Look Up", "> [!lede]\n> Reference pages for when you need a fact, a formula or a comparison quickly.",
-        cards([["Spec Checklist", "✅", "Every book section, red/yellow/green"], ["Formula and Data Sheet", "📋", "Every formula on one page"], ["Data Book Home", "📊", "Tables of properties and constants"], ["Compare Tables", "⚖️", "Side-by-side comparisons"],
+        cards([["Spec Checklist", "✅", "Every book section, red/yellow/green"], ["Formula and Data Sheet", "📋", "Every formula on one page"], ["Data Book", "📊", "Constants, materials, electrical data, atmosphere"], ["Engineering Data Sheet", "🧾", "The sheet allowed in every paper"], ["Compare Tables", "⚖️", "Side-by-side comparisons"],
                ["Glossary", "🔤", f"{stats['gloss']} terms A–Z"], ["Units and Conversions", "📏", "SI, imperial, prefixes"], ["Command Words", "📝", "What each one asks"], ["Engine Systems", "✈️", "Powerplant systems at a glance"],
                ["Circuit Laws", "⚡", "Ohm, Kirchhoff, Thévenin"], ["Structural Formulas", "🏗️", "Beams, trusses, columns"], ["Robot Kinematics", "🤖", "Frames, FK, IK, Jacobians"], ["SOLIDWORKS Commands", "📐", "Every tool the book uses"], ["Sources", "📚", "The five textbooks"]]),
         pagefoot()])
     write("Look Up.md", s + "\n")
     # Exam Prep
     s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site"], tags=["oc/exam-prep"]), site("Exam Prep"), back([["00 Home", "⌂ Home"], [None, "Exam Prep"]]),
-        "> [!subnav]\n> " + EXAMS_SUB("Overview"), "# Exam Prep", f"> [!lede]\n> {stats['papers']} chapter papers, {stats['unipapers']} university papers and {stats['minis']} mini papers",
+        "> [!subnav]\n> " + EXAMS_SUB("Overview"), "# Exam Prep", f"> [!lede]\n> {stats['pastpapers']} past papers, {stats['papers']} chapter papers, {stats['unipapers']} university papers and {stats['minis']} mini papers",
         callout("about", "How this page works", "Type your answers straight into any paper: each part is auto-marked against the mark scheme, you can change any mark (or self-mark), and the total fills itself in. Press Save to log it here. Then log what you dropped in the [[Mistake Log]]: it rebuilds the [[Missed Topics Deck]] automatically.", fold="-"),
-        cards([["University Papers", "🎓", f"{stats['unipapers']} university papers + model answers"], ["Mini Papers", "⏱️", f"{stats['minis']} papers · 30 min, 30 marks"], ["Mock Exams", "⏱️", "Pick chapters + length, grade estimate"], ["Revision Planner", "🗓️", "Daily plan to a goal date"], ["Spec Checklist", "✅", "Red / yellow / green"], ["Formula and Data Sheet", "📋", "Allowed in every paper"]]),
+        cards([["Past Papers", "📝", f"{stats['pastpapers']} full papers with mark schemes"], ["University Papers", "🎓", f"{stats['unipapers']} university papers + model answers"], ["Mini Papers", "⏱️", f"{stats['minis']} papers · 30 min, 30 marks"], ["Mock Exams", "⏱️", "Pick chapters + length, grade estimate"], ["Revision Planner", "🗓️", "Daily plan to a goal date"], ["Spec Checklist", "✅", "Red / yellow / green"], ["Engineering Data Sheet", "📋", "Allowed in every paper"]]),
         dvjs("decks", {"silent": True}), dvjs("xmark", {"summary": True}), dvjs("exam-prep", {"papers": "all"}),
         "## Decks\n- [[Missed Topics Deck]] – from your mistakes\n- [[Weekly Interleaved Deck]] – a new mix of chapters every week",
         pagefoot()])
@@ -578,6 +578,7 @@ def hubs(stats):
     write("Progress.md", s)
     s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site", "oc-hub", "oc-explore"], tags=["oc/hub"]), site("Explore"), back([["00 Home", "⌂ Home"], [None, "Explore"]]),
         "# Explore", "> [!lede]\n> Things to play with, look at and wonder about. Every page links back to the chapter where it is taught.",
+        "## Labs", cards([[t, i, d.split(":")[0]] for t, m, i, sh, d, ch in __import__("astroport").LABS]),
         "## See and play", cards([["3D Models", "🧊", "Engines, beams, circuits and robots in 3D"], ["Chapter Mind Maps", "🕸️", "Each chapter on one page"], ["History Timeline", "📜", "From Watt to SOLIDWORKS"]]),
         "## Your space", cards([["Study Ambience", "🌙", "Calm full-screen focus mode"], ["Look and Feel", "🎨", "Accent colour, text size, width"], ["Focus Timer", "⏱️", "Timed sessions"]]),
         pagefoot()])
@@ -951,7 +952,7 @@ def main():
     motd = [{"name": g["term"], "blurb": g["def"], "ch": g["chapter"], "sdf": None} for g in glossary if len(g["def"]) > 40]
     write("_Data/explore.json", {"timeline": json.load(open(os.path.join(T, "timeline.json"))), "mind": mind, "motd": motd})
     trn = json.load(open(os.path.join(T, "src", "trainers_index.json"))) if os.path.exists(os.path.join(T, "src", "trainers_index.json")) else []
-    stats = {"qbank": len(qbank), "cards": tot_cards, "chq": tot_chq, "gloss": len(glossary), "papers": len(papers), "unipapers": len(uni), "minis": 20,
+    stats = {"qbank": len(qbank), "cards": tot_cards, "chq": tot_chq, "gloss": len(glossary), "papers": len(papers), "unipapers": len(uni), "minis": 50,
              "trainers": len(trn), "tr_by_field": {f: sum(1 for t in trn if t["field"] == f) for f, *_ in FIELDS}}
     # the 40 trainers
     import trdata
@@ -971,6 +972,8 @@ def main():
         write(f"08 Study Tools/Trainers/{page}.md", body + "\n")
     stats["tr_counts"] = tr_counts
     print(json.dumps(tr_counts))
+    import astroport
+    stats["pp"] = astroport.run(sys.modules[__name__], TRC, qbank, stats)
     hubs(stats)
     study_tools()
     lookup_pages()

@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[72 Source Notes|Source]] [[72 Simple Notes|Simple]] [[72 Trainers|Trainers]] [[72 Flashcards|Flashcards]] **Questions** [[72 Exam Paper|Paper]] [[72 Definitions|Defs]] [[72 Equations|Eqns]] [[71 Practice Questions|◀ 71]] [[73 Practice Questions|73 ▶]]
+> [[72 Source Notes|Source]] [[72 Simple Notes|Simple]] [[72 Trainers|Trainers]] [[72 Derivations|Derivs]] [[72 Flashcards|Flashcards]] **Questions** [[72 Exam Paper|Paper]] [[72 Definitions|Defs]] [[72 Equations|Eqns]] [[71 Practice Questions|◀ 71]] [[73 Practice Questions|73 ▶]]
 
 # 72 · Top-Down Assembly Modeling · Practice Questions
 

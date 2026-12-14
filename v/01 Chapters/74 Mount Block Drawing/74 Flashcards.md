@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[74 Source Notes|Source]] [[74 Simple Notes|Simple]] [[74 Trainers|Trainers]] **Flashcards** [[74 Practice Questions|Questions]] [[74 Exam Paper|Paper]] [[74 Definitions|Defs]] [[74 Equations|Eqns]] [[73 Flashcards|◀ 73]] [[75 Flashcards|75 ▶]]
+> [[74 Source Notes|Source]] [[74 Simple Notes|Simple]] [[74 Trainers|Trainers]] [[74 Derivations|Derivs]] **Flashcards** [[74 Practice Questions|Questions]] [[74 Exam Paper|Paper]] [[74 Definitions|Defs]] [[74 Equations|Eqns]] [[73 Flashcards|◀ 73]] [[75 Flashcards|75 ▶]]
 
 # 74 · Mount Block Drawing · Flashcards
 

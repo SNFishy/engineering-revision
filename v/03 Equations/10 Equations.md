@@ -15,7 +15,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 ```
 
 > [!tabs]
-> [[10 Source Notes|Source]] [[10 Simple Notes|Simple]] [[10 Trainers|Trainers]] [[10 Flashcards|Flashcards]] [[10 Practice Questions|Questions]] [[10 Exam Paper|Paper]] [[10 Definitions|Defs]] **Eqns** [[09 Equations|◀ 9]] [[11 Equations|11 ▶]]
+> [[10 Source Notes|Source]] [[10 Simple Notes|Simple]] [[10 Trainers|Trainers]] [[10 Derivations|Derivs]] [[10 Flashcards|Flashcards]] [[10 Practice Questions|Questions]] [[10 Exam Paper|Paper]] [[10 Definitions|Defs]] **Eqns** [[09 Equations|◀ 9]] [[11 Equations|11 ▶]]
 
 # 10 · Engine Maintenance and Operation · Equations
 
