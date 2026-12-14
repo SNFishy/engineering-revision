@@ -37,8 +37,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 73})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[73 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> An assembly drawing shows views of the assembly, balloons numbering each component, and a bill of materials table linked to part properties, finished with a title block and exported to PDF.
+
+## Prepare
+- Open assembly with references; set materials and custom properties at part level so they flow into the BOM.
+
+## Drawing
+- New drawing from template/sheet size; insert model views (isometric, shaded), set scale.
+
+## Balloons and BOM
+- [[73 Definitions#Balloon|Auto Balloon]] labels each component; numbers match the [[73 Definitions#Bill of Materials|BOM]] item numbers.
+- BOM columns: item no., part number, description, material, quantity; add columns from custom properties.
+
+## Finish
+- [[73 Definitions#Title block|Title block]]: drawing number, title, scale, author, date; notes; save .SLDDRW and export PDF.
+
+> [!mistake] Common mistakes
+> - BOM material blank because material wasn't linked as a custom property.
+> - Balloons overlapping or pointing to wrong parts.
 
 > [!pagefoot]
 > [[73 Source Notes|← Source notes]] [[73 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

@@ -52,7 +52,47 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/74 Mount Block Drawing/74
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Which projection is standard in most of Europe and ISO drawings?
+<span class="xq">1</span> ANSI drawings normally use:
+
+> [!mcq|c2]
+> - **A** first-angle projection
+> - **B** third-angle projection
+> - **C** oblique projection
+> - **D** perspective
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> Dimensions from the 3D model are brought in with:
+
+> [!mcq|c2]
+> - **A** Smart Dimension
+> - **B** Model Items
+> - **C** Auto Balloon
+> - **D** BOM
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> Each dimension should appear:
+
+> [!mcq|c2]
+> - **A** in every view
+> - **B** once
+> - **C** twice for checking
+> - **D** only in the isometric
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> A centre mark is placed on:
+
+> [!mcq|c2]
+> - **A** edges
+> - **B** circular features
+> - **C** the title block
+> - **D** planes
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> Which projection is standard in most of Europe and ISO drawings?
 
 > [!mcq|c2]
 > - **A** First angle
@@ -62,7 +102,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> An auxiliary view is used to…
+<span class="xq">6</span> An auxiliary view is used to…
 
 > [!mcq|c2]
 > - **A** Show the true shape of an inclined face
@@ -72,7 +112,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> A section view shows…
+<span class="xq">7</span> A section view shows…
 
 > [!mcq|c2]
 > - **A** The inside of a part as if cut, with hatching
@@ -82,7 +122,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> Isometric axes are drawn at…
+<span class="xq">8</span> Isometric axes are drawn at…
 
 > [!mcq|c2]
 > - **A** 30° to the horizontal
@@ -92,7 +132,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> In first-angle projection the top (plan) view sits…
+<span class="xq">9</span> In first-angle projection the top (plan) view sits…
 
 > [!mcq|c2]
 > - **A** Below the front view
@@ -102,7 +142,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">6</span> In third angle, the right-side view goes…
+<span class="xq">10</span> In third angle, the right-side view goes…
 
 > [!mcq|c2]
 > - **A** To the right of the front view
@@ -112,7 +152,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> Which projection is standard in the USA?
+<span class="xq">11</span> Which projection is standard in the USA?
 
 > [!mcq|c2]
 > - **A** Third angle
@@ -122,7 +162,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> In third-angle projection the top (plan) view sits…
+<span class="xq">12</span> In third-angle projection the top (plan) view sits…
 
 > [!mcq|c2]
 > - **A** Above the front view
@@ -132,7 +172,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">9</span> Thin chain line (long dash, short dash):
+<span class="xq">13</span> Thin chain line (long dash, short dash):
 
 > [!mcq|c2]
 > - **A** Centre line / axis of symmetry
@@ -142,7 +182,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> Thin long-dash double-dot line:
+<span class="xq">14</span> Thin long-dash double-dot line:
 
 > [!mcq|c2]
 > - **A** Phantom (alternate position / adjacent part)
@@ -152,53 +192,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">11</span> Thin continuous lines at 45° filling an area:
+<span class="xq">15</span> Thin continuous lines at 45° filling an area:
 
 > [!mcq|c2]
 > - **A** Section hatching
 > - **B** Hidden detail
 > - **C** Centre lines
 > - **D** Threads
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">12</span> Thin freehand / zig-zag line:
-
-> [!mcq|c2]
-> - **A** Break line
-> - **B** Centre line
-> - **C** Outline
-> - **D** Section plane
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">13</span> Thick continuous line:
-
-> [!mcq|c2]
-> - **A** Visible outline
-> - **B** Hidden edge
-> - **C** Centre line
-> - **D** Cutting plane
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">14</span> Thin dashed line:
-
-> [!mcq|c2]
-> - **A** Hidden edge
-> - **B** Visible edge
-> - **C** Centre line
-> - **D** Dimension
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">15</span> Chain line thick at the ends and turns, with arrows:
-
-> [!mcq|c2]
-> - **A** Cutting plane for a section
-> - **B** Centre line
-> - **C** Phantom line
-> - **D** Break line
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 

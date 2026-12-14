@@ -1,1 +1,1 @@
-[]
+[{"id":"59-1","k":"in","g":"Tube frame","md":"Outline modelling a bent handrail tube (Ø1 in) along an L-shaped 3D path with a 3 in bend.\n\n> [!mine]- My solution\n> 3D sketch: lines along X then Z, dimension lengths, Sketch Fillet R3. Plane at start point normal to first segment. Sketch Ø1 circle, Pierce its centre to path. Swept Boss/Base. (Optionally Thin Feature for wall thickness.)\n"}]

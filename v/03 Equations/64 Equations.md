@@ -32,4 +32,12 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Helical spring stiffness
+$$k = \frac{Gd^4}{8D^3n}$$
+where $d$ wire diameter, $D$ mean coil diameter, $n$ active coils, $G$ shear modulus.
+Use to size springs.
+
+### Spring index
+$$C = \frac{D}{d}$$
+where usually 4–12.
+Use to check manufacturability.

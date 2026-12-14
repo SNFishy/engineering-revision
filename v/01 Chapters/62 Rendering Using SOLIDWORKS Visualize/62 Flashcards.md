@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 62 · Rendering Using SOLIDWORKS Visualize · Flashcards
 
 > [!lede]
-> 0 flashcards for chapter 62. Rate each card and it comes back when it is due.
+> 12 flashcards for chapter 62. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -28,6 +28,24 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## Key facts
+#flashcards/oc/ch62/key-facts
+What is SOLIDWORKS Visualize?::A rendering tool for photorealistic images and animations of CAD models.
+File extension of a Visualize project?::.svpj.
+What does an HDR environment provide?::Image-based lighting, reflections and shadows.
+How do appearances affect a render?::They set colour, reflectivity and texture of surfaces.
+Trade-off of render quality?::Higher quality needs more computation time.
+What hardware accelerates Visualize renders?::The GPU.
+Why render products?::Marketing, design reviews and communicating ideas before manufacture.
+What camera settings can you change?::Perspective/field of view, brightness, position and preset angles.
+
+## Definitions
+#flashcards/oc/ch62/definitions
+Define: svpj::SOLIDWORKS Visualize project file.
+Define: HDR environment::High-dynamic-range image used to light a scene.
+Define: Render profile::Preset controlling render quality and time.
+Define: Appearance::Visual surface properties such as colour and gloss.
 
 > [!pagefoot]
 > [[62 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

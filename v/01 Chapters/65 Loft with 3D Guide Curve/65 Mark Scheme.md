@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-ms"]
 chapter: 65
 page: "ms"
 paper: "ER65"
-marks: 15
+marks: 17
 type: "ms"
 tags: ["oc/ms", "oc/ch65"]
 ---
@@ -25,16 +25,16 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/65 Loft with 3D Guide C
 ```
 
 > [!ms] ER65 Mark Scheme · Chapter 65: Loft with 3D Guide Curve
-> Maximum mark **15**. AO1 = knowledge and understanding, AO2 = application, AO3 = analysis and evaluation.
+> Maximum mark **17**. AO1 = knowledge and understanding, AO2 = application, AO3 = analysis and evaluation.
 > **ALLOW** = accept this alternative · **DO NOT ALLOW** = reject · **IGNORE** = neither credit nor penalise · **ecf** = error carried forward · **/** = alternative wording.
 
 ## Section A
 
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 1 | A | 1 | AO1.1 |  |
-| 2 | A | 1 | AO1.1 |  |
-| 3 | A | 1 | AO1.1 |  |
+| 1 | B | 1 | AO1.1 | Blends profiles. |
+| 2 | B | 1 | AO1.1 | Correspondence. |
+| 3 | B | 1 | AO1.1 | Shape control. |
 | 4 | A | 1 | AO1.1 |  |
 | 5 | A | 1 | AO1.1 |  |
 | 6 | A | 1 | AO1.1 |  |
@@ -50,4 +50,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/65 Loft with 3D Guide C
 
 ## Section B
 
-
+### Question 16
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 16 (a) | e.g. a duct/nozzle/bottle neck ✓ <br> cross-section changes shape along its length ✓ | 2 | AO1.2 |  |

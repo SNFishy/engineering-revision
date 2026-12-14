@@ -37,8 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 58})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[58 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A reinforced bracket uses Mirror, Convert and Trim Entities for symmetric sketches, Linear Pattern for repeated features, and the Hole Wizard for standard threaded and counterbored holes.
+
+## Sketch tools
+- [[58 Definitions#Mirror Entities|Mirror Entities]] about a centerline. [[58 Definitions#Convert Entities|Convert Entities]] projects edges into the sketch. Trim Entities cleans up.
+
+## Features
+- Extrude with suitable end conditions; [[58 Definitions#Linear Pattern|Linear Pattern]] copies features along a direction (watch parent–child links).
+
+## Hole Wizard
+- [[58 Definitions#Hole Wizard|Hole Wizard]]: standard (ANSI Inch), type (tapped, counterbore, countersink), size, end condition; Positions tab places centres.
+
+> [!mistake] Common mistakes
+> - Using simple cuts where a tapped hole is required (no thread data in drawings).
+> - Patterning a feature whose reference later gets deleted.
 
 > [!pagefoot]
 > [[58 Source Notes|← Source notes]] [[58 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

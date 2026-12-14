@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Orthographic projection
+2D views of an object projected perpendicular to principal planes.
+
+### Isometric view
+Pictorial view with axes 120° apart.
+
+### Center mark
+Annotation marking the centre of a circle or arc.
+
+### Centerline
+Line marking an axis of symmetry in a drawing.
+
+### Model Items
+Command importing 3D model dimensions into a drawing.

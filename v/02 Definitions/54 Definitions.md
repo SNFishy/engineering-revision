@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Revolve Boss/Base
+Feature rotating a sketch about an axis to form a solid.
+
+### Axis of revolution
+The line about which a profile is revolved.
+
+### Half-profile
+One side of an axisymmetric cross-section.
+
+### Diametric dimension
+A dimension showing a diameter measured across a centerline.
+
+### Mirror body
+Feature copying a solid body symmetrically across a plane.

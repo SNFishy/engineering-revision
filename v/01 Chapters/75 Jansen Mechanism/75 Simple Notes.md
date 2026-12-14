@@ -37,8 +37,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 75})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[75 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> The Jansen walking linkage is assembled with mates that leave one rotational DOF, then driven by a motor in a Motion Study to trace foot paths and plot displacements.
+
+## Assembly
+- Choose a non-moving base (fixed); other links float. Coincident mates between cylindrical edges act as pin joints.
+- Suppress mates to set initial positions; drag to test motion; [[75 Definitions#Physical Dynamics|Physical Dynamics]] for contact.
+
+## Motion study
+- [[75 Definitions#Animation|Animation]] (keyframes) vs [[75 Definitions#Motion Analysis|Motion Analysis]] (physics solver, forces, plots).
+- Add a rotary [[75 Definitions#Motor|motor]] (speed, direction), frame rate, end time.
+
+## Results
+- [[75 Definitions#Trace path|Trace path]] of the foot point; displacement plots and data export.
+
+## Context
+- Jansen linkage: single crank input → walking foot path; used in Strandbeest-style walkers. Grübler: one input → 1 DOF mechanism.
+
+> [!mistake] Common mistakes
+> - Over-constraining links so nothing moves.
+> - Forgetting to fix the frame (whole mechanism floats).
 
 > [!pagefoot]
 > [[75 Source Notes|← Source notes]] [[75 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

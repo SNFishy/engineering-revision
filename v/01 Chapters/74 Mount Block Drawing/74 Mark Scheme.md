@@ -32,10 +32,10 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/74 Mount Block Drawing/
 
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 1 | A | 1 | AO1.1 |  |
-| 2 | A | 1 | AO1.1 |  |
-| 3 | A | 1 | AO1.1 |  |
-| 4 | A | 1 | AO1.1 |  |
+| 1 | B | 1 | AO1.1 | US standard. |
+| 2 | B | 1 | AO1.1 | Import. |
+| 3 | B | 1 | AO1.1 | No duplication. |
+| 4 | B | 1 | AO1.1 | Holes. |
 | 5 | A | 1 | AO1.1 |  |
 | 6 | A | 1 | AO1.1 |  |
 | 7 | A | 1 | AO1.1 |  |

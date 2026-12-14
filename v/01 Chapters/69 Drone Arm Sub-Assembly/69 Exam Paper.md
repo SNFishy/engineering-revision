@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 69
 page: "paper"
 paper: "ER69"
-marks: 32
+marks: 36
 type: "paper"
 markscheme: "69 Mark Scheme"
 chapters: [69]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/69 Drone Arm Sub-Assemb
 
 > [!paper] ER69 · EngRev practice paper
 > **Chapter 69: Drone Arm Sub-Assembly**
-> Time allowed: **45 min** · Total: **32 marks**
+> Time allowed: **50 min** · Total: **36 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,19 +40,59 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/69 Drone Arm Sub-Assemb
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/69 Drone Arm Sub-Assembly/69 Exam Paper.md", "code": "ER69", "mins": 45, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 6], [10, 6], [11, 6], [12, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/69 Drone Arm Sub-Assembly/69 Exam Paper.md", "code": "ER69", "mins": 50, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 6], [14, 6], [15, 6], [16, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/69 Drone Arm Sub-Assembly/69 Exam Paper.md", "ms": "01 Chapters/69 Drone Arm Sub-Assembly/69 Mark Scheme.md", "code": "ER69", "marks": 32})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/69 Drone Arm Sub-Assembly/69 Exam Paper.md", "ms": "01 Chapters/69 Drone Arm Sub-Assembly/69 Mark Scheme.md", "code": "ER69", "marks": 36})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> A door limited to open 0–110°:
+<span class="xq">1</span> A (−) before a component name means it is:
+
+> [!mcq|c2]
+> - **A** fixed
+> - **B** under defined
+> - **C** over defined
+> - **D** suppressed
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> Placing 8 identical screws quickly uses:
+
+> [!mcq|c2]
+> - **A** Linear Pattern only
+> - **B** Copy with Mates
+> - **C** Mirror Entities
+> - **D** Sweep
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> Why drag components after mating?
+
+> [!mcq|c2]
+> - **A** to delete mates
+> - **B** to test remaining degrees of freedom
+> - **C** to render
+> - **D** to explode
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> The first part inserted in an assembly is usually:
+
+> [!mcq|c2]
+> - **A** floating
+> - **B** fixed
+> - **C** hidden
+> - **D** suppressed
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> A door limited to open 0–110°:
 
 > [!mcq|c2]
 > - **A** Angle (limit) mate
@@ -62,7 +102,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> The first part inserted in an assembly is usually…
+<span class="xq">6</span> The first part inserted in an assembly is usually…
 
 > [!mcq|c2]
 > - **A** Fixed
@@ -72,7 +112,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> Two gears that must turn together at their ratio:
+<span class="xq">7</span> Two gears that must turn together at their ratio:
 
 > [!mcq|c2]
 > - **A** Gear mate
@@ -82,7 +122,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> A follower riding on a cam:
+<span class="xq">8</span> A follower riding on a cam:
 
 > [!mcq|c2]
 > - **A** Cam mate
@@ -92,7 +132,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> A pin in a hole that should still spin:
+<span class="xq">9</span> A pin in a hole that should still spin:
 
 > [!mcq|c2]
 > - **A** Concentric + coincident
@@ -102,7 +142,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">6</span> Two parts welded together in the assembly:
+<span class="xq">10</span> Two parts welded together in the assembly:
 
 > [!mcq|c2]
 > - **A** Lock
@@ -112,7 +152,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> A rack driven by a pinion:
+<span class="xq">11</span> A rack driven by a pinion:
 
 > [!mcq|c2]
 > - **A** Rack and pinion mate
@@ -122,7 +162,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> A part centred in a slot:
+<span class="xq">12</span> A part centred in a slot:
 
 > [!mcq|c2]
 > - **A** Width mate
@@ -134,7 +174,7 @@ You should spend a maximum of 20 minutes on this section.
 
 ## Section B
 
-<span class="xq">9</span> Answer all parts.
+<span class="xq">13</span> Answer all parts.
 
 <span class="xp">(a)</span> A floating part (6 DoF) gets these mates: distance (face to face). Assuming they are independent, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -148,7 +188,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">10</span> Answer all parts.
+<span class="xq">14</span> Answer all parts.
 
 <span class="xp">(a)</span> A floating part (6 DoF) gets these mates: coincident (face to face) and distance (face to face). Assuming they are independent, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -162,7 +202,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">11</span> Answer all parts.
+<span class="xq">15</span> Answer all parts.
 
 <span class="xp">(a)</span> A floating part (6 DoF) gets these mates: tangent (face to cylinder) and concentric (cylinder to cylinder). Assuming they are independent, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -176,7 +216,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">12</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
 
 <span class="xp">(a)</span> A floating part (6 DoF) gets these mates: coincident (face to face). Assuming they are independent, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]

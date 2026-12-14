@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### 3D Sketch
+Sketch with entities in three-dimensional space.
+
+### Sketch Fillet
+Sketch tool rounding the corner between two entities.
+
+### Pierce relation
+Relation fixing a sketch point to a curve crossing the sketch plane.
+
+### Swept Boss/Base
+Feature moving a profile along a path to create a solid.

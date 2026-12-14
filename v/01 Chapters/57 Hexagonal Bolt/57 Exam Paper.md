@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 57
 page: "paper"
 paper: "ER57"
-marks: 39
+marks: 45
 type: "paper"
 markscheme: "57 Mark Scheme"
 chapters: [57]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/57 Hexagonal Bolt/57 Ma
 
 > [!paper] ER57 · EngRev practice paper
 > **Chapter 57: Hexagonal Bolt**
-> Time allowed: **55 min** · Total: **39 marks**
+> Time allowed: **1 h 0 min** · Total: **45 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,19 +40,59 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/57 Hexagonal Bolt/57 Ma
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/57 Hexagonal Bolt/57 Exam Paper.md", "code": "ER57", "mins": 55, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 6], [11, 6], [12, 6], [13, 6], [14, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/57 Hexagonal Bolt/57 Exam Paper.md", "code": "ER57", "mins": 60, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 2], [15, 6], [16, 6], [17, 6], [18, 6], [19, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/57 Hexagonal Bolt/57 Exam Paper.md", "ms": "01 Chapters/57 Hexagonal Bolt/57 Mark Scheme.md", "code": "ER57", "marks": 39})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/57 Hexagonal Bolt/57 Exam Paper.md", "ms": "01 Chapters/57 Hexagonal Bolt/57 Mark Scheme.md", "code": "ER57", "marks": 45})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> What does "M4 × 0.7" mean?
+<span class="xq">1</span> The bolt head hexagon is sketched with:
+
+> [!mcq|c2]
+> - **A** Rectangle
+> - **B** Polygon
+> - **C** Spline
+> - **D** Slot
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> Head corner chamfers are made with:
+
+> [!mcq|c2]
+> - **A** Fillet
+> - **B** Revolved Cut
+> - **C** Shell
+> - **D** Draft
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> A hex with 19 mm across flats measures across corners about:
+
+> [!mcq|c2]
+> - **A** 16.5 mm
+> - **B** 19 mm
+> - **C** 21.9 mm
+> - **D** 26.9 mm
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> A circle touching the midpoints of the hexagon's sides is:
+
+> [!mcq|c2]
+> - **A** circumscribed
+> - **B** inscribed
+> - **C** tangent arc
+> - **D** construction ellipse
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> What does "M4 × 0.7" mean?
 
 > [!mcq|c2]
 > - **A** Metric thread, 4 mm major diameter, 0.7 mm pitch
@@ -62,7 +102,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> What does "M5 × 0.8" mean?
+<span class="xq">6</span> What does "M5 × 0.8" mean?
 
 > [!mcq|c2]
 > - **A** Metric thread, 5 mm major diameter, 0.8 mm pitch
@@ -72,7 +112,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> A counterbore is used to…
+<span class="xq">7</span> A counterbore is used to…
 
 > [!mcq|c2]
 > - **A** Sink a socket-head screw below the surface
@@ -82,7 +122,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> A countersink is used for…
+<span class="xq">8</span> A countersink is used for…
 
 > [!mcq|c2]
 > - **A** Flat (countersunk) head screws
@@ -92,7 +132,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> What does "M10 × 1.5" mean?
+<span class="xq">9</span> What does "M10 × 1.5" mean?
 
 > [!mcq|c2]
 > - **A** Metric thread, 10 mm major diameter, 1.5 mm pitch
@@ -102,7 +142,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">6</span> Medium clearance hole for an M12 bolt (ISO 273)?
+<span class="xq">10</span> Medium clearance hole for an M12 bolt (ISO 273)?
 
 > [!mcq|c2]
 > - **A** 13.5
@@ -112,7 +152,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> What does "M3 × 0.5" mean?
+<span class="xq">11</span> What does "M3 × 0.5" mean?
 
 > [!mcq|c2]
 > - **A** Metric thread, 3 mm major diameter, 0.5 mm pitch
@@ -122,7 +162,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> Medium clearance hole for an M4 bolt (ISO 273)?
+<span class="xq">12</span> Medium clearance hole for an M4 bolt (ISO 273)?
 
 > [!mcq|c2]
 > - **A** 4.5
@@ -132,7 +172,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">9</span> Medium clearance hole for an M3 bolt (ISO 273)?
+<span class="xq">13</span> Medium clearance hole for an M3 bolt (ISO 273)?
 
 > [!mcq|c2]
 > - **A** 3.4
@@ -144,7 +184,13 @@ You should spend a maximum of 20 minutes on this section.
 
 ## Section B
 
-<span class="xq">10</span> Answer all parts.
+<span class="xq">14</span> Answer all parts.
+
+<span class="xp">(a)</span> Why use cosmetic threads instead of modelled helical threads? <span class="xm">[2]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">15</span> Answer all parts.
 
 <span class="xp">(a)</span> Chord length of an arc of radius 100 mm subtending 60°? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -158,7 +204,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">11</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
 
 <span class="xp">(a)</span> A hexagon is 24 mm across the flats. Distance across the corners? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -172,7 +218,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">12</span> Answer all parts.
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> A hexagon is 8 mm across the flats. Distance across the corners? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -186,7 +232,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">13</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> Chord length of an arc of radius 60 mm subtending 90°? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -200,7 +246,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">14</span> Answer all parts.
+<span class="xq">19</span> Answer all parts.
 
 <span class="xp">(a)</span> Tap drill size for an M4 × 0.7 coarse thread? (tap drill ≈ D − P) <span class="xm">[2]</span>
 > [!answerlines|3]

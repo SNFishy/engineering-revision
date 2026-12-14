@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Diaphragm spring
+Conical disc spring used to clamp a clutch.
+
+### Revolved Surface
+Surface created by revolving a sketch.
+
+### Bidirectional cut
+Cut extending in both directions from its sketch plane.
+
+### Circular Pattern
+Repetition of features around an axis.

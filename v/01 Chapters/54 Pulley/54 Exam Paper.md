@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 54
 page: "paper"
 paper: "ER54"
-marks: 48
+marks: 54
 type: "paper"
 markscheme: "54 Mark Scheme"
 chapters: [54]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/54 Pulley/54 Mark Schem
 
 > [!paper] ER54 · EngRev practice paper
 > **Chapter 54: Pulley**
-> Time allowed: **1 h 5 min** · Total: **48 marks**
+> Time allowed: **1 h 15 min** · Total: **54 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,21 +40,67 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/54 Pulley/54 Mark Schem
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/54 Pulley/54 Exam Paper.md", "code": "ER54", "mins": 65, "qs": [[1, 6], [2, 6], [3, 6], [4, 6], [5, 6], [6, 6], [7, 6], [8, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/54 Pulley/54 Exam Paper.md", "code": "ER54", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 2], [6, 6], [7, 6], [8, 6], [9, 6], [10, 6], [11, 6], [12, 6], [13, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/54 Pulley/54 Exam Paper.md", "ms": "01 Chapters/54 Pulley/54 Mark Scheme.md", "code": "ER54", "marks": 48})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/54 Pulley/54 Exam Paper.md", "ms": "01 Chapters/54 Pulley/54 Mark Scheme.md", "code": "ER54", "marks": 54})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
+<span class="xq">1</span> An axisymmetric part is best made with:
+
+> [!mcq|c2]
+> - **A** Extruded Boss
+> - **B** Revolve Boss/Base
+> - **C** Sweep
+> - **D** Loft
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> A revolve fails if the profile:
+
+> [!mcq|c2]
+> - **A** is closed
+> - **B** crosses the axis
+> - **C** uses a centerline
+> - **D** has fillets
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> Diametric dimensions are created by:
+
+> [!mcq|c2]
+> - **A** dimensioning to the centerline and crossing it
+> - **B** using radius only
+> - **C** typing D
+> - **D** using Hole Wizard
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> Mirroring the whole solid is done with:
+
+> [!mcq|c2]
+> - **A** Mirror Entities
+> - **B** Mirror (bodies)
+> - **C** Linear Pattern
+> - **D** Move/Copy
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
 ## Section B
 
-<span class="xq">1</span> Answer all parts.
+<span class="xq">5</span> Answer all parts.
+
+<span class="xp">(a)</span> Explain why turned parts suit revolve modelling. <span class="xm">[2]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">6</span> Answer all parts.
 
 <span class="xp">(a)</span> 8 holes are equally spaced on a 90 mm pitch circle centred at the origin; hole 1 is at 0°. x-coordinate of hole 2 (anticlockwise)? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -68,7 +114,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">2</span> Answer all parts.
+<span class="xq">7</span> Answer all parts.
 
 <span class="xp">(a)</span> Chord length of an arc of radius 95 mm subtending 45°? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -82,7 +128,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">3</span> Answer all parts.
+<span class="xq">8</span> Answer all parts.
 
 <span class="xp">(a)</span> Chord length of an arc of radius 70 mm subtending 45°? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -96,7 +142,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">4</span> Answer all parts.
+<span class="xq">9</span> Answer all parts.
 
 <span class="xp">(a)</span> Chord length of an arc of radius 100 mm subtending 120°? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -110,7 +156,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">5</span> Answer all parts.
+<span class="xq">10</span> Answer all parts.
 
 <span class="xp">(a)</span> A circle of radius 26 mm, whose centre is 36 mm from the axis, is revolved 360° to make a torus (O-ring). Volume? (Pappus: V = 2πR × area) <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -124,7 +170,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">6</span> Answer all parts.
+<span class="xq">11</span> Answer all parts.
 
 <span class="xp">(a)</span> A stepped shaft is revolved from a profile with sections (diameter × length): Ø58 × 20, Ø14 × 80 mm. Volume? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -138,7 +184,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">7</span> Answer all parts.
+<span class="xq">12</span> Answer all parts.
 
 <span class="xp">(a)</span> A circle of radius 18 mm, whose centre is 78 mm from the axis, is revolved 360° to make a torus (O-ring). Volume? (Pappus: V = 2πR × area) <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -152,7 +198,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">8</span> Answer all parts.
+<span class="xq">13</span> Answer all parts.
 
 <span class="xp">(a)</span> A circle of radius 10 mm, whose centre is 115 mm from the axis, is revolved 360° to make a torus (O-ring). Volume? (Pappus: V = 2πR × area) <span class="xm">[2]</span>
 > [!answerlines|3]

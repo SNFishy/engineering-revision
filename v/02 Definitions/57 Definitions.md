@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Polygon tool
+Sketch tool for regular polygons with a set number of sides.
+
+### Across flats
+Distance between opposite flat faces of a hexagon.
+
+### Revolved Cut
+Removal of material by revolving a profile.
+
+### Cosmetic thread
+Simplified graphical thread representation.

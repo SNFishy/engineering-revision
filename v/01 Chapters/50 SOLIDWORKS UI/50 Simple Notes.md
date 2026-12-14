@@ -37,8 +37,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 50})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[50 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> SOLIDWORKS is organised around the graphics area, the CommandManager ribbon of tools, and the FeatureManager design tree that records every feature in order.
+
+## Starting a part
+- Launch from the icon, search or program list → **New** → **Part** (or Advanced → Part) → OK.
+- Pin the [[50 Definitions#Menu bar|menu bar]] using the arrow at top left.
+
+## Parts of the window
+- [[50 Definitions#CommandManager|CommandManager]]: context tabs (Features, Sketch, Evaluate…) of tool buttons.
+- [[50 Definitions#FeatureManager design tree|FeatureManager design tree]]: history of planes, origin, sketches and features.
+- [[50 Definitions#Graphics area|Graphics area]] with the Heads-up View toolbar (zoom, section, view orientation, display style).
+- [[50 Definitions#PropertyManager|PropertyManager]] appears when a command is active; Task Pane on the right holds resources, Design Library, appearances.
+- Status bar shows sketch status (under/fully defined) and units.
+
+## Navigating
+- Middle mouse drag = rotate; scroll = zoom; Ctrl + middle drag = pan. Spacebar opens the View Selector / orientation. Standard views: Front, Top, Right, Isometric.
+
+> [!mistake] Common mistakes
+> - Working without pinning the menu bar and losing File/Tools menus.
+> - Confusing the PropertyManager (command options) with the FeatureManager (history).
 
 > [!pagefoot]
 > [[50 Source Notes|← Source notes]] [[50 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

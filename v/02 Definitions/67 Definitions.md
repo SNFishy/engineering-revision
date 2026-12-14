@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Up To Surface
+End condition stopping a feature at a selected face.
+
+### Linear Pattern
+Repetition of features along a direction.
+
+### Circular Pattern
+Repetition of features around an axis.
+
+### Pierce relation
+Relation linking a profile point to a path crossing the plane.

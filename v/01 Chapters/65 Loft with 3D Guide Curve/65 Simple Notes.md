@@ -37,8 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 65})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[65 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A loft blends several cross-section profiles (rectangle, circle, ellipse) on separate planes into one solid, with a 3D guide curve controlling the transition.
+
+## Guide curve
+- 3D sketch across multiple planes; dimension fully; Sketch Fillet at corners.
+
+## Planes and profiles
+- Planes from point + edge; several offset planes along the path. Profiles (rectangle, circle, ellipse) on each; [[65 Definitions#Pierce relation|Pierce]] profile points to the [[65 Definitions#Guide curve|guide curve]].
+
+## Loft
+- [[65 Definitions#Lofted Boss/Base|Lofted Boss/Base]]: select profiles in order, add guide curves or a centerline; watch connectors to avoid twisting.
+
+> [!mistake] Common mistakes
+> - Selecting profiles out of order (twisted loft).
+> - Profiles with unintended relations to each other.
 
 > [!pagefoot]
 > [[65 Source Notes|← Source notes]] [[65 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

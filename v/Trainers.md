@@ -35,7 +35,7 @@ await dv.view("_Scripts/cards", {"items": [["Spaced Review", "🧠", "Flashcards
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/cards", {"items": [["Question Bank", "❓", "4,027 exam questions, typed + auto-marked"], ["Chapter Questions", "📝", "2,978 worked problems, auto-marked"], ["Glossary Quiz", "🔤", "Definition → term"]]})
+await dv.view("_Scripts/cards", {"items": [["Question Bank", "❓", "4,160 exam questions, typed + auto-marked"], ["Chapter Questions", "📝", "3,007 worked problems, auto-marked"], ["Glossary Quiz", "🔤", "Definition → term"]]})
 ```
 
 ## Trainers

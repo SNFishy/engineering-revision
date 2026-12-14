@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-ms"]
 chapter: 60
 page: "ms"
 paper: "ER60"
-marks: 27
+marks: 31
 type: "ms"
 tags: ["oc/ms", "oc/ch60"]
 ---
@@ -25,17 +25,17 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/60 From Concept to Prot
 ```
 
 > [!ms] ER60 Mark Scheme · Chapter 60: From Concept to Prototype (Luggage Tag)
-> Maximum mark **27**. AO1 = knowledge and understanding, AO2 = application, AO3 = analysis and evaluation.
+> Maximum mark **31**. AO1 = knowledge and understanding, AO2 = application, AO3 = analysis and evaluation.
 > **ALLOW** = accept this alternative · **DO NOT ALLOW** = reject · **IGNORE** = neither credit nor penalise · **ecf** = error carried forward · **/** = alternative wording.
 
 ## Section A
 
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 1 | A | 1 | AO1.1 |  |
-| 2 | A | 1 | AO1.1 |  |
-| 3 | A | 1 | AO1.1 |  |
-| 4 | A | 1 | AO1.1 |  |
+| 1 | B | 1 | AO1.1 | Mesh. |
+| 2 | B | 1 | AO1.1 | Layer adhesion. |
+| 3 | B | 1 | AO1.1 | Unsupported. |
+| 4 | B | 1 | AO1.1 | What it must do. |
 | 5 | A | 1 | AO1.1 |  |
 | 6 | A | 1 | AO1.1 |  |
 | 7 | A | 1 | AO1.1 |  |
@@ -45,24 +45,31 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/60 From Concept to Prot
 | 11 | A | 1 | AO1.1 |  |
 | 12 | A | 1 | AO1.1 |  |
 | 13 | A | 1 | AO1.1 |  |
+| 14 | A | 1 | AO1.1 |  |
+| 15 | A | 1 | AO1.1 |  |
 
 ## Section B
-
-### Question 14
-| Question | Answer | Marks | AO | Guidance |
-|---|---|---|---|---|
-| 14 (a) | correct method / substitution ✓ <br> 600 ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 14 (b) | correct method / substitution ✓ <br> 734 ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 14 (c) | correct method / substitution ✓ <br> 150 ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-
-### Question 15
-| Question | Answer | Marks | AO | Guidance |
-|---|---|---|---|---|
-| 15 (a) | correct method / substitution ✓ <br> 179 ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 15 (b) | correct method / substitution ✓ <br> 667 ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
-| 15 (c) | correct method / substitution ✓ <br> 600 ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
 
 ### Question 16
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 16 (a) | correct method / substitution ✓ <br> 534 ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 16 (a) | Text height at least a set value (e.g. 6 mm) ✓ <br> High contrast/raised text depth at least e.g. 0.8 mm ✓ | 2 | AO1.2 |  |
+
+### Question 17
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 17 (a) | correct method / substitution ✓ <br> 600 ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 17 (b) | correct method / substitution ✓ <br> 734 ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 17 (c) | correct method / substitution ✓ <br> 150 ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+
+### Question 18
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 18 (a) | correct method / substitution ✓ <br> 179 ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 18 (b) | correct method / substitution ✓ <br> 667 ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+| 18 (c) | correct method / substitution ✓ <br> 600 ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |
+
+### Question 19
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 19 (a) | correct method / substitution ✓ <br> 534 ✓ | 2 | AO2.8 | ALLOW answers within 1% and ecf from an earlier slip. |

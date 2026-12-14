@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Helix
+A 3D curve winding around an axis at a constant or variable pitch.
+
+### Variable pitch
+Helix whose pitch changes along its length.
+
+### Pierce relation
+Relation tying a sketch point to a curve crossing the plane.
+
+### Spring index
+Ratio of mean coil diameter to wire diameter.

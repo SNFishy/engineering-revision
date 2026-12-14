@@ -37,8 +37,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 68})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[68 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> An assembly fixes a base part and positions the rest with mates (concentric, coincident, plane-to-plane), then adds materials, appearances and an exploded view.
+
+## Set-up
+- New assembly (Advanced mode); insert base component and fix it at origin; keep all files in one folder.
+
+## Mates
+- [[68 Definitions#Concentric mate|Concentric]] aligns cylinders; [[68 Definitions#Coincident mate|Coincident]] places faces/planes together; plane-to-plane for alignment. Each mate removes [[68 Definitions#Degrees of freedom|degrees of freedom]].
+- Hide/show parts to pick faces.
+
+## Materials and appearance
+- Edit Material at part level (affects mass properties); Edit Appearance for colour (visual only).
+
+## Exploded view
+- [[68 Definitions#Exploded view|Exploded view]]: move components along axes by set distances in steps; collapse/explode; used in manuals and drawings.
+
+> [!mistake] Common mistakes
+> - Not fixing the base part (whole assembly floats).
+> - Over-mating (conflicting mates).
 
 > [!pagefoot]
 > [[68 Source Notes|← Source notes]] [[68 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

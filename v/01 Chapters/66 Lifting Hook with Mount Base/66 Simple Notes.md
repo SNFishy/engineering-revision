@@ -37,8 +37,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 66})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[66 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> The lifting hook combines a multi-arc sketch with tangent relations, partial revolves, embossed text along a curve, converted geometry and large fillets for a strong mounting base.
+
+## Curved profiles
+- Lines, circles, tangent arcs, centre-point arcs; [[66 Definitions#Tangent relation|tangent]], horizontal, vertical relations; construction geometry; dimension radii.
+
+## Features
+- [[66 Definitions#Partial revolve|Partial revolve]] (e.g. 90°) about a reference axis.
+- Offset planes; axes from intersecting planes.
+- [[66 Definitions#Convert Entities|Convert Entities]] to reuse edges.
+
+## Text
+- [[66 Definitions#Sketch text|Sketch text]] along a curve, font and height; Extruded Boss for raised text; face appearances.
+
+## Strength
+- Large-radius fillets at transitions; mounting holes positioned from references.
+
+> [!mistake] Common mistakes
+> - Arcs meeting at corners (not tangent) → stress concentration.
+> - Text too small to emboss cleanly.
 
 > [!pagefoot]
 > [[66 Source Notes|← Source notes]] [[66 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Parametric modeling
+Modelling where dimensions and relations drive geometry.
+
+### Design intent
+The intended behaviour of a model under changes.
+
+### Coradial relation
+Constraint making arcs share centre and radius.
+
+### Tangent relation
+Constraint making entities meet smoothly at one point.
+
+### Trim Entities
+Tool for removing portions of sketch entities.
+
+### Fillet
+Feature that rounds edges with a radius.

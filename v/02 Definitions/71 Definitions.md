@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Toolbox
+SOLIDWORKS library of standard hardware.
+
+### Smart Fasteners
+Automatic insertion of fasteners into hole series.
+
+### STEP
+Neutral 3D CAD exchange format.
+
+### Socket head cap screw
+Screw with a cylindrical head and hex socket.

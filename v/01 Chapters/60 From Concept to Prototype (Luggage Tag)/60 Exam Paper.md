@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 60
 page: "paper"
 paper: "ER60"
-marks: 27
+marks: 31
 type: "paper"
 markscheme: "60 Mark Scheme"
 chapters: [60]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/60 From Concept to Prot
 
 > [!paper] ER60 · EngRev practice paper
 > **Chapter 60: From Concept to Prototype (Luggage Tag)**
-> Time allowed: **35 min** · Total: **27 marks**
+> Time allowed: **40 min** · Total: **31 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,19 +40,59 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/60 From Concept to Prot
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/60 From Concept to Prototype (Luggage Tag)/60 Exam Paper.md", "code": "ER60", "mins": 35, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 6], [15, 6], [16, 2]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/60 From Concept to Prototype (Luggage Tag)/60 Exam Paper.md", "code": "ER60", "mins": 40, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 1], [15, 1], [16, 2], [17, 6], [18, 6], [19, 2]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/60 From Concept to Prototype (Luggage Tag)/60 Exam Paper.md", "ms": "01 Chapters/60 From Concept to Prototype (Luggage Tag)/60 Mark Scheme.md", "code": "ER60", "marks": 27})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/60 From Concept to Prototype (Luggage Tag)/60 Exam Paper.md", "ms": "01 Chapters/60 From Concept to Prototype (Luggage Tag)/60 Mark Scheme.md", "code": "ER60", "marks": 31})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> To keep a hole centred on a plate whatever its size, you should…
+<span class="xq">1</span> The file format usually exported for slicing is:
+
+> [!mcq|c2]
+> - **A** SLDPRT
+> - **B** STL
+> - **C** PDF
+> - **D** DWG
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> FDM printed parts are usually weakest:
+
+> [!mcq|c2]
+> - **A** along the layers
+> - **B** between the layers
+> - **C** at the infill
+> - **D** at the top surface
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> An overhang steeper than about 45° typically needs:
+
+> [!mcq|c2]
+> - **A** infill
+> - **B** supports
+> - **C** brim
+> - **D** cooling off
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> "The tag must survive airport handling" is a:
+
+> [!mcq|c2]
+> - **A** constraint
+> - **B** functional requirement
+> - **C** concept sketch
+> - **D** material
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> To keep a hole centred on a plate whatever its size, you should…
 
 > [!mcq|c2]
 > - **A** Dimension or relate it to the plate's centre / midpoints
@@ -62,7 +102,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Which order is usually most robust?
+<span class="xq">6</span> Which order is usually most robust?
 
 > [!mcq|c2]
 > - **A** Main body, then cuts, then fillets and chamfers last
@@ -72,7 +112,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> NJIT principle 3 is…
+<span class="xq">7</span> NJIT principle 3 is…
 
 > [!mcq|c2]
 > - **A** System-level thinking over isolated parts
@@ -82,7 +122,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> Why sketch on the standard Front/Top/Right planes or reference planes rather than on model faces?
+<span class="xq">8</span> Why sketch on the standard Front/Top/Right planes or reference planes rather than on model faces?
 
 > [!mcq|c2]
 > - **A** Fewer broken references when faces change
@@ -92,7 +132,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> NJIT principle 2 is…
+<span class="xq">9</span> NJIT principle 2 is…
 
 > [!mcq|c2]
 > - **A** Constraint discipline over sketching speed
@@ -102,7 +142,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">6</span> NJIT principle 1 is…
+<span class="xq">10</span> NJIT principle 1 is…
 
 > [!mcq|c2]
 > - **A** Design intent over geometry creation
@@ -112,7 +152,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> A 'flexing' test of a model means…
+<span class="xq">11</span> A 'flexing' test of a model means…
 
 > [!mcq|c2]
 > - **A** Changing key dimensions to see it rebuild correctly
@@ -122,7 +162,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> Mirror or pattern features instead of copying sketches because…
+<span class="xq">12</span> Mirror or pattern features instead of copying sketches because…
 
 > [!mcq|c2]
 > - **A** Changes to the seed update every copy
@@ -132,7 +172,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">9</span> Slicer 'infill' controls…
+<span class="xq">13</span> Slicer 'infill' controls…
 
 > [!mcq|c2]
 > - **A** The internal fill density and pattern
@@ -142,7 +182,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> Units mismatch on STL import (part 25.4× too small) usually means…
+<span class="xq">14</span> Units mismatch on STL import (part 25.4× too small) usually means…
 
 > [!mcq|c2]
 > - **A** The file was exported in inches but read as mm
@@ -152,7 +192,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">11</span> Which orientation usually prints a flat part best?
+<span class="xq">15</span> Which orientation usually prints a flat part best?
 
 > [!mcq|c2]
 > - **A** Largest flat face on the bed
@@ -162,29 +202,15 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">12</span> The NJIT handbook slices models in…
-
-> [!mcq|c2]
-> - **A** PrusaSlicer
-> - **B** Visualize
-> - **C** Excel
-> - **D** AutoCAD
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">13</span> Why check the STL for errors (non-manifold edges) before slicing?
-
-> [!mcq|c2]
-> - **A** Broken meshes slice badly or fail
-> - **B** It changes the material
-> - **C** It adds supports
-> - **D** It sets units
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
 ## Section B
 
-<span class="xq">14</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
+
+<span class="xp">(a)</span> Turn "I want my tag easy to read" into two measurable requirements. <span class="xm">[2]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> A 120 mm tall part printed at 0.2 mm layer height. How many layers? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -198,7 +224,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">15</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> A 50 mm tall part printed at 0.28 mm layer height. How many layers? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -212,7 +238,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">16</span> Answer all parts.
+<span class="xq">19</span> Answer all parts.
 
 <span class="xp">(a)</span> A 80 mm tall part printed at 0.15 mm layer height. How many layers? <span class="xm">[2]</span>
 > [!answerlines|3]

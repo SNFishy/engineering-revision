@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 76
 page: "paper"
 paper: "ER76"
-marks: 36
+marks: 39
 type: "paper"
 markscheme: "76 Mark Scheme"
 chapters: [76]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/76 Curved Support Frame
 
 > [!paper] ER76 · EngRev practice paper
 > **Chapter 76: Curved Support Frame Bracket**
-> Time allowed: **50 min** · Total: **36 marks**
+> Time allowed: **55 min** · Total: **39 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,19 +40,49 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/76 Curved Support Frame
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/76 Curved Support Frame Bracket/76 Exam Paper.md", "code": "ER76", "mins": 50, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 6], [14, 6], [15, 6], [16, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/76 Curved Support Frame Bracket/76 Exam Paper.md", "code": "ER76", "mins": 55, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 1], [15, 1], [16, 6], [17, 6], [18, 6], [19, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/76 Curved Support Frame Bracket/76 Exam Paper.md", "ms": "01 Chapters/76 Curved Support Frame Bracket/76 Mark Scheme.md", "code": "ER76", "marks": 36})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/76 Curved Support Frame Bracket/76 Exam Paper.md", "ms": "01 Chapters/76 Curved Support Frame Bracket/76 Mark Scheme.md", "code": "ER76", "marks": 39})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> In the spatial tube frame (ch. 8), which relation locks the profile centre onto the 3D path?
+<span class="xq">1</span> The bracket's curved body is created with:
+
+> [!mcq|c2]
+> - **A** Loft
+> - **B** Swept Boss/Base
+> - **C** Revolve
+> - **D** Shell
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> In the Hole Wizard, hole centres are placed on the:
+
+> [!mcq|c2]
+> - **A** Type tab
+> - **B** Positions tab
+> - **C** Options tab
+> - **D** Favourites tab
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> Rounded corners in a path sketch use:
+
+> [!mcq|c2]
+> - **A** Fillet feature
+> - **B** Sketch Fillet
+> - **C** Chamfer
+> - **D** Trim
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> In the spatial tube frame (ch. 8), which relation locks the profile centre onto the 3D path?
 
 > [!mcq|c2]
 > - **A** Pierce
@@ -62,7 +92,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> To stop a loft twisting (ch. 14) you should…
+<span class="xq">5</span> To stop a loft twisting (ch. 14) you should…
 
 > [!mcq|c2]
 > - **A** Match the profile start points / connectors
@@ -72,7 +102,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> Assembly drawings (ch. 22) add item balloons and…
+<span class="xq">6</span> Assembly drawings (ch. 22) add item balloons and…
 
 > [!mcq|c2]
 > - **A** An automatic bill of materials
@@ -82,7 +112,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> Product rendering (ch. 11) uses…
+<span class="xq">7</span> Product rendering (ch. 11) uses…
 
 > [!mcq|c2]
 > - **A** SOLIDWORKS Visualize
@@ -92,7 +122,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> Standard fasteners in ch. 20 come from…
+<span class="xq">8</span> Standard fasteners in ch. 20 come from…
 
 > [!mcq|c2]
 > - **A** SOLIDWORKS Toolbox and McMaster-Carr
@@ -102,7 +132,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">6</span> Designing new parts inside the assembly using existing geometry (ch. 21) is…
+<span class="xq">9</span> Designing new parts inside the assembly using existing geometry (ch. 21) is…
 
 > [!mcq|c2]
 > - **A** Top-down (in-context) design
@@ -112,7 +142,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> The surface cover (ch. 26) is turned into a solid by…
+<span class="xq">10</span> The surface cover (ch. 26) is turned into a solid by…
 
 > [!mcq|c2]
 > - **A** Knit, then thicken
@@ -122,7 +152,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> The luggage tag project (ch. 9) walks through…
+<span class="xq">11</span> The luggage tag project (ch. 9) walks through…
 
 > [!mcq|c2]
 > - **A** The full design process from problem to prototype
@@ -132,7 +162,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">9</span> In the roller support assembly (ch. 17), what gives correct mass properties?
+<span class="xq">12</span> In the roller support assembly (ch. 17), what gives correct mass properties?
 
 > [!mcq|c2]
 > - **A** Assigning materials to the parts
@@ -142,7 +172,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> The reinforced housing (ch. 12) teaches…
+<span class="xq">13</span> The reinforced housing (ch. 12) teaches…
 
 > [!mcq|c2]
 > - **A** Shell and rib
@@ -152,7 +182,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">11</span> The Jansen mechanism (ch. 24) is used to teach…
+<span class="xq">14</span> The Jansen mechanism (ch. 24) is used to teach…
 
 > [!mcq|c2]
 > - **A** Motion studies with a rotary motor
@@ -162,7 +192,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">12</span> The helical compression spring (ch. 13) is made with…
+<span class="xq">15</span> The helical compression spring (ch. 13) is made with…
 
 > [!mcq|c2]
 > - **A** A helix curve and a sweep
@@ -174,7 +204,7 @@ You should spend a maximum of 20 minutes on this section.
 
 ## Section B
 
-<span class="xq">13</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
 
 <span class="xp">(a)</span> A 2D sketch has: a circle. Constraints added: tangent, horizontal, vertical. Assuming every constraint removes its usual DoF and none conflict, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -188,7 +218,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">14</span> Answer all parts.
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> A 2D sketch has: a circle. Constraints added: fix/anchor a point. Assuming every constraint removes its usual DoF and none conflict, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -202,7 +232,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">15</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> A 2D sketch has: a line, a line. Constraints added: coincident (point on point), equal. Assuming every constraint removes its usual DoF and none conflict, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -216,7 +246,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">16</span> Answer all parts.
+<span class="xq">19</span> Answer all parts.
 
 <span class="xp">(a)</span> A 2D sketch has: a circle, a arc, a point. Constraints added: horizontal, length dimension, equal. Assuming every constraint removes its usual DoF and none conflict, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]

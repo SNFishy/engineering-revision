@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Mirror Entities
+Sketch tool copying entities across a centerline.
+
+### Convert Entities
+Sketch tool projecting existing edges into a sketch.
+
+### Linear Pattern
+Feature repeating others in a straight line or grid.
+
+### Hole Wizard
+Tool for creating standardised holes.
+
+### Counterbore
+A cylindrical recess for a bolt head.

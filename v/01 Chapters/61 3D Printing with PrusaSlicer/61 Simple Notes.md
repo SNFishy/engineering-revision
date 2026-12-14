@@ -37,8 +37,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 61})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[61 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A slicer such as PrusaSlicer turns an STL into G-code by setting printer, filament, layer height, infill and supports, then previewing the toolpaths.
+
+## Setup
+- Configuration Wizard: choose printer (e.g. Prusa FFF), filaments, and profiles.
+
+## Preparing a print
+- Add model → Place on Face → position/scale/rotate.
+- Settings: [[61 Definitions#Layer height|layer height]] (quality vs time), [[61 Definitions#Infill|infill]] % and pattern, [[61 Definitions#Supports|supports]] (on build plate only/everywhere), [[61 Definitions#Brim|brim]] for adhesion.
+- Slice → preview layers and toolpaths; check time and filament.
+
+## Output
+- Export [[61 Definitions#G-code|G-code]]; save project as .3mf.
+
+> [!mistake] Common mistakes
+> - Printing a part on its smallest face (falls over, needs supports).
+> - 100% infill when 15–20% would do.
 
 > [!pagefoot]
 > [[61 Source Notes|← Source notes]] [[61 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

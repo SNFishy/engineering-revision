@@ -32,10 +32,10 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/73 Assembly Drawing and
 
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 1 | A | 1 | AO1.1 |  |
-| 2 | A | 1 | AO1.1 |  |
-| 3 | A | 1 | AO1.1 |  |
-| 4 | A | 1 | AO1.1 |  |
+| 1 | B | 1 | AO1.1 | BOM. |
+| 2 | B | 1 | AO1.1 | Link. |
+| 3 | B | 1 | AO1.1 | Property link. |
+| 4 | C | 1 | AO1.1 | Admin info. |
 | 5 | A | 1 | AO1.1 |  |
 | 6 | A | 1 | AO1.1 |  |
 | 7 | A | 1 | AO1.1 |  |

@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Fully defined sketch
+A sketch whose geometry is completely fixed by dimensions and relations.
+
+### Sketch relation
+A geometric constraint between sketch entities.
+
+### Centerline
+Construction line used for symmetry, mirroring and axes.
+
+### Extruded Boss/Base
+Feature adding material by extruding a sketch profile.
+
+### Extruded Cut
+Feature removing material by extruding a sketch profile.
+
+### End condition
+Rule that sets how far an extrude goes.

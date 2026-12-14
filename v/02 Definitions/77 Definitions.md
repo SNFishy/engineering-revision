@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Surface body
+A zero-thickness body defining shape.
+
+### Revolved Surface
+Surface created by revolving a sketch.
+
+### Extruded Surface
+Surface created by extruding a sketch.
+
+### Trim Surface
+Removes unwanted surface regions.
+
+### Knit Surface
+Combines surfaces into one.
+
+### Thicken
+Converts a surface into a solid with thickness.

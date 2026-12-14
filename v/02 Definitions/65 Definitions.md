@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Lofted Boss/Base
+Feature blending multiple profiles into a solid.
+
+### Guide curve
+Curve that constrains a loft between profiles.
+
+### Pierce relation
+Relation tying a sketch point to a curve crossing the sketch plane.
+
+### Connector
+Loft handle showing which points on profiles correspond.

@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Bill of Materials
+Table of components and quantities in an assembly.
+
+### Balloon
+Annotation identifying a component by its BOM item number.
+
+### Title block
+Area of a drawing with identification and administrative information.
+
+### Custom property
+User-defined part data (e.g. material, description) linkable to drawings.

@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Sketch Fillet
+Rounds the corner between two sketch entities.
+
+### Pierce relation
+Links a profile point to a path crossing its plane.
+
+### Swept Boss/Base
+Solid formed by moving a profile along a path.
+
+### Hole Wizard
+Tool for standard holes by type and size.

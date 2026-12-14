@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Design requirement
+A measurable statement of what a design must achieve.
+
+### Design intent
+Deliberate modelling choices so the model updates as intended.
+
+### DFAM
+Design for Additive Manufacturing: designing for 3D-printing constraints.
+
+### Overhang
+Part geometry projecting outward without material beneath.
+
+### STL
+Triangle-mesh file format used for 3D printing.

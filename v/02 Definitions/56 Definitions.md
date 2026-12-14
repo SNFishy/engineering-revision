@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Step pulley
+Pulley with several diameters for different speed ratios.
+
+### Revolve Boss/Base
+Feature rotating a profile about an axis.
+
+### Revolve-Cut
+Material removal by revolving a profile.
+
+### Appearance Manager
+DisplayManager tab listing applied appearances.

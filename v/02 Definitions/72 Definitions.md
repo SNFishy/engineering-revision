@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Bottom-up design
+Designing parts separately and then assembling them.
+
+### Top-down design
+Designing parts in the context of the assembly.
+
+### External reference
+A dependency of one part's geometry on another component.
+
+### Convert Entities
+Projects existing edges into the active sketch.
+
+### Thin feature
+Feature giving a sketch a wall thickness.

@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Tangent relation
+Constraint making curves meet smoothly.
+
+### Partial revolve
+Revolve through less than a full turn.
+
+### Sketch text
+Text entity in a sketch, usable for extrudes and cuts.
+
+### Convert Entities
+Projects existing edges into the active sketch.

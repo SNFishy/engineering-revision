@@ -37,8 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 57})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[57 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A hex bolt is a polygon-sketched, extruded head plus a cylindrical shank, with a revolved cut chamfering the head corners like a real fastener.
+
+## Workflow
+- Sketch on the right plane; centerlines anchored to origin.
+- [[57 Definitions#Polygon tool|Polygon tool]]: 6 sides, inscribed/circumscribed circle, across-flats dimension → extrude head.
+- Circle on head face → extrude shank.
+- [[57 Definitions#Revolved Cut|Revolved Cut]] triangle about axis → 30° chamfer on head corners.
+- Optional [[57 Definitions#Cosmetic thread|cosmetic thread]].
+
+## Context
+- Bolts are specified by nominal diameter, thread pitch, length; head size across flats.
+
+> [!mistake] Common mistakes
+> - Dimensioning across corners when the standard specifies across flats.
+> - Polygon not fully defined (needs a horizontal/vertical relation on one side).
 
 > [!pagefoot]
 > [[57 Source Notes|← Source notes]] [[57 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

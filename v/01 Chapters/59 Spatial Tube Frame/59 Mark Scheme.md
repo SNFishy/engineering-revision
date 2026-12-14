@@ -32,10 +32,10 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/59 Spatial Tube Frame/5
 
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 1 | A | 1 | AO1.1 |  |
-| 2 | A | 1 | AO1.1 |  |
-| 3 | A | 1 | AO1.1 |  |
-| 4 | A | 1 | AO1.1 |  |
+| 1 | B | 1 | AO1.1 | Profile + path. |
+| 2 | B | 1 | AO1.1 | XY/YZ/ZX. |
+| 3 | B | 1 | AO1.1 | Through the sketch plane. |
+| 4 | B | 1 | AO1.1 | Self-intersection. |
 | 5 | A | 1 | AO1.1 |  |
 | 6 | A | 1 | AO1.1 |  |
 | 7 | A | 1 | AO1.1 |  |

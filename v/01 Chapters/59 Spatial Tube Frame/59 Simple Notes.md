@@ -37,8 +37,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 59})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[59 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A spatial tube frame is a circular profile swept along a 3D sketch path, connected by a Pierce relation on a plane normal to the path.
+
+## 3D sketch
+- [[59 Definitions#3D Sketch|3D Sketch]]: Tab switches the active plane (XY, YZ, ZX); lines follow axis indicators.
+- Dimension each segment; [[59 Definitions#Sketch Fillet|Sketch Fillet]] at bends; fully define.
+
+## Profile and sweep
+- Reference plane at path end (edge + endpoint). Circle profile; [[59 Definitions#Pierce relation|Pierce]] centre to path.
+- [[59 Definitions#Swept Boss/Base|Swept Boss/Base]]: profile + path. Change diameter → wall thickness changes.
+
+## Context
+- Roll cages, piping, frames, curved beams.
+
+> [!mistake] Common mistakes
+> - Bend radius smaller than the tube radius (self-intersecting sweep).
+> - Profile plane not normal to the path.
 
 > [!pagefoot]
 > [[59 Source Notes|← Source notes]] [[59 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

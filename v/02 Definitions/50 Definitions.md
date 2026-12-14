@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### CommandManager
+Context-sensitive toolbar ribbon containing grouped commands.
+
+### FeatureManager design tree
+Panel showing the ordered history of a part's features.
+
+### PropertyManager
+Panel displaying the options of the active command.
+
+### Graphics area
+The main window where the model is displayed.
+
+### Menu bar
+Top bar with File, Edit, View, Insert, Tools and quick access commands.
+
+### Task Pane
+Right-side panel with resources, library and appearances.

@@ -37,8 +37,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 72})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[72 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Top-down modelling designs new parts inside the assembly, using neighbouring parts' geometry as references so the new part fits and updates when the assembly changes.
+
+## Bottom-up vs top-down
+- [[72 Definitions#Bottom-up design|Bottom-up]]: model each part alone, then assemble. [[72 Definitions#Top-down design|Top-down]]: create parts in context of the assembly.
+
+## Workflow (propeller protector)
+- Insert → Component → New Part; pick a face/plane; sketch with [[72 Definitions#Convert Entities|Convert Entities]] from neighbouring parts.
+- Features: Extruded Boss, [[72 Definitions#Thin feature|Thin Feature]], Sweep, Circular Pattern.
+- Edit Component mode toggles part editing; save the virtual part externally.
+
+## Pros and cons
+- Better fit and alignment; parts update automatically. Risk: [[72 Definitions#External reference|external references]] can break or rebuild slowly.
+
+> [!mistake] Common mistakes
+> - Forgetting to save in-context (virtual) parts to files.
+> - Circular references between parts.
 
 > [!pagefoot]
 > [[72 Source Notes|← Source notes]] [[72 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

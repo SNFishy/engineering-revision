@@ -52,7 +52,37 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/71 Using SOLIDWORKS Toolb
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Medium clearance hole for an M16 bolt (ISO 273)?
+<span class="xq">1</span> Standard bolts and nuts are inserted from:
+
+> [!mcq|c2]
+> - **A** the Toolbox
+> - **B** Hole Wizard
+> - **C** Sweep
+> - **D** Loft
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> A neutral CAD format widely supported by suppliers is:
+
+> [!mcq|c2]
+> - **A** SLDPRT
+> - **B** STEP
+> - **C** GCODE
+> - **D** 3MF
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> Minimum thread engagement in steel is roughly:
+
+> [!mcq|c2]
+> - **A** 0.25 × d
+> - **B** 1 × d
+> - **C** 5 × d
+> - **D** 10 × d
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> Medium clearance hole for an M16 bolt (ISO 273)?
 
 > [!mcq|c2]
 > - **A** 17.5
@@ -62,7 +92,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Medium clearance hole for an M8 bolt (ISO 273)?
+<span class="xq">5</span> Medium clearance hole for an M8 bolt (ISO 273)?
 
 > [!mcq|c2]
 > - **A** 9
@@ -72,7 +102,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> Medium clearance hole for an M3 bolt (ISO 273)?
+<span class="xq">6</span> Medium clearance hole for an M3 bolt (ISO 273)?
 
 > [!mcq|c2]
 > - **A** 3.4
@@ -82,7 +112,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> Medium clearance hole for an M5 bolt (ISO 273)?
+<span class="xq">7</span> Medium clearance hole for an M5 bolt (ISO 273)?
 
 > [!mcq|c2]
 > - **A** 5.5
@@ -92,7 +122,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> A counterbore is used to…
+<span class="xq">8</span> A counterbore is used to…
 
 > [!mcq|c2]
 > - **A** Sink a socket-head screw below the surface
@@ -102,7 +132,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">6</span> A countersink is used for…
+<span class="xq">9</span> A countersink is used for…
 
 > [!mcq|c2]
 > - **A** Flat (countersunk) head screws
@@ -112,7 +142,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> Medium clearance hole for an M12 bolt (ISO 273)?
+<span class="xq">10</span> Medium clearance hole for an M12 bolt (ISO 273)?
 
 > [!mcq|c2]
 > - **A** 13.5
@@ -122,7 +152,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> What does "M16 × 2" mean?
+<span class="xq">11</span> What does "M16 × 2" mean?
 
 > [!mcq|c2]
 > - **A** Metric thread, 16 mm major diameter, 2 mm pitch
@@ -132,7 +162,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">9</span> Printers actually run…
+<span class="xq">12</span> Printers actually run…
 
 > [!mcq|c2]
 > - **A** G-code from the slicer
@@ -142,7 +172,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> 2D format for laser cutters and CNC profiles:
+<span class="xq">13</span> 2D format for laser cutters and CNC profiles:
 
 > [!mcq|c2]
 > - **A** DXF
@@ -152,7 +182,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">11</span> An older neutral format mainly for surfaces:
+<span class="xq">14</span> An older neutral format mainly for surfaces:
 
 > [!mcq|c2]
 > - **A** IGES
@@ -162,43 +192,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">12</span> BIM models are exchanged in…
+<span class="xq">15</span> BIM models are exchanged in…
 
 > [!mcq|c2]
 > - **A** IFC
 > - **B** STL
 > - **C** G-code
 > - **D** SVG
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">13</span> Which format loses feature history and exact curves (triangles only)?
-
-> [!mcq|c2]
-> - **A** STL
-> - **B** STEP
-> - **C** Native SLDPRT
-> - **D** Parasolid
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">14</span> Native SOLIDWORKS part, assembly and drawing files end in…
-
-> [!mcq|c2]
-> - **A** .sldprt, .sldasm, .slddrw
-> - **B** .dwg, .dxf, .pdf
-> - **C** .step, .stp, .igs
-> - **D** .stl, .obj, .3mf
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">15</span> Which keeps colour, materials and multiple bodies for printing better than STL?
-
-> [!mcq|c2]
-> - **A** 3MF
-> - **B** DXF
-> - **C** IGES
-> - **D** TXT
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 

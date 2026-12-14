@@ -52,7 +52,47 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/73 Assembly Drawing and B
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> In third-angle projection the top (plan) view sits…
+<span class="xq">1</span> The table listing parts and quantities is the:
+
+> [!mcq|c2]
+> - **A** title block
+> - **B** bill of materials
+> - **C** revision table
+> - **D** hole table
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> Balloon numbers correspond to:
+
+> [!mcq|c2]
+> - **A** dimensions
+> - **B** BOM item numbers
+> - **C** sheet numbers
+> - **D** mate numbers
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> A blank material column in the BOM usually means:
+
+> [!mcq|c2]
+> - **A** wrong scale
+> - **B** material not linked as a custom property
+> - **C** missing balloon
+> - **D** part suppressed
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> Which is NOT normally in a title block?
+
+> [!mcq|c2]
+> - **A** drawing number
+> - **B** scale
+> - **C** mate list
+> - **D** author
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> In third-angle projection the top (plan) view sits…
 
 > [!mcq|c2]
 > - **A** Above the front view
@@ -62,7 +102,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Which projection is standard in most of Europe and ISO drawings?
+<span class="xq">6</span> Which projection is standard in most of Europe and ISO drawings?
 
 > [!mcq|c2]
 > - **A** First angle
@@ -72,7 +112,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> Which projection is standard in the USA?
+<span class="xq">7</span> Which projection is standard in the USA?
 
 > [!mcq|c2]
 > - **A** Third angle
@@ -82,7 +122,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> In first-angle projection the top (plan) view sits…
+<span class="xq">8</span> In first-angle projection the top (plan) view sits…
 
 > [!mcq|c2]
 > - **A** Below the front view
@@ -92,7 +132,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> In third angle, the right-side view goes…
+<span class="xq">9</span> In third angle, the right-side view goes…
 
 > [!mcq|c2]
 > - **A** To the right of the front view
@@ -102,7 +142,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">6</span> An auxiliary view is used to…
+<span class="xq">10</span> An auxiliary view is used to…
 
 > [!mcq|c2]
 > - **A** Show the true shape of an inclined face
@@ -112,7 +152,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> Isometric axes are drawn at…
+<span class="xq">11</span> Isometric axes are drawn at…
 
 > [!mcq|c2]
 > - **A** 30° to the horizontal
@@ -122,7 +162,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> A section view shows…
+<span class="xq">12</span> A section view shows…
 
 > [!mcq|c2]
 > - **A** The inside of a part as if cut, with hatching
@@ -132,7 +172,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">9</span> The NJIT drawings chapters import dimensions from…
+<span class="xq">13</span> The NJIT drawings chapters import dimensions from…
 
 > [!mcq|c2]
 > - **A** The 3D model (model items)
@@ -142,7 +182,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> A revision table records…
+<span class="xq">14</span> A revision table records…
 
 > [!mcq|c2]
 > - **A** Changes made to the drawing over time
@@ -152,53 +192,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">11</span> The title block typically contains…
+<span class="xq">15</span> The title block typically contains…
 
 > [!mcq|c2]
 > - **A** Part name, number, scale, material, projection, author, revision
 > - **B** The 3D model
 > - **C** Only the date
 > - **D** The BOM only
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">12</span> Baseline (datum) dimensioning…
-
-> [!mcq|c2]
-> - **A** Avoids tolerance build-up by measuring from one datum
-> - **B** Increases build-up
-> - **C** Is not allowed
-> - **D** Only for circles
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">13</span> Each dimension should appear…
-
-> [!mcq|c2]
-> - **A** Once, in the view that shows it most clearly
-> - **B** In every view
-> - **C** Only on the isometric
-> - **D** Twice for safety
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">14</span> Chain dimensioning (end to end) causes…
-
-> [!mcq|c2]
-> - **A** Tolerances to accumulate
-> - **B** Smaller tolerances
-> - **C** No effect
-> - **D** Lower cost
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">15</span> Balloons on an assembly drawing link to…
-
-> [!mcq|c2]
-> - **A** Item numbers in the bill of materials
-> - **B** Section views
-> - **C** Revision history
-> - **D** Notes
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 

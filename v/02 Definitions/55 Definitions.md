@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Revolved Boss/Base
+Solid formed by rotating a profile about an axis.
+
+### Revolved Cut
+Removal of material by revolving a profile.
+
+### Mid Plane cut
+Extruded cut extending equally both sides of the sketch plane.
+
+### Keyway
+A slot for a key in a shaft or hub.
+
+### Shoulder
+A step change in shaft diameter that locates components.

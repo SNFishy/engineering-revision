@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Shell
+Feature hollowing a part to a uniform wall thickness.
+
+### Rib
+Thin reinforcing web created from an open sketch.
+
+### Circular Pattern
+Feature repeating items around an axis.
+
+### Reference plane
+User-defined plane for sketches and features.
+
+### Reference axis
+User-defined axis for revolves and patterns.

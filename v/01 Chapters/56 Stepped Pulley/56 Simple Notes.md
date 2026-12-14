@@ -37,8 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 56})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[56 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A step pulley is revolved from a cross-section with diametric dimensions, grooved with revolved cuts, and given a part-level appearance; its diameters set the speed ratios.
+
+## Cross-section modelling
+- Centerlines, diametric dimensions, symmetric relations → [[56 Definitions#Revolve Boss/Base|Revolve]].
+- [[56 Definitions#Revolve-Cut|Revolve-Cut]] for stepped belt grooves.
+
+## Appearance
+- [[56 Definitions#Appearance Manager|Appearance Manager]] (DisplayManager): drag appearances onto a face, feature, body or the whole part. The most specific wins: face overrides feature, which overrides body, which overrides part.
+
+## Engineering context
+- [[56 Definitions#Step pulley|Step pulleys]] (drill presses, lathes) give discrete speeds: $N_2 = N_1\,D_1/D_2$.
+
+> [!mistake] Common mistakes
+> - Confusing appearance (looks) with material (mass properties).
+> - Unequal step spacing when symmetry was intended.
 
 > [!pagefoot]
 > [[56 Source Notes|← Source notes]] [[56 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

@@ -37,8 +37,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 53})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[53 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Build a robust bearing support with fully defined sketches, sensible end conditions (Blind, Through All, Mid Plane) and finishing fillets and chamfers in a logical order.
+
+## Setup
+- Document Properties: ANSI, IPS, three decimals. Consistent file names and folders.
+
+## Sketching
+- Rectangle centred at origin (centre rectangle); use midpoints, centerlines and existing edges as references.
+
+## Features
+- [[53 Definitions#Extruded Boss/Base|Boss]], [[53 Definitions#Extruded Cut|Cut]], [[53 Definitions#Fillet|Fillet]], [[53 Definitions#Chamfer|Chamfer]].
+- End conditions: Blind, Through All, Mid Plane — pick by intent.
+
+## Quality
+- Change dimensions and check predictable updates; logical feature sequence; inspect views.
+
+> [!mistake] Common mistakes
+> - Applying fillets early, which complicates later features.
+> - Using Blind depth for holes that must always go through.
 
 > [!pagefoot]
 > [[53 Source Notes|← Source notes]] [[53 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

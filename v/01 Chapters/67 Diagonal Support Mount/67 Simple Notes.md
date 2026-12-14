@@ -37,8 +37,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 67})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[67 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> The diagonal support mount uses planes from a point and line, a swept diagonal member, Up-To-Surface cuts, linear and circular patterns, ribs and sequenced fillets.
+
+## Planes and sweep
+- Plane through a point and a line; offset planes. Trajectory sketch, profile on non-default plane, [[67 Definitions#Pierce relation|Pierce]] → Swept Boss.
+
+## Cuts
+- [[67 Definitions#Up To Surface|Up To Surface]] end condition for exact removal; multiple cuts on different faces.
+
+## Patterns and ribs
+- [[67 Definitions#Linear Pattern|Linear Pattern]] using an edge as direction; [[67 Definitions#Circular Pattern|Circular Pattern]] about a cylindrical face/axis.
+- Ribs on custom planes; thickness and direction; construction geometry guides placement.
+
+## Fillets
+- Different radii for different edge groups; sequence fillets for stability.
+
+> [!mistake] Common mistakes
+> - Choosing Blind when the cut must stop exactly at a face.
+> - Filleting in an order that breaks later fillets.
 
 > [!pagefoot]
 > [[67 Source Notes|← Source notes]] [[67 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Degrees of freedom
+Independent ways a component can move (up to 6).
+
+### Concentric mate
+Mate aligning axes of cylindrical features.
+
+### Coincident mate
+Mate placing geometry in contact or in the same plane.
+
+### Exploded view
+Assembly view with components separated along directions.
+
+### Fixed component
+A component locked in place in an assembly.

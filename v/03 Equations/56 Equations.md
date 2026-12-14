@@ -32,4 +32,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Belt speed ratio
+$$\frac{N_2}{N_1} = \frac{D_1}{D_2}$$
+where $N$ speed (rpm), $D$ pitch diameter.
+Use to choose pulley steps.

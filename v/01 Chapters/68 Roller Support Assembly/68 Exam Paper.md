@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 68
 page: "paper"
 paper: "ER68"
-marks: 51
+marks: 53
 type: "paper"
 markscheme: "68 Mark Scheme"
 chapters: [68]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/68 Roller Support Assem
 
 > [!paper] ER68 · EngRev practice paper
 > **Chapter 68: Roller Support Assembly**
-> Time allowed: **1 h 10 min** · Total: **51 marks**
+> Time allowed: **1 h 10 min** · Total: **53 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,19 +40,69 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/68 Roller Support Assem
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/68 Roller Support Assembly/68 Exam Paper.md", "code": "ER68", "mins": 70, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 6], [15, 6], [16, 6], [17, 6], [18, 6], [19, 6], [20, 2]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/68 Roller Support Assembly/68 Exam Paper.md", "code": "ER68", "mins": 70, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 1], [15, 1], [16, 6], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 2]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/68 Roller Support Assembly/68 Exam Paper.md", "ms": "01 Chapters/68 Roller Support Assembly/68 Mark Scheme.md", "code": "ER68", "marks": 51})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/68 Roller Support Assembly/68 Exam Paper.md", "ms": "01 Chapters/68 Roller Support Assembly/68 Mark Scheme.md", "code": "ER68", "marks": 53})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> A rack driven by a pinion:
+<span class="xq">1</span> Aligning a shaft with a hole uses a:
+
+> [!mcq|c2]
+> - **A** coincident mate
+> - **B** concentric mate
+> - **C** distance mate
+> - **D** angle mate
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> An unconstrained component has how many DOF?
+
+> [!mcq|c2]
+> - **A** 3
+> - **B** 6
+> - **C** 1
+> - **D** 0
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> After concentric and coincident mates a wheel on an axle can still:
+
+> [!mcq|c2]
+> - **A** translate along the axis
+> - **B** rotate about the axis
+> - **C** move freely
+> - **D** nothing
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> An exploded view is mainly used to:
+
+> [!mcq|c2]
+> - **A** check stress
+> - **B** show how parts fit together
+> - **C** render images
+> - **D** create mates
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> Mass properties of an assembly depend on:
+
+> [!mcq|c2]
+> - **A** appearances
+> - **B** part materials
+> - **C** explode steps
+> - **D** colours
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">6</span> A rack driven by a pinion:
 
 > [!mcq|c2]
 > - **A** Rack and pinion mate
@@ -62,7 +112,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Two gears that must turn together at their ratio:
+<span class="xq">7</span> Two gears that must turn together at their ratio:
 
 > [!mcq|c2]
 > - **A** Gear mate
@@ -72,7 +122,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> A pin in a hole that should still spin:
+<span class="xq">8</span> A pin in a hole that should still spin:
 
 > [!mcq|c2]
 > - **A** Concentric + coincident
@@ -82,7 +132,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> A follower riding on a cam:
+<span class="xq">9</span> A follower riding on a cam:
 
 > [!mcq|c2]
 > - **A** Cam mate
@@ -92,7 +142,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> Two parts welded together in the assembly:
+<span class="xq">10</span> Two parts welded together in the assembly:
 
 > [!mcq|c2]
 > - **A** Lock
@@ -102,7 +152,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">6</span> A part centred in a slot:
+<span class="xq">11</span> A part centred in a slot:
 
 > [!mcq|c2]
 > - **A** Width mate
@@ -112,7 +162,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> A door limited to open 0–110°:
+<span class="xq">12</span> A door limited to open 0–110°:
 
 > [!mcq|c2]
 > - **A** Angle (limit) mate
@@ -122,7 +172,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> The first part inserted in an assembly is usually…
+<span class="xq">13</span> The first part inserted in an assembly is usually…
 
 > [!mcq|c2]
 > - **A** Fixed
@@ -132,7 +182,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">9</span> Hole Ø16 +0.043/0, shaft Ø16 -0.021/-0.027 mm. What type of fit?
+<span class="xq">14</span> Hole Ø16 +0.043/0, shaft Ø16 -0.021/-0.027 mm. What type of fit?
 
 > [!mcq|c2]
 > - **A** Clearance
@@ -141,34 +191,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> Hole Ø10 +0.027/0, shaft Ø10 -0.043/-0.056 mm. What type of fit?
-
-> [!mcq|c2]
-> - **A** Clearance
-> - **B** Transition
-> - **C** Interference
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">11</span> Hole Ø12 +0.044/0, shaft Ø12 -0.031/-0.037 mm. What type of fit?
-
-> [!mcq|c2]
-> - **A** Clearance
-> - **B** Transition
-> - **C** Interference
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">12</span> Hole Ø12 +0.014/0, shaft Ø12 +0.006/-0.008 mm. What type of fit?
-
-> [!mcq|c2]
-> - **A** Clearance
-> - **B** Transition
-> - **C** Interference
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">13</span> Hole Ø30 +0.034/0, shaft Ø30 -0.011/-0.019 mm. What type of fit?
+<span class="xq">15</span> Hole Ø10 +0.027/0, shaft Ø10 -0.043/-0.056 mm. What type of fit?
 
 > [!mcq|c2]
 > - **A** Clearance
@@ -179,7 +202,7 @@ You should spend a maximum of 20 minutes on this section.
 
 ## Section B
 
-<span class="xq">14</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
 
 <span class="xp">(a)</span> A floating part (6 DoF) gets these mates: coincident (point to point) and parallel (faces). Assuming they are independent, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -193,7 +216,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">15</span> Answer all parts.
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> A floating part (6 DoF) gets these mates: tangent (face to cylinder). Assuming they are independent, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -207,7 +230,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">16</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> A floating part (6 DoF) gets these mates: distance (face to face). Assuming they are independent, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -221,7 +244,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">17</span> Answer all parts.
+<span class="xq">19</span> Answer all parts.
 
 <span class="xp">(a)</span> A floating part (6 DoF) gets these mates: coincident (face to face) and coincident (face to face). Assuming they are independent, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -235,7 +258,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">18</span> Answer all parts.
+<span class="xq">20</span> Answer all parts.
 
 <span class="xp">(a)</span> Hole Ø25 +0.025/0, shaft Ø25 -0.036/-0.047 mm. Maximum clearance? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -249,7 +272,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">19</span> Answer all parts.
+<span class="xq">21</span> Answer all parts.
 
 <span class="xp">(a)</span> Hole Ø30 +0.036/0, shaft Ø30 -0.048/-0.054 mm. Maximum clearance? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -263,7 +286,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">20</span> Answer all parts.
+<span class="xq">22</span> Answer all parts.
 
 <span class="xp">(a)</span> Hole Ø20 +0.044/0, shaft Ø20 +0.039/+0.024 mm. Maximum clearance? <span class="xm">[2]</span>
 > [!answerlines|3]

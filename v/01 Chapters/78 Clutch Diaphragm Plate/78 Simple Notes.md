@@ -37,8 +37,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 78})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[78 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> The clutch diaphragm plate is a revolved surface thickened to a solid, with symmetric cuts guided by construction geometry and circular patterns for the radial fingers.
+
+## Profile
+- Centerlines; diametric dimensions from construction geometry; fully defined rotational cross-section → [[78 Definitions#Revolved Surface|Revolved Surface]] → thicken to solid.
+- Face fillets on revolved geometry; sequence surface then solid features.
+
+## Fingers
+- Symmetric constraints about centerlines; convert entities to construction to guide cuts; [[78 Definitions#Bidirectional cut|bidirectional cut]] for uniform removal.
+- [[78 Definitions#Circular Pattern|Circular Pattern]] of slots: count and spacing set slot density.
+
+## Context
+- A [[78 Definitions#Diaphragm spring|diaphragm spring]] in a car clutch clamps the pressure plate; its radial fingers act as release levers.
+
+> [!mistake] Common mistakes
+> - Pattern referencing a non-circular edge (wrong axis).
+> - Cut only one direction through a dished plate (uneven slots).
 
 > [!pagefoot]
 > [[78 Source Notes|← Source notes]] [[78 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

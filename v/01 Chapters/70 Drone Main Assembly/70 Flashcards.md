@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 70 · Drone Main Assembly · Flashcards
 
 > [!lede]
-> 0 flashcards for chapter 70. Rate each card and it comes back when it is due.
+> 12 flashcards for chapter 70. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -28,6 +28,24 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## Key facts
+#flashcards/oc/ch70/key-facts
+What does a cylindrical mate allow?::Rotation about and translation along a shared axis.
+What does a distance mate do?::Sets a fixed offset between faces/planes.
+What is Mate Alignment?::Option to flip aligned/anti-aligned orientation.
+Where is Interference Detection?::Evaluate tab.
+Why check interference before manufacture?::Overlapping parts cannot physically be assembled.
+What does Move with Triad do?::Drags or rotates a component along chosen axes.
+What happens if part files are moved after assembling?::References break and parts go missing.
+What is hierarchical assembly modelling?::Building assemblies from sub-assemblies in levels.
+
+## Definitions
+#flashcards/oc/ch70/definitions
+Define: Cylindrical mate::Mate allowing rotation and translation along an axis.
+Define: Distance mate::Mate setting a fixed distance between entities.
+Define: Interference Detection::Tool finding overlapping volumes between components.
+Define: Top-level assembly::The highest assembly containing all sub-assemblies.
 
 > [!pagefoot]
 > [[70 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

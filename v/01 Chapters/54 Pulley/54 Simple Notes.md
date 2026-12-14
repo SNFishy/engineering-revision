@@ -37,8 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 54})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[54 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Axisymmetric parts like pulleys are made by revolving a half-profile about a centerline, dimensioned with diameters, and can be completed by mirroring the body.
+
+## Revolve workflow
+- Sketch a [[54 Definitions#Half-profile|half-profile]] on one side of a [[54 Definitions#Axis of revolution|centerline]] (axis).
+- Use [[54 Definitions#Diametric dimension|diametric dimensions]] (dimension to the far side of the centerline).
+- Fully define → [[54 Definitions#Revolve Boss/Base|Revolve Boss/Base]] (360°).
+
+## Symmetry
+- [[54 Definitions#Mirror body|Mirror]] the whole body about a plane when the part is symmetric — faster and keeps intent.
+- Anchor geometry to origin and reference axes.
+
+> [!mistake] Common mistakes
+> - Profile crossing the axis (revolve fails).
+> - Using radius dimensions where drawings use diameters.
 
 > [!pagefoot]
 > [[54 Source Notes|← Source notes]] [[54 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

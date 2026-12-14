@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Sub-assembly
+An assembly used as a component inside a larger assembly.
+
+### Copy with Mates
+Tool duplicating components along with their mates.
+
+### Under defined component
+A component with remaining degrees of freedom.

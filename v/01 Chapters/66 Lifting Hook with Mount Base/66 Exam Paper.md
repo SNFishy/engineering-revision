@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 66
 page: "paper"
 paper: "ER66"
-marks: 42
+marks: 46
 type: "paper"
 markscheme: "66 Mark Scheme"
 chapters: [66]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/66 Lifting Hook with Mo
 
 > [!paper] ER66 · EngRev practice paper
 > **Chapter 66: Lifting Hook with Mount Base**
-> Time allowed: **55 min** · Total: **42 marks**
+> Time allowed: **1 h 0 min** · Total: **46 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,19 +40,59 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/66 Lifting Hook with Mo
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/66 Lifting Hook with Mount Base/66 Exam Paper.md", "code": "ER66", "mins": 55, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 6], [8, 6], [9, 6], [10, 6], [11, 6], [12, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/66 Lifting Hook with Mount Base/66 Exam Paper.md", "code": "ER66", "mins": 60, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 6], [12, 6], [13, 6], [14, 6], [15, 6], [16, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/66 Lifting Hook with Mount Base/66 Exam Paper.md", "ms": "01 Chapters/66 Lifting Hook with Mount Base/66 Mark Scheme.md", "code": "ER66", "marks": 42})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/66 Lifting Hook with Mount Base/66 Exam Paper.md", "ms": "01 Chapters/66 Lifting Hook with Mount Base/66 Mark Scheme.md", "code": "ER66", "marks": 46})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Before trusting FEA you should…
+<span class="xq">1</span> Smooth joins between arcs need a:
+
+> [!mcq|c2]
+> - **A** coincident relation only
+> - **B** tangent relation
+> - **C** perpendicular relation
+> - **D** fix relation
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> Raised lettering is made by:
+
+> [!mcq|c2]
+> - **A** Extruded Cut
+> - **B** Extruded Boss/Base of sketch text
+> - **C** Wrap only
+> - **D** Shell
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> Revolving a profile by 90° is a:
+
+> [!mcq|c2]
+> - **A** full revolve
+> - **B** partial revolve
+> - **C** sweep
+> - **D** loft
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> Large fillets at a hook's base mainly:
+
+> [!mcq|c2]
+> - **A** save material
+> - **B** reduce stress concentration
+> - **C** look modern
+> - **D** allow printing
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> Before trusting FEA you should…
 
 > [!mcq|c2]
 > - **A** Check it against a hand calculation
@@ -62,7 +102,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Linear static FEA assumes…
+<span class="xq">6</span> Linear static FEA assumes…
 
 > [!mcq|c2]
 > - **A** Small deformations and linear elastic material
@@ -72,7 +112,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> A stress that keeps rising as you refine the mesh at a sharp corner is likely…
+<span class="xq">7</span> A stress that keeps rising as you refine the mesh at a sharp corner is likely…
 
 > [!mcq|c2]
 > - **A** A singularity (not real)
@@ -82,7 +122,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> Von Mises stress is compared with…
+<span class="xq">8</span> Von Mises stress is compared with…
 
 > [!mcq|c2]
 > - **A** Yield strength (ductile materials)
@@ -92,7 +132,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> In FEA, 'fixtures' are…
+<span class="xq">9</span> In FEA, 'fixtures' are…
 
 > [!mcq|c2]
 > - **A** Boundary conditions that hold the part
@@ -102,7 +142,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">6</span> Refining the mesh near a stress concentration…
+<span class="xq">10</span> Refining the mesh near a stress concentration…
 
 > [!mcq|c2]
 > - **A** Improves accuracy there
@@ -114,7 +154,7 @@ You should spend a maximum of 20 minutes on this section.
 
 ## Section B
 
-<span class="xq">7</span> Answer all parts.
+<span class="xq">11</span> Answer all parts.
 
 <span class="xp">(a)</span> A steel part (7.85 g/cm³) weighs 1091 g. What would it weigh in ABS (1.04 g/cm³)? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -128,7 +168,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">8</span> Answer all parts.
+<span class="xq">12</span> Answer all parts.
 
 <span class="xp">(a)</span> A steel part (7.85 g/cm³) weighs 2846 g. What would it weigh in aluminium (2.7 g/cm³)? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -142,7 +182,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">9</span> Answer all parts.
+<span class="xq">13</span> Answer all parts.
 
 <span class="xp">(a)</span> A 144.4 cm³ part is made of steel (ρ = 7.85 g/cm³). Mass? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -156,7 +196,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">10</span> Answer all parts.
+<span class="xq">14</span> Answer all parts.
 
 <span class="xp">(a)</span> A 42.5 cm³ part is made of PLA (ρ = 1.24 g/cm³). Mass? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -170,7 +210,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">11</span> Answer all parts.
+<span class="xq">15</span> Answer all parts.
 
 <span class="xp">(a)</span> FEA shows a peak von Mises stress of 352 MPa in a part with yield strength 275 MPa. Factor of safety? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -184,7 +224,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">12</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
 
 <span class="xp">(a)</span> FEA shows a peak von Mises stress of 124 MPa in a part with yield strength 505 MPa. Factor of safety? <span class="xm">[2]</span>
 > [!answerlines|3]

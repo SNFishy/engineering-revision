@@ -52,7 +52,47 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/59 Spatial Tube Frame/59 
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Which representation is made of triangles only?
+<span class="xq">1</span> A sweep needs:
+
+> [!mcq|c2]
+> - **A** two profiles
+> - **B** a profile and a path
+> - **C** an axis
+> - **D** a pattern
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> While 3D sketching, Tab:
+
+> [!mcq|c2]
+> - **A** closes the sketch
+> - **B** switches the active plane
+> - **C** adds a dimension
+> - **D** fillets corners
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> The profile is connected to the path with a:
+
+> [!mcq|c2]
+> - **A** coincident relation
+> - **B** pierce relation
+> - **C** tangent relation
+> - **D** parallel relation
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> A sweep fails at a bend when:
+
+> [!mcq|c2]
+> - **A** the path is 3D
+> - **B** bend radius is smaller than the profile radius
+> - **C** the profile is a circle
+> - **D** the path is fully defined
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> Which representation is made of triangles only?
 
 > [!mcq|c2]
 > - **A** Mesh (e.g. STL)
@@ -62,7 +102,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Which approach pushes and pulls faces with no history tree?
+<span class="xq">6</span> Which approach pushes and pulls faces with no history tree?
 
 > [!mcq|c2]
 > - **A** Direct modelling
@@ -72,7 +112,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> Car body panels and consumer products with flowing shapes are usually built with…
+<span class="xq">7</span> Car body panels and consumer products with flowing shapes are usually built with…
 
 > [!mcq|c2]
 > - **A** Surface (NURBS) modelling
@@ -82,7 +122,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> The main advantage of parametric modelling is…
+<span class="xq">8</span> The main advantage of parametric modelling is…
 
 > [!mcq|c2]
 > - **A** Changing a dimension updates the whole model predictably
@@ -92,7 +132,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> A B-rep solid model describes a part by…
+<span class="xq">9</span> A B-rep solid model describes a part by…
 
 > [!mcq|c2]
 > - **A** Its bounding faces, edges and vertices
@@ -102,7 +142,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">6</span> Which approach stores a feature history driven by dimensions?
+<span class="xq">10</span> Which approach stores a feature history driven by dimensions?
 
 > [!mcq|c2]
 > - **A** Parametric (history-based)
@@ -112,7 +152,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> Generative design means…
+<span class="xq">11</span> Generative design means…
 
 > [!mcq|c2]
 > - **A** Software proposes shapes from loads, constraints and goals
@@ -122,7 +162,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> Which order is usually most robust?
+<span class="xq">12</span> Which order is usually most robust?
 
 > [!mcq|c2]
 > - **A** Main body, then cuts, then fillets and chamfers last
@@ -132,7 +172,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">9</span> Mirror or pattern features instead of copying sketches because…
+<span class="xq">13</span> Mirror or pattern features instead of copying sketches because…
 
 > [!mcq|c2]
 > - **A** Changes to the seed update every copy
@@ -142,7 +182,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> Why sketch on the standard Front/Top/Right planes or reference planes rather than on model faces?
+<span class="xq">14</span> Why sketch on the standard Front/Top/Right planes or reference planes rather than on model faces?
 
 > [!mcq|c2]
 > - **A** Fewer broken references when faces change
@@ -152,53 +192,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">11</span> NJIT principle 2 is…
+<span class="xq">15</span> NJIT principle 2 is…
 
 > [!mcq|c2]
 > - **A** Constraint discipline over sketching speed
 > - **B** Fewer features over more
 > - **C** Imperial over metric
 > - **D** Assemblies over parts
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">12</span> NJIT principle 1 is…
-
-> [!mcq|c2]
-> - **A** Design intent over geometry creation
-> - **B** Speed over accuracy
-> - **C** Surfaces over solids
-> - **D** Rendering over drawings
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">13</span> NJIT principle 3 is…
-
-> [!mcq|c2]
-> - **A** System-level thinking over isolated parts
-> - **B** Parts over assemblies
-> - **C** Drafting over modelling
-> - **D** Mesh over B-rep
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">14</span> To keep a hole centred on a plate whatever its size, you should…
-
-> [!mcq|c2]
-> - **A** Dimension or relate it to the plate's centre / midpoints
-> - **B** Place it by eye
-> - **C** Dimension it from one edge only
-> - **D** Use a fixed relation
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">15</span> A 'flexing' test of a model means…
-
-> [!mcq|c2]
-> - **A** Changing key dimensions to see it rebuild correctly
-> - **B** Bending the 3D print
-> - **C** Running FEA
-> - **D** Exporting to STL
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 

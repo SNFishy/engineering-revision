@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 56
 page: "paper"
 paper: "ER56"
-marks: 48
+marks: 54
 type: "paper"
 markscheme: "56 Mark Scheme"
 chapters: [56]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/56 Stepped Pulley/56 Ma
 
 > [!paper] ER56 · EngRev practice paper
 > **Chapter 56: Stepped Pulley**
-> Time allowed: **1 h 5 min** · Total: **48 marks**
+> Time allowed: **1 h 15 min** · Total: **54 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,21 +40,67 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/56 Stepped Pulley/56 Ma
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/56 Stepped Pulley/56 Exam Paper.md", "code": "ER56", "mins": 65, "qs": [[1, 6], [2, 6], [3, 6], [4, 6], [5, 6], [6, 6], [7, 6], [8, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/56 Stepped Pulley/56 Exam Paper.md", "code": "ER56", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 2], [6, 6], [7, 6], [8, 6], [9, 6], [10, 6], [11, 6], [12, 6], [13, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/56 Stepped Pulley/56 Exam Paper.md", "ms": "01 Chapters/56 Stepped Pulley/56 Mark Scheme.md", "code": "ER56", "marks": 48})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/56 Stepped Pulley/56 Exam Paper.md", "ms": "01 Chapters/56 Stepped Pulley/56 Mark Scheme.md", "code": "ER56", "marks": 54})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
+<span class="xq">1</span> A 100 mm driver at 1200 rpm drives a 300 mm pulley. Driven speed:
+
+> [!mcq|c2]
+> - **A** 3600 rpm
+> - **B** 400 rpm
+> - **C** 1200 rpm
+> - **D** 300 rpm
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> Which appearance level overrides the others?
+
+> [!mcq|c2]
+> - **A** part
+> - **B** body
+> - **C** feature
+> - **D** face
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> Applying a steel appearance changes:
+
+> [!mcq|c2]
+> - **A** mass properties
+> - **B** only the visual look
+> - **C** dimensions
+> - **D** material density
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> Stepped grooves on a pulley are cut with:
+
+> [!mcq|c2]
+> - **A** Extruded Cut
+> - **B** Revolve-Cut
+> - **C** Shell
+> - **D** Hole Wizard
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
 ## Section B
 
-<span class="xq">1</span> Answer all parts.
+<span class="xq">5</span> Answer all parts.
+
+<span class="xp">(a)</span> A motor at 1440 rpm with a 60 mm step drives steps of 60, 90 and 120 mm on a matching pulley. Find the three output speeds. <span class="xm">[2]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">6</span> Answer all parts.
 
 <span class="xp">(a)</span> A stepped shaft is revolved from a profile with sections (diameter × length): Ø14 × 70, Ø14 × 40 mm. Volume? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -68,7 +114,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">2</span> Answer all parts.
+<span class="xq">7</span> Answer all parts.
 
 <span class="xp">(a)</span> A stepped shaft is revolved from a profile with sections (diameter × length): Ø32 × 65, Ø44 × 15, Ø12 × 35, Ø10 × 65 mm. Volume? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -82,7 +128,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">3</span> Answer all parts.
+<span class="xq">8</span> Answer all parts.
 
 <span class="xp">(a)</span> A stepped shaft is revolved from a profile with sections (diameter × length): Ø34 × 70, Ø34 × 75, Ø56 × 25, Ø20 × 55 mm. Volume? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -96,7 +142,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">4</span> Answer all parts.
+<span class="xq">9</span> Answer all parts.
 
 <span class="xp">(a)</span> A circle of radius 13 mm, whose centre is 23 mm from the axis, is revolved 360° to make a torus (O-ring). Volume? (Pappus: V = 2πR × area) <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -110,7 +156,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">5</span> Answer all parts.
+<span class="xq">10</span> Answer all parts.
 
 <span class="xp">(a)</span> A 346.3 cm³ part is made of steel (ρ = 7.85 g/cm³). Mass? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -124,7 +170,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">6</span> Answer all parts.
+<span class="xq">11</span> Answer all parts.
 
 <span class="xp">(a)</span> A steel part (7.85 g/cm³) weighs 3332 g. What would it weigh in aluminium (2.7 g/cm³)? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -138,7 +184,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">7</span> Answer all parts.
+<span class="xq">12</span> Answer all parts.
 
 <span class="xp">(a)</span> A 447.4 cm³ part is made of aluminium 6061 (ρ = 2.7 g/cm³). Mass? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -152,7 +198,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">8</span> Answer all parts.
+<span class="xq">13</span> Answer all parts.
 
 <span class="xp">(a)</span> A 235.7 cm³ part is made of ABS (ρ = 1.04 g/cm³). Mass? <span class="xm">[2]</span>
 > [!answerlines|3]

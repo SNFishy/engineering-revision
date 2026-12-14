@@ -37,8 +37,24 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 69})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[69 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A drone arm sub-assembly is built from a fixed base part using concentric and coincident mates, tested by dragging, and sped up with Copy with Mates for repeated hardware.
+
+## Foundation
+- New assembly, insert base part, fix at origin (aligned planes). Save files in an organised folder (extract downloaded zips first).
+
+## Mates
+- Concentric (hole axes), Coincident (stacked faces). Each mate removes DOF; drag parts to test.
+
+## Reuse
+- [[69 Definitions#Copy with Mates|Copy with Mates]]: duplicate a part and its mates by picking new references — fast for screws, spacers.
+
+## Status
+- Component prefixes: (f) fixed, (−) under defined, (+) over defined; no prefix = fully defined.
+
+> [!mistake] Common mistakes
+> - Working inside a zip (SOLIDWORKS cannot open references).
+> - Over-constraining hardware.
 
 > [!pagefoot]
 > [[69 Source Notes|← Source notes]] [[69 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

@@ -37,8 +37,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 52})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[52 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Parametric modelling lets dimensions and relations drive geometry, so choosing a good first sketch plane and fully defining sketches keeps the design intent when things change.
+
+## Parametric modelling
+- [[52 Definitions#Parametric modeling|Parametric]]: dimensions and constraints define geometry; change a value and the model updates.
+- [[52 Definitions#Design intent|Design intent]]: how the part should behave when edited (e.g. hole stays centred).
+
+## First sketch plane
+- Orient so the Front view shows the most descriptive shape. Keep it simple: break complex shapes into steps.
+
+## Sketching well
+- Centerlines, circles and lines anchored to origin. Relations: tangent, equal, [[52 Definitions#Coradial relation|coradial]], vertical, horizontal. Trim Entities to tidy.
+- Avoid under-defined geometry, duplicate entities and disconnected endpoints.
+
+## Finishing
+- Fillets to smooth intersections; secondary features referencing existing geometry.
+
+> [!mistake] Common mistakes
+> - Choosing the Top plane by habit when the profile belongs on Front.
+> - Overlapping duplicate lines that break the extrude.
 
 > [!pagefoot]
 > [[52 Source Notes|← Source notes]] [[52 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

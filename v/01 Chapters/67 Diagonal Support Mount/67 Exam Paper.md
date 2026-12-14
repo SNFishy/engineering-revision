@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 67
 page: "paper"
 paper: "ER67"
-marks: 34
+marks: 38
 type: "paper"
 markscheme: "67 Mark Scheme"
 chapters: [67]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/67 Diagonal Support Mou
 
 > [!paper] ER67 · EngRev practice paper
 > **Chapter 67: Diagonal Support Mount**
-> Time allowed: **45 min** · Total: **34 marks**
+> Time allowed: **50 min** · Total: **38 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,19 +40,59 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/67 Diagonal Support Mou
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/67 Diagonal Support Mount/67 Exam Paper.md", "code": "ER67", "mins": 45, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 6], [12, 6], [13, 6], [14, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/67 Diagonal Support Mount/67 Exam Paper.md", "code": "ER67", "mins": 50, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 1], [15, 6], [16, 6], [17, 6], [18, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/67 Diagonal Support Mount/67 Exam Paper.md", "ms": "01 Chapters/67 Diagonal Support Mount/67 Mark Scheme.md", "code": "ER67", "marks": 34})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/67 Diagonal Support Mount/67 Exam Paper.md", "ms": "01 Chapters/67 Diagonal Support Mount/67 Mark Scheme.md", "code": "ER67", "marks": 38})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Lock a sketch entity in place:
+<span class="xq">1</span> To cut exactly to an angled face use:
+
+> [!mcq|c2]
+> - **A** Blind
+> - **B** Up To Surface
+> - **C** Mid Plane
+> - **D** Through All
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> A circular pattern axis can be:
+
+> [!mcq|c2]
+> - **A** any sketch point
+> - **B** a cylindrical face
+> - **C** the FeatureManager
+> - **D** a dimension
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> Fillet order matters because:
+
+> [!mcq|c2]
+> - **A** colour changes
+> - **B** later fillets depend on earlier geometry
+> - **C** units change
+> - **D** planes move
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> A plane can be defined by:
+
+> [!mcq|c2]
+> - **A** one point
+> - **B** a line and a point
+> - **C** a dimension
+> - **D** a pattern
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> Lock a sketch entity in place:
 
 > [!mcq|c2]
 > - **A** Fix (anchor)
@@ -62,7 +102,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> A black (SOLIDWORKS) sketch means…
+<span class="xq">6</span> A black (SOLIDWORKS) sketch means…
 
 > [!mcq|c2]
 > - **A** Fully defined
@@ -72,7 +112,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> Mirror two features about a centreline:
+<span class="xq">7</span> Mirror two features about a centreline:
 
 > [!mcq|c2]
 > - **A** Symmetric
@@ -82,7 +122,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> Red/yellow sketch geometry usually means…
+<span class="xq">8</span> Red/yellow sketch geometry usually means…
 
 > [!mcq|c2]
 > - **A** Over defined or conflicting
@@ -92,7 +132,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> A blue (SOLIDWORKS) sketch means…
+<span class="xq">9</span> A blue (SOLIDWORKS) sketch means…
 
 > [!mcq|c2]
 > - **A** Under defined
@@ -102,7 +142,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">6</span> Keep a line smoothly joined to an arc:
+<span class="xq">10</span> Keep a line smoothly joined to an arc:
 
 > [!mcq|c2]
 > - **A** Tangent
@@ -112,7 +152,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> Centre two circles on the same point:
+<span class="xq">11</span> Centre two circles on the same point:
 
 > [!mcq|c2]
 > - **A** Concentric
@@ -122,7 +162,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> Put a point exactly in the middle of a line:
+<span class="xq">12</span> Put a point exactly in the middle of a line:
 
 > [!mcq|c2]
 > - **A** Midpoint
@@ -132,7 +172,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">9</span> Keep two edges on the same infinite line:
+<span class="xq">13</span> Keep two edges on the same infinite line:
 
 > [!mcq|c2]
 > - **A** Collinear
@@ -142,7 +182,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> Keep two lines at 90° to each other:
+<span class="xq">14</span> Keep two lines at 90° to each other:
 
 > [!mcq|c2]
 > - **A** Perpendicular
@@ -154,7 +194,7 @@ You should spend a maximum of 20 minutes on this section.
 
 ## Section B
 
-<span class="xq">11</span> Answer all parts.
+<span class="xq">15</span> Answer all parts.
 
 <span class="xp">(a)</span> A 2D sketch has: a line, a arc, a circle. Constraints added: fix/anchor a point, equal. Assuming every constraint removes its usual DoF and none conflict, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -168,7 +208,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">12</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
 
 <span class="xp">(a)</span> A 2D sketch has: a circle. Constraints added: horizontal, vertical, vertical. Assuming every constraint removes its usual DoF and none conflict, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -182,7 +222,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">13</span> Answer all parts.
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> A 2D sketch has: a circle, a arc, a point. Constraints added: horizontal, horizontal, equal, vertical. Assuming every constraint removes its usual DoF and none conflict, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -196,7 +236,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">14</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> A 2D sketch has: a arc, a line, a line. Constraints added: horizontal. Assuming every constraint removes its usual DoF and none conflict, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]

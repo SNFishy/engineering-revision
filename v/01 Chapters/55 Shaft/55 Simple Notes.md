@@ -37,8 +37,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 55})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[55 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A shaft is revolved from a profile, then given keyways or flats with mid-plane extruded cuts, grooves with revolved cuts, and finished with fillets and chamfers.
+
+## Why revolve
+- Shafts are turned on lathes, so a [[55 Definitions#Revolved Boss/Base|revolved]] profile matches manufacture.
+
+## Workflow
+1. Horizontal and vertical infinite centerlines through origin.
+2. Half cross-section with lines and arcs, relations, diametric dimensions → revolve.
+3. [[55 Definitions#Mid Plane cut|Extruded Cut (Mid Plane)]] for symmetric slots/keyways.
+4. [[55 Definitions#Revolved Cut|Revolved Cut]] for grooves (e.g. circlip grooves).
+5. Fillets on shoulders, chamfers on ends.
+
+## Manufacturability
+- Shoulders locate bearings; fillets at shoulders reduce stress concentration; chamfers ease assembly.
+
+> [!mistake] Common mistakes
+> - Sharp internal shoulders (stress raisers).
+> - Keyway not symmetric about the shaft axis.
 
 > [!pagefoot]
 > [[55 Source Notes|← Source notes]] [[55 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

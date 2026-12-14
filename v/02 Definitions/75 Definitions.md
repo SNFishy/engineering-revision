@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Motion Analysis
+Physics-based motion simulation with forces and plots.
+
+### Animation
+Keyframe-based motion study without physics.
+
+### Motor
+Motion study driver imposing rotation or translation.
+
+### Trace path
+Curve of a point's motion during a study.
+
+### Physical Dynamics
+Option where dragged components push others via contact.

@@ -37,8 +37,24 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 63})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[63 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A reinforced housing is a solid that is shelled to a uniform wall, stiffened with ribs, and given circular patterns of holes, all controlled by reference planes and axes.
+
+## Reference geometry
+- [[63 Definitions#Reference plane|Planes]] (offset, angled) and [[63 Definitions#Reference axis|axes]] for multi-direction features.
+
+## Shell
+- [[63 Definitions#Shell|Shell]]: remove selected faces, leave uniform wall thickness — typical for moulded or cast housings.
+
+## Ribs
+- [[63 Definitions#Rib|Rib]] from a single open line; set thickness and direction; distribute symmetrically.
+
+## Patterns
+- Hole by Extruded Cut → [[63 Definitions#Circular Pattern|Circular Pattern]] about an axis (count, equal spacing). Pattern features vs bodies.
+
+> [!mistake] Common mistakes
+> - Shelling after adding fillets/features that make the shell fail.
+> - Wrong rib direction (into empty space).
 
 > [!pagefoot]
 > [[63 Source Notes|← Source notes]] [[63 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

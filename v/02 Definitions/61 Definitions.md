@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Slicer
+Software converting 3D models into printer toolpaths.
+
+### G-code
+Numerical control language for printers and CNC machines.
+
+### Layer height
+Thickness of each printed layer.
+
+### Infill
+Internal fill structure of a print.
+
+### Supports
+Removable structures under overhangs.
+
+### Brim
+Flat rim around the first layer for adhesion.

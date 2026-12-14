@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-ms"]
 chapter: 62
 page: "ms"
 paper: "ER62"
-marks: 15
+marks: 17
 type: "ms"
 tags: ["oc/ms", "oc/ch62"]
 ---
@@ -25,16 +25,16 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/62 Rendering Using SOLI
 ```
 
 > [!ms] ER62 Mark Scheme · Chapter 62: Rendering Using SOLIDWORKS Visualize
-> Maximum mark **15**. AO1 = knowledge and understanding, AO2 = application, AO3 = analysis and evaluation.
+> Maximum mark **17**. AO1 = knowledge and understanding, AO2 = application, AO3 = analysis and evaluation.
 > **ALLOW** = accept this alternative · **DO NOT ALLOW** = reject · **IGNORE** = neither credit nor penalise · **ecf** = error carried forward · **/** = alternative wording.
 
 ## Section A
 
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 1 | A | 1 | AO1.1 |  |
-| 2 | A | 1 | AO1.1 |  |
-| 3 | A | 1 | AO1.1 |  |
+| 1 | A | 1 | AO1.1 | Project. |
+| 2 | B | 1 | AO1.1 | Image-based lighting. |
+| 3 | B | 1 | AO1.1 | Cost vs quality. |
 | 4 | A | 1 | AO1.1 |  |
 | 5 | A | 1 | AO1.1 |  |
 | 6 | A | 1 | AO1.1 |  |
@@ -50,4 +50,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/62 Rendering Using SOLI
 
 ## Section B
 
-
+### Question 16
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 16 (a) | Client/design reviews before manufacturing ✓ <br> Marketing images / catalogues ✓ | 2 | AO1.2 |  |

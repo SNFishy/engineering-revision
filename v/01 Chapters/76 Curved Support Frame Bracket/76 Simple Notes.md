@@ -37,8 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 76})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[76 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> The curved support bracket sweeps a profile along a filleted trajectory, then adds Hole Wizard holes, slots and graded fillets while keeping symmetry.
+
+## Trajectory and profile
+- Line chain with relations (parallel), Smart Dimensions, [[76 Definitions#Sketch Fillet|Sketch Fillet]] corners. Plane at an endpoint; profile; [[76 Definitions#Pierce relation|Pierce]] → [[76 Definitions#Swept Boss/Base|Swept Boss/Base]].
+
+## Holes and slots
+- [[76 Definitions#Hole Wizard|Hole Wizard]] (ANSI Metric drill sizes), Positions tab + Smart Dimension. Slot tool → cuts on different faces.
+
+## Finish
+- Fillets of different radii on edge groups; modify path and watch updates.
+
+> [!mistake] Common mistakes
+> - Profile plane not at the path end.
+> - Holes placed without symmetric references.
 
 > [!pagefoot]
 > [[76 Source Notes|← Source notes]] [[76 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

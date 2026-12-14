@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 72
 page: "paper"
 paper: "ER72"
-marks: 32
+marks: 37
 type: "paper"
 markscheme: "72 Mark Scheme"
 chapters: [72]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/72 Top-Down Assembly Mo
 
 > [!paper] ER72 · EngRev practice paper
 > **Chapter 72: Top-Down Assembly Modeling**
-> Time allowed: **45 min** · Total: **32 marks**
+> Time allowed: **50 min** · Total: **37 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,19 +40,49 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/72 Top-Down Assembly Mo
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/72 Top-Down Assembly Modeling/72 Exam Paper.md", "code": "ER72", "mins": 45, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 6], [10, 6], [11, 6], [12, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/72 Top-Down Assembly Modeling/72 Exam Paper.md", "code": "ER72", "mins": 50, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 2], [13, 6], [14, 6], [15, 6], [16, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/72 Top-Down Assembly Modeling/72 Exam Paper.md", "ms": "01 Chapters/72 Top-Down Assembly Modeling/72 Mark Scheme.md", "code": "ER72", "marks": 32})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/72 Top-Down Assembly Modeling/72 Exam Paper.md", "ms": "01 Chapters/72 Top-Down Assembly Modeling/72 Mark Scheme.md", "code": "ER72", "marks": 37})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> NJIT principle 2 is…
+<span class="xq">1</span> Designing a guard directly inside an assembly is:
+
+> [!mcq|c2]
+> - **A** bottom-up
+> - **B** top-down
+> - **C** reverse engineering
+> - **D** simulation
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> Geometry is copied from a neighbouring part using:
+
+> [!mcq|c2]
+> - **A** Mirror Entities
+> - **B** Convert Entities
+> - **C** Trim
+> - **D** Offset
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> A risk of top-down modelling is:
+
+> [!mcq|c2]
+> - **A** parts never update
+> - **B** broken or circular external references
+> - **C** no mates allowed
+> - **D** larger screws
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> NJIT principle 2 is…
 
 > [!mcq|c2]
 > - **A** Constraint discipline over sketching speed
@@ -62,7 +92,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> To keep a hole centred on a plate whatever its size, you should…
+<span class="xq">5</span> To keep a hole centred on a plate whatever its size, you should…
 
 > [!mcq|c2]
 > - **A** Dimension or relate it to the plate's centre / midpoints
@@ -72,7 +102,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> A 'flexing' test of a model means…
+<span class="xq">6</span> A 'flexing' test of a model means…
 
 > [!mcq|c2]
 > - **A** Changing key dimensions to see it rebuild correctly
@@ -82,7 +112,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> NJIT principle 1 is…
+<span class="xq">7</span> NJIT principle 1 is…
 
 > [!mcq|c2]
 > - **A** Design intent over geometry creation
@@ -92,7 +122,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> NJIT principle 3 is…
+<span class="xq">8</span> NJIT principle 3 is…
 
 > [!mcq|c2]
 > - **A** System-level thinking over isolated parts
@@ -102,7 +132,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">6</span> Mirror or pattern features instead of copying sketches because…
+<span class="xq">9</span> Mirror or pattern features instead of copying sketches because…
 
 > [!mcq|c2]
 > - **A** Changes to the seed update every copy
@@ -112,7 +142,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> Why sketch on the standard Front/Top/Right planes or reference planes rather than on model faces?
+<span class="xq">10</span> Why sketch on the standard Front/Top/Right planes or reference planes rather than on model faces?
 
 > [!mcq|c2]
 > - **A** Fewer broken references when faces change
@@ -122,7 +152,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> Which order is usually most robust?
+<span class="xq">11</span> Which order is usually most robust?
 
 > [!mcq|c2]
 > - **A** Main body, then cuts, then fillets and chamfers last
@@ -134,7 +164,13 @@ You should spend a maximum of 20 minutes on this section.
 
 ## Section B
 
-<span class="xq">9</span> Answer all parts.
+<span class="xq">12</span> Answer all parts.
+
+<span class="xp">(a)</span> Compare bottom-up and top-down approaches. <span class="xm">[2]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">13</span> Answer all parts.
 
 <span class="xp">(a)</span> Equations: "Width" = "Length"/2 + 10. Length = 110 mm. Width? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -148,7 +184,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">10</span> Answer all parts.
+<span class="xq">14</span> Answer all parts.
 
 <span class="xp">(a)</span> Global variable T = 2. Equations: outer = 220, inner = outer − 2*T. Inner size? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -162,7 +198,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">11</span> Answer all parts.
+<span class="xq">15</span> Answer all parts.
 
 <span class="xp">(a)</span> Equations: "Width" = "Length"/2 + 10. Length = 80 mm. Width? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -176,7 +212,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">12</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
 
 <span class="xp">(a)</span> Equation: "Holes" = int(("Length" − 20)/30) + 1. Length = 170 mm. Number of holes? <span class="xm">[2]</span>
 > [!answerlines|3]

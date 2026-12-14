@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 75
 page: "paper"
 paper: "ER75"
-marks: 42
+marks: 46
 type: "paper"
 markscheme: "75 Mark Scheme"
 chapters: [75]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/75 Jansen Mechanism/75 
 
 > [!paper] ER75 · EngRev practice paper
 > **Chapter 75: Jansen Mechanism**
-> Time allowed: **55 min** · Total: **42 marks**
+> Time allowed: **1 h 0 min** · Total: **46 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,19 +40,59 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/75 Jansen Mechanism/75 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/75 Jansen Mechanism/75 Exam Paper.md", "code": "ER75", "mins": 55, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 6], [8, 6], [9, 6], [10, 6], [11, 6], [12, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/75 Jansen Mechanism/75 Exam Paper.md", "code": "ER75", "mins": 60, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 6], [12, 6], [13, 6], [14, 6], [15, 6], [16, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/75 Jansen Mechanism/75 Exam Paper.md", "ms": "01 Chapters/75 Jansen Mechanism/75 Mark Scheme.md", "code": "ER75", "marks": 42})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/75 Jansen Mechanism/75 Exam Paper.md", "ms": "01 Chapters/75 Jansen Mechanism/75 Mark Scheme.md", "code": "ER75", "marks": 46})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Linear static FEA assumes…
+<span class="xq">1</span> The Jansen linkage needs how many input motors?
+
+> [!mcq|c2]
+> - **A** 0
+> - **B** 1
+> - **C** 2
+> - **D** 6
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> A physics-based study with plots is:
+
+> [!mcq|c2]
+> - **A** Animation
+> - **B** Motion Analysis
+> - **C** Basic Motion only
+> - **D** Exploded view
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> The curve traced by the foot is shown using:
+
+> [!mcq|c2]
+> - **A** a sketch
+> - **B** a trace path
+> - **C** a BOM
+> - **D** a section view
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> The non-moving reference link should be:
+
+> [!mcq|c2]
+> - **A** floating
+> - **B** fixed
+> - **C** suppressed
+> - **D** hidden
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> Linear static FEA assumes…
 
 > [!mcq|c2]
 > - **A** Small deformations and linear elastic material
@@ -62,7 +102,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Von Mises stress is compared with…
+<span class="xq">6</span> Von Mises stress is compared with…
 
 > [!mcq|c2]
 > - **A** Yield strength (ductile materials)
@@ -72,7 +112,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> Refining the mesh near a stress concentration…
+<span class="xq">7</span> Refining the mesh near a stress concentration…
 
 > [!mcq|c2]
 > - **A** Improves accuracy there
@@ -82,7 +122,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> In FEA, 'fixtures' are…
+<span class="xq">8</span> In FEA, 'fixtures' are…
 
 > [!mcq|c2]
 > - **A** Boundary conditions that hold the part
@@ -92,7 +132,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> Before trusting FEA you should…
+<span class="xq">9</span> Before trusting FEA you should…
 
 > [!mcq|c2]
 > - **A** Check it against a hand calculation
@@ -102,7 +142,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">6</span> A stress that keeps rising as you refine the mesh at a sharp corner is likely…
+<span class="xq">10</span> A stress that keeps rising as you refine the mesh at a sharp corner is likely…
 
 > [!mcq|c2]
 > - **A** A singularity (not real)
@@ -114,7 +154,7 @@ You should spend a maximum of 20 minutes on this section.
 
 ## Section B
 
-<span class="xq">7</span> Answer all parts.
+<span class="xq">11</span> Answer all parts.
 
 <span class="xp">(a)</span> A floating part (6 DoF) gets these mates: coincident (point to point) and coincident (face to face). Assuming they are independent, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -128,7 +168,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">8</span> Answer all parts.
+<span class="xq">12</span> Answer all parts.
 
 <span class="xp">(a)</span> A floating part (6 DoF) gets these mates: tangent (face to cylinder). Assuming they are independent, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -142,7 +182,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">9</span> Answer all parts.
+<span class="xq">13</span> Answer all parts.
 
 <span class="xp">(a)</span> A floating part (6 DoF) gets these mates: coincident (face to face) and coincident (face to face). Assuming they are independent, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -156,7 +196,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">10</span> Answer all parts.
+<span class="xq">14</span> Answer all parts.
 
 <span class="xp">(a)</span> A floating part (6 DoF) gets these mates: concentric (cylinder to cylinder) and parallel (faces). Assuming they are independent, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -170,7 +210,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">11</span> Answer all parts.
+<span class="xq">15</span> Answer all parts.
 
 <span class="xp">(a)</span> FEA shows a peak von Mises stress of 106 MPa in a part with yield strength 250 MPa. Factor of safety? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -184,7 +224,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">12</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
 
 <span class="xp">(a)</span> FEA shows a peak von Mises stress of 148 MPa in a part with yield strength 250 MPa. Factor of safety? <span class="xm">[2]</span>
 > [!answerlines|3]

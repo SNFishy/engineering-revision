@@ -37,8 +37,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 74})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[74 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A part drawing places orthographic Front, Top and Right views plus an isometric, adds centrelines and centre marks, imports model dimensions cleanly, and fills the title block before PDF export.
+
+## Views
+- Standard sheet and template; insert model views; [[74 Definitions#Orthographic projection|orthographic]] Front/Top/Right aligned by projection (third-angle in ANSI); [[74 Definitions#Isometric view|isometric]] for clarity.
+- Set scale and display style (hidden lines visible/removed, shaded).
+
+## Annotations
+- Automatic [[74 Definitions#Centerline|centrelines]] and [[74 Definitions#Center mark|centre marks]] on holes.
+- Model Items: import dimensions from the 3D model; remove duplicates; move dimensions to the clearest view.
+
+## Sheet format
+- Edit title block, notes, fonts (ALL CAPS); export PDF.
+
+> [!mistake] Common mistakes
+> - Duplicate dimensions in two views.
+> - Dimensioning to hidden lines.
 
 > [!pagefoot]
 > [[74 Source Notes|← Source notes]] [[74 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

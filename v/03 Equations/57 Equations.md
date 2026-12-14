@@ -32,4 +32,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Equations", "chapter": true})
 ```
 
-*No formulae in this chapter yet.*
+### Hexagon across corners
+$$AC = \frac{AF}{\cos 30^\circ} = 1.155\,AF$$
+where $AF$ across flats.
+Use for hex sizes.

@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 69 · Drone Arm Sub-Assembly · Flashcards
 
 > [!lede]
-> 0 flashcards for chapter 69. Rate each card and it comes back when it is due.
+> 11 flashcards for chapter 69. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -28,6 +28,23 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## Key facts
+#flashcards/oc/ch69/key-facts
+Why extract downloaded assembly files first?::SOLIDWORKS cannot work with files inside compressed archives.
+What does Copy with Mates do?::Copies a component together with its mate scheme, asking for new references.
+Prefix (f) on a component?::Fixed in place.
+Prefix (−) on a component?::Under defined: it can still move.
+Prefix (+) on a component?::Over defined: conflicting mates.
+How do you test mates?::Drag components to see remaining motion.
+Why build sub-assemblies?::To organise large designs and reuse groups of parts.
+Which mates align hole axes?::Concentric mates.
+
+## Definitions
+#flashcards/oc/ch69/definitions
+Define: Sub-assembly::An assembly used as a component inside a larger assembly.
+Define: Copy with Mates::Tool duplicating components along with their mates.
+Define: Under defined component::A component with remaining degrees of freedom.
 
 > [!pagefoot]
 > [[69 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

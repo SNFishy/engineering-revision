@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 78
 page: "paper"
 paper: "ER78"
-marks: 59
+marks: 63
 type: "paper"
 markscheme: "78 Mark Scheme"
 chapters: [78]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/78 Clutch Diaphragm Pla
 
 > [!paper] ER78 · EngRev practice paper
 > **Chapter 78: Clutch Diaphragm Plate**
-> Time allowed: **1 h 20 min** · Total: **59 marks**
+> Time allowed: **1 h 25 min** · Total: **63 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,19 +40,49 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/78 Clutch Diaphragm Pla
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/78 Clutch Diaphragm Plate/78 Exam Paper.md", "code": "ER78", "mins": 80, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 6], [13, 6], [14, 6], [15, 6], [16, 6], [17, 6], [18, 6], [19, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/78 Clutch Diaphragm Plate/78 Exam Paper.md", "code": "ER78", "mins": 85, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 1], [15, 1], [16, 6], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 6], [23, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/78 Clutch Diaphragm Plate/78 Exam Paper.md", "ms": "01 Chapters/78 Clutch Diaphragm Plate/78 Mark Scheme.md", "code": "ER78", "marks": 59})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/78 Clutch Diaphragm Plate/78 Exam Paper.md", "ms": "01 Chapters/78 Clutch Diaphragm Plate/78 Mark Scheme.md", "code": "ER78", "marks": 63})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> The reinforced housing (ch. 12) teaches…
+<span class="xq">1</span> The radial slots on the diaphragm plate are replicated using:
+
+> [!mcq|c2]
+> - **A** Linear Pattern
+> - **B** Circular Pattern
+> - **C** Mirror
+> - **D** Loft
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> The plate is first created as a:
+
+> [!mcq|c2]
+> - **A** loft
+> - **B** revolved surface
+> - **C** sweep
+> - **D** extruded boss
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> Removing material evenly both sides of a sketch plane uses a:
+
+> [!mcq|c2]
+> - **A** blind cut
+> - **B** bidirectional cut
+> - **C** revolve cut
+> - **D** hole wizard
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> The reinforced housing (ch. 12) teaches…
 
 > [!mcq|c2]
 > - **A** Shell and rib
@@ -62,7 +92,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> In the spatial tube frame (ch. 8), which relation locks the profile centre onto the 3D path?
+<span class="xq">5</span> In the spatial tube frame (ch. 8), which relation locks the profile centre onto the 3D path?
 
 > [!mcq|c2]
 > - **A** Pierce
@@ -72,7 +102,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> The Jansen mechanism (ch. 24) is used to teach…
+<span class="xq">6</span> The Jansen mechanism (ch. 24) is used to teach…
 
 > [!mcq|c2]
 > - **A** Motion studies with a rotary motor
@@ -82,7 +112,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> Product rendering (ch. 11) uses…
+<span class="xq">7</span> Product rendering (ch. 11) uses…
 
 > [!mcq|c2]
 > - **A** SOLIDWORKS Visualize
@@ -92,7 +122,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> In the roller support assembly (ch. 17), what gives correct mass properties?
+<span class="xq">8</span> In the roller support assembly (ch. 17), what gives correct mass properties?
 
 > [!mcq|c2]
 > - **A** Assigning materials to the parts
@@ -102,7 +132,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">6</span> To stop a loft twisting (ch. 14) you should…
+<span class="xq">9</span> To stop a loft twisting (ch. 14) you should…
 
 > [!mcq|c2]
 > - **A** Match the profile start points / connectors
@@ -112,7 +142,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> The luggage tag project (ch. 9) walks through…
+<span class="xq">10</span> The luggage tag project (ch. 9) walks through…
 
 > [!mcq|c2]
 > - **A** The full design process from problem to prototype
@@ -122,7 +152,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> Standard fasteners in ch. 20 come from…
+<span class="xq">11</span> Standard fasteners in ch. 20 come from…
 
 > [!mcq|c2]
 > - **A** SOLIDWORKS Toolbox and McMaster-Carr
@@ -132,7 +162,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">9</span> The surface cover (ch. 26) is turned into a solid by…
+<span class="xq">12</span> The surface cover (ch. 26) is turned into a solid by…
 
 > [!mcq|c2]
 > - **A** Knit, then thicken
@@ -142,7 +172,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> Designing new parts inside the assembly using existing geometry (ch. 21) is…
+<span class="xq">13</span> Designing new parts inside the assembly using existing geometry (ch. 21) is…
 
 > [!mcq|c2]
 > - **A** Top-down (in-context) design
@@ -152,7 +182,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">11</span> The helical compression spring (ch. 13) is made with…
+<span class="xq">14</span> The helical compression spring (ch. 13) is made with…
 
 > [!mcq|c2]
 > - **A** A helix curve and a sweep
@@ -164,7 +194,13 @@ You should spend a maximum of 20 minutes on this section.
 
 ## Section B
 
-<span class="xq">12</span> Answer all parts.
+<span class="xq">15</span> Answer all parts.
+
+<span class="xp">(a)</span> A diaphragm has 18 fingers. Find the angular pitch. <span class="xm">[1]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">16</span> Answer all parts.
 
 <span class="xp">(a)</span> A 2 × 3 grid pattern of holes, with 2 instances skipped. How many holes? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -178,7 +214,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">13</span> Answer all parts.
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> A circular pattern spreads 12 equal instances over 360°. Angle between neighbours? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -192,7 +228,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">14</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> A circular pattern spreads 10 equal instances over 360°. Angle between neighbours? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -206,7 +242,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">15</span> Answer all parts.
+<span class="xq">19</span> Answer all parts.
 
 <span class="xp">(a)</span> A linear pattern has 11 instances at 15 mm spacing. Distance from the first to the last instance? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -220,7 +256,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">16</span> Answer all parts.
+<span class="xq">20</span> Answer all parts.
 
 <span class="xp">(a)</span> Equation: "Holes" = int(("Length" − 20)/30) + 1. Length = 180 mm. Number of holes? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -234,7 +270,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">17</span> Answer all parts.
+<span class="xq">21</span> Answer all parts.
 
 <span class="xp">(a)</span> Equation: "Holes" = int(("Length" − 20)/25) + 1. Length = 130 mm. Number of holes? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -248,7 +284,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">18</span> Answer all parts.
+<span class="xq">22</span> Answer all parts.
 
 <span class="xp">(a)</span> Equation: "Holes" = int(("Length" − 20)/20) + 1. Length = 170 mm. Number of holes? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -262,7 +298,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">19</span> Answer all parts.
+<span class="xq">23</span> Answer all parts.
 
 <span class="xp">(a)</span> Equation: "Holes" = int(("Length" − 20)/40) + 1. Length = 60 mm. Number of holes? <span class="xm">[2]</span>
 > [!answerlines|3]

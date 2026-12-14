@@ -37,8 +37,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 60})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[60 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A product goes from client needs to measurable requirements, concept sketches, a parametric CAD model designed for 3D printing, and an exported STL for slicing.
+
+## Design process
+- Problem definition → concept development → CAD modelling → prototyping. CAD is one step, not the whole process.
+- Turn client statements into [[60 Definitions#Design requirement|measurable requirements]]: functional (attach, readable, durable), aesthetic, manufacturing constraints.
+
+## Concepts and intent
+- Quick freehand sketches explore alternatives; function before geometry.
+- [[60 Definitions#Design intent|Design intent]]: deliberate dimensions so the model updates predictably.
+
+## Design for additive manufacturing
+- [[60 Definitions#DFAM|DFAM]]: minimum feature/text size, [[60 Definitions#Overhang|overhangs]] (≈45° rule), layer orientation (weaker between layers), rounded corners, adequate slot size.
+
+## Export
+- Save As → STL; Options → resolution (Coarse/Fine/Custom) controls triangle count.
+
+> [!mistake] Common mistakes
+> - Text too thin to print; slot too small for the strap; sharp corners (stress concentration); unsupported overhangs.
 
 > [!pagefoot]
 > [[60 Source Notes|← Source notes]] [[60 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 70
 page: "paper"
 paper: "ER70"
-marks: 68
+marks: 72
 type: "paper"
 markscheme: "70 Mark Scheme"
 chapters: [70]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/70 Drone Main Assembly/
 
 > [!paper] ER70 · EngRev practice paper
 > **Chapter 70: Drone Main Assembly**
-> Time allowed: **1 h 30 min** · Total: **68 marks**
+> Time allowed: **1 h 35 min** · Total: **72 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,19 +40,59 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/70 Drone Main Assembly/
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/70 Drone Main Assembly/70 Exam Paper.md", "code": "ER70", "mins": 90, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 6], [6, 6], [7, 6], [8, 6], [9, 6], [10, 6], [11, 6], [12, 6], [13, 6], [14, 6], [15, 4]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/70 Drone Main Assembly/70 Exam Paper.md", "code": "ER70", "mins": 95, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 6], [10, 6], [11, 6], [12, 6], [13, 6], [14, 6], [15, 6], [16, 6], [17, 6], [18, 6], [19, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/70 Drone Main Assembly/70 Exam Paper.md", "ms": "01 Chapters/70 Drone Main Assembly/70 Mark Scheme.md", "code": "ER70", "marks": 68})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/70 Drone Main Assembly/70 Exam Paper.md", "ms": "01 Chapters/70 Drone Main Assembly/70 Mark Scheme.md", "code": "ER70", "marks": 72})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Hole Ø25 +0.024/0, shaft Ø25 +0/-0.012 mm. What type of fit?
+<span class="xq">1</span> Overlapping parts are found with:
+
+> [!mcq|c2]
+> - **A** Measure
+> - **B** Interference Detection
+> - **C** Mass Properties
+> - **D** Section View only
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> Which mate leaves rotation and sliding along an axis?
+
+> [!mcq|c2]
+> - **A** concentric + coincident
+> - **B** cylindrical
+> - **C** distance
+> - **D** lock
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> To keep a 5 mm gap between two plates use a:
+
+> [!mcq|c2]
+> - **A** coincident mate
+> - **B** distance mate
+> - **C** tangent mate
+> - **D** angle mate
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> Moving part files after building an assembly may cause:
+
+> [!mcq|c2]
+> - **A** faster rebuilds
+> - **B** broken references
+> - **C** new mates
+> - **D** interference
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> Hole Ø25 +0.024/0, shaft Ø25 +0/-0.012 mm. What type of fit?
 
 > [!mcq|c2]
 > - **A** Clearance
@@ -61,7 +101,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Hole Ø10 +0.015/0, shaft Ø10 -0.044/-0.059 mm. What type of fit?
+<span class="xq">6</span> Hole Ø10 +0.015/0, shaft Ø10 -0.044/-0.059 mm. What type of fit?
 
 > [!mcq|c2]
 > - **A** Clearance
@@ -70,7 +110,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> Hole Ø12 +0.035/0, shaft Ø12 -0.026/-0.045 mm. What type of fit?
+<span class="xq">7</span> Hole Ø12 +0.035/0, shaft Ø12 -0.026/-0.045 mm. What type of fit?
 
 > [!mcq|c2]
 > - **A** Clearance
@@ -79,7 +119,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> Hole Ø12 +0.013/0, shaft Ø12 +0.014/-0.001 mm. What type of fit?
+<span class="xq">8</span> Hole Ø12 +0.013/0, shaft Ø12 +0.014/-0.001 mm. What type of fit?
 
 > [!mcq|c2]
 > - **A** Clearance
@@ -90,7 +130,7 @@ You should spend a maximum of 20 minutes on this section.
 
 ## Section B
 
-<span class="xq">5</span> Answer all parts.
+<span class="xq">9</span> Answer all parts.
 
 <span class="xp">(a)</span> A floating part (6 DoF) gets these mates: distance (face to face). Assuming they are independent, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -104,7 +144,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">6</span> Answer all parts.
+<span class="xq">10</span> Answer all parts.
 
 <span class="xp">(a)</span> A floating part (6 DoF) gets these mates: coincident (face to face). Assuming they are independent, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -118,7 +158,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">7</span> Answer all parts.
+<span class="xq">11</span> Answer all parts.
 
 <span class="xp">(a)</span> A floating part (6 DoF) gets these mates: concentric (cylinder to cylinder) and tangent (face to cylinder). Assuming they are independent, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -132,7 +172,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">8</span> Answer all parts.
+<span class="xq">12</span> Answer all parts.
 
 <span class="xp">(a)</span> A floating part (6 DoF) gets these mates: tangent (face to cylinder) and coincident (point to point). Assuming they are independent, how many DoF remain? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -146,7 +186,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">9</span> Answer all parts.
+<span class="xq">13</span> Answer all parts.
 
 <span class="xp">(a)</span> Parts stacked end to end: 25 ±0.1, 35 ±0.05, 60 ±0.1, 15 ±0.15 mm. Worst-case tolerance on the total length (±)? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -160,7 +200,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">10</span> Answer all parts.
+<span class="xq">14</span> Answer all parts.
 
 <span class="xp">(a)</span> Parts stacked end to end: 50 ±0.05, 55 ±0.1, 5 ±0.1, 50 ±0.2 mm. Statistical (RSS) tolerance on the total (±)? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -174,7 +214,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">11</span> Answer all parts.
+<span class="xq">15</span> Answer all parts.
 
 <span class="xp">(a)</span> Parts stacked end to end: 10 ±0.05, 55 ±0.05, 45 ±0.2 mm. Worst-case tolerance on the total length (±)? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -188,7 +228,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">12</span> Answer all parts.
+<span class="xq">16</span> Answer all parts.
 
 <span class="xp">(a)</span> Parts stacked end to end: 60 ±0.1, 30 ±0.2, 15 ±0.1, 35 ±0.15, 45 ±0.05 mm. Maximum possible total length? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -202,7 +242,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">13</span> Answer all parts.
+<span class="xq">17</span> Answer all parts.
 
 <span class="xp">(a)</span> Hole Ø20 +0.031/0, shaft Ø20 -0.024/-0.043 mm. Maximum clearance? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -216,7 +256,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">14</span> Answer all parts.
+<span class="xq">18</span> Answer all parts.
 
 <span class="xp">(a)</span> Hole Ø16 +0.01/0, shaft Ø16 -0.044/-0.049 mm. Maximum clearance? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -230,7 +270,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">15</span> Answer all parts.
+<span class="xq">19</span> Answer all parts.
 
 <span class="xp">(a)</span> Hole Ø10 +0.024/0, shaft Ø10 +0.007/-0.009 mm. Maximum clearance? <span class="xm">[2]</span>
 > [!answerlines|3]

@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 62
 page: "paper"
 paper: "ER62"
-marks: 15
+marks: 17
 type: "paper"
 markscheme: "62 Mark Scheme"
 chapters: [62]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/62 Rendering Using SOLI
 
 > [!paper] ER62 · EngRev practice paper
 > **Chapter 62: Rendering Using SOLIDWORKS Visualize**
-> Time allowed: **30 min** · Total: **15 marks**
+> Time allowed: **30 min** · Total: **17 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,19 +40,49 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/62 Rendering Using SOLI
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/62 Rendering Using SOLIDWORKS Visualize/62 Exam Paper.md", "code": "ER62", "mins": 30, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 1], [15, 1]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/62 Rendering Using SOLIDWORKS Visualize/62 Exam Paper.md", "code": "ER62", "mins": 30, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 1], [15, 1], [16, 2]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/62 Rendering Using SOLIDWORKS Visualize/62 Exam Paper.md", "ms": "01 Chapters/62 Rendering Using SOLIDWORKS Visualize/62 Mark Scheme.md", "code": "ER62", "marks": 15})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/62 Rendering Using SOLIDWORKS Visualize/62 Exam Paper.md", "ms": "01 Chapters/62 Rendering Using SOLIDWORKS Visualize/62 Mark Scheme.md", "code": "ER62", "marks": 17})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Native SOLIDWORKS part, assembly and drawing files end in…
+<span class="xq">1</span> Visualize project files use extension:
+
+> [!mcq|c2]
+> - **A** .svpj
+> - **B** .sldprt
+> - **C** .3mf
+> - **D** .hdr
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> Reflections and lighting in a scene mainly come from the:
+
+> [!mcq|c2]
+> - **A** part material
+> - **B** HDR environment
+> - **C** camera
+> - **D** render profile
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> Raising render quality generally:
+
+> [!mcq|c2]
+> - **A** shortens render time
+> - **B** lengthens render time
+> - **C** changes geometry
+> - **D** lowers resolution
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> Native SOLIDWORKS part, assembly and drawing files end in…
 
 > [!mcq|c2]
 > - **A** .sldprt, .sldasm, .slddrw
@@ -62,7 +92,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Which keeps colour, materials and multiple bodies for printing better than STL?
+<span class="xq">5</span> Which keeps colour, materials and multiple bodies for printing better than STL?
 
 > [!mcq|c2]
 > - **A** 3MF
@@ -72,7 +102,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> BIM models are exchanged in…
+<span class="xq">6</span> BIM models are exchanged in…
 
 > [!mcq|c2]
 > - **A** IFC
@@ -82,7 +112,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> 2D format for laser cutters and CNC profiles:
+<span class="xq">7</span> 2D format for laser cutters and CNC profiles:
 
 > [!mcq|c2]
 > - **A** DXF
@@ -92,7 +122,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> Which format loses feature history and exact curves (triangles only)?
+<span class="xq">8</span> Which format loses feature history and exact curves (triangles only)?
 
 > [!mcq|c2]
 > - **A** STL
@@ -102,7 +132,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">6</span> An older neutral format mainly for surfaces:
+<span class="xq">9</span> An older neutral format mainly for surfaces:
 
 > [!mcq|c2]
 > - **A** IGES
@@ -112,7 +142,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> Best neutral format to send an exact 3D solid to another CAD system:
+<span class="xq">10</span> Best neutral format to send an exact 3D solid to another CAD system:
 
 > [!mcq|c2]
 > - **A** STEP
@@ -122,7 +152,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> Printers actually run…
+<span class="xq">11</span> Printers actually run…
 
 > [!mcq|c2]
 > - **A** G-code from the slicer
@@ -132,7 +162,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">9</span> Format most slicers use for 3D printing:
+<span class="xq">12</span> Format most slicers use for 3D printing:
 
 > [!mcq|c2]
 > - **A** STL (or 3MF)
@@ -142,7 +172,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> Schematics and PCB layout:
+<span class="xq">13</span> Schematics and PCB layout:
 
 > [!mcq|c2]
 > - **A** KiCad / Altium / Eagle
@@ -152,7 +182,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">11</span> Building information modelling (BIM) of a building:
+<span class="xq">14</span> Building information modelling (BIM) of a building:
 
 > [!mcq|c2]
 > - **A** Revit / ArchiCAD
@@ -162,7 +192,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">12</span> Aircraft and automotive surfaces at large OEMs:
+<span class="xq">15</span> Aircraft and automotive surfaces at large OEMs:
 
 > [!mcq|c2]
 > - **A** CATIA / NX
@@ -172,34 +202,10 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">13</span> Wiring harnesses and electrical cabinets:
-
-> [!mcq|c2]
-> - **A** Electrical CAD (e.g. AutoCAD Electrical, EPLAN)
-> - **B** Civil 3D
-> - **C** Blender
-> - **D** PrusaSlicer
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">14</span> Free, browser-based parametric CAD for students:
-
-> [!mcq|c2]
-> - **A** Onshape
-> - **B** Revit
-> - **C** Altium
-> - **D** CATIA
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
-<span class="xq">15</span> Mechanical part and assembly design:
-
-> [!mcq|c2]
-> - **A** SOLIDWORKS / Inventor / Fusion / Creo
-> - **B** Revit
-> - **C** KiCad
-> - **D** Civil 3D
-
-<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
-
 ## Section B
+
+<span class="xq">16</span> Answer all parts.
+
+<span class="xp">(a)</span> Give two engineering uses of photorealistic rendering. <span class="xm">[2]</span>
+> [!answerlines|3]
+>

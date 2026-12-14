@@ -37,8 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 77})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[77 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Surface modelling builds zero-thickness surfaces (revolved, extruded), trims, patterns and knits them into a closed shape, then thickens them into a solid cover.
+
+## Solid vs surface
+- [[77 Definitions#Surface body|Surfaces]] define shape without volume; useful for complex enclosures, consumer and aerodynamic shapes.
+
+## Workflow (cover)
+1. Sketch with mirror, coradial, symmetric relations and sketch fillets → [[77 Definitions#Revolved Surface|Revolved Surface]].
+2. [[77 Definitions#Extruded Surface|Extruded Surface]] → [[77 Definitions#Trim Surface|Trim Surface]] to remove regions.
+3. Circular Pattern surface bodies.
+4. [[77 Definitions#Knit Surface|Knit Surface]] (merge entities, check gaps/open edges).
+5. [[77 Definitions#Thicken|Thicken]] to a solid with chosen thickness and direction.
+
+> [!mistake] Common mistakes
+> - Gaps between surfaces so Knit cannot form a closed body.
+> - Thickening in the wrong direction.
 
 > [!pagefoot]
 > [[77 Source Notes|← Source notes]] [[77 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

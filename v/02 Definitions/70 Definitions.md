@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Cylindrical mate
+Mate allowing rotation and translation along an axis.
+
+### Distance mate
+Mate setting a fixed distance between entities.
+
+### Interference Detection
+Tool finding overlapping volumes between components.
+
+### Top-level assembly
+The highest assembly containing all sub-assemblies.

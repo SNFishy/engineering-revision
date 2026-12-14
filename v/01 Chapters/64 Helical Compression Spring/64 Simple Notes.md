@@ -37,8 +37,24 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 64})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[64 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A compression spring is a circular wire profile swept along a (variable-pitch) helix, with ground-style ends added by partial revolves.
+
+## Helix
+- Insert → Curve → [[64 Definitions#Helix|Helix/Spiral]] from a circle (coil diameter). Define by Height and Pitch, [[64 Definitions#Variable pitch|variable pitch]] for closed ends; set direction and start angle.
+
+## Sweep
+- Profile circle (wire Ø) on a plane at the helix start; [[64 Definitions#Pierce relation|Pierce]] to the helix → Swept Boss/Base (Follow Path).
+
+## Ends
+- Reference axis from intersecting planes; partial revolves (e.g. 225°) to form end coils.
+
+## Spring parameters
+- Mean coil diameter D, wire diameter d, pitch p, free length, number of active coils n. Spring index C = D/d. Stiffness $k = \frac{Gd^4}{8D^3n}$.
+
+> [!mistake] Common mistakes
+> - Pitch smaller than wire diameter (coils intersect).
+> - Profile not pierced to the helix start.
 
 > [!pagefoot]
 > [[64 Source Notes|← Source notes]] [[64 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

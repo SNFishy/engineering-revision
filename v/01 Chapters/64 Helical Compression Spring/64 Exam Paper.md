@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 64
 page: "paper"
 paper: "ER64"
-marks: 48
+marks: 54
 type: "paper"
 markscheme: "64 Mark Scheme"
 chapters: [64]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/64 Helical Compression 
 
 > [!paper] ER64 · EngRev practice paper
 > **Chapter 64: Helical Compression Spring**
-> Time allowed: **1 h 5 min** · Total: **48 marks**
+> Time allowed: **1 h 15 min** · Total: **54 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,21 +40,67 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/64 Helical Compression 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/64 Helical Compression Spring/64 Exam Paper.md", "code": "ER64", "mins": 65, "qs": [[1, 6], [2, 6], [3, 6], [4, 6], [5, 6], [6, 6], [7, 6], [8, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/64 Helical Compression Spring/64 Exam Paper.md", "code": "ER64", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 2], [6, 6], [7, 6], [8, 6], [9, 6], [10, 6], [11, 6], [12, 6], [13, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/64 Helical Compression Spring/64 Exam Paper.md", "ms": "01 Chapters/64 Helical Compression Spring/64 Mark Scheme.md", "code": "ER64", "marks": 48})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/64 Helical Compression Spring/64 Exam Paper.md", "ms": "01 Chapters/64 Helical Compression Spring/64 Mark Scheme.md", "code": "ER64", "marks": 54})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
+<span class="xq">1</span> A spring is modelled by sweeping a circle along a:
+
+> [!mcq|c2]
+> - **A** line
+> - **B** helix
+> - **C** spline in a plane
+> - **D** arc
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> Closed spring ends are created with:
+
+> [!mcq|c2]
+> - **A** constant pitch
+> - **B** variable pitch
+> - **C** a fillet
+> - **D** a shell
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> Doubling wire diameter changes stiffness by:
+
+> [!mcq|c2]
+> - **A** ×2
+> - **B** ×4
+> - **C** ×8
+> - **D** ×16
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> Spring index is:
+
+> [!mcq|c2]
+> - **A** d/D
+> - **B** D/d
+> - **C** p/d
+> - **D** n/D
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
 ## Section B
 
-<span class="xq">1</span> Answer all parts.
+<span class="xq">5</span> Answer all parts.
+
+<span class="xp">(a)</span> Find k for d = 2 mm, D = 16 mm, n = 8, G = 79 GPa. <span class="xm">[2]</span>
+> [!answerlines|3]
+>
+
+<span class="xq">6</span> Answer all parts.
 
 <span class="xp">(a)</span> A circular pattern spreads 8 equal instances over 360°. Angle between neighbours? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -68,7 +114,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">2</span> Answer all parts.
+<span class="xq">7</span> Answer all parts.
 
 <span class="xp">(a)</span> A circular pattern spreads 10 equal instances over 360°. Angle between neighbours? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -82,7 +128,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">3</span> Answer all parts.
+<span class="xq">8</span> Answer all parts.
 
 <span class="xp">(a)</span> A circular pattern spreads 12 equal instances over 360°. Angle between neighbours? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -96,7 +142,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">4</span> Answer all parts.
+<span class="xq">9</span> Answer all parts.
 
 <span class="xp">(a)</span> A 4 × 4 grid pattern of holes, with 2 instances skipped. How many holes? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -110,7 +156,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">5</span> Answer all parts.
+<span class="xq">10</span> Answer all parts.
 
 <span class="xp">(a)</span> Equation: "Holes" = int(("Length" − 20)/20) + 1. Length = 240 mm. Number of holes? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -124,7 +170,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">6</span> Answer all parts.
+<span class="xq">11</span> Answer all parts.
 
 <span class="xp">(a)</span> Equations: "Width" = "Length"/2 + 10. Length = 50 mm. Width? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -138,7 +184,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">7</span> Answer all parts.
+<span class="xq">12</span> Answer all parts.
 
 <span class="xp">(a)</span> Equation: "Holes" = int(("Length" − 20)/30) + 1. Length = 160 mm. Number of holes? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -152,7 +198,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">8</span> Answer all parts.
+<span class="xq">13</span> Answer all parts.
 
 <span class="xp">(a)</span> Equation: "Holes" = int(("Length" − 20)/25) + 1. Length = 270 mm. Number of holes? <span class="xm">[2]</span>
 > [!answerlines|3]

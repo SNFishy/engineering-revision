@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 77
 page: "paper"
 paper: "ER77"
-marks: 31
+marks: 35
 type: "paper"
 markscheme: "77 Mark Scheme"
 chapters: [77]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/77 Surface Modeling (Co
 
 > [!paper] ER77 · EngRev practice paper
 > **Chapter 77: Surface Modeling (Cover)**
-> Time allowed: **40 min** · Total: **31 marks**
+> Time allowed: **45 min** · Total: **35 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
@@ -40,19 +40,59 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/77 Surface Modeling (Co
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/77 Surface Modeling (Cover)/77 Exam Paper.md", "code": "ER77", "mins": 40, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 6], [9, 6], [10, 6], [11, 6]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/77 Surface Modeling (Cover)/77 Exam Paper.md", "code": "ER77", "mins": 45, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 6], [13, 6], [14, 6], [15, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/77 Surface Modeling (Cover)/77 Exam Paper.md", "ms": "01 Chapters/77 Surface Modeling (Cover)/77 Mark Scheme.md", "code": "ER77", "marks": 31})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/77 Surface Modeling (Cover)/77 Exam Paper.md", "ms": "01 Chapters/77 Surface Modeling (Cover)/77 Mark Scheme.md", "code": "ER77", "marks": 35})
 ```
 
 ## Section A
 
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Car body panels and consumer products with flowing shapes are usually built with…
+<span class="xq">1</span> A surface body has:
+
+> [!mcq|c2]
+> - **A** volume
+> - **B** zero thickness
+> - **C** mass
+> - **D** density
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">2</span> Joining several surfaces into one uses:
+
+> [!mcq|c2]
+> - **A** Trim Surface
+> - **B** Knit Surface
+> - **C** Thicken
+> - **D** Fillet
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">3</span> Turning a surface into a solid wall uses:
+
+> [!mcq|c2]
+> - **A** Shell
+> - **B** Thicken
+> - **C** Extrude Cut
+> - **D** Loft
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">4</span> Knit fails to create a solid when:
+
+> [!mcq|c2]
+> - **A** surfaces have gaps
+> - **B** surfaces are revolved
+> - **C** sketch is fully defined
+> - **D** units are mm
+
+<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
+
+<span class="xq">5</span> Car body panels and consumer products with flowing shapes are usually built with…
 
 > [!mcq|c2]
 > - **A** Surface (NURBS) modelling
@@ -62,7 +102,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Which approach pushes and pulls faces with no history tree?
+<span class="xq">6</span> Which approach pushes and pulls faces with no history tree?
 
 > [!mcq|c2]
 > - **A** Direct modelling
@@ -72,7 +112,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">3</span> Generative design means…
+<span class="xq">7</span> Generative design means…
 
 > [!mcq|c2]
 > - **A** Software proposes shapes from loads, constraints and goals
@@ -82,7 +122,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> Which representation is made of triangles only?
+<span class="xq">8</span> Which representation is made of triangles only?
 
 > [!mcq|c2]
 > - **A** Mesh (e.g. STL)
@@ -92,7 +132,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> Which approach stores a feature history driven by dimensions?
+<span class="xq">9</span> Which approach stores a feature history driven by dimensions?
 
 > [!mcq|c2]
 > - **A** Parametric (history-based)
@@ -102,7 +142,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">6</span> The main advantage of parametric modelling is…
+<span class="xq">10</span> The main advantage of parametric modelling is…
 
 > [!mcq|c2]
 > - **A** Changing a dimension updates the whole model predictably
@@ -112,7 +152,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> A B-rep solid model describes a part by…
+<span class="xq">11</span> A B-rep solid model describes a part by…
 
 > [!mcq|c2]
 > - **A** Its bounding faces, edges and vertices
@@ -124,7 +164,7 @@ You should spend a maximum of 20 minutes on this section.
 
 ## Section B
 
-<span class="xq">8</span> Answer all parts.
+<span class="xq">12</span> Answer all parts.
 
 <span class="xp">(a)</span> A 180 × 130 × 65 mm block is shelled to 3 mm walls with no face removed (hollow). Volume of material left? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -138,7 +178,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">9</span> Answer all parts.
+<span class="xq">13</span> Answer all parts.
 
 <span class="xp">(a)</span> A 60 × 120 × 35 mm block is shelled to 3 mm walls with the top face removed (open box). Volume of material left? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -152,7 +192,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">10</span> Answer all parts.
+<span class="xq">14</span> Answer all parts.
 
 <span class="xp">(a)</span> A 80 × 140 × 40 mm block is shelled to 2 mm walls with no face removed (hollow). Volume of material left? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -166,7 +206,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">11</span> Answer all parts.
+<span class="xq">15</span> Answer all parts.
 
 <span class="xp">(a)</span> A 170 × 130 × 80 mm block is shelled to 3 mm walls with the top face removed (open box). Volume of material left? <span class="xm">[2]</span>
 > [!answerlines|3]
