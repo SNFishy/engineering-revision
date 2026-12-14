@@ -1,4 +1,4 @@
-// EngRev web: progress sync between devices through your own free Supabase project.
+// EngRev web: progress sync between devices, through the same Supabase account as Crystal Forge and the other apps.
 // Every saved file and setting is one row (key, value, time) that only your account can read or write.
 // Logs are merged, never overwritten, so using the laptop and phone on the same day loses nothing.
 (function () {
@@ -45,7 +45,7 @@ create index if not exists progress_updated on public.progress (user_id, updated
       const c = this.config(); if (!c) { this.set("off"); return null; }
       if (this.client) return this.client;
       await this.loadLib();
-      this.client = window.supabase.createClient(c.url, c.key, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, storageKey: "sb-engrev-orgchem-auth" } });
+      this.client = window.supabase.createClient(c.url, c.key, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, storageKey: "sb-orgchem-auth" } });
       const { data } = await this.client.auth.getSession();
       this.user = data && data.session ? data.session.user : null;
       this.client.auth.onAuthStateChange((ev, session) => { this.user = session ? session.user : null; if (ev === "SIGNED_IN") this.syncNow(); });
@@ -63,6 +63,7 @@ create index if not exists progress_updated on public.progress (user_id, updated
     },
     async signOut() { if (this.client) await this.client.auth.signOut(); this.user = null; this.set("off", "Signed out"); },
     keyOf(kind, k) { return (kind === "f" ? "f:" : "k:") + k; },
+    NS: "engrev/",
     // ---- pull rows changed since the last pull and merge them in
     async pull(full) {
       if (!this.client || !this.user) return 0;
@@ -72,11 +73,12 @@ create index if not exists progress_updated on public.progress (user_id, updated
         const files = {}, kv = {};
         let from = 0, newest = since, n = 0;
         while (true) {
-          let q = this.client.from("progress").select("key,value,t,updated_at").order("updated_at", { ascending: true }).range(from, from + 499);
+          let q = this.client.from("progress").select("key,value,t,updated_at").like("key", this.NS + "%").order("updated_at", { ascending: true }).range(from, from + 499);
           if (since) q = q.gte("updated_at", new Date(new Date(since).getTime() - 5000).toISOString());
           const { data, error } = await q;
           if (error) throw error;
-          for (const r of data) {
+          for (const r0 of data) {
+            const r = Object.assign({}, r0, { key: r0.key.slice(this.NS.length) });
             if (r.key.startsWith("f:")) files[r.key.slice(2)] = r.value === null ? { text: "", t: r.t, del: true } : { text: r.value, t: Number(r.t) };
             else if (r.key.startsWith("k:")) kv[r.key.slice(2)] = { v: r.value, t: Number(r.t) };
             if (!newest || r.updated_at > newest) newest = r.updated_at;
@@ -104,7 +106,7 @@ create index if not exists progress_updated on public.progress (user_id, updated
         else { const r = Store.mem.kv.get(k.slice(2)); if (r) rows.push({ key: k, value: r.v, t: r.t || Date.now() }); }
       }
       for (let i = 0; i < rows.length; i += 200) {
-        const { error } = await this.client.from("progress").upsert(rows.slice(i, i + 200).map(r => Object.assign({ user_id: this.user.id }, r)), { onConflict: "user_id,key" });
+        const { error } = await this.client.from("progress").upsert(rows.slice(i, i + 200).map(r => Object.assign({ user_id: this.user.id }, r, { key: this.NS + r.key })), { onConflict: "user_id,key" });
         if (error) { for (const k of keys) this.dirty.add(k); throw error; }
       }
       return rows.length;

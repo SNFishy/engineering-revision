@@ -120,7 +120,7 @@
           };
           f.onsubmit = e => { e.preventDefault(); go(false); };
           bu.onclick = () => go(true);
-          sy.createEl("p", { cls: "oc-set-hint", text: "Use the same account on your laptop and phone. Your progress is only readable by you." });
+          sy.createEl("p", { cls: "oc-set-hint", text: "Use the same email account as Crystal Forge and your other revision apps, on every device. Once you sign in, EngRev keeps your progress in step automatically: a few seconds after each change, every 90 seconds, and whenever you come back to it. Only you can read it." });
         } else {
           const row = sy.createDiv({ cls: "oc-set-row" });
           row.createEl("button", { cls: "oc-btn", text: "Sync now" }).onclick = async () => { await Sync.syncNow(); paint(); };
