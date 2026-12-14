@@ -1,0 +1,63 @@
+# Builds the EngRev desktop apps (Windows and Mac) and puts them on the "desktop" release.
+name: EngRev desktop apps
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["desktop/**", ".github/workflows/desktop.yml", "app/**", "index.html"]
+permissions:
+  contents: write
+concurrency:
+  group: engrev-desktop
+  cancel-in-progress: true
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        working-directory: desktop
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Copy in the site
+        shell: bash
+        run: rm -rf app && mkdir app && cp -R ../index.html ../manifest.webmanifest ../sw.js ../app ../icons ../v app/
+      - run: npm install --no-audit --no-fund
+      - name: Build
+        run: npx electron-builder --publish never
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: "false"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: engrev-${{ matrix.os }}
+          path: |
+            desktop/dist/*.exe
+            desktop/dist/*.dmg
+          if-no-files-found: error
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: out
+          merge-multiple: true
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: desktop
+          name: EngRev for Windows and Mac
+          make_latest: false
+          body: |
+            The EngRev desktop app. It loads the latest version of the site every time it opens and works offline.
+
+            **Windows:** download `EngRev-Setup.exe` and run it. If Windows SmartScreen appears, choose More info, then Run anyway. `EngRev-Portable.exe` runs without installing.
+            **Mac:** download `EngRev-Mac.dmg`, open it and drag EngRev into Applications. The first time, right-click the app and choose Open.
+
+            Progress in the desktop app is separate from the browser. Use Settings, then Sync between devices, to carry it across.
+          files: out/*

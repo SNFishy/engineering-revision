@@ -5,7 +5,9 @@
   const esc = R.esc;
   let installEvt = null;
   window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; });
-  const isStandalone = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+  const isDesktopApp = () => /EngRevDesktop|Electron/i.test(navigator.userAgent);
+  const isStandalone = () => isDesktopApp() || matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+  const DESKTOP_URL = "https://github.com/SNFishy/engineering-revision/releases/tag/desktop";
   const fmtTime = t => t ? new Date(t).toLocaleString([], { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "never";
   const fmtSize = n => n > 1e6 ? (n / 1e6).toFixed(1) + " MB" : Math.max(1, Math.round(n / 1e3)) + " KB";
 
@@ -70,6 +72,13 @@
           else new Notice(/iPhone|iPad/.test(navigator.userAgent) ? "On iPhone: tap the Share button in Safari, then Add to Home Screen." : "Use your browser's menu: Install EngRev (Chrome/Edge: the install icon at the right of the address bar). On iPhone: Share, then Add to Home Screen.", 9000);
         };
         row.createSpan({ cls: "oc-set-hint", text: /iPhone|iPad/.test(navigator.userAgent) ? "iPhone: Share → Add to Home Screen" : "Chrome or Edge on Windows, Android and Mac" });
+      }
+      if (!isDesktopApp() && !/iPhone|iPad|Android/.test(navigator.userAgent)) {
+        const dr = ins.createDiv({ cls: "oc-set-row" });
+        const win = /Win/.test(navigator.platform || navigator.userAgent), mac = /Mac/.test(navigator.platform || navigator.userAgent);
+        const db = dr.createEl("a", { cls: "oc-btn" + (win || mac ? "" : " is-quiet"), text: win ? "⬇ Download for Windows" : mac ? "⬇ Download for Mac" : "⬇ Desktop app", href: DESKTOP_URL });
+        db.target = "_blank"; db.rel = "noopener";
+        dr.createSpan({ cls: "oc-set-hint", text: "The desktop app for Windows and Mac. It always opens the latest version and works offline." });
       }
       const off = ins.createDiv({ cls: "oc-set-row" });
       const ob = off.createEl("button", { cls: "oc-btn is-quiet", text: "Save every page for offline" });
