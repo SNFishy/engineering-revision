@@ -43,7 +43,7 @@ jobs:
   release:
     needs: build
     # publish whatever built, so a missing Mac build machine never holds back the Windows download
-    if: ${{ always() && !cancelled() }}
+    if: ${{ always() }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/download-artifact@v4
