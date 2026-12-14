@@ -1,4 +1,4 @@
-// Home dashboard for the Organic Chemistry vault.
+// Home dashboard for EngRev.
 //   await dv.view("_Scripts/home", {target: 40})
 // Shows overall % complete (chapter tick-grid), cards due today with a daily target, the next chapter to study,
 // the weakest chapters (from paper scores), real counts, and a "Study session" button that picks the next best task.
