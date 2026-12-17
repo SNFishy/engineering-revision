@@ -15,11 +15,11 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap">
-<link rel="stylesheet" href="app/vendor/katex.min.css?5f03527449-ec01bf3f60">
-<link rel="stylesheet" href="app/base.css?5f03527449-ec01bf3f60">
-<link rel="stylesheet" href="app/vault.css?5f03527449-ec01bf3f60">
-<link rel="stylesheet" href="app/web.css?5f03527449-ec01bf3f60">
-<link rel="stylesheet" href="app/polish.css?5f03527449-ec01bf3f60">
+<link rel="stylesheet" href="app/vendor/katex.min.css?sync1797466124">
+<link rel="stylesheet" href="app/base.css?sync1797466124">
+<link rel="stylesheet" href="app/vault.css?sync1797466124">
+<link rel="stylesheet" href="app/web.css?sync1797466124">
+<link rel="stylesheet" href="app/polish.css?sync1797466124">
 </head>
 <body class="theme-dark oc-web">
 <div id="oc-splash"><div class="oc-splash-in"><svg class="oc-logo" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><polygon points="32,6 54.5,19 54.5,45 32,58 9.5,45 9.5,19" fill="none" stroke="#f5c542" stroke-width="5" stroke-linejoin="round"/><circle cx="32" cy="32" r="10" fill="none" stroke="#f5c542" stroke-width="4"/></svg><div class="oc-splash-name">EngRev</div><div id="oc-splash-msg">Loading…</div></div></div>
@@ -36,25 +36,28 @@
   // Keep EngRev's saved settings separate from other apps on the same site (e.g. OrgChem).
   (function () { try { var P = "er:", S = Storage.prototype, g = S.getItem, st = S.setItem, r = S.removeItem, k = S.key;
     if (S.__er) return; S.__er = 1;
-    S.getItem = function (x) { return g.call(this, P + x); }; S.setItem = function (x, v) { return st.call(this, P + x, v); };
-    S.removeItem = function (x) { return r.call(this, P + x); };
+    // the sign-in is shared with OrgChem, Physics, AstroPhys and Crystal Forge on this address: sign in once for all of them
+    var A = /^sb-orgchem-auth/, n = function (x) { return A.test(String(x)) ? String(x) : P + x; };
+    try { var old = g.call(localStorage, P + "sb-orgchem-auth"); if (old && !g.call(localStorage, "sb-orgchem-auth")) st.call(localStorage, "sb-orgchem-auth", old); } catch (e) {}
+    S.getItem = function (x) { return g.call(this, n(x)); }; S.setItem = function (x, v) { return st.call(this, n(x), v); };
+    S.removeItem = function (x) { return r.call(this, n(x)); };
     S.key = function (i) { var o = [], n = this.length; for (var j = 0; j < n; j++) { var kk = k.call(this, j); if (kk && kk.indexOf(P) === 0) o.push(kk.slice(P.length)); } return o[i] === undefined ? null : o[i]; };
   } catch (e) {} })();
 </script>
-<script src="app/vendor/markdown-it.min.js?5f03527449-ec01bf3f60"></script>
-<script src="app/vendor/katex.min.js?5f03527449-ec01bf3f60"></script>
-<script src="app/vendor/mhchem.min.js?5f03527449-ec01bf3f60"></script>
-<script src="app/config.js?5f03527449-ec01bf3f60"></script>
-<script src="app/store.js?5f03527449-ec01bf3f60"></script>
-<script src="app/vault.js?5f03527449-ec01bf3f60"></script>
-<script src="app/obsidian.js?5f03527449-ec01bf3f60"></script>
-<script src="app/render.js?5f03527449-ec01bf3f60"></script>
-<script src="app/main.js?5f03527449-ec01bf3f60"></script>
-<script src="app/review.js?5f03527449-ec01bf3f60"></script>
-<script src="app/sync.js?5f03527449-ec01bf3f60"></script>
-<script src="app/pages.js?5f03527449-ec01bf3f60"></script>
-<script src="app/offline.js?5f03527449-ec01bf3f60"></script>
-<script src="app/extras.js?5f03527449-ec01bf3f60"></script>
+<script src="app/vendor/markdown-it.min.js?sync1797466124"></script>
+<script src="app/vendor/katex.min.js?sync1797466124"></script>
+<script src="app/vendor/mhchem.min.js?sync1797466124"></script>
+<script src="app/config.js?sync1797466124"></script>
+<script src="app/store.js?sync1797466124"></script>
+<script src="app/vault.js?sync1797466124"></script>
+<script src="app/obsidian.js?sync1797466124"></script>
+<script src="app/render.js?sync1797466124"></script>
+<script src="app/main.js?sync1797466124"></script>
+<script src="app/review.js?sync1797466124"></script>
+<script src="app/sync.js?sync1797466124"></script>
+<script src="app/pages.js?sync1797466124"></script>
+<script src="app/offline.js?sync1797466124"></script>
+<script src="app/extras.js?sync1797466124"></script>
 <script>
   OC.boot().catch(function (e) { console.error(e); });
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) navigator.serviceWorker.register("sw.js").catch(function () {});
