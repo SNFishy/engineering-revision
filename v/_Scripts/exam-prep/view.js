@@ -11,7 +11,7 @@ const EP_MODULES = [
   { code: "G3", name: "Electrical & Electronics · ch 21–36", short: "21–36", icon: "⚡", color: "#f472b6", ch: [21, 36] },
   { code: "G4", name: "Robotics · ch 37–49", short: "37–49", icon: "🤖", color: "#fb923c", ch: [37, 49] },
   { code: "G5", name: "CAD · ch 50–78", short: "50–78", icon: "📐", color: "#a78bfa", ch: [50, 78] },
-  { code: "SYN", name: "University-style papers", short: "Synoptic", icon: "🧩", color: "#f5c542" },
+  { code: "SYN", name: "University-style papers", short: "Synoptic", icon: "🧩", color: "#a99bff" },
 ];
 const epEsc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
@@ -36,8 +36,8 @@ const epBtns = (p, label, icon) => typeof window !== "undefined" && window.ocOpe
 function epRenderPapers(rowsBy, data, tab, fixed) {
   const R = data.papers || {};
   const mods = EP_MODULES.filter(m => (fixed ? m.code === fixed : tab === "all" ? rowsBy[m.code].length : m.code === tab));
-  const tabs = fixed ? [] : [{ id: "all", label: "All papers", icon: "🗂️", c: "#f5c542" }].concat(EP_MODULES.filter(m => rowsBy[m.code].length).map(m => ({ id: m.code, label: m.short, icon: m.icon, c: m.color })));
-  const c = fixed || tab !== "all" ? (EP_MODULES.find(m => m.code === (fixed || tab)) || {}).color || "#f5c542" : "#f5c542";
+  const tabs = fixed ? [] : [{ id: "all", label: "All papers", icon: "🗂️", c: "#a99bff" }].concat(EP_MODULES.filter(m => rowsBy[m.code].length).map(m => ({ id: m.code, label: m.short, icon: m.icon, c: m.color })));
+  const c = fixed || tab !== "all" ? (EP_MODULES.find(m => m.code === (fixed || tab)) || {}).color || "#a99bff" : "#a99bff";
   let n = 0, done = 0, sat = 0, scores = [];
   for (const m of mods) for (const r of rowsBy[m.code]) { n++; const t = R[r.key] || {}; const k = Object.keys(t).length; done += k; if (k) sat++; for (const i in t) { const v = epScoreNum(t[i].s); if (v != null) scores.push(v); } }
   const avg = scores.length ? Math.round(scores.reduce((a, b) => a + b, 0) / scores.length) : null;
@@ -71,7 +71,7 @@ function epRenderPapers(rowsBy, data, tab, fixed) {
 
 // rows: [id, title, links markdown]
 function epRenderTopics(code, cols, rows, data) {
-  const m = EP_MODULES.find(x => x.code === code) || { color: "#f5c542", short: code };
+  const m = EP_MODULES.find(x => x.code === code) || { color: "#a99bff", short: code };
   const T = (data.topics || {})[code] || {};
   const n = rows.length * cols.length, done = rows.reduce((s, r) => s + cols.filter(c => T[`${r[0]}|${c}`]).length, 0);
   const link = md => epEsc(md).replace(/\[\[([^\]|]+)(?:\\?\|([^\]]+))?\]\]/g, (a, t, l) => `<a class="ep-link" data-link="${epEsc(t)}">${l || t}</a>`);

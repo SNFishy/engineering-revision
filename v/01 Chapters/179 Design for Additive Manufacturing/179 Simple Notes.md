@@ -1,0 +1,44 @@
+---
+cssclasses: ["oc-page", "oc-site", "oc-book"]
+chapter: 179
+page: "simple"
+field: "mfg"
+tags: ["oc/ch179", "oc/simple", "oc/simple"]
+---
+
+> [!site]
+> [[00 Home|⚙ EngRev]] [[Search|Search chapters, terms, formulas…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Look Up|Look Up]] [[3D Models|3D]] [[Explore|Explore]] [[Exam Prep|Exams]] [[Progress|Progress]]
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters", "Chapters"], [null, "Chapter 179"]]})
+```
+
+> [!tabs]
+> [[179 Source Notes|Source]] **Simple** [[179 Trainers|Trainers]] [[179 Derivations|Derivs]] [[179 Flashcards|Flashcards]] [[179 Practice Questions|Questions]] [[179 Exam Paper|Paper]] [[179 Definitions|Defs]] [[179 Equations|Eqns]] [[178 Simple Notes|◀ 178]] [[180 Simple Notes|180 ▶]]
+
+# 179 · Design for Additive Manufacturing (simple)
+
+> [!lede]
+> Short notes for chapter 179: the key ideas in plain words, then the common mistakes.
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/e3d", {"ch": 179, "strip": true})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/readtrack", {"ch": 179, "page": "Simple"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/recall", {"chapter": 179})
+```
+
+> [!info] Coming soon
+> Simple notes for this chapter are being written. Read the [[179 Source Notes|source notes]] for now.
+
+> [!pagefoot]
+> [[179 Source Notes|← Source notes]] [[179 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

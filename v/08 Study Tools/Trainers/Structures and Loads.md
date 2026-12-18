@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Structures and Loads
 
 > [!lede]
-> Beams, trusses, stress and soils · 753 in the pool · Calculation
+> Beams, trusses, stress and soils · 765 in the pool · Calculation
 
 > [!about]- How this page works
 > Reactions, shear and moment, trusses, deflection, buckling, stress, concrete, steel and soils.

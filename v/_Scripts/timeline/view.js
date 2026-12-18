@@ -3,7 +3,7 @@
 if (typeof dv !== "undefined") {
   await dv.view("_Scripts/exlib");
   const X = window.ocEx, D = await X.data(), L = D.timeline;
-  const ERAS = [[1760, 1870, "Steam and electricity", "#f5c542"], [1870, 1930, "Engines, flight and structures", "#fb923c"], [1930, 1970, "Jets, computers and the first robots", "#f472b6"], [1970, 2030, "CAD, FEM, robotics and 3D printing", "#a78bfa"]];
+  const ERAS = [[1760, 1870, "Steam and electricity", "#a99bff"], [1870, 1930, "Engines, flight and structures", "#fb923c"], [1930, 1970, "Jets, computers and the first robots", "#f472b6"], [1970, 2030, "CAD, FEM, robotics and 3D printing", "#a78bfa"]];
   const root = dv.container.createDiv({ cls: "ex tl" });
   const era = y => ERAS.find(e => y >= e[0] && y < e[1]);
   let html = `<div class="tl-bar">${ERAS.map(e => `<a class="tl-era" data-y="${e[0]}" style="--c:${e[3]};flex:${e[1] - e[0]}">${e[0]}–${e[1] > 2025 ? "now" : e[1]}<b>${e[2]}</b></a>`).join("")}</div><div class="tl-list">`;

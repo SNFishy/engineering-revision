@@ -18,12 +18,12 @@ R({
     const end = nc - 1, a = H.ease(Math.min(1, s / 0.6)), b = H.ease(Math.max(0, (s - 0.45) / 0.55));
     const far1 = [nc * 1.27 + 2.6, 0.8, 1.6], far2 = [nc * 1.27 + 3.9, 0.8, 1.6];
     const c1 = V.add(V.lerp(far1, zz(nc), a), [sh, 0, 0]), c2 = V.add(V.lerp(far2, zz(nc + 1), a), [sh, 0, 0]);
-    const i1 = A.length; A.push({ e: "C", p: c1 }); A.push({ e: "C", p: c2, hl: b > 0.6 ? "#f5c542" : null });
+    const i1 = A.length; A.push({ e: "C", p: c1 }); A.push({ e: "C", p: c2, hl: b > 0.6 ? "#a99bff" : null });
     B.push([i1, i1 + 1, 2 - b]); B.push([end, i1, a > 0.85 ? Math.min(1, 0.4 + b) : 0]);
     for (const [ci, j] of [[i1, nc], [i1 + 1, nc + 1]]) for (const h of subs(j)) { const hh = V.add(V.lerp(V.add(h, V.sub(ci === i1 ? far1 : far2, zz(j))), h, a), [sh, 0, 0]); A.push({ e: "H", p: hh }); B.push([ci, A.length - 1, 1]); }
-    A[end].hl = b < 0.6 ? "#f5c542" : null;
+    A[end].hl = b < 0.6 ? "#a99bff" : null;
     H.atoms(g, A, B, { k: K });
-    const rad = b < 0.6 ? A[end].p : A[i1 + 1].p; g.text(V.add(V.mul(rad, K), [0, 0, 0.25]), "•", "#f5c542", 22, true);
+    const rad = b < 0.6 ? A[end].p : A[i1 + 1].p; g.text(V.add(V.mul(rad, K), [0, 0, 0.25]), "•", "#a99bff", 22, true);
     if (a > 0.2 && b < 0.4) { H.curly(g, V.mul(V.add(A[end].p, [0, 0, 0.5]), K), V.mul(V.lerp(c1, A[end].p, 0.5), K), [0, 0, 1], Math.min(1, (a - 0.2) * 2), "#e0245e"); }
     S.n = nc / 2 + (b > 0.6 ? 1 : 0);
   },
@@ -41,7 +41,7 @@ R({
     for (let j = 0; j < N; j++) { A.push({ e: "C", p: V.add(zz(j), [sh, 0, 0]) }); if (j) B.push([j - 1, j, 1]); }
     for (let j = 0; j < N; j++) { const [u, d] = subs(j); let me = null;
       if (j % 2 === 1) { const k = (j - 1) / 2, up = P.m === "iso" ? true : P.m === "syn" ? k % 2 === 0 : r() < 0.5; me = up ? 0 : 1; side.push(up); }
-      [u, d].forEach((h, q) => { A.push({ e: me === q ? "C" : "H", p: V.add(me === q ? V.add(zz(j), V.mul(V.norm(V.sub(h, zz(j))), 1.53)) : h, [sh, 0, 0]), hl: me === q ? "#f5c542" : null }); B.push([j, A.length - 1, 1]); }); }
+      [u, d].forEach((h, q) => { A.push({ e: me === q ? "C" : "H", p: V.add(me === q ? V.add(zz(j), V.mul(V.norm(V.sub(h, zz(j))), 1.53)) : h, [sh, 0, 0]), hl: me === q ? "#a99bff" : null }); B.push([j, A.length - 1, 1]); }); }
     const tf = P.spin ? A.map(a => ({ ...a, p: V.rot(a.p, [1, 0, 0], t * 0.5) })) : A;
     H.atoms(g, tf, B, { k: K });
     S.side = side;
@@ -81,7 +81,7 @@ R({
     const Ea = lam / 4 * Math.pow(1 + P.dG / lam, 2); S.Ea = Ea;
     const o1 = x < xs ? 1 - 0.5 * x / xs : 0.5 * (1 - x) / (1 - xs), o2 = 1 - o1; // bond orders
     const X = [-1.9, 0, 0], Y = [1.9, 0, 0], Hp = V.lerp([-0.8, 0, 0], [0.8, 0, 0], H.ease(o2 < 0.5 ? o2 : o2));
-    const A = [{ e: "C", p: X, lab: "X" }, { e: "Br", p: Y, lab: "Y" }, { e: "H", p: Hp, hl: "#f5c542" }];
+    const A = [{ e: "C", p: X, lab: "X" }, { e: "Br", p: Y, lab: "Y" }, { e: "H", p: Hp, hl: "#a99bff" }];
     A[0].hl = "#9aa3b5"; A[1].hl = "#f97316";
     H.atoms(g, A, [[0, 2, o1 > 0.98 ? 1 : o1 < 0.05 ? 0 : o1 * 0.99], [1, 2, o2 > 0.98 ? 1 : o2 < 0.05 ? 0 : o2 * 0.99]], { k: K * 1.3 });
     S.ts = Math.abs(x - xs) < 0.04;
@@ -110,7 +110,7 @@ R({
     if (path) { onPath.add(P.a); path.forEach(e => { onPath.add(e.to); onEdge.add(e); }); }
     const E = SRD.edges.filter(e => P.all || e.level === "A-level"), used = new Set(); E.forEach(e => { used.add(e.from); used.add(e.to); });
     for (const e of E) { const a = SRD.by[e.from], b = SRD.by[e.to]; if (!a || !b || onEdge.has(e)) continue; g.seg(tf(a.P), tf(b.P), "rgba(148,163,184,.16)", 1.2); }
-    (path || []).forEach((e, i) => { const a = tf(SRD.by[e.from].P), b = tf(SRD.by[e.to].P); g.seg(a, b, "#f5c542", 4, 0.95); const f = (t * 0.6 - i * 0.35) % 1, u = f < 0 ? f + 1 : f; g.ball(V.lerp(a, b, u), 0.05, "#fff7d6", 0.9); const m = V.lerp(a, b, 0.5); g.text(m, String(i + 1), "#14171f", 11, true); g.ball(m, 0.07, "#f5c542", 1); });
+    (path || []).forEach((e, i) => { const a = tf(SRD.by[e.from].P), b = tf(SRD.by[e.to].P); g.seg(a, b, "#a99bff", 4, 0.95); const f = (t * 0.6 - i * 0.35) % 1, u = f < 0 ? f + 1 : f; g.ball(V.lerp(a, b, u), 0.05, "#fff7d6", 0.9); const m = V.lerp(a, b, 0.5); g.text(m, String(i + 1), "#14171f", 11, true); g.ball(m, 0.07, "#a99bff", 1); });
     for (const n of SRD.nodes) { if (!used.has(n.id) && !onPath.has(n.id)) continue; const on = onPath.has(n.id), end = n.id === P.a || n.id === P.b, p = tf(n.P);
       g.ball(p, end ? 0.16 : on ? 0.12 : 0.08, n.color || "#94a3b8", on ? 1 : 0.55);
       if (on || end) g.text(V.add(p, [0, 0, 0.2]), n.short || n.label, end ? "#fff" : "#fde68a", end ? 13 : 12, true); else g.text(V.add(p, [0, 0, 0.13]), n.short || n.label, "rgba(230,232,238,.45)", 9); }

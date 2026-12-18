@@ -22,7 +22,7 @@ if (typeof dv !== "undefined") {
       <div class="ex-chips">${d.groups.map((x, k) => `<button class="ex-chip ${k === g ? "is-on" : ""}" data-g="${k}" style="--c:${x.col}">${X.esc(x.name)}</button>`).join("")}</div>`;
     root.querySelectorAll("[data-g]").forEach(b => b.onclick = () => { const k = Number(b.dataset.g); g = g === k ? -1 : k; draw(true); });
     X.wire(root.querySelector(".dg-txt"));
-    await st.show(d.sdf, { style: "ball", labels: true, hl: G ? G.atoms : [], hlCol: G ? G.col : "#f5c542", z: 1.05, zoom: !keep });
+    await st.show(d.sdf, { style: "ball", labels: true, hl: G ? G.atoms : [], hlCol: G ? G.col : "#a99bff", z: 1.05, zoom: !keep });
   };
   list(); await draw();
 }

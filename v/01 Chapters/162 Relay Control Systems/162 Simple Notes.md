@@ -1,0 +1,44 @@
+---
+cssclasses: ["oc-page", "oc-site", "oc-book"]
+chapter: 162
+page: "simple"
+field: "inst"
+tags: ["oc/ch162", "oc/simple", "oc/simple"]
+---
+
+> [!site]
+> [[00 Home|⚙ EngRev]] [[Search|Search chapters, terms, formulas…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Look Up|Look Up]] [[3D Models|3D]] [[Explore|Explore]] [[Exam Prep|Exams]] [[Progress|Progress]]
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters", "Chapters"], [null, "Chapter 162"]]})
+```
+
+> [!tabs]
+> [[162 Source Notes|Source]] **Simple** [[162 Trainers|Trainers]] [[162 Derivations|Derivs]] [[162 Flashcards|Flashcards]] [[162 Practice Questions|Questions]] [[162 Exam Paper|Paper]] [[162 Definitions|Defs]] [[162 Equations|Eqns]] [[161 Simple Notes|◀ 161]] [[163 Simple Notes|163 ▶]]
+
+# 162 · Relay Control Systems (simple)
+
+> [!lede]
+> Short notes for chapter 162: the key ideas in plain words, then the common mistakes.
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/e3d", {"ch": 162, "strip": true})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/readtrack", {"ch": 162, "page": "Simple"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/recall", {"chapter": 162})
+```
+
+> [!info] Coming soon
+> Simple notes for this chapter are being written. Read the [[162 Source Notes|source notes]] for now.
+
+> [!pagefoot]
+> [[162 Source Notes|← Source notes]] [[162 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

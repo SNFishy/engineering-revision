@@ -28,6 +28,16 @@ FIELDS = [
     ("elec", "Electrical & Electronics", "Lessons in Electric Circuits, Vol. I", "⚡"),
     ("robo", "Robotics", "Lynch & Park, Modern Robotics", "🤖"),
     ("cad", "CAD", "Moon, Introduction to CAD Using SOLIDWORKS (NJIT)", "📐"),
+    ("statics", "Statics & Mechanics", "Baker & Haynes, Engineering Statics: Open and Interactive", "🧱"),
+    ("thermo", "Thermofluids", "OpenStax University Physics (thermodynamics, fluids)", "🔥"),
+    ("aero", "Aerodynamics & Flight", "Marchman, Aerodynamics and Aircraft Performance", "✈️"),
+    ("airframe", "Airframe & Aircraft Systems", "FAA Airframe Handbook", "🛩️"),
+    ("ac", "AC Power & Machines", "Lessons in Electric Circuits, Vol. II (AC)", "🔌"),
+    ("semi", "Electronics", "Lessons in Electric Circuits, Vol. III (Semiconductors)", "💡"),
+    ("digital", "Digital & Logic", "Lessons in Electric Circuits, Vol. IV (Digital)", "🔢"),
+    ("inst", "Instrumentation & Control", "Kuphaldt, Lessons in Industrial Instrumentation", "🎛️"),
+    ("mfg", "Additive Manufacturing", "OpenStax, Additive Manufacturing Essentials", "🏭"),
+    ("stats", "Engineering Statistics", "OpenStax, Introductory Statistics 2e", "📈"),
 ]
 FIELD = {f[0]: f for f in FIELDS}
 def field_range(f):
@@ -1020,9 +1030,9 @@ def extra_pages(stats):
 
 def default_home(stats):
     return "\n\n".join([fm(cssclasses=["oc-dash", "oc-site", "oc-home"], tags=["oc/home"]), site(None),
-        dvjs("countdown"), dvjs("continue"), dvjs("decks", {"silent": True}), dvjs("landing"),
-        "## Today", dvjs("home", {"target": 40}),
-        "## Sections", cards([["Chapters", "📚", f"{len(CHAPTERS)} chapters from 5 textbooks"], ["Trainers", "🎯", "Question banks and generators"], ["Look Up", "🔎", "Formulas, data, glossary"], ["3D Models", "🧊", "Engines, beams, robots"], ["Exam Prep", "📝", "Papers, auto-marked"], ["Progress", "🏆", "Levels, badges, stats"]]),
+        dvjs("zenhome"), dvjs("decks", {"silent": True}),
+        "## Exam countdown", dvjs("countdown"),
+        "## Sections", cards([["Chapters", "📚", f"{len(CHAPTERS)} topics from {len(BOOKS)} free textbooks"], ["Trainers", "🎯", "Question banks and generators"], ["Look Up", "🔎", "Formulas, data, glossary"], ["3D Models", "🧊", "Engines, beams, robots"], ["Exam Prep", "📝", "Papers, auto-marked"], ["Progress", "🏆", "Levels, badges, stats"]]),
         "## By field", cards([[f"{FIELD[f][1]} Trainers", FIELD[f][3], FIELD[f][2]] for f, *_ in FIELDS]),
         pagefoot()]) + "\n"
 

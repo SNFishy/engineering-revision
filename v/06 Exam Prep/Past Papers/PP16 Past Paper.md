@@ -235,7 +235,7 @@ You should spend a maximum of 15 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">17</span> This question is about optimum structural design. <span class="xch">ch 19</span>
+<span class="xq">17</span> This question is about structural design and optimisation. <span class="xch">ch 19</span>
 
 <span class="xp">(a)</span> A wall delivers 130 kN per metre run onto soil with allowable bearing pressure 250 kPa. Minimum strip footing width? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -249,7 +249,7 @@ You should spend a maximum of 15 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">18</span> This question is about programming the finite element method. <span class="xch">ch 20</span>
+<span class="xq">18</span> This question is about code-based design of steel and concrete. <span class="xch">ch 20</span>
 
 <span class="xp">(a)</span> Axial stiffness AE/L of a truss member: A = 3000 mm², E = 200 GPa, L = 2.5 m? <span class="xm">[2]</span>
 > [!answerlines|3]

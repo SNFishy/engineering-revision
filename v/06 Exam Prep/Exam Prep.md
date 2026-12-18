@@ -17,14 +17,14 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], [null, "Exam
 # Exam Prep
 
 > [!lede]
-> 40 past papers, 78 chapter papers, 15 university papers and 50 mini papers
+> 115 past papers, 196 chapter papers, 45 university papers and 50 mini papers
 
 > [!about]- How this page works
 > Type your answers straight into any paper: each part is auto-marked against the mark scheme, you can change any mark (or self-mark), and the total fills itself in. Press Save to log it here. Then log what you dropped in the [[Mistake Log]]: it rebuilds the [[Missed Topics Deck]] automatically.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/cards", {"items": [["Past Papers", "📝", "40 full papers with mark schemes"], ["University Papers", "🎓", "15 university papers + model answers"], ["Mini Papers", "⏱️", "50 papers · 30 min, 30 marks"], ["Mock Exams", "⏱️", "Pick chapters + length, grade estimate"], ["Revision Planner", "🗓️", "Daily plan to a goal date"], ["Spec Checklist", "✅", "Red / yellow / green"], ["Engineering Data Sheet", "📋", "Allowed in every paper"]]})
+await dv.view("_Scripts/cards", {"items": [["Past Papers", "📝", "115 full papers with mark schemes"], ["University Papers", "🎓", "45 university papers + model answers"], ["Mini Papers", "⏱️", "50 papers · 30 min, 30 marks"], ["Mock Exams", "⏱️", "Pick chapters + length, grade estimate"], ["Revision Planner", "🗓️", "Daily plan to a goal date"], ["Spec Checklist", "✅", "Red / yellow / green"], ["Engineering Data Sheet", "📋", "Allowed in every paper"]]})
 ```
 
 ```dataviewjs

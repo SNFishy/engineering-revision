@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Numeric Drill
 
 > [!lede]
-> Every calculation, all chapters · 2,815 in the pool · Calculation
+> Every calculation, all chapters · 4,160 in the pool · Calculation
 
 > [!about]- How this page works
 > Every kind of calculation in the course with fresh numbers. Within 2 % scores full marks.

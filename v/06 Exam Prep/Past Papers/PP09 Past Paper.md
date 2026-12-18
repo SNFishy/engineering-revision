@@ -179,7 +179,7 @@ You should spend a maximum of 15 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">13</span> This question is about structural design fundamentals: materials, stresses and loads. <span class="xch">ch 14</span>
+<span class="xq">13</span> This question is about stresses, materials and design for strength. <span class="xch">ch 14</span>
 
 <span class="xp">(a)</span> A simply supported 6 m timber beam (100 × 250 mm) carries 4 kN/m. Find the maximum bending stress. <span class="xm">[3]</span>
 > [!answerlines|3]
@@ -249,7 +249,7 @@ You should spend a maximum of 15 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">18</span> This question is about optimum structural design. <span class="xch">ch 19</span>
+<span class="xq">18</span> This question is about structural design and optimisation. <span class="xch">ch 19</span>
 
 <span class="xp">(a)</span> Find the minimum area of a tie carrying 90 kN if σ_allow = 150 MPa, and its mass for L = 3 m (ρ = 7850 kg/m³). <span class="xm">[3]</span>
 > [!answerlines|3]

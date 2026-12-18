@@ -1,0 +1,44 @@
+---
+cssclasses: ["oc-page", "oc-site", "oc-book"]
+chapter: 167
+page: "simple"
+field: "inst"
+tags: ["oc/ch167", "oc/simple", "oc/simple"]
+---
+
+> [!site]
+> [[00 Home|⚙ EngRev]] [[Search|Search chapters, terms, formulas…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Look Up|Look Up]] [[3D Models|3D]] [[Explore|Explore]] [[Exam Prep|Exams]] [[Progress|Progress]]
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters", "Chapters"], [null, "Chapter 167"]]})
+```
+
+> [!tabs]
+> [[167 Source Notes|Source]] **Simple** [[167 Trainers|Trainers]] [[167 Derivations|Derivs]] [[167 Flashcards|Flashcards]] [[167 Practice Questions|Questions]] [[167 Exam Paper|Paper]] [[167 Definitions|Defs]] [[167 Equations|Eqns]] [[166 Simple Notes|◀ 166]] [[168 Simple Notes|168 ▶]]
+
+# 167 · Continuous Pressure Measurement (simple)
+
+> [!lede]
+> Short notes for chapter 167: the key ideas in plain words, then the common mistakes.
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/e3d", {"ch": 167, "strip": true})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/readtrack", {"ch": 167, "page": "Simple"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/recall", {"chapter": 167})
+```
+
+> [!info] Coming soon
+> Simple notes for this chapter are being written. Read the [[167 Source Notes|source notes]] for now.
+
+> [!pagefoot]
+> [[167 Source Notes|← Source notes]] [[167 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

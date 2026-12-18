@@ -87,6 +87,11 @@ def toc_level(text, page):
         for lvl, t in toc_by_page.get(pg, []):
             if norm(t) == n:
                 return lvl
+    if CFG.get("toc_prefix"):  # a heading block that runs on into a sub-heading ("1.2 Processes Learning Objectives")
+        for lvl, t in toc_by_page.get(page, []):
+            m = norm(t)
+            if len(m) > 8 and n.startswith(m + " ") and len(n) - len(m) < 40:
+                return lvl
     return None
 
 def page_items(pno):
@@ -264,6 +269,14 @@ def run(start, end, fig_dir, prefix, chap_title_norms):
     # merge paragraphs broken across columns/pages
     merged = []
     for s in seq:
+        # a figure that interrupts a sentence: join the two halves and put the figure after
+        if CFG.get("join_over_figs") and s[0] == "P" and len(merged) >= 2 and merged[-1][0] == "F" and merged[-2][0] == "P":
+            prev = merged[-2][1]
+            if prev and prev[-1] not in ".:!?)”\"*" and s[1][:1].islower():
+                fig = merged.pop()
+                merged[-1] = ("P", prev + " " + s[1])
+                merged.append(fig)
+                continue
         if s[0] == "P" and merged and merged[-1][0] == "P":
             prev = merged[-1][1]
             if prev and prev[-1] not in ".:!?)”\"*" and s[1][:1].islower():
@@ -282,7 +295,7 @@ def to_sections(seq, chapter_level):
             if lvl <= chapter_level or re.fullmatch(r"(Chapter \d+|Contents)", t.strip()):
                 continue
             if lvl == chapter_level + 1:
-                secs.append({"title": t.strip(), "lines": []})
+                secs.append({"title": re.sub(r"\s+(Learning Objectives|LEARNING OBJECTIVES)\s*$", "", t.strip()), "lines": []})
             else:
                 secs[-1]["lines"].append("#### " + t.strip())
         elif s[0] == "P":

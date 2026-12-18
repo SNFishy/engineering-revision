@@ -179,7 +179,7 @@ You should spend a maximum of 15 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">13</span> This question is about structural design fundamentals: materials, stresses and loads. <span class="xch">ch 14</span>
+<span class="xq">13</span> This question is about stresses, materials and design for strength. <span class="xch">ch 14</span>
 
 <span class="xp">(a)</span> A beam carries G~k~ = 16 kN/m and Q~k~ = 6.7 kN/m. Characteristic SLS load? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -249,7 +249,7 @@ You should spend a maximum of 15 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">18</span> This question is about programming the finite element method. <span class="xch">ch 20</span>
+<span class="xq">18</span> This question is about code-based design of steel and concrete. <span class="xch">ch 20</span>
 
 <span class="xp">(a)</span> A symmetric two-member truss apex carries a vertical load of 47 kN. Each member is inclined at 45° to the horizontal. Force in each member? <span class="xm">[2]</span>
 > [!answerlines|3]

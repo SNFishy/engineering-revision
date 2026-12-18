@@ -54,7 +54,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 - [[13 Derivations#Maximum moment in a simply supported beam with a UDL|Maximum moment in a simply supported beam with a UDL]] → $M_{max} = \dfrac{wL^2}{8}$
 - [[13 Derivations#Truss determinacy count|Truss determinacy count]] → Determinate when $m + r = 2j$
 
-## Chapter 14 · Structural Design Fundamentals: Materials, Stresses and Loads
+## Chapter 14 · Stresses, Materials and Design for Strength
 
 - [[14 Derivations#Bending stress in a beam|Bending stress in a beam]] → $\sigma = \dfrac{My}{I}$
 - [[14 Derivations#Euler buckling load of a pinned column|Euler buckling load of a pinned column]] → $P_{cr} = \dfrac{\pi^2 EI}{L^2}$
@@ -72,7 +72,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 
 - [[17 Derivations#Truss member force from nodal displacements|Truss member force from nodal displacements]] → $N = \dfrac{AE}{L}[c(u_2 - u_1) + s(v_2 - v_1)]$
 
-## Chapter 19 · Optimum Structural Design
+## Chapter 19 · Structural Design and Optimisation
 
 - [[19 Derivations#Fully stressed design update|Fully stressed design update]] → $A_{new} = A_{old}\,\dfrac{\sigma}{\sigma_{allow}}$
 

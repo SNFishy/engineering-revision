@@ -57,7 +57,7 @@ if (typeof dv !== "undefined") {
       const x = X(p.v), h = (H - B - T) * (0.35 + 0.65 * p.h / mx);
       let lift = 0; while (placed.some(q => q[1] === lift && Math.abs(q[0] - x) < 30) && lift < 44) lift += 11;
       placed.push([x, lift]);
-      s += `<line x1="${x}" y1="${H - B}" x2="${x}" y2="${H - B - h}" stroke="${p.c || "var(--interactive-accent, #f5c542)"}" stroke-width="2"/>`;
+      s += `<line x1="${x}" y1="${H - B}" x2="${x}" y2="${H - B - h}" stroke="${p.c || "var(--interactive-accent, #a99bff)"}" stroke-width="2"/>`;
       if (p.lab) s += `<text x="${x}" y="${Math.max(10, H - B - h - 3 - lift)}" font-size="9.5" text-anchor="middle" fill="currentColor">${spEsc(p.lab)}</text>`;
     });
     return s + `<text x="${W - R}" y="${T - 6}" font-size="10" text-anchor="end" fill="currentColor" fill-opacity=".6">${opt.unit}</text></svg>`;

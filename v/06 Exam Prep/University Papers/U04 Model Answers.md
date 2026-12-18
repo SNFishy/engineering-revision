@@ -69,7 +69,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/University Papers/U04 
 | 19 (b) | δ = 5×8×5⁴/(384×20 000) ✓ <br> = 3.26×10⁻³ m = 3.3 mm ✓ | 2 | AO2.8 |  |
 | 19 (c) | M = −Px, m = −x (x from tip) ✓ <br> Δ = ∫₀ᴸ Px²/EI dx ✓ <br> = PL³/(3EI) ✓ | 3 | AO2.8 |  |
 
-### Question 20 · Chapter 14: Structural Design Fundamentals: Materials, Stresses and Loads
+### Question 20 · Chapter 14: Stresses, Materials and Design for Strength
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
 | 20 (a) | Centre 40, radius √(40² + 30²) = 50 ✓ <br> σ₁ = 90 MPa, σ₂ = −10 MPa ✓ <br> σ_vm = √(8100 + 900 + 100) ✓ <br> = 95.4 MPa ✓ | 4 | AO2.8 |  |
@@ -107,7 +107,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/University Papers/U04 
 | 24 (c) | correct method / substitution ✓ <br> 8.201 mm ✓ | 2 | AO2.8 | ALLOW answers within 1%. $\delta = 5wL^4/(384EI)$, with w in N/mm and L in mm: 8.2 mm. Limit L/360 = 19.4 mm. |
 | 24 (d) | correct method / substitution ✓ <br> 0.3448 mm ✓ | 2 | AO2.8 | ALLOW answers within 1%. $\delta = wL^4/(8EI) = 0.345$ mm |
 
-### Question 25 · Chapter 14: Structural Design Fundamentals: Materials, Stresses and Loads
+### Question 25 · Chapter 14: Stresses, Materials and Design for Strength
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
 | 25 (a) | correct method / substitution ✓ <br> 0.1772 kN/m² ✓ | 2 | AO2.8 | ALLOW answers within 1%. $q = \tfrac12\rho v^2 = 177$ N/m² = 0.177 kN/m² |

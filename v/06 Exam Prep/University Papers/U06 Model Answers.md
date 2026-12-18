@@ -48,7 +48,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/University Papers/U06 
 
 ## Section B
 
-### Question 17 · Chapter 14: Structural Design Fundamentals: Materials, Stresses and Loads
+### Question 17 · Chapter 14: Stresses, Materials and Design for Strength
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
 | 17 (a) | correct method / substitution ✓ <br> 2268 MPa ✓ | 2 | AO2.8 | ALLOW answers within 1%. $A = \pi d^2/4 = 50.3$ mm², $\sigma = F/A = 114000/50.3 = 2270$ MPa (N/mm²). |
@@ -88,7 +88,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/University Papers/U06 
 | 21 (c) | correct method / substitution ✓ <br> 13 kN/m ✓ | 2 | AO2.8 | ALLOW answers within 1%. $w = q\times b = 2.5\times5.2 = 13$ kN/m |
 | 21 (d) | correct method / substitution ✓ <br> 0.4144 kN/m² ✓ | 2 | AO2.8 | ALLOW answers within 1%. $q = \tfrac12\rho v^2 = 414$ N/m² = 0.414 kN/m² |
 
-### Question 22 · Chapter 19: Optimum Structural Design
+### Question 22 · Chapter 19: Structural Design and Optimisation
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
 | 22 (a) | correct method / substitution ✓ <br> 33.83 kPa ✓ | 2 | AO2.8 | ALLOW answers within 1%. σ = 17.8×0.5 + 19.4×2.6 = 59.3 kPa; u = 9.81×2.6 = 25.5 kPa; σ' = 33.8 kPa |
@@ -96,7 +96,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/University Papers/U06 
 | 22 (c) | correct method / substitution ✓ <br> -0.09376 ✓ | 2 | AO2.8 | ALLOW answers within 1%. e = V²/(127R) − f = 0.0562 − 0.15 = -0.0938 (negative: friction alone is enough) |
 | 22 (d) | correct method / substitution ✓ <br> 30.58 kPa ✓ | 2 | AO2.8 | ALLOW answers within 1%. σ = 18.1×0.6 + 19.2×2.1 = 51.2 kPa; u = 9.81×2.1 = 20.6 kPa; σ' = 30.6 kPa |
 
-### Question 23 · Chapter 20: Programming the Finite Element Method
+### Question 23 · Chapter 20: Code-Based Design of Steel and Concrete
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
 | 23 (a) | correct method / substitution ✓ <br> 33.23 kN ✓ | 2 | AO2.8 | ALLOW answers within 1%. Vertical equilibrium at the joint: $2F\sin\theta = P \Rightarrow F = 33.2$ kN (compression). |
@@ -120,7 +120,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/University Papers/U06 
 | 25 (c) | correct method / substitution ✓ <br> 20.8 kN·m ✓ | 2 | AO2.8 | ALLOW answers within 1%. PL = 20.8 → 20.8 kN·m (hogging) |
 | 25 (d) | correct method / substitution ✓ <br> 114 kN·m ✓ | 2 | AO2.8 | ALLOW answers within 1%. PL = 114 → 114 kN·m (hogging) |
 
-### Question 26 · Chapter 14: Structural Design Fundamentals: Materials, Stresses and Loads
+### Question 26 · Chapter 14: Stresses, Materials and Design for Strength
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
 | 26 (a) | correct method / substitution ✓ <br> 0.3343 mm ✓ | 2 | AO2.8 | ALLOW answers within 1%. $\varepsilon = \sigma/E = 78/70000 = 0.00111$; $\delta = \varepsilon L = 0.334$ mm. |

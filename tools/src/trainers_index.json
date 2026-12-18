@@ -1873,5 +1873,1511 @@
    76,
    78
   ]
+ },
+ {
+  "id": "s-intro",
+  "field": "statics",
+  "name": "Statics basics",
+  "desc": "Units, laws and key ideas.",
+  "chapters": [
+   79
+  ]
+ },
+ {
+  "id": "s-weight",
+  "field": "statics",
+  "name": "Mass and weight",
+  "desc": "W = mg in SI and US units.",
+  "chapters": [
+   79
+  ]
+ },
+ {
+  "id": "s-resolve",
+  "field": "statics",
+  "name": "Components of a force",
+  "desc": "Fx = F cos θ, Fy = F sin θ.",
+  "chapters": [
+   80,
+   81
+  ]
+ },
+ {
+  "id": "s-resultant",
+  "field": "statics",
+  "name": "Resultant of two forces",
+  "desc": "Add components, then magnitude and angle.",
+  "chapters": [
+   80
+  ]
+ },
+ {
+  "id": "s-vector3d",
+  "field": "statics",
+  "name": "3D vectors",
+  "desc": "Magnitude, unit vectors, dot product.",
+  "chapters": [
+   80
+  ]
+ },
+ {
+  "id": "s-particle",
+  "field": "statics",
+  "name": "Particle equilibrium",
+  "desc": "Two cables holding a weight.",
+  "chapters": [
+   81
+  ]
+ },
+ {
+  "id": "s-moment",
+  "field": "statics",
+  "name": "Moment of a force",
+  "desc": "M = F d, and with components.",
+  "chapters": [
+   82
+  ]
+ },
+ {
+  "id": "s-couple",
+  "field": "statics",
+  "name": "Couples and equivalent systems",
+  "desc": "Couple moment, force-couple systems.",
+  "chapters": [
+   82
+  ]
+ },
+ {
+  "id": "s-supports",
+  "field": "statics",
+  "name": "Supports and FBDs",
+  "desc": "Pins, rollers, fixed ends, determinacy.",
+  "chapters": [
+   83
+  ]
+ },
+ {
+  "id": "s-beam",
+  "field": "statics",
+  "name": "Beam reactions",
+  "desc": "Simply supported beam with a point load.",
+  "chapters": [
+   83
+  ]
+ },
+ {
+  "id": "s-udl",
+  "field": "statics",
+  "name": "Distributed loads",
+  "desc": "Resultant of uniform and triangular loads.",
+  "chapters": [
+   85,
+   86
+  ]
+ },
+ {
+  "id": "s-truss",
+  "field": "statics",
+  "name": "Truss members",
+  "desc": "Method of joints on a symmetric truss.",
+  "chapters": [
+   84
+  ]
+ },
+ {
+  "id": "s-structs",
+  "field": "statics",
+  "name": "Trusses, frames and machines",
+  "desc": "Methods and assumptions.",
+  "chapters": [
+   84
+  ]
+ },
+ {
+  "id": "s-centroid",
+  "field": "statics",
+  "name": "Centroids",
+  "desc": "Composite areas.",
+  "chapters": [
+   85
+  ]
+ },
+ {
+  "id": "s-centq",
+  "field": "statics",
+  "name": "Centroids and distributed loads",
+  "desc": "Shapes and resultants.",
+  "chapters": [
+   85
+  ]
+ },
+ {
+  "id": "s-shear",
+  "field": "statics",
+  "name": "Shear and moment",
+  "desc": "Maximum moment in simple beams.",
+  "chapters": [
+   86
+  ]
+ },
+ {
+  "id": "s-internal",
+  "field": "statics",
+  "name": "Internal forces",
+  "desc": "V and M diagrams, rules.",
+  "chapters": [
+   86
+  ]
+ },
+ {
+  "id": "s-friction",
+  "field": "statics",
+  "name": "Friction",
+  "desc": "Slip, angle of repose, belts.",
+  "chapters": [
+   87
+  ]
+ },
+ {
+  "id": "s-fricq",
+  "field": "statics",
+  "name": "Friction ideas",
+  "desc": "Coulomb friction concepts.",
+  "chapters": [
+   87
+  ]
+ },
+ {
+  "id": "s-moi",
+  "field": "statics",
+  "name": "Second moment of area",
+  "desc": "Rectangles, circles, parallel axis.",
+  "chapters": [
+   88
+  ]
+ },
+ {
+  "id": "s-moiq",
+  "field": "statics",
+  "name": "Moments of inertia ideas",
+  "desc": "Formulas and meaning.",
+  "chapters": [
+   88
+  ]
+ },
+ {
+  "id": "th-temp",
+  "field": "thermo",
+  "name": "Temperature scales",
+  "desc": "°C, K and °F.",
+  "chapters": [
+   89
+  ]
+ },
+ {
+  "id": "th-expand",
+  "field": "thermo",
+  "name": "Thermal expansion",
+  "desc": "ΔL = αLΔT.",
+  "chapters": [
+   89
+  ]
+ },
+ {
+  "id": "th-mcdt",
+  "field": "thermo",
+  "name": "Specific heat",
+  "desc": "Q = mcΔT.",
+  "chapters": [
+   89
+  ]
+ },
+ {
+  "id": "th-latent",
+  "field": "thermo",
+  "name": "Latent heat",
+  "desc": "Q = mL for melting and boiling.",
+  "chapters": [
+   89
+  ]
+ },
+ {
+  "id": "th-cond",
+  "field": "thermo",
+  "name": "Conduction",
+  "desc": "Fourier's law through a slab.",
+  "chapters": [
+   89
+  ]
+ },
+ {
+  "id": "th-rad",
+  "field": "thermo",
+  "name": "Radiation",
+  "desc": "Stefan–Boltzmann law.",
+  "chapters": [
+   89
+  ]
+ },
+ {
+  "id": "th-heatq",
+  "field": "thermo",
+  "name": "Heat and temperature ideas",
+  "desc": "Concepts from chapter 1.",
+  "chapters": [
+   89
+  ]
+ },
+ {
+  "id": "th-gas",
+  "field": "thermo",
+  "name": "Ideal gas law",
+  "desc": "pV = nRT.",
+  "chapters": [
+   90
+  ]
+ },
+ {
+  "id": "th-boyle",
+  "field": "thermo",
+  "name": "Gas laws",
+  "desc": "Boyle, Charles and combined.",
+  "chapters": [
+   90
+  ]
+ },
+ {
+  "id": "th-vrms",
+  "field": "thermo",
+  "name": "Molecular speeds",
+  "desc": "v_rms = √(3RT/M).",
+  "chapters": [
+   90
+  ]
+ },
+ {
+  "id": "th-gasq",
+  "field": "thermo",
+  "name": "Kinetic theory ideas",
+  "desc": "Concepts from chapter 2.",
+  "chapters": [
+   90
+  ]
+ },
+ {
+  "id": "th-first",
+  "field": "thermo",
+  "name": "First law",
+  "desc": "ΔU = Q − W.",
+  "chapters": [
+   91
+  ]
+ },
+ {
+  "id": "th-work",
+  "field": "thermo",
+  "name": "Boundary work",
+  "desc": "Isobaric and isothermal work.",
+  "chapters": [
+   91
+  ]
+ },
+ {
+  "id": "th-law1q",
+  "field": "thermo",
+  "name": "First law ideas",
+  "desc": "Processes and p–V diagrams.",
+  "chapters": [
+   91
+  ]
+ },
+ {
+  "id": "th-carnot",
+  "field": "thermo",
+  "name": "Heat engines",
+  "desc": "Efficiency and Carnot limit.",
+  "chapters": [
+   92
+  ]
+ },
+ {
+  "id": "th-entropy",
+  "field": "thermo",
+  "name": "Entropy change",
+  "desc": "ΔS = Q/T.",
+  "chapters": [
+   92
+  ]
+ },
+ {
+  "id": "th-law2q",
+  "field": "thermo",
+  "name": "Second law ideas",
+  "desc": "Engines, refrigerators, entropy.",
+  "chapters": [
+   92
+  ]
+ },
+ {
+  "id": "th-hydro",
+  "field": "thermo",
+  "name": "Hydrostatics",
+  "desc": "Pressure with depth, buoyancy.",
+  "chapters": [
+   93
+  ]
+ },
+ {
+  "id": "th-flow",
+  "field": "thermo",
+  "name": "Flow and Bernoulli",
+  "desc": "Continuity, Bernoulli, Reynolds.",
+  "chapters": [
+   93
+  ]
+ },
+ {
+  "id": "th-fluidq",
+  "field": "thermo",
+  "name": "Fluid ideas",
+  "desc": "Pressure, buoyancy, flow.",
+  "chapters": [
+   93
+  ]
+ },
+ {
+  "id": "a-isa",
+  "field": "aero",
+  "name": "Standard atmosphere",
+  "desc": "ISA temperature, pressure and density.",
+  "chapters": [
+   94
+  ]
+ },
+ {
+  "id": "a-q",
+  "field": "aero",
+  "name": "Dynamic pressure",
+  "desc": "q = ½ρV².",
+  "chapters": [
+   94,
+   96
+  ]
+ },
+ {
+  "id": "a-lift",
+  "field": "aero",
+  "name": "Lift equation",
+  "desc": "L = ½ρV²SC_L.",
+  "chapters": [
+   94,
+   97
+  ]
+ },
+ {
+  "id": "a-stall",
+  "field": "aero",
+  "name": "Stall speed",
+  "desc": "V_s = √(2W/(ρSC_Lmax)).",
+  "chapters": [
+   97
+  ]
+ },
+ {
+  "id": "a-mach",
+  "field": "aero",
+  "name": "Mach number",
+  "desc": "a = √(γRT).",
+  "chapters": [
+   94
+  ]
+ },
+ {
+  "id": "a-re",
+  "field": "aero",
+  "name": "Reynolds number",
+  "desc": "Re = ρVc/μ.",
+  "chapters": [
+   94
+  ]
+ },
+ {
+  "id": "a-ideas",
+  "field": "aero",
+  "name": "Aerodynamics ideas",
+  "desc": "Atmosphere, aerofoils, wings.",
+  "chapters": [
+   94,
+   96
+  ]
+ },
+ {
+  "id": "a-drag",
+  "field": "aero",
+  "name": "Drag polar",
+  "desc": "C_D = C_D0 + KC_L².",
+  "chapters": [
+   96,
+   97
+  ]
+ },
+ {
+  "id": "a-thrust",
+  "field": "aero",
+  "name": "Thrust and power",
+  "desc": "Momentum thrust, P = TV.",
+  "chapters": [
+   95
+  ]
+ },
+ {
+  "id": "a-prop",
+  "field": "aero",
+  "name": "Propulsion ideas",
+  "desc": "Props, jets and fans.",
+  "chapters": [
+   95
+  ]
+ },
+ {
+  "id": "a-climb",
+  "field": "aero",
+  "name": "Climb and glide",
+  "desc": "Rate of climb, glide range.",
+  "chapters": [
+   98
+  ]
+ },
+ {
+  "id": "a-range",
+  "field": "aero",
+  "name": "Range and endurance",
+  "desc": "Breguet range equation.",
+  "chapters": [
+   99
+  ]
+ },
+ {
+  "id": "a-turn",
+  "field": "aero",
+  "name": "Turns",
+  "desc": "Load factor, radius, turn rate.",
+  "chapters": [
+   101
+  ]
+ },
+ {
+  "id": "a-takeoff",
+  "field": "aero",
+  "name": "Takeoff and landing",
+  "desc": "Ground roll estimates.",
+  "chapters": [
+   100
+  ]
+ },
+ {
+  "id": "a-perf",
+  "field": "aero",
+  "name": "Performance ideas",
+  "desc": "Level flight, climb, range, turns.",
+  "chapters": [
+   97,
+   98,
+   99,
+   100,
+   101,
+   102
+  ]
+ },
+ {
+  "id": "a-wl",
+  "field": "aero",
+  "name": "Wing and power loading",
+  "desc": "W/S and T/W.",
+  "chapters": [
+   102
+  ]
+ },
+ {
+  "id": "af-struct",
+  "field": "airframe",
+  "name": "Aircraft structures",
+  "desc": "Stresses, fuselage and wing parts.",
+  "chapters": [
+   103
+  ]
+ },
+ {
+  "id": "af-rig",
+  "field": "airframe",
+  "name": "Controls and rigging",
+  "desc": "Stability, controls, helicopters.",
+  "chapters": [
+   104
+  ]
+ },
+ {
+  "id": "af-fabric",
+  "field": "airframe",
+  "name": "Fabric covering",
+  "desc": "Materials and inspection.",
+  "chapters": [
+   105
+  ]
+ },
+ {
+  "id": "af-metal",
+  "field": "airframe",
+  "name": "Sheet metal and rivets",
+  "desc": "Alloys, rivets, bends.",
+  "chapters": [
+   106
+  ]
+ },
+ {
+  "id": "af-bend",
+  "field": "airframe",
+  "name": "Bend allowance",
+  "desc": "BA and setback for sheet metal.",
+  "chapters": [
+   106
+  ]
+ },
+ {
+  "id": "af-rivet",
+  "field": "airframe",
+  "name": "Rivet layout",
+  "desc": "Edge distance, pitch, number of rivets.",
+  "chapters": [
+   106
+  ]
+ },
+ {
+  "id": "af-weld",
+  "field": "airframe",
+  "name": "Welding",
+  "desc": "Flames, TIG, brazing.",
+  "chapters": [
+   107
+  ]
+ },
+ {
+  "id": "af-wood",
+  "field": "airframe",
+  "name": "Wood structures",
+  "desc": "Spruce, grain, scarf joints.",
+  "chapters": [
+   108
+  ]
+ },
+ {
+  "id": "af-comp",
+  "field": "airframe",
+  "name": "Composites",
+  "desc": "Fibres, resins, repairs.",
+  "chapters": [
+   109
+  ]
+ },
+ {
+  "id": "af-paint",
+  "field": "airframe",
+  "name": "Painting and finishing",
+  "desc": "Primers, defects, markings.",
+  "chapters": [
+   110
+  ]
+ },
+ {
+  "id": "af-elec",
+  "field": "airframe",
+  "name": "Aircraft electrical systems",
+  "desc": "Generation, protection, wiring.",
+  "chapters": [
+   111
+  ]
+ },
+ {
+  "id": "af-wire",
+  "field": "airframe",
+  "name": "Wiring calculations",
+  "desc": "Voltage drop and loads.",
+  "chapters": [
+   111
+  ]
+ },
+ {
+  "id": "af-instr",
+  "field": "airframe",
+  "name": "Aircraft instruments",
+  "desc": "Pitot-static, gyros, compass.",
+  "chapters": [
+   112
+  ]
+ },
+ {
+  "id": "af-nav",
+  "field": "airframe",
+  "name": "Communication and navigation",
+  "desc": "VOR, ILS, transponders, ELTs.",
+  "chapters": [
+   113
+  ]
+ },
+ {
+  "id": "af-hyd",
+  "field": "airframe",
+  "name": "Hydraulics and pneumatics",
+  "desc": "Fluids, pumps, valves.",
+  "chapters": [
+   114
+  ]
+ },
+ {
+  "id": "af-hydcalc",
+  "field": "airframe",
+  "name": "Hydraulic calculations",
+  "desc": "F = pA, and actuator volume.",
+  "chapters": [
+   114
+  ]
+ },
+ {
+  "id": "af-gear",
+  "field": "airframe",
+  "name": "Landing gear",
+  "desc": "Struts, brakes, tyres.",
+  "chapters": [
+   115
+  ]
+ },
+ {
+  "id": "af-fuel",
+  "field": "airframe",
+  "name": "Fuel systems",
+  "desc": "Fuels, tanks, valves.",
+  "chapters": [
+   116
+  ]
+ },
+ {
+  "id": "af-fuelcalc",
+  "field": "airframe",
+  "name": "Fuel weight",
+  "desc": "Gallons, litres and pounds.",
+  "chapters": [
+   116
+  ]
+ },
+ {
+  "id": "af-ice",
+  "field": "airframe",
+  "name": "Ice and rain protection",
+  "desc": "Boots, bleed air, heaters.",
+  "chapters": [
+   117
+  ]
+ },
+ {
+  "id": "af-cabin",
+  "field": "airframe",
+  "name": "Cabin environment",
+  "desc": "Pressurisation, air conditioning, oxygen.",
+  "chapters": [
+   118
+  ]
+ },
+ {
+  "id": "af-fire",
+  "field": "airframe",
+  "name": "Fire protection",
+  "desc": "Detection and extinguishing.",
+  "chapters": [
+   119
+  ]
+ },
+ {
+  "id": "ac-rms",
+  "field": "ac",
+  "name": "RMS, peak and frequency",
+  "desc": "Sine wave values.",
+  "chapters": [
+   120,
+   126,
+   131
+  ]
+ },
+ {
+  "id": "ac-react",
+  "field": "ac",
+  "name": "Reactance",
+  "desc": "X_L = 2πfL, X_C = 1/(2πfC).",
+  "chapters": [
+   122,
+   123,
+   124
+  ]
+ },
+ {
+  "id": "ac-imp",
+  "field": "ac",
+  "name": "Series impedance",
+  "desc": "Z = √(R² + X²) and phase angle.",
+  "chapters": [
+   122,
+   124
+  ]
+ },
+ {
+  "id": "ac-complex",
+  "field": "ac",
+  "name": "Complex numbers",
+  "desc": "Polar ↔ rectangular.",
+  "chapters": [
+   121
+  ]
+ },
+ {
+  "id": "ac-basics",
+  "field": "ac",
+  "name": "AC ideas",
+  "desc": "Waveforms, phase, reactance.",
+  "chapters": [
+   120,
+   122,
+   123
+  ]
+ },
+ {
+  "id": "ac-reson",
+  "field": "ac",
+  "name": "Resonance",
+  "desc": "f₀ = 1/(2π√(LC)).",
+  "chapters": [
+   125
+  ]
+ },
+ {
+  "id": "ac-filter",
+  "field": "ac",
+  "name": "RC and RL filters",
+  "desc": "Cutoff frequency.",
+  "chapters": [
+   127
+  ]
+ },
+ {
+  "id": "ac-resq",
+  "field": "ac",
+  "name": "Resonance and filters ideas",
+  "desc": "Q, bandwidth, harmonics.",
+  "chapters": [
+   125,
+   126,
+   127
+  ]
+ },
+ {
+  "id": "ac-xfmr",
+  "field": "ac",
+  "name": "Transformers",
+  "desc": "Turns ratio, voltage and current.",
+  "chapters": [
+   128
+  ]
+ },
+ {
+  "id": "ac-3ph",
+  "field": "ac",
+  "name": "Three-phase",
+  "desc": "Star and delta, √3, power.",
+  "chapters": [
+   129
+  ]
+ },
+ {
+  "id": "ac-pf",
+  "field": "ac",
+  "name": "Power factor",
+  "desc": "P, Q, S and correction.",
+  "chapters": [
+   130
+  ]
+ },
+ {
+  "id": "ac-powq",
+  "field": "ac",
+  "name": "Power and three-phase ideas",
+  "desc": "P, Q, S and polyphase.",
+  "chapters": [
+   129,
+   130
+  ]
+ },
+ {
+  "id": "ac-motor",
+  "field": "ac",
+  "name": "Motor speed and slip",
+  "desc": "n_s = 120f/p.",
+  "chapters": [
+   132
+  ]
+ },
+ {
+  "id": "ac-machq",
+  "field": "ac",
+  "name": "Transformers and motors ideas",
+  "desc": "Induction, losses, motors.",
+  "chapters": [
+   128,
+   131,
+   132
+  ]
+ },
+ {
+  "id": "ac-tline",
+  "field": "ac",
+  "name": "Transmission lines",
+  "desc": "Z₀, reflections, wavelength.",
+  "chapters": [
+   133
+  ]
+ },
+ {
+  "id": "ac-tlq",
+  "field": "ac",
+  "name": "Transmission line ideas",
+  "desc": "Matching and standing waves.",
+  "chapters": [
+   133
+  ]
+ },
+ {
+  "id": "sm-db",
+  "field": "semi",
+  "name": "Decibels",
+  "desc": "Power and voltage gain in dB.",
+  "chapters": [
+   134
+  ]
+ },
+ {
+  "id": "sm-amp",
+  "field": "semi",
+  "name": "Amplifier ideas",
+  "desc": "Gain and active devices.",
+  "chapters": [
+   134
+  ]
+ },
+ {
+  "id": "sm-ss",
+  "field": "semi",
+  "name": "Semiconductor theory",
+  "desc": "Doping, junctions, carriers.",
+  "chapters": [
+   135
+  ]
+ },
+ {
+  "id": "sm-diode",
+  "field": "semi",
+  "name": "Diode circuits",
+  "desc": "Series resistor, LED current, ripple.",
+  "chapters": [
+   136
+  ]
+ },
+ {
+  "id": "sm-zener",
+  "field": "semi",
+  "name": "Zener regulators",
+  "desc": "Series resistor and currents.",
+  "chapters": [
+   136
+  ]
+ },
+ {
+  "id": "sm-diodeq",
+  "field": "semi",
+  "name": "Diode ideas",
+  "desc": "Rectifiers, Zeners, LEDs.",
+  "chapters": [
+   136
+  ]
+ },
+ {
+  "id": "sm-bjt",
+  "field": "semi",
+  "name": "BJT calculations",
+  "desc": "β, switching, biasing.",
+  "chapters": [
+   137
+  ]
+ },
+ {
+  "id": "sm-bjtq",
+  "field": "semi",
+  "name": "Transistor ideas",
+  "desc": "BJT regions and amplifiers.",
+  "chapters": [
+   137
+  ]
+ },
+ {
+  "id": "sm-fet",
+  "field": "semi",
+  "name": "FET ideas",
+  "desc": "JFETs and MOSFETs.",
+  "chapters": [
+   138,
+   139
+  ]
+ },
+ {
+  "id": "sm-jfet",
+  "field": "semi",
+  "name": "JFET current",
+  "desc": "Shockley's equation.",
+  "chapters": [
+   138
+  ]
+ },
+ {
+  "id": "sm-thy",
+  "field": "semi",
+  "name": "Thyristor ideas",
+  "desc": "SCRs, TRIACs, DIACs.",
+  "chapters": [
+   140
+  ]
+ },
+ {
+  "id": "sm-opamp",
+  "field": "semi",
+  "name": "Op-amp gain",
+  "desc": "Inverting and non-inverting.",
+  "chapters": [
+   141
+  ]
+ },
+ {
+  "id": "sm-opq",
+  "field": "semi",
+  "name": "Op-amp ideas",
+  "desc": "Golden rules and circuits.",
+  "chapters": [
+   141
+  ]
+ },
+ {
+  "id": "sm-prac",
+  "field": "semi",
+  "name": "Practical circuit ideas",
+  "desc": "Regulators, amplifier classes, oscillators.",
+  "chapters": [
+   142
+  ]
+ },
+ {
+  "id": "sm-reg",
+  "field": "semi",
+  "name": "Regulator power",
+  "desc": "Heat in a linear regulator.",
+  "chapters": [
+   142
+  ]
+ },
+ {
+  "id": "dg-conv",
+  "field": "digital",
+  "name": "Number conversions",
+  "desc": "Binary, decimal, hex, octal.",
+  "chapters": [
+   143,
+   158
+  ]
+ },
+ {
+  "id": "dg-arith",
+  "field": "digital",
+  "name": "Binary arithmetic",
+  "desc": "Addition and two's complement.",
+  "chapters": [
+   144
+  ]
+ },
+ {
+  "id": "dg-numq",
+  "field": "digital",
+  "name": "Number system ideas",
+  "desc": "Bases, BCD, complements.",
+  "chapters": [
+   143,
+   144
+  ]
+ },
+ {
+  "id": "dg-gate",
+  "field": "digital",
+  "name": "Gate outputs",
+  "desc": "Evaluate logic gates.",
+  "chapters": [
+   145
+  ]
+ },
+ {
+  "id": "dg-expr",
+  "field": "digital",
+  "name": "Evaluate expressions",
+  "desc": "Boolean expressions with values.",
+  "chapters": [
+   149,
+   150,
+   151
+  ]
+ },
+ {
+  "id": "dg-gateq",
+  "field": "digital",
+  "name": "Gate ideas",
+  "desc": "Gate types and logic families.",
+  "chapters": [
+   145,
+   151
+  ]
+ },
+ {
+  "id": "dg-bool",
+  "field": "digital",
+  "name": "Boolean algebra",
+  "desc": "Laws and K-maps.",
+  "chapters": [
+   149,
+   150
+  ]
+ },
+ {
+  "id": "dg-ladder",
+  "field": "digital",
+  "name": "Relays and ladder logic",
+  "desc": "Contacts, seal-in, interlocks.",
+  "chapters": [
+   146,
+   147,
+   148
+  ]
+ },
+ {
+  "id": "dg-seq",
+  "field": "digital",
+  "name": "Flip-flops and counters",
+  "desc": "Latches, counters, registers.",
+  "chapters": [
+   152,
+   153,
+   154
+  ]
+ },
+ {
+  "id": "dg-count",
+  "field": "digital",
+  "name": "Counter maths",
+  "desc": "Modulus, states, frequency division.",
+  "chapters": [
+   153,
+   154
+  ]
+ },
+ {
+  "id": "dg-555",
+  "field": "digital",
+  "name": "555 timer",
+  "desc": "Astable frequency and duty.",
+  "chapters": [
+   152
+  ]
+ },
+ {
+  "id": "dg-adc",
+  "field": "digital",
+  "name": "ADC and DAC maths",
+  "desc": "Resolution, codes, sampling.",
+  "chapters": [
+   155
+  ]
+ },
+ {
+  "id": "dg-adcq",
+  "field": "digital",
+  "name": "Conversion ideas",
+  "desc": "ADC types, Nyquist, DACs.",
+  "chapters": [
+   155
+  ]
+ },
+ {
+  "id": "dg-comms",
+  "field": "digital",
+  "name": "Communication, memory and computing",
+  "desc": "Serial links, memory types, CPUs.",
+  "chapters": [
+   156,
+   157,
+   158
+  ]
+ },
+ {
+  "id": "dg-mem",
+  "field": "digital",
+  "name": "Memory size",
+  "desc": "Address lines and capacity.",
+  "chapters": [
+   157
+  ]
+ },
+ {
+  "id": "in-ma",
+  "field": "inst",
+  "name": "4–20 mA scaling",
+  "desc": "Signal ↔ process value.",
+  "chapters": [
+   159,
+   164
+  ]
+ },
+ {
+  "id": "in-psi",
+  "field": "inst",
+  "name": "3–15 psi scaling",
+  "desc": "Pneumatic signals.",
+  "chapters": [
+   159,
+   165
+  ]
+ },
+ {
+  "id": "in-intro",
+  "field": "inst",
+  "name": "Instrumentation basics",
+  "desc": "Signals, loops, tags, documents.",
+  "chapters": [
+   159,
+   160
+  ]
+ },
+ {
+  "id": "in-disc",
+  "field": "inst",
+  "name": "Discrete devices and PLCs",
+  "desc": "Switches, sensors, ladder, timers.",
+  "chapters": [
+   161,
+   162,
+   163
+  ]
+ },
+ {
+  "id": "in-ana",
+  "field": "inst",
+  "name": "Analogue and pneumatic instruments",
+  "desc": "Transmitters, I/P, calibration.",
+  "chapters": [
+   164,
+   165,
+   166
+  ]
+ },
+ {
+  "id": "in-cal",
+  "field": "inst",
+  "name": "Calibration error",
+  "desc": "Error as % of span.",
+  "chapters": [
+   166
+  ]
+ },
+ {
+  "id": "in-press",
+  "field": "inst",
+  "name": "Pressure and level",
+  "desc": "Hydrostatic head and units.",
+  "chapters": [
+   167,
+   168
+  ]
+ },
+ {
+  "id": "in-temp",
+  "field": "inst",
+  "name": "Temperature sensors",
+  "desc": "RTD resistance.",
+  "chapters": [
+   169
+  ]
+ },
+ {
+  "id": "in-flow",
+  "field": "inst",
+  "name": "Flow measurement",
+  "desc": "Square-root DP flow, K-factor.",
+  "chapters": [
+   170
+  ]
+ },
+ {
+  "id": "in-meas",
+  "field": "inst",
+  "name": "Measurement ideas",
+  "desc": "Pressure, level, temperature, flow.",
+  "chapters": [
+   167,
+   168,
+   169,
+   170
+  ]
+ },
+ {
+  "id": "in-valve",
+  "field": "inst",
+  "name": "Valve sizing",
+  "desc": "Q = Cv√(ΔP/SG).",
+  "chapters": [
+   171
+  ]
+ },
+ {
+  "id": "in-valveq",
+  "field": "inst",
+  "name": "Valves and drives",
+  "desc": "Actuators, positioners, VFDs.",
+  "chapters": [
+   171
+  ]
+ },
+ {
+  "id": "in-pid",
+  "field": "inst",
+  "name": "PID output",
+  "desc": "P, I and band calculations.",
+  "chapters": [
+   172,
+   173
+  ]
+ },
+ {
+  "id": "in-ctrl",
+  "field": "inst",
+  "name": "Control loop ideas",
+  "desc": "PID, dynamics, strategies.",
+  "chapters": [
+   172,
+   173,
+   174
+  ]
+ },
+ {
+  "id": "in-safe",
+  "field": "inst",
+  "name": "Process safety ideas",
+  "desc": "SIS, SIL, hazardous areas.",
+  "chapters": [
+   175
+  ]
+ },
+ {
+  "id": "mf-fund",
+  "field": "mfg",
+  "name": "AM processes",
+  "desc": "The seven process families and basics.",
+  "chapters": [
+   176,
+   177
+  ]
+ },
+ {
+  "id": "mf-time",
+  "field": "mfg",
+  "name": "Build time",
+  "desc": "Layers and print time estimates.",
+  "chapters": [
+   177,
+   179
+  ]
+ },
+ {
+  "id": "mf-mass",
+  "field": "mfg",
+  "name": "Material use",
+  "desc": "Part mass and cost.",
+  "chapters": [
+   178
+  ]
+ },
+ {
+  "id": "mf-mat",
+  "field": "mfg",
+  "name": "AM materials",
+  "desc": "Polymers, metals and properties.",
+  "chapters": [
+   178
+  ]
+ },
+ {
+  "id": "mf-dfam",
+  "field": "mfg",
+  "name": "Design for AM",
+  "desc": "Supports, lattices, orientation.",
+  "chapters": [
+   179
+  ]
+ },
+ {
+  "id": "mf-qual",
+  "field": "mfg",
+  "name": "Qualification and digital thread",
+  "desc": "Inspection, certification, data.",
+  "chapters": [
+   180,
+   181,
+   182
+  ]
+ },
+ {
+  "id": "mf-biz",
+  "field": "mfg",
+  "name": "AM business",
+  "desc": "Costs and when AM pays.",
+  "chapters": [
+   183
+  ]
+ },
+ {
+  "id": "mf-cost",
+  "field": "mfg",
+  "name": "Break-even",
+  "desc": "AM vs moulding cost.",
+  "chapters": [
+   183
+  ]
+ },
+ {
+  "id": "st-samp",
+  "field": "stats",
+  "name": "Sampling and data",
+  "desc": "Types of data and sampling.",
+  "chapters": [
+   184
+  ]
+ },
+ {
+  "id": "st-desc",
+  "field": "stats",
+  "name": "Mean, median, SD",
+  "desc": "Describe a small data set.",
+  "chapters": [
+   185
+  ]
+ },
+ {
+  "id": "st-descq",
+  "field": "stats",
+  "name": "Descriptive statistics ideas",
+  "desc": "Centre, spread, skew.",
+  "chapters": [
+   185
+  ]
+ },
+ {
+  "id": "st-prob",
+  "field": "stats",
+  "name": "Probability rules",
+  "desc": "And, or, complement, conditional.",
+  "chapters": [
+   186
+  ]
+ },
+ {
+  "id": "st-binom",
+  "field": "stats",
+  "name": "Binomial and Poisson",
+  "desc": "Discrete distributions.",
+  "chapters": [
+   187
+  ]
+ },
+ {
+  "id": "st-probq",
+  "field": "stats",
+  "name": "Probability ideas",
+  "desc": "Rules and distributions.",
+  "chapters": [
+   186,
+   187,
+   188
+  ]
+ },
+ {
+  "id": "st-normal",
+  "field": "stats",
+  "name": "Normal distribution",
+  "desc": "z-scores and probabilities.",
+  "chapters": [
+   188,
+   189
+  ]
+ },
+ {
+  "id": "st-ci",
+  "field": "stats",
+  "name": "Confidence intervals",
+  "desc": "Margin of error and n.",
+  "chapters": [
+   190,
+   191
+  ]
+ },
+ {
+  "id": "st-test",
+  "field": "stats",
+  "name": "Hypothesis tests",
+  "desc": "Test statistics.",
+  "chapters": [
+   192,
+   193
+  ]
+ },
+ {
+  "id": "st-reg",
+  "field": "stats",
+  "name": "Regression",
+  "desc": "Least-squares line.",
+  "chapters": [
+   195
+  ]
+ },
+ {
+  "id": "st-chi",
+  "field": "stats",
+  "name": "Chi-square",
+  "desc": "Goodness of fit statistic.",
+  "chapters": [
+   194
+  ]
+ },
+ {
+  "id": "st-infq",
+  "field": "stats",
+  "name": "Inference ideas",
+  "desc": "CLT, CIs, tests, regression.",
+  "chapters": [
+   190,
+   191,
+   192,
+   193,
+   194,
+   195,
+   196
+  ]
  }
 ]

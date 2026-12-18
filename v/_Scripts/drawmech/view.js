@@ -106,7 +106,7 @@ if (typeof dv !== "undefined") {
     if (box.length) { const x0 = Math.min(...box.map(b => b[0])), y0 = Math.min(...box.map(b => b[1])), x1 = Math.max(...box.map(b => b[0] + b[2])), y1 = Math.max(...box.map(b => b[1] + b[3])); svg.setAttribute("viewBox", `${x0 - 4} ${y0 - 4} ${x1 - x0 + 8} ${y1 - y0 + 8}`); }
     svg.querySelectorAll("g[data-mx]").forEach(g => { if (/^\{/.test(g.getAttribute("data-mx"))) g.classList.add("dm-exp"); });
     layer = document.createElementNS(NS, "g"); layer.setAttribute("class", "dm-layer");
-    layer.innerHTML = `<defs>${[["", "#f5c542"], ["-ok", "#2dd4bf"], ["-bad", "#fb7185"]].map(([k, c]) => `<marker id="dm-ah${k}" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="${c}"/></marker>`).join("")}</defs>`;
+    layer.innerHTML = `<defs>${[["", "#a99bff"], ["-ok", "#2dd4bf"], ["-bad", "#fb7185"]].map(([k, c]) => `<marker id="dm-ah${k}" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="${c}"/></marker>`).join("")}</defs>`;
     svg.appendChild(layer);
     expected = readExpected();
     tol = Math.max(16, Math.min(42, bondLength() * 0.8));

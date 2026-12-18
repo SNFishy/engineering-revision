@@ -212,7 +212,7 @@ You should spend a maximum of 20 minutes on this section. Each of the 16 questio
 ## Section B
 Answer **all** questions. Show your working: method marks are given even if the final answer is wrong (ecf).
 
-<span class="xq">17</span> **Structural Design Fundamentals: Materials, Stresses and Loads** (Chapter 14)
+<span class="xq">17</span> **Stresses, Materials and Design for Strength** (Chapter 14)
 
 <span class="xp">(a)</span> A round bar of diameter **8 mm** carries a tensile load of **114 kN**. Find the stress. <span class="xm">[2]</span>
 > [!answerlines|4]
@@ -302,7 +302,7 @@ Answer **all** questions. Show your working: method marks are given even if the 
 > [!answerlines|4]
 >
 
-<span class="xq">22</span> **Optimum Structural Design** (Chapter 19)
+<span class="xq">22</span> **Structural Design and Optimisation** (Chapter 19)
 
 <span class="xp">(a)</span> Soil: γ = 17.8 kN/m³ above the water table, γ~sat~ = 19.4 kN/m³ below. Water table at 0.5 m depth. Effective vertical stress at 3.1 m? <span class="xm">[2]</span>
 > [!answerlines|4]
@@ -320,7 +320,7 @@ Answer **all** questions. Show your working: method marks are given even if the 
 > [!answerlines|4]
 >
 
-<span class="xq">23</span> **Programming the Finite Element Method** (Chapter 20)
+<span class="xq">23</span> **Code-Based Design of Steel and Concrete** (Chapter 20)
 
 <span class="xp">(a)</span> A symmetric two-member truss apex carries a vertical load of 47 kN. Each member is inclined at 45° to the horizontal. Force in each member? <span class="xm">[2]</span>
 > [!answerlines|4]
@@ -374,7 +374,7 @@ Answer **all** questions. Show your working: method marks are given even if the 
 > [!answerlines|4]
 >
 
-<span class="xq">26</span> **Structural Design Fundamentals: Materials, Stresses and Loads** (Chapter 14)
+<span class="xq">26</span> **Stresses, Materials and Design for Strength** (Chapter 14)
 
 <span class="xp">(a)</span> A aluminium bar (E = 70 GPa) is 300 mm long and is stressed to **78 MPa**. How much does it stretch? <span class="xm">[2]</span>
 > [!answerlines|4]

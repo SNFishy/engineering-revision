@@ -1,0 +1,44 @@
+---
+cssclasses: ["oc-page", "oc-site", "oc-book"]
+chapter: 142
+page: "simple"
+field: "semi"
+tags: ["oc/ch142", "oc/simple", "oc/simple"]
+---
+
+> [!site]
+> [[00 Home|⚙ EngRev]] [[Search|Search chapters, terms, formulas…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Look Up|Look Up]] [[3D Models|3D]] [[Explore|Explore]] [[Exam Prep|Exams]] [[Progress|Progress]]
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters", "Chapters"], [null, "Chapter 142"]]})
+```
+
+> [!tabs]
+> [[142 Source Notes|Source]] **Simple** [[142 Trainers|Trainers]] [[142 Derivations|Derivs]] [[142 Flashcards|Flashcards]] [[142 Practice Questions|Questions]] [[142 Exam Paper|Paper]] [[142 Definitions|Defs]] [[142 Equations|Eqns]] [[141 Simple Notes|◀ 141]] [[143 Simple Notes|143 ▶]]
+
+# 142 · Practical Analog Semiconductor Circuits (simple)
+
+> [!lede]
+> Short notes for chapter 142: the key ideas in plain words, then the common mistakes.
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/e3d", {"ch": 142, "strip": true})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/readtrack", {"ch": 142, "page": "Simple"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/recall", {"chapter": 142})
+```
+
+> [!info] Coming soon
+> Simple notes for this chapter are being written. Read the [[142 Source Notes|source notes]] for now.
+
+> [!pagefoot]
+> [[142 Source Notes|← Source notes]] [[142 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

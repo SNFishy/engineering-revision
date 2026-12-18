@@ -453,5 +453,467 @@
 "k-pattern",
 "k-equation",
 "k-swworkflow"
+],
+"79": [
+"s-intro",
+"s-weight"
+],
+"80": [
+"s-resolve",
+"s-resultant",
+"s-vector3d"
+],
+"81": [
+"s-particle",
+"s-resolve"
+],
+"82": [
+"s-moment",
+"s-couple"
+],
+"83": [
+"s-supports",
+"s-beam"
+],
+"84": [
+"s-truss",
+"s-structs"
+],
+"85": [
+"s-centroid",
+"s-centq",
+"s-udl"
+],
+"86": [
+"s-shear",
+"s-internal",
+"s-udl"
+],
+"87": [
+"s-friction",
+"s-fricq"
+],
+"88": [
+"s-moi",
+"s-moiq"
+],
+"89": [
+"th-temp",
+"th-expand",
+"th-mcdt",
+"th-latent",
+"th-cond",
+"th-rad",
+"th-heatq"
+],
+"90": [
+"th-gas",
+"th-boyle",
+"th-vrms",
+"th-gasq"
+],
+"91": [
+"th-first",
+"th-work",
+"th-law1q"
+],
+"92": [
+"th-carnot",
+"th-entropy",
+"th-law2q"
+],
+"93": [
+"th-hydro",
+"th-flow",
+"th-fluidq"
+],
+"94": [
+"a-isa",
+"a-q",
+"a-lift",
+"a-mach",
+"a-re",
+"a-ideas"
+],
+"95": [
+"a-thrust",
+"a-prop"
+],
+"96": [
+"a-drag",
+"a-ideas",
+"a-q"
+],
+"97": [
+"a-lift",
+"a-stall",
+"a-drag",
+"a-perf"
+],
+"98": [
+"a-climb",
+"a-perf"
+],
+"99": [
+"a-range",
+"a-perf"
+],
+"100": [
+"a-takeoff",
+"a-perf"
+],
+"101": [
+"a-turn",
+"a-perf"
+],
+"102": [
+"a-wl",
+"a-perf"
+],
+"103": [
+"af-struct"
+],
+"104": [
+"af-rig"
+],
+"105": [
+"af-fabric"
+],
+"106": [
+"af-metal",
+"af-bend",
+"af-rivet"
+],
+"107": [
+"af-weld"
+],
+"108": [
+"af-wood"
+],
+"109": [
+"af-comp"
+],
+"110": [
+"af-paint"
+],
+"111": [
+"af-elec",
+"af-wire"
+],
+"112": [
+"af-instr"
+],
+"113": [
+"af-nav"
+],
+"114": [
+"af-hyd",
+"af-hydcalc"
+],
+"115": [
+"af-gear"
+],
+"116": [
+"af-fuel",
+"af-fuelcalc"
+],
+"117": [
+"af-ice"
+],
+"118": [
+"af-cabin"
+],
+"119": [
+"af-fire"
+],
+"120": [
+"ac-rms",
+"ac-basics"
+],
+"121": [
+"ac-complex"
+],
+"122": [
+"ac-react",
+"ac-imp",
+"ac-basics"
+],
+"123": [
+"ac-react",
+"ac-basics"
+],
+"124": [
+"ac-imp",
+"ac-react"
+],
+"125": [
+"ac-reson",
+"ac-resq"
+],
+"126": [
+"ac-resq",
+"ac-rms"
+],
+"127": [
+"ac-filter",
+"ac-resq"
+],
+"128": [
+"ac-xfmr",
+"ac-machq"
+],
+"129": [
+"ac-3ph",
+"ac-powq"
+],
+"130": [
+"ac-pf",
+"ac-powq"
+],
+"131": [
+"ac-rms",
+"ac-machq"
+],
+"132": [
+"ac-motor",
+"ac-machq"
+],
+"133": [
+"ac-tline",
+"ac-tlq"
+],
+"134": [
+"sm-db",
+"sm-amp"
+],
+"135": [
+"sm-ss"
+],
+"136": [
+"sm-diode",
+"sm-zener",
+"sm-diodeq"
+],
+"137": [
+"sm-bjt",
+"sm-bjtq"
+],
+"138": [
+"sm-jfet",
+"sm-fet"
+],
+"139": [
+"sm-fet"
+],
+"140": [
+"sm-thy"
+],
+"141": [
+"sm-opamp",
+"sm-opq"
+],
+"142": [
+"sm-prac",
+"sm-reg"
+],
+"143": [
+"dg-conv",
+"dg-numq"
+],
+"144": [
+"dg-arith",
+"dg-numq"
+],
+"145": [
+"dg-gate",
+"dg-gateq"
+],
+"146": [
+"dg-ladder"
+],
+"147": [
+"dg-ladder"
+],
+"148": [
+"dg-ladder"
+],
+"149": [
+"dg-expr",
+"dg-bool"
+],
+"150": [
+"dg-bool",
+"dg-expr"
+],
+"151": [
+"dg-expr",
+"dg-gateq"
+],
+"152": [
+"dg-555",
+"dg-seq"
+],
+"153": [
+"dg-seq",
+"dg-count"
+],
+"154": [
+"dg-seq",
+"dg-count"
+],
+"155": [
+"dg-adc",
+"dg-adcq"
+],
+"156": [
+"dg-comms"
+],
+"157": [
+"dg-mem",
+"dg-comms"
+],
+"158": [
+"dg-comms",
+"dg-conv"
+],
+"159": [
+"in-ma",
+"in-psi",
+"in-intro"
+],
+"160": [
+"in-intro"
+],
+"161": [
+"in-disc"
+],
+"162": [
+"in-disc"
+],
+"163": [
+"in-disc"
+],
+"164": [
+"in-ana",
+"in-ma"
+],
+"165": [
+"in-ana",
+"in-psi"
+],
+"166": [
+"in-cal",
+"in-ana"
+],
+"167": [
+"in-press",
+"in-meas"
+],
+"168": [
+"in-press",
+"in-meas"
+],
+"169": [
+"in-temp",
+"in-meas"
+],
+"170": [
+"in-flow",
+"in-meas"
+],
+"171": [
+"in-valve",
+"in-valveq"
+],
+"172": [
+"in-pid",
+"in-ctrl"
+],
+"173": [
+"in-pid",
+"in-ctrl"
+],
+"174": [
+"in-ctrl"
+],
+"175": [
+"in-safe"
+],
+"176": [
+"mf-fund"
+],
+"177": [
+"mf-fund",
+"mf-time"
+],
+"178": [
+"mf-mat",
+"mf-mass"
+],
+"179": [
+"mf-dfam",
+"mf-time"
+],
+"180": [
+"mf-qual"
+],
+"181": [
+"mf-qual"
+],
+"182": [
+"mf-qual"
+],
+"183": [
+"mf-biz",
+"mf-cost"
+],
+"184": [
+"st-samp"
+],
+"185": [
+"st-desc",
+"st-descq"
+],
+"186": [
+"st-prob",
+"st-probq"
+],
+"187": [
+"st-binom",
+"st-probq"
+],
+"188": [
+"st-probq",
+"st-normal"
+],
+"189": [
+"st-normal"
+],
+"190": [
+"st-ci",
+"st-infq"
+],
+"191": [
+"st-ci",
+"st-infq"
+],
+"192": [
+"st-test",
+"st-infq"
+],
+"193": [
+"st-test",
+"st-infq"
+],
+"194": [
+"st-chi",
+"st-infq"
+],
+"195": [
+"st-reg",
+"st-infq"
+],
+"196": [
+"st-infq"
 ]
 }

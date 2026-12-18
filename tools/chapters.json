@@ -29,6 +29,72 @@
    "field": "cad",
    "verbatim": true,
    "cite": "S. Moon, *Introduction to Computer-Aided Design Using SOLIDWORKS* (NJIT Open Textbook). CC BY-NC-SA 4.0."
+  },
+  "stat": {
+   "pdf": "/tmp/books2/statics_open_interactive.pdf",
+   "field": "statics",
+   "verbatim": true,
+   "cite": "D. Baker and W. Haynes, *Engineering Statics: Open and Interactive*. CC BY-NC-SA 4.0."
+  },
+  "up2": {
+   "pdf": "/tmp/books2/university_physics_v2_openstax.pdf",
+   "field": "thermo",
+   "verbatim": true,
+   "cite": "OpenStax, *University Physics Volume 2* (Ling, Sanny and Moebs). CC BY 4.0. Access for free at openstax.org."
+  },
+  "up1": {
+   "pdf": "/tmp/books2/university_physics_v1_openstax.pdf",
+   "field": "thermo",
+   "verbatim": true,
+   "cite": "OpenStax, *University Physics Volume 1* (Ling, Sanny and Moebs). CC BY 4.0. Access for free at openstax.org."
+  },
+  "aap": {
+   "pdf": "/tmp/books2/aero_performance_marchman.pdf",
+   "field": "aero",
+   "verbatim": true,
+   "cite": "J. F. Marchman III, *Aerodynamics and Aircraft Performance*, 3rd ed. (Virginia Tech Publishing). CC BY 4.0."
+  },
+  "amt": {
+   "pdf": "/tmp/books2/faa_amt_handbook_8083-31B.pdf",
+   "field": "airframe",
+   "verbatim": true,
+   "cite": "FAA, *Aviation Maintenance Technician Handbook: Airframe* (FAA-H-8083-31B). U.S. Government work, public domain."
+  },
+  "lac": {
+   "pdf": "/tmp/books2/kuphaldt_ac.pdf",
+   "field": "ac",
+   "verbatim": true,
+   "cite": "T. R. Kuphaldt, *Lessons in Electric Circuits*, Volume II (AC). CC BY 1.0."
+  },
+  "lsemi": {
+   "pdf": "/tmp/books2/kuphaldt_semi.pdf",
+   "field": "semi",
+   "verbatim": true,
+   "cite": "T. R. Kuphaldt, *Lessons in Electric Circuits*, Volume III (Semiconductors). CC BY 1.0."
+  },
+  "ldig": {
+   "pdf": "/tmp/books2/kuphaldt_digital.pdf",
+   "field": "digital",
+   "verbatim": true,
+   "cite": "T. R. Kuphaldt, *Lessons in Electric Circuits*, Volume IV (Digital). CC BY 1.0."
+  },
+  "inst": {
+   "pdf": "/tmp/books2/kuphaldt_instrumentation.pdf",
+   "field": "inst",
+   "verbatim": true,
+   "cite": "T. R. Kuphaldt, *Lessons in Industrial Instrumentation*. CC BY 4.0."
+  },
+  "am": {
+   "pdf": "/tmp/books2/additive_manufacturing_openstax.pdf",
+   "field": "mfg",
+   "verbatim": true,
+   "cite": "OpenStax, *Additive Manufacturing Essentials*. CC BY 4.0. Access for free at openstax.org."
+  },
+  "stats": {
+   "pdf": "/tmp/books2/statistics_openstax.pdf",
+   "field": "stats",
+   "verbatim": true,
+   "cite": "OpenStax, *Introductory Statistics 2e* (Illowsky and Dean). CC BY 4.0. Access for free at openstax.org."
   }
  },
  "chapters": [
@@ -166,11 +232,11 @@
    "n": 14,
    "book": "rajan",
    "field": "civil",
-   "title": "Structural Design Fundamentals: Materials, Stresses and Loads",
-   "short": "Structural Design Fundamentals: Materials, Stresses and Loads",
+   "title": "Stresses, Materials and Design for Strength",
+   "short": "Stresses, Materials and Design for Strength",
    "start": 134,
    "end": 240,
-   "folder": "01 Chapters/14 Structural Design Fundamentals Materials, Stresses and Loads"
+   "folder": "01 Chapters/14 Stresses, Materials and Design for Strength"
   },
   {
    "n": 15,
@@ -216,21 +282,21 @@
    "n": 19,
    "book": "rajan",
    "field": "civil",
-   "title": "Optimum Structural Design",
-   "short": "Optimum Structural Design",
+   "title": "Structural Design and Optimisation",
+   "short": "Structural Design and Optimisation",
    "start": 547,
    "end": 620,
-   "folder": "01 Chapters/19 Optimum Structural Design"
+   "folder": "01 Chapters/19 Structural Design and Optimisation"
   },
   {
    "n": 20,
    "book": "rajan",
    "field": "civil",
-   "title": "Programming the Finite Element Method",
-   "short": "Programming the Finite Element Method",
+   "title": "Code-Based Design of Steel and Concrete",
+   "short": "Code-Based Design of Steel and Concrete",
    "start": 621,
    "end": 672,
-   "folder": "01 Chapters/20 Programming the Finite Element Method"
+   "folder": "01 Chapters/20 Code-Based Design of Steel and Concrete"
   },
   {
    "n": 21,
@@ -811,6 +877,1186 @@
    "start": 932,
    "end": 966,
    "folder": "01 Chapters/78 Clutch Diaphragm Plate"
+  },
+  {
+   "n": 79,
+   "book": "stat",
+   "field": "statics",
+   "title": "Introduction to Statics",
+   "short": "Introduction to Statics",
+   "start": 13,
+   "end": 29,
+   "folder": "01 Chapters/79 Introduction to Statics"
+  },
+  {
+   "n": 80,
+   "book": "stat",
+   "field": "statics",
+   "title": "Forces and Other Vectors",
+   "short": "Forces and Other Vectors",
+   "start": 30,
+   "end": 81,
+   "folder": "01 Chapters/80 Forces and Other Vectors"
+  },
+  {
+   "n": 81,
+   "book": "stat",
+   "field": "statics",
+   "title": "Equilibrium of Particles",
+   "short": "Equilibrium of Particles",
+   "start": 82,
+   "end": 123,
+   "folder": "01 Chapters/81 Equilibrium of Particles"
+  },
+  {
+   "n": 82,
+   "book": "stat",
+   "field": "statics",
+   "title": "Moments and Static Equivalence",
+   "short": "Moments and Static Equivalence",
+   "start": 124,
+   "end": 172,
+   "folder": "01 Chapters/82 Moments and Static Equivalence"
+  },
+  {
+   "n": 83,
+   "book": "stat",
+   "field": "statics",
+   "title": "Rigid Body Equilibrium",
+   "short": "Rigid Body Equilibrium",
+   "start": 173,
+   "end": 198,
+   "folder": "01 Chapters/83 Rigid Body Equilibrium"
+  },
+  {
+   "n": 84,
+   "book": "stat",
+   "field": "statics",
+   "title": "Equilibrium of Structures",
+   "short": "Equilibrium of Structures",
+   "start": 199,
+   "end": 231,
+   "folder": "01 Chapters/84 Equilibrium of Structures"
+  },
+  {
+   "n": 85,
+   "book": "stat",
+   "field": "statics",
+   "title": "Centroids and Centers of Gravity",
+   "short": "Centroids and Centers of Gravity",
+   "start": 232,
+   "end": 291,
+   "folder": "01 Chapters/85 Centroids and Centers of Gravity"
+  },
+  {
+   "n": 86,
+   "book": "stat",
+   "field": "statics",
+   "title": "Internal Forces",
+   "short": "Internal Forces",
+   "start": 292,
+   "end": 330,
+   "folder": "01 Chapters/86 Internal Forces"
+  },
+  {
+   "n": 87,
+   "book": "stat",
+   "field": "statics",
+   "title": "Friction",
+   "short": "Friction",
+   "start": 331,
+   "end": 369,
+   "folder": "01 Chapters/87 Friction"
+  },
+  {
+   "n": 88,
+   "book": "stat",
+   "field": "statics",
+   "title": "Moments of Inertia",
+   "short": "Moments of Inertia",
+   "start": 370,
+   "end": 417,
+   "folder": "01 Chapters/88 Moments of Inertia"
+  },
+  {
+   "n": 89,
+   "book": "up2",
+   "field": "thermo",
+   "title": "Temperature and Heat",
+   "short": "Temperature and Heat",
+   "start": 17,
+   "end": 74,
+   "folder": "01 Chapters/89 Temperature and Heat"
+  },
+  {
+   "n": 90,
+   "book": "up2",
+   "field": "thermo",
+   "title": "The Kinetic Theory of Gases",
+   "short": "The Kinetic Theory of Gases",
+   "start": 75,
+   "end": 114,
+   "folder": "01 Chapters/90 The Kinetic Theory of Gases"
+  },
+  {
+   "n": 91,
+   "book": "up2",
+   "field": "thermo",
+   "title": "The First Law of Thermodynamics",
+   "short": "The First Law of Thermodynamics",
+   "start": 115,
+   "end": 146,
+   "folder": "01 Chapters/91 The First Law of Thermodynamics"
+  },
+  {
+   "n": 92,
+   "book": "up2",
+   "field": "thermo",
+   "title": "The Second Law of Thermodynamics",
+   "short": "The Second Law of Thermodynamics",
+   "start": 147,
+   "end": 180,
+   "folder": "01 Chapters/92 The Second Law of Thermodynamics"
+  },
+  {
+   "n": 93,
+   "book": "up1",
+   "field": "thermo",
+   "title": "Fluid Mechanics",
+   "short": "Fluid Mechanics",
+   "start": 665,
+   "end": 720,
+   "folder": "01 Chapters/93 Fluid Mechanics"
+  },
+  {
+   "n": 94,
+   "book": "aap",
+   "field": "aero",
+   "title": "Introduction to Aerodynamics",
+   "short": "Introduction to Aerodynamics",
+   "start": 20,
+   "end": 73,
+   "folder": "01 Chapters/94 Introduction to Aerodynamics"
+  },
+  {
+   "n": 95,
+   "book": "aap",
+   "field": "aero",
+   "title": "Propulsion",
+   "short": "Propulsion",
+   "start": 74,
+   "end": 93,
+   "folder": "01 Chapters/95 Propulsion"
+  },
+  {
+   "n": 96,
+   "book": "aap",
+   "field": "aero",
+   "title": "Additional Aerodynamics Tools",
+   "short": "Additional Aerodynamics Tools",
+   "start": 94,
+   "end": 116,
+   "folder": "01 Chapters/96 Additional Aerodynamics Tools"
+  },
+  {
+   "n": 97,
+   "book": "aap",
+   "field": "aero",
+   "title": "Performance in Straight and Level Flight",
+   "short": "Performance in Straight and Level Flight",
+   "start": 117,
+   "end": 149,
+   "folder": "01 Chapters/97 Performance in Straight and Level Flight"
+  },
+  {
+   "n": 98,
+   "book": "aap",
+   "field": "aero",
+   "title": "Altitude Change: Climb and Glide",
+   "short": "Altitude Change: Climb and Glide",
+   "start": 150,
+   "end": 171,
+   "folder": "01 Chapters/98 Altitude Change Climb and Glide"
+  },
+  {
+   "n": 99,
+   "book": "aap",
+   "field": "aero",
+   "title": "Range and Endurance",
+   "short": "Range and Endurance",
+   "start": 172,
+   "end": 188,
+   "folder": "01 Chapters/99 Range and Endurance"
+  },
+  {
+   "n": 100,
+   "book": "aap",
+   "field": "aero",
+   "title": "Accelerated Performance: Takeoff and Landing",
+   "short": "Accelerated Performance: Takeoff and Landing",
+   "start": 189,
+   "end": 208,
+   "folder": "01 Chapters/100 Accelerated Performance Takeoff and Landing"
+  },
+  {
+   "n": 101,
+   "book": "aap",
+   "field": "aero",
+   "title": "Accelerated Performance: Turns",
+   "short": "Accelerated Performance: Turns",
+   "start": 209,
+   "end": 227,
+   "folder": "01 Chapters/101 Accelerated Performance Turns"
+  },
+  {
+   "n": 102,
+   "book": "aap",
+   "field": "aero",
+   "title": "The Role of Performance in Aircraft Design: Constraint Analysis",
+   "short": "The Role of Performance in Aircraft Design: Constraint Analysis",
+   "start": 228,
+   "end": 240,
+   "folder": "01 Chapters/102 The Role of Performance in Aircraft Design Constraint Analysis"
+  },
+  {
+   "n": 103,
+   "book": "amt",
+   "field": "airframe",
+   "title": "Aircraft Structures",
+   "short": "Aircraft Structures",
+   "start": 27,
+   "end": 71,
+   "folder": "01 Chapters/103 Aircraft Structures"
+  },
+  {
+   "n": 104,
+   "book": "amt",
+   "field": "airframe",
+   "title": "Aerodynamics, Aircraft Assembly, and Rigging",
+   "short": "Aerodynamics, Aircraft Assembly, and Rigging",
+   "start": 72,
+   "end": 138,
+   "folder": "01 Chapters/104 Aerodynamics, Aircraft Assembly, and Rigging"
+  },
+  {
+   "n": 105,
+   "book": "amt",
+   "field": "airframe",
+   "title": "Aircraft Fabric Covering",
+   "short": "Aircraft Fabric Covering",
+   "start": 139,
+   "end": 162,
+   "folder": "01 Chapters/105 Aircraft Fabric Covering"
+  },
+  {
+   "n": 106,
+   "book": "amt",
+   "field": "airframe",
+   "title": "Aircraft Metal Structural Repair",
+   "short": "Aircraft Metal Structural Repair",
+   "start": 163,
+   "end": 276,
+   "folder": "01 Chapters/106 Aircraft Metal Structural Repair"
+  },
+  {
+   "n": 107,
+   "book": "amt",
+   "field": "airframe",
+   "title": "Aircraft Welding",
+   "short": "Aircraft Welding",
+   "start": 277,
+   "end": 311,
+   "folder": "01 Chapters/107 Aircraft Welding"
+  },
+  {
+   "n": 108,
+   "book": "amt",
+   "field": "airframe",
+   "title": "Aircraft Wood and Structural Repair",
+   "short": "Aircraft Wood and Structural Repair",
+   "start": 312,
+   "end": 337,
+   "folder": "01 Chapters/108 Aircraft Wood and Structural Repair"
+  },
+  {
+   "n": 109,
+   "book": "amt",
+   "field": "airframe",
+   "title": "Advanced Composite Materials",
+   "short": "Advanced Composite Materials",
+   "start": 338,
+   "end": 395,
+   "folder": "01 Chapters/109 Advanced Composite Materials"
+  },
+  {
+   "n": 110,
+   "book": "amt",
+   "field": "airframe",
+   "title": "Aircraft Painting and Finishing",
+   "short": "Aircraft Painting and Finishing",
+   "start": 396,
+   "end": 416,
+   "folder": "01 Chapters/110 Aircraft Painting and Finishing"
+  },
+  {
+   "n": 111,
+   "book": "amt",
+   "field": "airframe",
+   "title": "Aircraft Electrical System",
+   "short": "Aircraft Electrical System",
+   "start": 417,
+   "end": 519,
+   "folder": "01 Chapters/111 Aircraft Electrical System"
+  },
+  {
+   "n": 112,
+   "book": "amt",
+   "field": "airframe",
+   "title": "Aircraft Instrument Systems",
+   "short": "Aircraft Instrument Systems",
+   "start": 520,
+   "end": 603,
+   "folder": "01 Chapters/112 Aircraft Instrument Systems"
+  },
+  {
+   "n": 113,
+   "book": "amt",
+   "field": "airframe",
+   "title": "Communication and Navigation",
+   "short": "Communication and Navigation",
+   "start": 604,
+   "end": 679,
+   "folder": "01 Chapters/113 Communication and Navigation"
+  },
+  {
+   "n": 114,
+   "book": "amt",
+   "field": "airframe",
+   "title": "Hydraulic and Pneumatic Power Systems",
+   "short": "Hydraulic and Pneumatic Power Systems",
+   "start": 680,
+   "end": 731,
+   "folder": "01 Chapters/114 Hydraulic and Pneumatic Power Systems"
+  },
+  {
+   "n": 115,
+   "book": "amt",
+   "field": "airframe",
+   "title": "Aircraft Landing Gear Systems",
+   "short": "Aircraft Landing Gear Systems",
+   "start": 732,
+   "end": 823,
+   "folder": "01 Chapters/115 Aircraft Landing Gear Systems"
+  },
+  {
+   "n": 116,
+   "book": "amt",
+   "field": "airframe",
+   "title": "Aircraft Fuel Systems",
+   "short": "Aircraft Fuel Systems",
+   "start": 824,
+   "end": 880,
+   "folder": "01 Chapters/116 Aircraft Fuel Systems"
+  },
+  {
+   "n": 117,
+   "book": "amt",
+   "field": "airframe",
+   "title": "Ice and Rain Protection",
+   "short": "Ice and Rain Protection",
+   "start": 881,
+   "end": 911,
+   "folder": "01 Chapters/117 Ice and Rain Protection"
+  },
+  {
+   "n": 118,
+   "book": "amt",
+   "field": "airframe",
+   "title": "Cabin Environmental Control Systems",
+   "short": "Cabin Environmental Control Systems",
+   "start": 912,
+   "end": 972,
+   "folder": "01 Chapters/118 Cabin Environmental Control Systems"
+  },
+  {
+   "n": 119,
+   "book": "amt",
+   "field": "airframe",
+   "title": "Fire Protection Systems",
+   "short": "Fire Protection Systems",
+   "start": 973,
+   "end": 1052,
+   "folder": "01 Chapters/119 Fire Protection Systems"
+  },
+  {
+   "n": 120,
+   "book": "lac",
+   "field": "ac",
+   "title": "Basic AC Theory",
+   "short": "Basic AC Theory",
+   "start": 10,
+   "end": 35,
+   "folder": "01 Chapters/120 Basic AC Theory"
+  },
+  {
+   "n": 121,
+   "book": "lac",
+   "field": "ac",
+   "title": "Complex Numbers",
+   "short": "Complex Numbers",
+   "start": 36,
+   "end": 65,
+   "folder": "01 Chapters/121 Complex Numbers"
+  },
+  {
+   "n": 122,
+   "book": "lac",
+   "field": "ac",
+   "title": "Reactance and Impedance - Inductive",
+   "short": "Reactance and Impedance - Inductive",
+   "start": 66,
+   "end": 89,
+   "folder": "01 Chapters/122 Reactance and Impedance - Inductive"
+  },
+  {
+   "n": 123,
+   "book": "lac",
+   "field": "ac",
+   "title": "Reactance and Impedance - Capacitive",
+   "short": "Reactance and Impedance - Capacitive",
+   "start": 90,
+   "end": 107,
+   "folder": "01 Chapters/123 Reactance and Impedance - Capacitive"
+  },
+  {
+   "n": 124,
+   "book": "lac",
+   "field": "ac",
+   "title": "Reactance and Impedance - R, L, and C",
+   "short": "Reactance and Impedance - R, L, and C",
+   "start": 108,
+   "end": 129,
+   "folder": "01 Chapters/124 Reactance and Impedance - R, L, and C"
+  },
+  {
+   "n": 125,
+   "book": "lac",
+   "field": "ac",
+   "title": "Resonance",
+   "short": "Resonance",
+   "start": 130,
+   "end": 161,
+   "folder": "01 Chapters/125 Resonance"
+  },
+  {
+   "n": 126,
+   "book": "lac",
+   "field": "ac",
+   "title": "Mixed-frequency AC Signals",
+   "short": "Mixed-frequency AC Signals",
+   "start": 162,
+   "end": 199,
+   "folder": "01 Chapters/126 Mixed-frequency AC Signals"
+  },
+  {
+   "n": 127,
+   "book": "lac",
+   "field": "ac",
+   "title": "Filters",
+   "short": "Filters",
+   "start": 200,
+   "end": 227,
+   "folder": "01 Chapters/127 Filters"
+  },
+  {
+   "n": 128,
+   "book": "lac",
+   "field": "ac",
+   "title": "Transformers",
+   "short": "Transformers",
+   "start": 228,
+   "end": 297,
+   "folder": "01 Chapters/128 Transformers"
+  },
+  {
+   "n": 129,
+   "book": "lac",
+   "field": "ac",
+   "title": "Polyphase AC Circuits",
+   "short": "Polyphase AC Circuits",
+   "start": 298,
+   "end": 361,
+   "folder": "01 Chapters/129 Polyphase AC Circuits"
+  },
+  {
+   "n": 130,
+   "book": "lac",
+   "field": "ac",
+   "title": "Power Factor",
+   "short": "Power Factor",
+   "start": 362,
+   "end": 381,
+   "folder": "01 Chapters/130 Power Factor"
+  },
+  {
+   "n": 131,
+   "book": "lac",
+   "field": "ac",
+   "title": "AC Metering Circuits",
+   "short": "AC Metering Circuits",
+   "start": 382,
+   "end": 421,
+   "folder": "01 Chapters/131 AC Metering Circuits"
+  },
+  {
+   "n": 132,
+   "book": "lac",
+   "field": "ac",
+   "title": "AC Motors",
+   "short": "AC Motors",
+   "start": 422,
+   "end": 497,
+   "folder": "01 Chapters/132 AC Motors"
+  },
+  {
+   "n": 133,
+   "book": "lac",
+   "field": "ac",
+   "title": "Transmission Lines",
+   "short": "Transmission Lines",
+   "start": 498,
+   "end": 549,
+   "folder": "01 Chapters/133 Transmission Lines"
+  },
+  {
+   "n": 134,
+   "book": "lsemi",
+   "field": "semi",
+   "title": "Amplifiers and Active Devices",
+   "short": "Amplifiers and Active Devices",
+   "start": 10,
+   "end": 35,
+   "folder": "01 Chapters/134 Amplifiers and Active Devices"
+  },
+  {
+   "n": 135,
+   "book": "lsemi",
+   "field": "semi",
+   "title": "Solid-state Device Theory",
+   "short": "Solid-state Device Theory",
+   "start": 36,
+   "end": 105,
+   "folder": "01 Chapters/135 Solid-state Device Theory"
+  },
+  {
+   "n": 136,
+   "book": "lsemi",
+   "field": "semi",
+   "title": "Diodes and Rectifiers",
+   "short": "Diodes and Rectifiers",
+   "start": 106,
+   "end": 181,
+   "folder": "01 Chapters/136 Diodes and Rectifiers"
+  },
+  {
+   "n": 137,
+   "book": "lsemi",
+   "field": "semi",
+   "title": "Bipolar Junction Transistors",
+   "short": "Bipolar Junction Transistors",
+   "start": 182,
+   "end": 287,
+   "folder": "01 Chapters/137 Bipolar Junction Transistors"
+  },
+  {
+   "n": 138,
+   "book": "lsemi",
+   "field": "semi",
+   "title": "Junction Field-effect Transistors",
+   "short": "Junction Field-effect Transistors",
+   "start": 288,
+   "end": 307,
+   "folder": "01 Chapters/138 Junction Field-effect Transistors"
+  },
+  {
+   "n": 139,
+   "book": "lsemi",
+   "field": "semi",
+   "title": "Insulated-gate Field-effect Transistors",
+   "short": "Insulated-gate Field-effect Transistors",
+   "start": 308,
+   "end": 323,
+   "folder": "01 Chapters/139 Insulated-gate Field-effect Transistors"
+  },
+  {
+   "n": 140,
+   "book": "lsemi",
+   "field": "semi",
+   "title": "Thyristors",
+   "short": "Thyristors",
+   "start": 324,
+   "end": 361,
+   "folder": "01 Chapters/140 Thyristors"
+  },
+  {
+   "n": 141,
+   "book": "lsemi",
+   "field": "semi",
+   "title": "Operational Amplifiers",
+   "short": "Operational Amplifiers",
+   "start": 362,
+   "end": 421,
+   "folder": "01 Chapters/141 Operational Amplifiers"
+  },
+  {
+   "n": 142,
+   "book": "lsemi",
+   "field": "semi",
+   "title": "Practical Analog Semiconductor Circuits",
+   "short": "Practical Analog Semiconductor Circuits",
+   "start": 422,
+   "end": 477,
+   "folder": "01 Chapters/142 Practical Analog Semiconductor Circuits"
+  },
+  {
+   "n": 143,
+   "book": "ldig",
+   "field": "digital",
+   "title": "Numeration Systems",
+   "short": "Numeration Systems",
+   "start": 10,
+   "end": 27,
+   "folder": "01 Chapters/143 Numeration Systems"
+  },
+  {
+   "n": 144,
+   "book": "ldig",
+   "field": "digital",
+   "title": "Binary Arithmetic",
+   "short": "Binary Arithmetic",
+   "start": 28,
+   "end": 37,
+   "folder": "01 Chapters/144 Binary Arithmetic"
+  },
+  {
+   "n": 145,
+   "book": "ldig",
+   "field": "digital",
+   "title": "Logic Gates",
+   "short": "Logic Gates",
+   "start": 38,
+   "end": 111,
+   "folder": "01 Chapters/145 Logic Gates"
+  },
+  {
+   "n": 146,
+   "book": "ldig",
+   "field": "digital",
+   "title": "Switches",
+   "short": "Switches",
+   "start": 112,
+   "end": 127,
+   "folder": "01 Chapters/146 Switches"
+  },
+  {
+   "n": 147,
+   "book": "ldig",
+   "field": "digital",
+   "title": "Electromechanical Relays",
+   "short": "Electromechanical Relays",
+   "start": 128,
+   "end": 143,
+   "folder": "01 Chapters/147 Electromechanical Relays"
+  },
+  {
+   "n": 148,
+   "book": "ldig",
+   "field": "digital",
+   "title": "Ladder Logic",
+   "short": "Ladder Logic",
+   "start": 144,
+   "end": 181,
+   "folder": "01 Chapters/148 Ladder Logic"
+  },
+  {
+   "n": 149,
+   "book": "ldig",
+   "field": "digital",
+   "title": "Boolean Algebra",
+   "short": "Boolean Algebra",
+   "start": 182,
+   "end": 227,
+   "folder": "01 Chapters/149 Boolean Algebra"
+  },
+  {
+   "n": 150,
+   "book": "ldig",
+   "field": "digital",
+   "title": "Karnaugh Mapping",
+   "short": "Karnaugh Mapping",
+   "start": 228,
+   "end": 281,
+   "folder": "01 Chapters/150 Karnaugh Mapping"
+  },
+  {
+   "n": 151,
+   "book": "ldig",
+   "field": "digital",
+   "title": "Combinational Logic Functions",
+   "short": "Combinational Logic Functions",
+   "start": 282,
+   "end": 307,
+   "folder": "01 Chapters/151 Combinational Logic Functions"
+  },
+  {
+   "n": 152,
+   "book": "ldig",
+   "field": "digital",
+   "title": "Multivibrators",
+   "short": "Multivibrators",
+   "start": 308,
+   "end": 331,
+   "folder": "01 Chapters/152 Multivibrators"
+  },
+  {
+   "n": 153,
+   "book": "ldig",
+   "field": "digital",
+   "title": "Sequential Circuits",
+   "short": "Sequential Circuits",
+   "start": 332,
+   "end": 355,
+   "folder": "01 Chapters/153 Sequential Circuits"
+  },
+  {
+   "n": 154,
+   "book": "ldig",
+   "field": "digital",
+   "title": "Shift Registers",
+   "short": "Shift Registers",
+   "start": 356,
+   "end": 413,
+   "folder": "01 Chapters/154 Shift Registers"
+  },
+  {
+   "n": 155,
+   "book": "ldig",
+   "field": "digital",
+   "title": "Digital-analog Conversion",
+   "short": "Digital-analog Conversion",
+   "start": 414,
+   "end": 439,
+   "folder": "01 Chapters/155 Digital-analog Conversion"
+  },
+  {
+   "n": 156,
+   "book": "ldig",
+   "field": "digital",
+   "title": "Digital Communication",
+   "short": "Digital Communication",
+   "start": 440,
+   "end": 461,
+   "folder": "01 Chapters/156 Digital Communication"
+  },
+  {
+   "n": 157,
+   "book": "ldig",
+   "field": "digital",
+   "title": "Digital Storage (Memory)",
+   "short": "Digital Storage (Memory)",
+   "start": 462,
+   "end": 477,
+   "folder": "01 Chapters/157 Digital Storage (Memory)"
+  },
+  {
+   "n": 158,
+   "book": "ldig",
+   "field": "digital",
+   "title": "Principles of Digital Computing",
+   "short": "Principles of Digital Computing",
+   "start": 478,
+   "end": 493,
+   "folder": "01 Chapters/158 Principles of Digital Computing"
+  },
+  {
+   "n": 159,
+   "book": "inst",
+   "field": "inst",
+   "title": "Introduction to Industrial Instrumentation",
+   "short": "Introduction to Industrial Instrumentation",
+   "start": 524,
+   "end": 557,
+   "folder": "01 Chapters/159 Introduction to Industrial Instrumentation"
+  },
+  {
+   "n": 160,
+   "book": "inst",
+   "field": "inst",
+   "title": "Instrumentation Documents",
+   "short": "Instrumentation Documents",
+   "start": 558,
+   "end": 589,
+   "folder": "01 Chapters/160 Instrumentation Documents"
+  },
+  {
+   "n": 161,
+   "book": "inst",
+   "field": "inst",
+   "title": "Discrete Process Measurement",
+   "short": "Discrete Process Measurement",
+   "start": 682,
+   "end": 717,
+   "folder": "01 Chapters/161 Discrete Process Measurement"
+  },
+  {
+   "n": 162,
+   "book": "inst",
+   "field": "inst",
+   "title": "Relay Control Systems",
+   "short": "Relay Control Systems",
+   "start": 776,
+   "end": 793,
+   "folder": "01 Chapters/162 Relay Control Systems"
+  },
+  {
+   "n": 163,
+   "book": "inst",
+   "field": "inst",
+   "title": "Programmable Logic Controllers (PLCs)",
+   "short": "Programmable Logic Controllers (PLCs)",
+   "start": 794,
+   "end": 889,
+   "folder": "01 Chapters/163 Programmable Logic Controllers (PLCs)"
+  },
+  {
+   "n": 164,
+   "book": "inst",
+   "field": "inst",
+   "title": "Analog Electronic Instrumentation",
+   "short": "Analog Electronic Instrumentation",
+   "start": 890,
+   "end": 943,
+   "folder": "01 Chapters/164 Analog Electronic Instrumentation"
+  },
+  {
+   "n": 165,
+   "book": "inst",
+   "field": "inst",
+   "title": "Pneumatic Instrumentation",
+   "short": "Pneumatic Instrumentation",
+   "start": 944,
+   "end": 1001,
+   "folder": "01 Chapters/165 Pneumatic Instrumentation"
+  },
+  {
+   "n": 166,
+   "book": "inst",
+   "field": "inst",
+   "title": "Instrument Calibration",
+   "short": "Instrument Calibration",
+   "start": 1282,
+   "end": 1337,
+   "folder": "01 Chapters/166 Instrument Calibration"
+  },
+  {
+   "n": 167,
+   "book": "inst",
+   "field": "inst",
+   "title": "Continuous Pressure Measurement",
+   "short": "Continuous Pressure Measurement",
+   "start": 1338,
+   "end": 1433,
+   "folder": "01 Chapters/167 Continuous Pressure Measurement"
+  },
+  {
+   "n": 168,
+   "book": "inst",
+   "field": "inst",
+   "title": "Continuous Level Measurement",
+   "short": "Continuous Level Measurement",
+   "start": 1434,
+   "end": 1539,
+   "folder": "01 Chapters/168 Continuous Level Measurement"
+  },
+  {
+   "n": 169,
+   "book": "inst",
+   "field": "inst",
+   "title": "Continuous Temperature Measurement",
+   "short": "Continuous Temperature Measurement",
+   "start": 1540,
+   "end": 1611,
+   "folder": "01 Chapters/169 Continuous Temperature Measurement"
+  },
+  {
+   "n": 170,
+   "book": "inst",
+   "field": "inst",
+   "title": "Continuous Fluid Flow Measurement",
+   "short": "Continuous Fluid Flow Measurement",
+   "start": 1612,
+   "end": 1779,
+   "folder": "01 Chapters/170 Continuous Fluid Flow Measurement"
+  },
+  {
+   "n": 171,
+   "book": "inst",
+   "field": "inst",
+   "title": "Control Valves",
+   "short": "Control Valves",
+   "start": 2110,
+   "end": 2265,
+   "folder": "01 Chapters/171 Control Valves"
+  },
+  {
+   "n": 172,
+   "book": "inst",
+   "field": "inst",
+   "title": "Closed-loop Control",
+   "short": "Closed-loop Control",
+   "start": 2296,
+   "end": 2437,
+   "folder": "01 Chapters/172 Closed-loop Control"
+  },
+  {
+   "n": 173,
+   "book": "inst",
+   "field": "inst",
+   "title": "Process Dynamics and PID Controller Tuning",
+   "short": "Process Dynamics and PID Controller Tuning",
+   "start": 2438,
+   "end": 2529,
+   "folder": "01 Chapters/173 Process Dynamics and PID Controller Tuning"
+  },
+  {
+   "n": 174,
+   "book": "inst",
+   "field": "inst",
+   "title": "Basic Process Control Strategies",
+   "short": "Basic Process Control Strategies",
+   "start": 2530,
+   "end": 2627,
+   "folder": "01 Chapters/174 Basic Process Control Strategies"
+  },
+  {
+   "n": 175,
+   "book": "inst",
+   "field": "inst",
+   "title": "Process Safety and Instrumentation",
+   "short": "Process Safety and Instrumentation",
+   "start": 2628,
+   "end": 2737,
+   "folder": "01 Chapters/175 Process Safety and Instrumentation"
+  },
+  {
+   "n": 176,
+   "book": "am",
+   "field": "mfg",
+   "title": "Fundamentals of Additive Manufacturing",
+   "short": "Fundamentals of Additive Manufacturing",
+   "start": 11,
+   "end": 24,
+   "folder": "01 Chapters/176 Fundamentals of Additive Manufacturing"
+  },
+  {
+   "n": 177,
+   "book": "am",
+   "field": "mfg",
+   "title": "Core AM Technologies and Supporting Processes",
+   "short": "Core AM Technologies and Supporting Processes",
+   "start": 25,
+   "end": 48,
+   "folder": "01 Chapters/177 Core AM Technologies and Supporting Processes"
+  },
+  {
+   "n": 178,
+   "book": "am",
+   "field": "mfg",
+   "title": "AM Materials",
+   "short": "AM Materials",
+   "start": 49,
+   "end": 74,
+   "folder": "01 Chapters/178 AM Materials"
+  },
+  {
+   "n": 179,
+   "book": "am",
+   "field": "mfg",
+   "title": "Design for Additive Manufacturing",
+   "short": "Design for Additive Manufacturing",
+   "start": 75,
+   "end": 100,
+   "folder": "01 Chapters/179 Design for Additive Manufacturing"
+  },
+  {
+   "n": 180,
+   "book": "am",
+   "field": "mfg",
+   "title": "Certification",
+   "short": "Certification",
+   "start": 101,
+   "end": 114,
+   "folder": "01 Chapters/180 Certification"
+  },
+  {
+   "n": 181,
+   "book": "am",
+   "field": "mfg",
+   "title": "Additive Manufacturing Qualification",
+   "short": "Additive Manufacturing Qualification",
+   "start": 115,
+   "end": 130,
+   "folder": "01 Chapters/181 Additive Manufacturing Qualification"
+  },
+  {
+   "n": 182,
+   "book": "am",
+   "field": "mfg",
+   "title": "The Additive Manufacturing Digital Thread",
+   "short": "The Additive Manufacturing Digital Thread",
+   "start": 131,
+   "end": 152,
+   "folder": "01 Chapters/182 The Additive Manufacturing Digital Thread"
+  },
+  {
+   "n": 183,
+   "book": "am",
+   "field": "mfg",
+   "title": "The Business of Additive Manufacturing",
+   "short": "The Business of Additive Manufacturing",
+   "start": 153,
+   "end": 176,
+   "folder": "01 Chapters/183 The Business of Additive Manufacturing"
+  },
+  {
+   "n": 184,
+   "book": "stats",
+   "field": "stats",
+   "title": "Sampling and Data",
+   "short": "Sampling and Data",
+   "start": 17,
+   "end": 76,
+   "folder": "01 Chapters/184 Sampling and Data"
+  },
+  {
+   "n": 185,
+   "book": "stats",
+   "field": "stats",
+   "title": "Descriptive Statistics",
+   "short": "Descriptive Statistics",
+   "start": 77,
+   "end": 178,
+   "folder": "01 Chapters/185 Descriptive Statistics"
+  },
+  {
+   "n": 186,
+   "book": "stats",
+   "field": "stats",
+   "title": "Probability Topics",
+   "short": "Probability Topics",
+   "start": 179,
+   "end": 238,
+   "folder": "01 Chapters/186 Probability Topics"
+  },
+  {
+   "n": 187,
+   "book": "stats",
+   "field": "stats",
+   "title": "Discrete Random Variables",
+   "short": "Discrete Random Variables",
+   "start": 239,
+   "end": 302,
+   "folder": "01 Chapters/187 Discrete Random Variables"
+  },
+  {
+   "n": 188,
+   "book": "stats",
+   "field": "stats",
+   "title": "Continuous Random Variables",
+   "short": "Continuous Random Variables",
+   "start": 303,
+   "end": 346,
+   "folder": "01 Chapters/188 Continuous Random Variables"
+  },
+  {
+   "n": 189,
+   "book": "stats",
+   "field": "stats",
+   "title": "The Normal Distribution",
+   "short": "The Normal Distribution",
+   "start": 347,
+   "end": 376,
+   "folder": "01 Chapters/189 The Normal Distribution"
+  },
+  {
+   "n": 190,
+   "book": "stats",
+   "field": "stats",
+   "title": "The Central Limit Theorem",
+   "short": "The Central Limit Theorem",
+   "start": 377,
+   "end": 416,
+   "folder": "01 Chapters/190 The Central Limit Theorem"
+  },
+  {
+   "n": 191,
+   "book": "stats",
+   "field": "stats",
+   "title": "Confidence Intervals",
+   "short": "Confidence Intervals",
+   "start": 417,
+   "end": 472,
+   "folder": "01 Chapters/191 Confidence Intervals"
+  },
+  {
+   "n": 192,
+   "book": "stats",
+   "field": "stats",
+   "title": "Hypothesis Testing with One Sample",
+   "short": "Hypothesis Testing with One Sample",
+   "start": 473,
+   "end": 522,
+   "folder": "01 Chapters/192 Hypothesis Testing with One Sample"
+  },
+  {
+   "n": 193,
+   "book": "stats",
+   "field": "stats",
+   "title": "Hypothesis Testing with Two Samples",
+   "short": "Hypothesis Testing with Two Samples",
+   "start": 523,
+   "end": 574,
+   "folder": "01 Chapters/193 Hypothesis Testing with Two Samples"
+  },
+  {
+   "n": 194,
+   "book": "stats",
+   "field": "stats",
+   "title": "The Chi-Square Distribution",
+   "short": "The Chi-Square Distribution",
+   "start": 575,
+   "end": 628,
+   "folder": "01 Chapters/194 The Chi-Square Distribution"
+  },
+  {
+   "n": 195,
+   "book": "stats",
+   "field": "stats",
+   "title": "Linear Regression and Correlation",
+   "short": "Linear Regression and Correlation",
+   "start": 629,
+   "end": 690,
+   "folder": "01 Chapters/195 Linear Regression and Correlation"
+  },
+  {
+   "n": 196,
+   "book": "stats",
+   "field": "stats",
+   "title": "F Distribution and One-Way ANOVA",
+   "short": "F Distribution and One-Way ANOVA",
+   "start": 691,
+   "end": 730,
+   "folder": "01 Chapters/196 F Distribution and One-Way ANOVA"
   }
  ]
 }

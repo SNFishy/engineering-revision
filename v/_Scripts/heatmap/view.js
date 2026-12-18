@@ -1,5 +1,5 @@
 // Weak-spot heatmap.  await dv.view("_Scripts/heatmap")
-const HM2_GC = n => n <= 8 ? "#f5c542" : n <= 14 ? "#f5c542" : n <= 20 ? "#f5c542" : n <= 24 ? "#f5c542" : n <= 29 ? "#4ade80" : "#f5c542";
+const HM2_GC = n => n <= 8 ? "#a99bff" : n <= 14 ? "#a99bff" : n <= 20 ? "#a99bff" : n <= 24 ? "#a99bff" : n <= 29 ? "#4ade80" : "#a99bff";
 const hxEsc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const hxNum = s => { if (s == null || s === "") return null; const t = String(s).trim(), f = t.match(/^(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)$/); if (f) return (100 * Number(f[1])) / Number(f[2]); const p = t.match(/^(\d+(?:\.\d+)?)\s*%?$/); return p ? Number(p[1]) : null; };
 const hxH = v => Math.round(Math.max(0, Math.min(100, v)) * 1.25);

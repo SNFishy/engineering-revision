@@ -18,7 +18,7 @@ if (typeof dv !== "undefined") {
   const drawStats = () => {
     bar.querySelectorAll(".ot-chip").forEach(b => b.toggleClass("is-on", b.dataset.v === lvl));
     const done = Object.values(res);
-    stats.innerHTML = `<div class="ot-row sp-sh"><div><div class="ot-k">Hit rate by technique</div><div class="ot-muted">${done.length} of ${S.length} unknowns attempted</div></div></div><div class="sp-bars">${SP_TECH.map(([k, t]) => { const a = done.filter(r => r.got && k in r.got), h = a.filter(r => r.got[k]).length, p = a.length ? Math.round(100 * h / a.length) : null; return `<div class="sp-b"><span>${t}</span><div class="ot-bar"><i style="width:${p || 0}%;background:${p == null ? "transparent" : p >= 70 ? "#2dd4bf" : p >= 45 ? "#f5c542" : "#fb7185"}"></i></div><b>${p == null ? "–" : p + "%"}</b></div>`; }).join("")}</div>`;
+    stats.innerHTML = `<div class="ot-row sp-sh"><div><div class="ot-k">Hit rate by technique</div><div class="ot-muted">${done.length} of ${S.length} unknowns attempted</div></div></div><div class="sp-bars">${SP_TECH.map(([k, t]) => { const a = done.filter(r => r.got && k in r.got), h = a.filter(r => r.got[k]).length, p = a.length ? Math.round(100 * h / a.length) : null; return `<div class="sp-b"><span>${t}</span><div class="ot-bar"><i style="width:${p || 0}%;background:${p == null ? "transparent" : p >= 70 ? "#2dd4bf" : p >= 45 ? "#a99bff" : "#fb7185"}"></i></div><b>${p == null ? "–" : p + "%"}</b></div>`; }).join("")}</div>`;
   };
   const tbl = (head, rows) => `<table><thead><tr>${head.map(h => `<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
   const drawCard = () => {

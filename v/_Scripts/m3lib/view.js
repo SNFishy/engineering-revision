@@ -22,7 +22,7 @@
     const $3 = await M.lib();
     v.removeAllModels(); v.removeAllShapes(); v.removeAllLabels(); v.removeAllSurfaces();
     const mdl = v.addModel(sdf, "sdf"); const atoms = mdl.selectedAtoms({});
-    const hlSet = new Set(o.hl || []), col = a => hlSet.has(a.index) ? (o.hlCol || "#f5c542") : o.charges && o.charges[a.index] != null ? M.qcol(o.charges[a.index]) : (M.ELC[a.elem] || "#cbd5e1");
+    const hlSet = new Set(o.hl || []), col = a => hlSet.has(a.index) ? (o.hlCol || "#a99bff") : o.charges && o.charges[a.index] != null ? M.qcol(o.charges[a.index]) : (M.ELC[a.elem] || "#cbd5e1");
     const st = o.style || "ball";
     const spec = st === "space" ? { sphere: { colorfunc: col, scale: 1 } } : st === "stick" ? { stick: { radius: 0.17, colorfunc: col } } : { stick: { radius: 0.13, colorfunc: col }, sphere: { scale: 0.26, colorfunc: col } };
     v.setStyle({}, spec);
@@ -30,7 +30,7 @@
     if (o.labels) for (const a of atoms) if (a.elem !== "C" && a.elem !== "H") v.addLabel(a.elem, { position: { x: a.x, y: a.y, z: a.z }, fontSize: 12, fontColor: "#fff", showBackground: false, inFront: true, alignment: "center" });
     if (o.surface && o.charges) { for (const a of atoms) a.properties = Object.assign(a.properties || {}, { q: o.charges[a.index] || 0 }); v.addSurface($3.SurfaceType.VDW, { opacity: 0.72, colorscheme: { prop: "q", gradient: new $3.Gradient.RWB(-0.35, 0.35) } }); }
     else if (o.surface) v.addSurface($3.SurfaceType.VDW, { opacity: 0.55, color: "#94a3b8" });
-    for (const i of o.hl || []) { const a = atoms[i]; if (a) v.addSphere({ center: { x: a.x, y: a.y, z: a.z }, radius: 0.62, color: o.hlCol || "#f5c542", opacity: 0.4 }); }
+    for (const i of o.hl || []) { const a = atoms[i]; if (a) v.addSphere({ center: { x: a.x, y: a.y, z: a.z }, radius: 0.62, color: o.hlCol || "#a99bff", opacity: 0.4 }); }
     if (o.zoom !== false) { v.zoomTo(); v.zoom(o.z || 0.9); }
     v.render();
     return atoms;

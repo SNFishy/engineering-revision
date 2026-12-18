@@ -85,7 +85,7 @@ await dv.view("_Scripts/ctrain", {"hub": true})
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/cards", {"items": [["All Trainers", "🎯", "197 generators, endless questions"], ["Mechanical & Aerospace Trainers", "⚙️", "43 trainers"], ["Civil & Structural Trainers", "🏗️", "41 trainers"], ["Electrical & Electronics Trainers", "⚡", "44 trainers"], ["Robotics Trainers", "🤖", "37 trainers"], ["CAD Trainers", "📐", "32 trainers"]]})
+await dv.view("_Scripts/cards", {"items": [["All Trainers", "🎯", "357 generators, endless questions"], ["Mechanical & Aerospace Trainers", "⚙️", "43 trainers"], ["Civil & Structural Trainers", "🏗️", "41 trainers"], ["Electrical & Electronics Trainers", "⚡", "44 trainers"], ["Robotics Trainers", "🤖", "37 trainers"], ["CAD Trainers", "📐", "32 trainers"], ["Statics & Mechanics Trainers", "🧱", "21 trainers"], ["Thermofluids Trainers", "🔥", "20 trainers"], ["Aerodynamics & Flight Trainers", "✈️", "16 trainers"], ["Airframe & Aircraft Systems Trainers", "🛩️", "22 trainers"], ["AC Power & Machines Trainers", "🔌", "16 trainers"], ["Electronics Trainers", "💡", "15 trainers"], ["Digital & Logic Trainers", "🔢", "15 trainers"], ["Instrumentation & Control Trainers", "🎛️", "15 trainers"], ["Additive Manufacturing Trainers", "🏭", "8 trainers"], ["Engineering Statistics Trainers", "📈", "12 trainers"]]})
 ```
 
 > [!pagefoot]

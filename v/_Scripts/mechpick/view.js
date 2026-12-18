@@ -28,7 +28,7 @@ if (typeof dv !== "undefined") {
     if (style === "sphere") viewer.setStyle({}, { sphere: { scale: 0.32, colorscheme: "Jmol" }, stick: { radius: 0.14, colorscheme: "Jmol" } });
     else viewer.setStyle({}, { stick: { radius: 0.16, colorscheme: "Jmol" }, sphere: { scale: 0.24, colorscheme: "Jmol" } });
     const atoms = viewer.getModel().selectedAtoms({});
-    for (const [i, j] of mol.dashed || []) { const a = atoms[i], b = atoms[j]; if (a && b) viewer.addCylinder({ start: { x: a.x, y: a.y, z: a.z }, end: { x: b.x, y: b.y, z: b.z }, radius: 0.07, color: "#f5c542", dashed: true, fromCap: 1, toCap: 1, dashLength: 0.22, gapLength: 0.16 }); }
+    for (const [i, j] of mol.dashed || []) { const a = atoms[i], b = atoms[j]; if (a && b) viewer.addCylinder({ start: { x: a.x, y: a.y, z: a.z }, end: { x: b.x, y: b.y, z: b.z }, radius: 0.07, color: "#a99bff", dashed: true, fromCap: 1, toCap: 1, dashLength: 0.22, gapLength: 0.16 }); }
     viewer.zoomTo(); viewer.zoom(0.95); viewer.render();
     const bar = stage.createDiv({ cls: "mp-bar" });
     const st = bar.createEl("button", { cls: "ot-chip", text: style === "sphere" ? "Sticks" : "Ball and stick" }); st.onclick = () => { style = style === "sphere" ? "stick" : "sphere"; show3d(mol); };

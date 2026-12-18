@@ -71,7 +71,7 @@
   };
   C.refund = async (n, why) => { const w = await C.sync(); w.bal += n; w.spent -= n; note(w, n, why); await wj(W, w); return w; };
   // rarity: fixed per molecule (a simple hash of its id), so a molecule is always the same rarity
-  C.TIERS = [["Common", "#94a3b8", 0.62], ["Rare", "#38bdf8", 0.26], ["Epic", "#c084fc", 0.09], ["Legendary", "#f5c542", 0.03]];
+  C.TIERS = [["Common", "#94a3b8", 0.62], ["Rare", "#38bdf8", 0.26], ["Epic", "#c084fc", 0.09], ["Legendary", "#a99bff", 0.03]];
   C.rarity = id => { let h = 2166136261; for (const ch of String(id)) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } const r = (h >>> 0) / 4294967296; let a = 0; for (let i = 0; i < C.TIERS.length; i++) { a += C.TIERS[i][2]; if (r < a) return i; } return 0; };
   C.pill = async el => {
     const w = await C.sync();

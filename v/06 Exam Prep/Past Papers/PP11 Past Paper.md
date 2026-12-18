@@ -179,7 +179,7 @@ You should spend a maximum of 15 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">13</span> This question is about structural design fundamentals: materials, stresses and loads. <span class="xch">ch 14</span>
+<span class="xq">13</span> This question is about stresses, materials and design for strength. <span class="xch">ch 14</span>
 
 <span class="xp">(a)</span> A beam must resist 471 kN·m. Minimum W~pl~ for grade S275 (γ~M0~ = 1.0)? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -249,7 +249,7 @@ You should spend a maximum of 15 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">18</span> This question is about optimum structural design. <span class="xch">ch 19</span>
+<span class="xq">18</span> This question is about structural design and optimisation. <span class="xch">ch 19</span>
 
 <span class="xp">(a)</span> Design speed 70 km/h, reaction time 1.5 s, braking friction 0.35. Stopping sight distance? <span class="xm">[2]</span>
 > [!answerlines|3]

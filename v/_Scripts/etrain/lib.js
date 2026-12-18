@@ -1636,6 +1636,1361 @@
   ]);
 })();
 
+// Statics & Mechanics trainers (chapters from Engineering Statics: Open and Interactive).
+(function () {
+  "use strict";
+  const ER = window.ER, U = ER.U;
+  const { ri, rf, rs, pick, sig, fix, rad, deg } = U;
+  const quiz = bank => () => { const r = pick(bank); return { q: r[0], choices: [r[1], r[2], r[3], r[4]].filter(Boolean), a: r[1], ex: r[5] || "" }; };
+
+  const QINTRO = [
+    ["Statics studies bodies that are…", "in equilibrium (not accelerating)", "moving at high speed", "deforming plastically", "rotating with constant angular acceleration", "Equilibrium means ΣF = 0 and ΣM = 0, so the acceleration is zero."],
+    ["Newton's third law says that…", "action and reaction forces are equal, opposite and collinear", "F = ma", "a body stays at rest unless acted on", "forces always come in threes", "Every force between two bodies has an equal and opposite partner on the other body."],
+    ["The SI unit of force is the…", "newton (kg·m/s²)", "pascal", "joule", "kilogram", "1 N accelerates 1 kg at 1 m/s²."],
+    ["Which quantity is a scalar?", "mass", "force", "moment", "displacement", "Mass has magnitude only; the others have direction."],
+    ["A 10 kg mass has a weight of about…", "98.1 N", "10 N", "9.81 N", "981 N", "W = mg = 10 × 9.81."],
+    ["The principle of transmissibility says a force on a rigid body can be moved…", "along its line of action without changing its external effect", "anywhere on the body", "parallel to itself freely", "only to the centre of mass", "Sliding a force along its line of action keeps both ΣF and ΣM the same."],
+    ["A particle in statics is a body whose…", "forces all pass through one point", "size is exactly zero", "mass is negligible", "shape is spherical", "Size doesn't matter; what matters is that forces are concurrent, so there are no moments."],
+    ["Significant figures: 0.004 50 has how many?", "3", "2", "4", "5", "Leading zeros don't count; the trailing zero after 5 does."],
+    ["A free-body diagram shows…", "one body isolated, with every external force on it", "all bodies and internal forces", "only the applied loads", "the deformed shape", "Isolate the body, then draw every force the surroundings put on it."],
+    ["1 kip equals…", "1000 lb", "1000 N", "100 lb", "4.448 N", "A kip is a kilo-pound."],
+  ];
+  const QSUPPORT = [
+    ["A pin (hinge) support in 2D provides…", "two force reactions, no moment", "one force reaction", "two forces and a moment", "a moment only", "A pin stops translation in x and y but lets the body rotate."],
+    ["A roller support provides…", "one force, perpendicular to the surface", "two forces", "a force and a moment", "no reaction", "A roller only pushes normal to the surface it rolls on."],
+    ["A fixed (built-in) support in 2D provides…", "two forces and a moment", "one force", "two forces only", "a moment only", "It stops translation and rotation, so 3 reactions."],
+    ["A two-force member carries force…", "along the line joining its two pin points", "perpendicular to its axis", "at any angle", "only in bending", "Equilibrium of two forces needs them equal, opposite and collinear."],
+    ["A 2D rigid body has how many independent equilibrium equations?", "3", "2", "6", "1", "ΣFx = 0, ΣFy = 0, ΣM = 0."],
+    ["A 3D rigid body has how many independent equilibrium equations?", "6", "3", "4", "12", "Three force sums and three moment sums."],
+    ["A structure with more unknown reactions than equilibrium equations is…", "statically indeterminate", "a mechanism", "unstable", "a two-force member", "Extra unknowns need deformation conditions to solve."],
+    ["A cable or rope can only carry…", "tension along its length", "compression", "bending moments", "shear", "Cables go slack under compression."],
+    ["Taking moments about a point where two unknown forces act…", "removes both from the moment equation", "doubles their effect", "is not allowed", "gives zero for every force", "Forces through the moment centre have no moment arm."],
+    ["A frictionless surface exerts a force…", "normal to the surface", "tangent to the surface", "at 45°", "in any direction", "No friction means no tangential component."],
+  ];
+  const QSTRUCT = [
+    ["In the method of joints, each joint gives…", "two equations (ΣFx = 0, ΣFy = 0)", "three equations", "one equation", "six equations", "Joints are particles, so moments add nothing."],
+    ["The method of sections is best when you want…", "a few member forces in the middle of a truss", "all member forces", "support reactions only", "deflections", "Cut through the members you want and use the 3 rigid-body equations."],
+    ["A zero-force member is found at a joint with…", "two non-collinear members and no load", "three members all collinear", "a pin support", "a load applied", "With no load and two non-collinear members, both must carry zero."],
+    ["In a simple truss, members are assumed to be…", "two-force members joined by pins", "beams in bending", "fixed at both ends", "cables", "Loads at the joints only, so each member is in pure tension or compression."],
+    ["A simple truss satisfies m = 2j − 3, where m is…", "the number of members", "the mass", "the number of moments", "the number of loads", "Each new triangle adds 2 members and 1 joint."],
+    ["Frames and machines differ from trusses because they contain…", "multi-force members", "only pins", "only cables", "no supports", "Multi-force members carry bending as well as axial load."],
+    ["A member force from the method of joints comes out negative. This means…", "the member is in compression (if tension was assumed)", "the calculation is wrong", "the member is in tension", "the member can be removed", "The sign tells you the actual direction is opposite to the one you assumed."],
+  ];
+  const QCENT = [
+    ["The centroid of a triangle lies at…", "one third of the height from the base", "half the height", "two thirds from the base", "the right-angle corner", "ȳ = h/3 from the base."],
+    ["The centroid of a semicircle (radius r) from its diameter is…", "4r/(3π)", "r/2", "2r/π", "r/3", "About 0.424r."],
+    ["For a uniform body, the centre of gravity coincides with the…", "centroid", "shear centre", "pin", "origin", "Uniform density and gravity make them the same point."],
+    ["A distributed load can be replaced by a resultant equal to…", "the area under the load curve, at its centroid", "the peak load at mid-span", "half the peak load", "the load at the left end", "Magnitude = area; line of action through the centroid."],
+    ["A uniformly varying (triangular) load's resultant acts at…", "one third of the length from the large end", "mid-span", "the small end", "two thirds from the large end", "It acts through the triangle's centroid."],
+    ["To find the centroid of a composite shape you…", "sum each part's area × centroid and divide by the total area", "average the corner coordinates", "use the largest part only", "multiply all the areas", "x̄ = ΣAᵢx̄ᵢ / ΣAᵢ; holes count as negative area."],
+  ];
+  const QINT = [
+    ["The shear force diagram's slope equals…", "minus the distributed load (−w)", "the bending moment", "the reaction", "zero always", "dV/dx = −w(x)."],
+    ["The bending moment diagram's slope equals…", "the shear force", "the load", "the deflection", "the moment of inertia", "dM/dx = V."],
+    ["Maximum bending moment occurs where…", "the shear force is zero (or changes sign)", "the load is largest", "the beam is supported", "the shear force is maximum", "Since dM/dx = V, M has a turning point where V = 0."],
+    ["A point load on a beam causes a…", "jump in the shear diagram", "jump in the moment diagram", "parabola in the shear diagram", "no change in shear", "The shear jumps by the size of the load."],
+    ["Under a uniform distributed load, the bending moment diagram is…", "a parabola", "a straight line", "constant", "a cubic", "Integrating a linear V gives a quadratic M."],
+    ["A couple applied to a beam causes a…", "jump in the bending moment diagram", "jump in the shear diagram", "zero moment", "change in reactions only", "A concentrated moment shows as a step in M."],
+    ["Internal forces in a 2D beam section are…", "normal force, shear force and bending moment", "torque only", "pressure and temperature", "reaction and friction", "Three internal actions balance the cut part."],
+  ];
+  const QFRIC = [
+    ["Dry (Coulomb) friction force is at most…", "μs N", "μk W", "N/μ", "μ N²", "Static friction can take any value up to μs N."],
+    ["Kinetic friction coefficients are usually…", "slightly lower than static ones", "higher than static ones", "equal to 1", "independent of the materials", "It's easier to keep something sliding than to start it."],
+    ["The angle of repose θ satisfies…", "tan θ = μs", "sin θ = μs", "cos θ = μs", "θ = μs", "On the point of slipping, F/N = tan θ = μs."],
+    ["For a belt over a drum, the tension ratio T₂/T₁ equals…", "e^(μβ)", "μβ", "1 + μβ", "β/μ", "The capstan equation; β is the wrap angle in radians."],
+    ["A block about to tip rather than slide has its normal force acting…", "at the edge it tips about", "at its centre", "at its CG", "nowhere", "On the point of tipping the normal force moves to the corner."],
+    ["Friction force acts…", "opposite to the motion (or impending motion)", "in the same direction as motion", "perpendicular to the surface", "towards the centre of gravity", "It resists relative sliding."],
+  ];
+  const QMOI = [
+    ["The area moment of inertia of a rectangle about its centroidal axis is…", "bh³/12", "bh³/3", "bh²/6", "πd⁴/64", "Use b for the width parallel to the axis."],
+    ["The parallel axis theorem says I = …", "I_c + Ad²", "I_c − Ad²", "I_c × d", "I_c / A", "Moving the axis away from the centroid always increases I."],
+    ["The second moment of area of a solid circle about a diameter is…", "πd⁴/64", "πd⁴/32", "πd²/4", "bh³/12", "The polar value (about the centre) is πd⁴/32."],
+    ["The radius of gyration k is…", "√(I/A)", "I/A", "A/I", "I × A", "It's the distance at which all the area would give the same I."],
+    ["A larger second moment of area makes a beam…", "stiffer in bending", "weaker", "heavier only", "more flexible", "Bending stiffness is EI."],
+    ["I-beams are efficient because…", "most of the area is far from the neutral axis", "they are cheap to roll", "the web carries the bending", "they have no flanges", "Area far from the axis contributes d² to I."],
+  ];
+
+  ER.addTrainers("statics", [
+    { id: "s-intro", name: "Statics basics", desc: "Units, laws and key ideas.", gen: quiz(QINTRO) },
+    { id: "s-weight", name: "Mass and weight", desc: "W = mg in SI and US units.", gen() {
+      const k = pick(["W", "m", "lb"]);
+      if (k === "W") { const m = rf(2, 500, 1); return { q: `Weight of a ${m} kg mass (g = 9.81 m/s²)?`, a: m * 9.81, unit: "N", ex: `W = mg = ${m} × 9.81 = ${sig(m * 9.81)} N` }; }
+      if (k === "m") { const W = ri(50, 5000); return { q: `A body weighs ${W} N. Its mass?`, a: W / 9.81, unit: "kg", ex: `m = W/g = ${W}/9.81 = ${sig(W / 9.81)} kg` }; }
+      const lb = ri(10, 2000); return { q: `Convert ${lb} lb of force to newtons (1 lb = 4.448 N).`, a: lb * 4.448, unit: "N", ex: `${lb} × 4.448 = ${sig(lb * 4.448)} N` };
+    } },
+    { id: "s-resolve", name: "Components of a force", desc: "Fx = F cos θ, Fy = F sin θ.", gen() {
+      const F = ri(20, 900), t = ri(5, 85), k = pick(["x", "y"]);
+      const v = k === "x" ? F * Math.cos(rad(t)) : F * Math.sin(rad(t));
+      return { q: `A ${F} N force acts at ${t}° above the +x axis. Find F<sub>${k}</sub>.`, a: v, unit: "N", ex: `F${k} = F ${k === "x" ? "cos" : "sin"} θ = ${F} × ${k === "x" ? "cos" : "sin"} ${t}° = ${sig(v)} N` };
+    } },
+    { id: "s-resultant", name: "Resultant of two forces", desc: "Add components, then magnitude and angle.", gen() {
+      const F1 = ri(50, 500), t1 = ri(0, 80), F2 = ri(50, 500), t2 = ri(100, 170);
+      const X = F1 * Math.cos(rad(t1)) + F2 * Math.cos(rad(t2)), Y = F1 * Math.sin(rad(t1)) + F2 * Math.sin(rad(t2));
+      const R = Math.hypot(X, Y), th = deg(Math.atan2(Y, X)), k = pick(["R", "t"]);
+      const base = `F₁ = ${F1} N at ${t1}° and F₂ = ${F2} N at ${t2}° (angles from +x).`;
+      if (k === "R") return { q: `${base} Magnitude of the resultant?`, a: R, unit: "N", ex: `Rx = ${sig(X)}, Ry = ${sig(Y)} N; R = √(Rx² + Ry²) = ${sig(R)} N` };
+      return { q: `${base} Direction of the resultant (degrees from +x)?`, a: th, unit: "°", tol: { abs: 0.6 }, ex: `Rx = ${sig(X)}, Ry = ${sig(Y)}; θ = atan2(Ry, Rx) = ${fix(th, 1)}°` };
+    } },
+    { id: "s-vector3d", name: "3D vectors", desc: "Magnitude, unit vectors, dot product.", gen() {
+      const a = [ri(-9, 9), ri(-9, 9), ri(-9, 9)], b = [ri(-9, 9), ri(-9, 9), ri(-9, 9)], k = pick(["mag", "dot", "ang"]);
+      const m = v => Math.hypot(...v), dot = a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+      const s = v => `(${v.join(", ")})`;
+      if (k === "mag") return { q: `Magnitude of F = ${s(a)} kN?`, a: m(a), unit: "kN", ex: `|F| = √(${a.map(x => x + "²").join(" + ")}) = ${sig(m(a))} kN` };
+      if (k === "dot") return { q: `Dot product of A = ${s(a)} and B = ${s(b)}?`, a: dot, ex: `A·B = ${a[0] * b[0]} + ${a[1] * b[1]} + ${a[2] * b[2]} = ${dot}` };
+      if (!m(a) || !m(b)) return this.gen();
+      const th = deg(Math.acos(dot / (m(a) * m(b))));
+      return { q: `Angle between A = ${s(a)} and B = ${s(b)} (degrees)?`, a: th, unit: "°", tol: { abs: 0.6 }, ex: `cos θ = A·B/(|A||B|) = ${dot}/(${sig(m(a))}×${sig(m(b))}) → θ = ${fix(th, 1)}°` };
+    } },
+    { id: "s-particle", name: "Particle equilibrium", desc: "Two cables holding a weight.", gen() {
+      const W = ri(100, 2000), a = ri(15, 70), b = ri(15, 70), k = pick(["A", "B"]);
+      // cable A at angle a left of vertical-up? use angles from horizontal
+      const TA = W * Math.cos(rad(b)) / Math.sin(rad(a + b)), TB = W * Math.cos(rad(a)) / Math.sin(rad(a + b));
+      return { q: `A ${W} N weight hangs from two cables. Cable A pulls up-left at ${a}° above the horizontal, cable B up-right at ${b}° above the horizontal. Tension in cable ${k}?`,
+        a: k === "A" ? TA : TB, unit: "N", ex: `ΣFx: T_A cos ${a}° = T_B cos ${b}°; ΣFy: T_A sin ${a}° + T_B sin ${b}° = ${W}. So T_A = ${sig(TA)} N, T_B = ${sig(TB)} N (Lami's theorem gives the same).` };
+    } },
+    { id: "s-moment", name: "Moment of a force", desc: "M = F d, and with components.", gen() {
+      const F = ri(10, 800), d = rf(0.1, 4, 2), t = ri(10, 90), k = pick(["perp", "ang"]);
+      if (k === "perp") return { q: `A ${F} N force acts perpendicular to a ${d} m lever. Moment about the pivot?`, a: F * d, unit: "N·m", ex: `M = Fd = ${F} × ${d} = ${sig(F * d)} N·m` };
+      return { q: `A ${F} N force acts at ${t}° to a ${d} m spanner. Moment about the nut?`, a: F * d * Math.sin(rad(t)), unit: "N·m", ex: `Only the perpendicular part turns it: M = F d sin θ = ${F} × ${d} × sin ${t}° = ${sig(F * d * Math.sin(rad(t)))} N·m` };
+    } },
+    { id: "s-couple", name: "Couples and equivalent systems", desc: "Couple moment, force-couple systems.", gen() {
+      const F = ri(20, 500), d = rf(0.1, 2, 2), k = pick(["c", "move"]);
+      if (k === "c") return { q: `Two equal and opposite ${F} N forces are ${d} m apart. Couple moment?`, a: F * d, unit: "N·m", ex: `C = Fd = ${sig(F * d)} N·m, the same about every point.` };
+      const e = rf(0.05, 1.5, 2); return { q: `A ${F} N force is moved ${e} m sideways to act through point O. What couple must be added to keep the system equivalent?`, a: F * e, unit: "N·m", ex: `Moving a force needs a couple equal to its moment about the new point: ${F} × ${e} = ${sig(F * e)} N·m` };
+    } },
+    { id: "s-supports", name: "Supports and FBDs", desc: "Pins, rollers, fixed ends, determinacy.", gen: quiz(QSUPPORT) },
+    { id: "s-beam", name: "Beam reactions", desc: "Simply supported beam with a point load.", gen() {
+      const L = rs(2, 12, 0.5), a = rs(0.5, L - 0.5, 0.5), P = ri(5, 120), k = pick(["A", "B"]);
+      const RB = P * a / L, RA = P - RB;
+      return { q: `A ${L} m simply supported beam (pin at A, roller at B) carries ${P} kN at ${a} m from A. Reaction at ${k}?`, a: k === "A" ? RA : RB, unit: "kN",
+        ex: `ΣM_A = 0: R_B × ${L} = ${P} × ${a} → R_B = ${sig(RB)} kN; R_A = ${P} − R_B = ${sig(RA)} kN` };
+    } },
+    { id: "s-udl", name: "Distributed loads", desc: "Resultant of uniform and triangular loads.", gen() {
+      const w = ri(2, 40), L = rs(1, 10, 0.5), k = pick(["u", "t", "tx"]);
+      if (k === "u") return { q: `A uniform load of ${w} kN/m acts over ${L} m. Resultant force?`, a: w * L, unit: "kN", ex: `R = wL = ${w} × ${L} = ${sig(w * L)} kN, acting at mid-length.` };
+      if (k === "t") return { q: `A triangular load rises from 0 to ${w} kN/m over ${L} m. Resultant force?`, a: w * L / 2, unit: "kN", ex: `R = ½wL = ${sig(w * L / 2)} kN` };
+      return { q: `A triangular load rises from 0 (at x = 0) to ${w} kN/m at x = ${L} m. Where does its resultant act (x in m)?`, a: 2 * L / 3, unit: "m", ex: `At the centroid, 2L/3 = ${sig(2 * L / 3)} m from the zero end.` };
+    } },
+    { id: "s-truss", name: "Truss members", desc: "Method of joints on a symmetric truss.", gen() {
+      const P = ri(10, 200), t = pick([30, 45, 60]);
+      const F = P / (2 * Math.sin(rad(t)));
+      return { q: `A symmetric triangular truss has its apex load ${P} kN and both rafters at ${t}° to the horizontal. Force in each rafter (compression)?`, a: F, unit: "kN", ex: `At the apex: 2F sin ${t}° = ${P} → F = ${sig(F)} kN (compression). The tie carries F cos ${t}° = ${sig(F * Math.cos(rad(t)))} kN tension.` };
+    } },
+    { id: "s-structs", name: "Trusses, frames and machines", desc: "Methods and assumptions.", gen: quiz(QSTRUCT) },
+    { id: "s-centroid", name: "Centroids", desc: "Composite areas.", gen() {
+      const b = ri(2, 10) * 10, h1 = ri(1, 4) * 10, w = ri(1, 4) * 10, h2 = ri(3, 12) * 10;
+      // T-section: flange b×h1 on top of web w×h2
+      const A1 = b * h1, y1 = h2 + h1 / 2, A2 = w * h2, y2 = h2 / 2, yb = (A1 * y1 + A2 * y2) / (A1 + A2);
+      return { q: `A T-section: flange ${b} × ${h1} mm on top of a web ${w} × ${h2} mm. Height of the centroid above the bottom of the web?`, a: yb, unit: "mm",
+        ex: `ȳ = (A₁y₁ + A₂y₂)/(A₁ + A₂) = (${A1}×${y1} + ${A2}×${y2})/${A1 + A2} = ${sig(yb)} mm` };
+    } },
+    { id: "s-centq", name: "Centroids and distributed loads", desc: "Shapes and resultants.", gen: quiz(QCENT) },
+    { id: "s-shear", name: "Shear and moment", desc: "Maximum moment in simple beams.", gen() {
+      const L = rs(2, 12, 0.5), k = pick(["p", "u"]);
+      if (k === "p") { const P = ri(5, 100); return { q: `A ${L} m simply supported beam has ${P} kN at mid-span. Maximum bending moment?`, a: P * L / 4, unit: "kN·m", ex: `M_max = PL/4 = ${P} × ${L}/4 = ${sig(P * L / 4)} kN·m` }; }
+      const w = ri(2, 30); return { q: `A ${L} m simply supported beam carries ${w} kN/m along its whole length. Maximum bending moment?`, a: w * L * L / 8, unit: "kN·m", ex: `M_max = wL²/8 = ${w} × ${L}²/8 = ${sig(w * L * L / 8)} kN·m, at mid-span.` };
+    } },
+    { id: "s-internal", name: "Internal forces", desc: "V and M diagrams, rules.", gen: quiz(QINT) },
+    { id: "s-friction", name: "Friction", desc: "Slip, angle of repose, belts.", gen() {
+      const k = pick(["slip", "incline", "belt"]);
+      if (k === "slip") { const W = ri(50, 2000), mu = rf(0.15, 0.7, 2); return { q: `A ${W} N crate rests on a level floor (μs = ${mu}). Horizontal force to start it sliding?`, a: mu * W, unit: "N", ex: `F = μs N = ${mu} × ${W} = ${sig(mu * W)} N` }; }
+      if (k === "incline") { const mu = rf(0.1, 0.9, 2); return { q: `Steepest slope (degrees) a block can rest on if μs = ${mu}?`, a: deg(Math.atan(mu)), unit: "°", tol: { abs: 0.5 }, ex: `tan θ = μs → θ = atan ${mu} = ${fix(deg(Math.atan(mu)), 1)}°` }; }
+      const T1 = ri(50, 500), mu = rf(0.1, 0.5, 2), b = pick([90, 180, 270, 360]);
+      return { q: `A rope wraps ${b}° round a post (μ = ${mu}). The light side pulls ${T1} N. Most the heavy side can hold?`, a: T1 * Math.exp(mu * rad(b)), unit: "N", ex: `T₂ = T₁ e^(μβ) = ${T1} × e^(${mu}×${fix(rad(b), 3)}) = ${sig(T1 * Math.exp(mu * rad(b)))} N` };
+    } },
+    { id: "s-fricq", name: "Friction ideas", desc: "Coulomb friction concepts.", gen: quiz(QFRIC) },
+    { id: "s-moi", name: "Second moment of area", desc: "Rectangles, circles, parallel axis.", gen() {
+      const k = pick(["rect", "circ", "pa"]);
+      if (k === "rect") { const b = ri(2, 30) * 10, h = ri(2, 40) * 10; return { q: `Second moment of area of a ${b} mm wide × ${h} mm deep rectangle about its horizontal centroidal axis (×10⁶ mm⁴)?`, a: b * h ** 3 / 12 / 1e6, unit: "×10⁶ mm⁴", ex: `I = bh³/12 = ${b} × ${h}³/12 = ${sig(b * h ** 3 / 12)} mm⁴` }; }
+      if (k === "circ") { const d = ri(2, 30) * 10; return { q: `Second moment of area of a ${d} mm diameter solid round bar about a diameter (×10⁶ mm⁴)?`, a: Math.PI * d ** 4 / 64 / 1e6, unit: "×10⁶ mm⁴", ex: `I = πd⁴/64 = ${sig(Math.PI * d ** 4 / 64)} mm⁴` }; }
+      const b = ri(2, 20) * 10, h = ri(1, 4) * 10, d = ri(5, 30) * 10, Ic = b * h ** 3 / 12, I = Ic + b * h * d * d;
+      return { q: `A ${b} × ${h} mm plate has its centroid ${d} mm from axis X (parallel to its width). I about X (×10⁶ mm⁴)?`, a: I / 1e6, unit: "×10⁶ mm⁴", ex: `I = I_c + Ad² = ${sig(Ic)} + ${b * h} × ${d}² = ${sig(I)} mm⁴` };
+    } },
+    { id: "s-moiq", name: "Moments of inertia ideas", desc: "Formulas and meaning.", gen: quiz(QMOI) },
+  ]);
+})();
+
+// Thermofluids trainers (OpenStax University Physics: temperature and heat, kinetic theory, the laws of thermodynamics, fluids).
+(function () {
+  "use strict";
+  const ER = window.ER, U = ER.U;
+  const { ri, rf, rs, pick, sig, fix } = U;
+  const quiz = bank => () => { const r = pick(bank); return { q: r[0], choices: [r[1], r[2], r[3], r[4]].filter(Boolean), a: r[1], ex: r[5] || "" }; };
+  const MAT = [["aluminium", 900, 25e-6, 237], ["copper", 386, 17e-6, 401], ["steel", 452, 12e-6, 50], ["water", 4186, null, 0.6], ["glass", 840, 9e-6, 0.84], ["concrete", 880, 12e-6, 0.8]];
+
+  const QHEAT = [
+    ["The zeroth law of thermodynamics is the basis of…", "temperature measurement", "energy conservation", "entropy", "absolute zero", "If A and B are each in equilibrium with C, they're in equilibrium with each other, so thermometers work."],
+    ["Heat is…", "energy transferred because of a temperature difference", "the energy stored in a body", "the same as temperature", "a type of work", "Bodies contain internal energy, not heat."],
+    ["Conduction transfers heat by…", "collisions between neighbouring particles", "bulk movement of fluid", "electromagnetic waves", "phase change only", "No bulk motion; energy passes particle to particle."],
+    ["Convection needs…", "a moving fluid", "a vacuum", "a solid", "radiation", "Warm fluid carries energy as it moves."],
+    ["Radiation can cross a vacuum because it is…", "electromagnetic waves", "molecular collisions", "fluid flow", "sound", "That's how the Sun heats the Earth."],
+    ["Latent heat is absorbed during…", "a phase change at constant temperature", "heating a solid", "cooling a gas", "conduction", "Energy breaks bonds instead of raising temperature."],
+    ["A good emitter of thermal radiation is also a…", "good absorber", "good reflector", "poor absorber", "good conductor", "Kirchhoff's law: emissivity = absorptivity."],
+    ["Water has an unusually large…", "specific heat capacity", "thermal expansion", "density as a gas", "emissivity", "4186 J/(kg·K) is why seas moderate climate."],
+    ["0 K is…", "absolute zero, −273.15 °C", "the freezing point of water", "−100 °C", "the triple point", "No thermal motion can be removed below it."],
+    ["Bimetallic strips bend because…", "the two metals expand by different amounts", "one metal melts", "of magnetism", "of radiation", "Different α makes one side longer."],
+  ];
+  const QGAS = [
+    ["In the ideal gas law pV = nRT, T must be in…", "kelvin", "degrees Celsius", "degrees Fahrenheit", "any unit", "Absolute temperature only."],
+    ["The average kinetic energy of an ideal-gas molecule depends only on…", "temperature", "pressure", "volume", "molar mass", "KE_avg = (3/2)k_B T."],
+    ["At constant temperature, halving the volume of a gas…", "doubles the pressure", "halves the pressure", "keeps the pressure the same", "quadruples the pressure", "Boyle's law: pV = constant."],
+    ["The rms speed of gas molecules is proportional to…", "√(T/M)", "T", "M/T", "√M", "v_rms = √(3RT/M): lighter or hotter means faster."],
+    ["A mole contains…", "6.022 × 10²³ particles", "1000 particles", "22.4 particles", "8.314 particles", "Avogadro's number."],
+    ["Cp is greater than Cv for a gas because at constant pressure the gas…", "also does work as it expands", "loses heat", "has fewer molecules", "cannot expand", "Extra heat goes into work pΔV."],
+    ["For a monatomic ideal gas, Cv equals…", "(3/2)R", "(5/2)R", "3R", "R", "Three translational degrees of freedom."],
+  ];
+  const QLAW1 = [
+    ["The first law of thermodynamics is a statement of…", "conservation of energy", "increase of entropy", "thermal equilibrium", "conservation of mass", "ΔU = Q − W."],
+    ["In an isothermal ideal-gas process, ΔU is…", "zero", "equal to Q", "equal to W", "negative", "U depends only on T for an ideal gas."],
+    ["In an adiabatic process…", "no heat crosses the boundary (Q = 0)", "temperature is constant", "pressure is constant", "volume is constant", "So ΔU = −W."],
+    ["In an isochoric process, the work done is…", "zero", "pΔV", "nRT ln(V₂/V₁)", "Q", "No volume change, no boundary work."],
+    ["Work done by a gas equals the area…", "under the curve on a p–V diagram", "under a T–S curve", "of the cylinder", "of the piston", "W = ∫p dV."],
+    ["Over a full cycle, the change in internal energy is…", "zero", "equal to the heat in", "equal to the work", "negative", "U is a state function, so it returns to its start value."],
+    ["Adiabatic compression of a gas makes it…", "hotter", "colder", "stay at the same temperature", "condense always", "Work done on it with no heat loss raises U and T."],
+  ];
+  const QLAW2 = [
+    ["The second law says heat flows spontaneously from…", "hot to cold", "cold to hot", "low pressure to high", "small to large bodies", "Going the other way needs work (a refrigerator)."],
+    ["The Carnot efficiency is…", "1 − T_C/T_H", "T_C/T_H", "1 − Q_H/Q_C", "W/Q_C", "Temperatures in kelvin."],
+    ["No heat engine between two reservoirs can beat…", "a Carnot engine", "a diesel engine", "an Otto engine", "a refrigerator", "The Carnot engine is reversible, the upper limit."],
+    ["Entropy of an isolated system…", "never decreases", "always decreases", "stays zero", "depends only on pressure", "It increases for irreversible processes."],
+    ["The coefficient of performance of a refrigerator is…", "Q_C / W", "W / Q_C", "Q_H / Q_C", "1 − T_C/T_H", "Heat removed per unit of work."],
+    ["Kelvin–Planck: no engine can…", "turn all heat from one reservoir into work", "do any work", "run in a cycle", "reject heat", "Some heat must be rejected to a cold reservoir."],
+    ["A reversible process…", "can be undone leaving no change anywhere", "happens quickly", "creates entropy", "has friction", "Ideal, quasi-static, frictionless."],
+  ];
+  const QFLUID = [
+    ["Pressure in a static fluid increases with depth as…", "p = p₀ + ρgh", "p = ρv²", "p = F × A", "p = ρ/gh", "Hydrostatic pressure."],
+    ["Pascal's principle underlies…", "hydraulic jacks and brakes", "wings", "barometers only", "pumps", "Pressure applied to a confined fluid is passed on everywhere."],
+    ["Archimedes' principle: the buoyant force equals…", "the weight of fluid displaced", "the weight of the body", "the volume of the body", "the pressure at the bottom", "So floating bodies displace their own weight."],
+    ["The continuity equation A₁v₁ = A₂v₂ expresses…", "conservation of mass", "conservation of energy", "Newton's second law", "viscosity", "Incompressible flow: what goes in must come out."],
+    ["Bernoulli's equation says that where speed rises, pressure…", "falls", "rises", "stays the same", "becomes zero", "Along a streamline, p + ½ρv² + ρgh = constant."],
+    ["Viscosity is a fluid's…", "resistance to flow (internal friction)", "density", "compressibility", "surface tension", "Honey is more viscous than water."],
+    ["Poiseuille's law: flow rate through a pipe depends on…", "r⁴", "r²", "r", "1/r", "Doubling the radius gives 16× the flow."],
+    ["Gauge pressure is…", "absolute pressure minus atmospheric", "atmospheric plus absolute", "always negative", "pressure at the surface", "Tyre gauges read gauge pressure."],
+    ["Laminar flow becomes turbulent at high…", "Reynolds number", "viscosity", "pressure", "density only", "Re = ρvD/μ; above about 2000–4000 in pipes."],
+  ];
+
+  ER.addTrainers("thermo", [
+    { id: "th-temp", name: "Temperature scales", desc: "°C, K and °F.", gen() {
+      const k = pick(["ck", "kc", "cf", "fc"]), c = ri(-60, 400);
+      if (k === "ck") return { q: `Convert ${c} °C to kelvin.`, a: c + 273.15, unit: "K", tol: { abs: 0.2 }, ex: `T = ${c} + 273.15 = ${fix(c + 273.15, 2)} K` };
+      if (k === "kc") { const K = ri(50, 900); return { q: `Convert ${K} K to °C.`, a: K - 273.15, unit: "°C", tol: { abs: 0.2 }, ex: `${K} − 273.15 = ${fix(K - 273.15, 2)} °C` }; }
+      if (k === "cf") return { q: `Convert ${c} °C to °F.`, a: c * 9 / 5 + 32, unit: "°F", tol: { abs: 0.2 }, ex: `°F = 9/5 × ${c} + 32 = ${fix(c * 9 / 5 + 32, 1)}` };
+      const f = ri(-40, 500); return { q: `Convert ${f} °F to °C.`, a: (f - 32) * 5 / 9, unit: "°C", tol: { abs: 0.2 }, ex: `°C = 5/9 × (${f} − 32) = ${fix((f - 32) * 5 / 9, 1)}` };
+    } },
+    { id: "th-expand", name: "Thermal expansion", desc: "ΔL = αLΔT.", gen() {
+      const m = pick(MAT.filter(x => x[2])), L = rf(0.5, 300, 1), dT = ri(10, 120);
+      const dL = m[2] * L * dT * 1000;
+      return { q: `A ${L} m ${m[0]} member (α = ${m[2] * 1e6} ×10⁻⁶ /K) warms by ${dT} K. Change in length in mm?`, a: dL, unit: "mm", ex: `ΔL = αLΔT = ${m[2]} × ${L} × ${dT} = ${sig(dL)} mm` };
+    } },
+    { id: "th-mcdt", name: "Specific heat", desc: "Q = mcΔT.", gen() {
+      const m0 = pick(MAT), m = rf(0.1, 20, 2), dT = ri(5, 80), k = pick(["Q", "T"]);
+      const Q = m * m0[1] * dT;
+      if (k === "Q") return { q: `Heat needed to warm ${m} kg of ${m0[0]} (c = ${m0[1]} J/(kg·K)) by ${dT} K, in kJ?`, a: Q / 1000, unit: "kJ", ex: `Q = mcΔT = ${m} × ${m0[1]} × ${dT} = ${sig(Q / 1000)} kJ` };
+      return { q: `${sig(Q / 1000)} kJ is added to ${m} kg of ${m0[0]} (c = ${m0[1]} J/(kg·K)). Temperature rise?`, a: dT, unit: "K", ex: `ΔT = Q/(mc) = ${sig(Q)}/(${m}×${m0[1]}) = ${dT} K` };
+    } },
+    { id: "th-latent", name: "Latent heat", desc: "Q = mL for melting and boiling.", gen() {
+      const k = pick(["f", "v"]), m = rf(0.1, 10, 2);
+      if (k === "f") return { q: `Heat to melt ${m} kg of ice at 0 °C (L_f = 334 kJ/kg)?`, a: m * 334, unit: "kJ", ex: `Q = mL_f = ${m} × 334 = ${sig(m * 334)} kJ` };
+      return { q: `Heat to boil away ${m} kg of water at 100 °C (L_v = 2256 kJ/kg)?`, a: m * 2256, unit: "kJ", ex: `Q = mL_v = ${m} × 2256 = ${sig(m * 2256)} kJ` };
+    } },
+    { id: "th-cond", name: "Conduction", desc: "Fourier's law through a slab.", gen() {
+      const m = pick(MAT), A = rf(0.5, 20, 1), L = rf(0.005, 0.3, 3), dT = ri(5, 60);
+      const P = m[3] * A * dT / L;
+      return { q: `Heat flow through a ${m[0]} slab (k = ${m[3]} W/(m·K)), area ${A} m², thickness ${L} m, with ${dT} K across it?`, a: P, unit: "W", ex: `P = kAΔT/L = ${m[3]} × ${A} × ${dT}/${L} = ${sig(P)} W` };
+    } },
+    { id: "th-rad", name: "Radiation", desc: "Stefan–Boltzmann law.", gen() {
+      const e = rf(0.1, 1, 2), A = rf(0.1, 5, 2), T = ri(300, 1500);
+      const P = e * 5.67e-8 * A * T ** 4;
+      return { q: `Power radiated by a ${A} m² surface at ${T} K with emissivity ${e}?`, a: P, unit: "W", ex: `P = εσAT⁴ = ${e} × 5.67×10⁻⁸ × ${A} × ${T}⁴ = ${sig(P)} W` };
+    } },
+    { id: "th-heatq", name: "Heat and temperature ideas", desc: "Concepts from chapter 1.", gen: quiz(QHEAT) },
+    { id: "th-gas", name: "Ideal gas law", desc: "pV = nRT.", gen() {
+      const n = rf(0.1, 10, 2), T = ri(250, 900), V = rf(0.001, 0.5, 3), k = pick(["p", "T", "V"]);
+      const p = n * 8.314 * T / V;
+      if (k === "p") return { q: `${n} mol of ideal gas at ${T} K fills ${V} m³. Pressure in kPa?`, a: p / 1000, unit: "kPa", ex: `p = nRT/V = ${n} × 8.314 × ${T}/${V} = ${sig(p / 1000)} kPa` };
+      if (k === "T") return { q: `${n} mol of gas at ${sig(p / 1000)} kPa fills ${V} m³. Temperature?`, a: T, unit: "K", ex: `T = pV/(nR) = ${T} K` };
+      return { q: `${n} mol of gas at ${T} K and ${sig(p / 1000)} kPa. Volume in litres?`, a: V * 1000, unit: "L", ex: `V = nRT/p = ${sig(V * 1000)} L` };
+    } },
+    { id: "th-boyle", name: "Gas laws", desc: "Boyle, Charles and combined.", gen() {
+      const p1 = ri(80, 500), V1 = rf(1, 20, 1), T1 = ri(250, 400), k = pick(["b", "c", "comb"]);
+      if (k === "b") { const V2 = rf(0.5, 20, 1); return { q: `Gas at ${p1} kPa and ${V1} L is squeezed to ${V2} L at constant temperature. New pressure?`, a: p1 * V1 / V2, unit: "kPa", ex: `p₂ = p₁V₁/V₂ = ${sig(p1 * V1 / V2)} kPa` }; }
+      const T2 = ri(250, 600);
+      if (k === "c") return { q: `${V1} L of gas at ${T1} K is heated to ${T2} K at constant pressure. New volume?`, a: V1 * T2 / T1, unit: "L", ex: `V₂ = V₁T₂/T₁ = ${sig(V1 * T2 / T1)} L` };
+      const V2 = rf(0.5, 20, 1); return { q: `Gas: ${p1} kPa, ${V1} L, ${T1} K changes to ${V2} L and ${T2} K. New pressure?`, a: p1 * V1 * T2 / (T1 * V2), unit: "kPa", ex: `p₂ = p₁V₁T₂/(T₁V₂) = ${sig(p1 * V1 * T2 / (T1 * V2))} kPa` };
+    } },
+    { id: "th-vrms", name: "Molecular speeds", desc: "v_rms = √(3RT/M).", gen() {
+      const g = pick([["hydrogen (H₂)", 0.002], ["helium", 0.004], ["nitrogen (N₂)", 0.028], ["oxygen (O₂)", 0.032], ["carbon dioxide", 0.044]]), T = ri(200, 1000);
+      const v = Math.sqrt(3 * 8.314 * T / g[1]);
+      return { q: `rms speed of ${g[0]} molecules (M = ${g[1]} kg/mol) at ${T} K?`, a: v, unit: "m/s", ex: `v_rms = √(3RT/M) = √(3 × 8.314 × ${T}/${g[1]}) = ${sig(v)} m/s` };
+    } },
+    { id: "th-gasq", name: "Kinetic theory ideas", desc: "Concepts from chapter 2.", gen: quiz(QGAS) },
+    { id: "th-first", name: "First law", desc: "ΔU = Q − W.", gen() {
+      const Q = ri(-500, 2000), W = ri(-500, 1500), k = pick(["U", "Q", "W"]);
+      if (k === "U") return { q: `A gas absorbs ${Q} J of heat and does ${W} J of work. Change in internal energy?`, a: Q - W, unit: "J", ex: `ΔU = Q − W = ${Q} − (${W}) = ${Q - W} J` };
+      if (k === "Q") return { q: `A gas's internal energy rises by ${Q - W} J while it does ${W} J of work. Heat added?`, a: Q, unit: "J", ex: `Q = ΔU + W = ${Q - W} + ${W} = ${Q} J` };
+      return { q: `Gas absorbs ${Q} J and its internal energy changes by ${Q - W} J. Work done by the gas?`, a: W, unit: "J", ex: `W = Q − ΔU = ${W} J` };
+    } },
+    { id: "th-work", name: "Boundary work", desc: "Isobaric and isothermal work.", gen() {
+      const k = pick(["p", "t"]);
+      if (k === "p") { const p = ri(100, 800), dV = rf(0.001, 0.2, 3); return { q: `A gas expands at a constant ${p} kPa by ${dV} m³. Work done (kJ)?`, a: p * dV, unit: "kJ", ex: `W = pΔV = ${p} × ${dV} = ${sig(p * dV)} kJ` }; }
+      const n = rf(0.2, 5, 1), T = ri(280, 600), r = rf(1.5, 5, 1);
+      return { q: `${n} mol of ideal gas expands isothermally at ${T} K to ${r}× its volume. Work done (J)?`, a: n * 8.314 * T * Math.log(r), unit: "J", ex: `W = nRT ln(V₂/V₁) = ${n} × 8.314 × ${T} × ln ${r} = ${sig(n * 8.314 * T * Math.log(r))} J` };
+    } },
+    { id: "th-law1q", name: "First law ideas", desc: "Processes and p–V diagrams.", gen: quiz(QLAW1) },
+    { id: "th-carnot", name: "Heat engines", desc: "Efficiency and Carnot limit.", gen() {
+      const k = pick(["c", "e", "cop"]);
+      if (k === "c") { const TH = ri(400, 1200), TC = ri(250, 380); return { q: `Carnot efficiency between ${TH} K and ${TC} K (as a %)?`, a: 100 * (1 - TC / TH), unit: "%", ex: `η = 1 − T_C/T_H = 1 − ${TC}/${TH} = ${fix(100 * (1 - TC / TH), 1)}%` }; }
+      if (k === "e") { const QH = ri(500, 5000), W = ri(100, Math.floor(QH * 0.6)); return { q: `An engine takes in ${QH} J and does ${W} J of work per cycle. Efficiency (%)?`, a: 100 * W / QH, unit: "%", ex: `η = W/Q_H = ${W}/${QH} = ${fix(100 * W / QH, 1)}%. It rejects ${QH - W} J.` }; }
+      const TC = ri(250, 280), TH = ri(295, 320); return { q: `Best possible COP of a refrigerator between ${TC} K inside and ${TH} K outside?`, a: TC / (TH - TC), ex: `COP = T_C/(T_H − T_C) = ${TC}/${TH - TC} = ${sig(TC / (TH - TC))}` };
+    } },
+    { id: "th-entropy", name: "Entropy change", desc: "ΔS = Q/T.", gen() {
+      const m = rf(0.1, 5, 2); return { q: `Entropy change when ${m} kg of ice melts at 273 K (L_f = 334 kJ/kg), in J/K?`, a: m * 334000 / 273, unit: "J/K", ex: `ΔS = Q/T = ${m} × 334000/273 = ${sig(m * 334000 / 273)} J/K` };
+    } },
+    { id: "th-law2q", name: "Second law ideas", desc: "Engines, refrigerators, entropy.", gen: quiz(QLAW2) },
+    { id: "th-hydro", name: "Hydrostatics", desc: "Pressure with depth, buoyancy.", gen() {
+      const k = pick(["p", "b", "jack"]);
+      if (k === "p") { const h = rf(1, 200, 1), rho = pick([1000, 1025, 800, 13600]); return { q: `Gauge pressure at ${h} m depth in a fluid of density ${rho} kg/m³, in kPa?`, a: rho * 9.81 * h / 1000, unit: "kPa", ex: `p = ρgh = ${rho} × 9.81 × ${h} = ${sig(rho * 9.81 * h / 1000)} kPa` }; }
+      if (k === "b") { const V = rf(0.001, 2, 3); return { q: `Buoyant force on a fully submerged ${V} m³ object in water (1000 kg/m³)?`, a: 1000 * 9.81 * V, unit: "N", ex: `F_B = ρgV = 1000 × 9.81 × ${V} = ${sig(9810 * V)} N` }; }
+      const F1 = ri(50, 500), d1 = ri(1, 5) * 10, d2 = ri(10, 40) * 10; return { q: `A hydraulic jack: ${F1} N on a ${d1} mm piston. Force on the ${d2} mm piston?`, a: F1 * (d2 / d1) ** 2, unit: "N", ex: `F₂ = F₁(A₂/A₁) = ${F1} × (${d2}/${d1})² = ${sig(F1 * (d2 / d1) ** 2)} N` };
+    } },
+    { id: "th-flow", name: "Flow and Bernoulli", desc: "Continuity, Bernoulli, Reynolds.", gen() {
+      const k = pick(["cont", "bern", "re"]);
+      if (k === "cont") { const d1 = ri(5, 30) * 10, d2 = ri(2, 20) * 10, v1 = rf(0.5, 5, 1); return { q: `Water flows at ${v1} m/s in a ${d1} mm pipe that narrows to ${d2} mm. New speed?`, a: v1 * (d1 / d2) ** 2, unit: "m/s", ex: `v₂ = v₁(d₁/d₂)² = ${sig(v1 * (d1 / d2) ** 2)} m/s` }; }
+      if (k === "bern") { const v1 = rf(1, 5, 1), v2 = rf(6, 20, 1); return { q: `Water speeds up from ${v1} to ${v2} m/s in a level pipe. Pressure drop in kPa?`, a: 0.5 * 1000 * (v2 * v2 - v1 * v1) / 1000, unit: "kPa", ex: `Δp = ½ρ(v₂² − v₁²) = ½ × 1000 × (${v2}² − ${v1}²) = ${sig(0.5 * (v2 * v2 - v1 * v1))} kPa` }; }
+      const v = rf(0.05, 3, 2), D = rf(0.01, 0.3, 2), Re = 1000 * v * D / 0.001;
+      return { q: `Reynolds number for water (ρ = 1000 kg/m³, μ = 0.001 Pa·s) at ${v} m/s in a ${D} m pipe?`, a: Re, ex: `Re = ρvD/μ = ${sig(Re)}, so the flow is ${Re < 2000 ? "laminar" : Re < 4000 ? "transitional" : "turbulent"}.` };
+    } },
+    { id: "th-fluidq", name: "Fluid ideas", desc: "Pressure, buoyancy, flow.", gen: quiz(QFLUID) },
+  ]);
+})();
+
+// Aerodynamics & Flight trainers (Marchman, Aerodynamics and Aircraft Performance).
+(function () {
+  "use strict";
+  const ER = window.ER, U = ER.U;
+  const { ri, rf, rs, pick, sig, fix, rad, deg } = U;
+  const quiz = bank => () => { const r = pick(bank); return { q: r[0], choices: [r[1], r[2], r[3], r[4]].filter(Boolean), a: r[1], ex: r[5] || "" }; };
+  // ISA troposphere
+  const isa = h => { const T = 288.15 - 0.0065 * h, p = 101325 * (T / 288.15) ** 5.2559; return { T, p, rho: p / (287 * T) }; };
+
+  const QAERO = [
+    ["The standard sea-level air density is about…", "1.225 kg/m³", "1.0 kg/m³", "0.0765 kg/m³", "12.25 kg/m³", "ISA sea level: 101 325 Pa, 288.15 K, 1.225 kg/m³."],
+    ["Dynamic pressure q equals…", "½ρV²", "ρgh", "ρV", "p + ρV²", "The kinetic energy per unit volume of the flow."],
+    ["Lift is defined as the aerodynamic force component…", "perpendicular to the free stream", "parallel to the free stream", "along the chord", "vertical always", "Drag is the component parallel to the free stream."],
+    ["The angle of attack is measured between…", "the chord line and the relative wind", "the wing and the fuselage", "the horizon and the nose", "the chord and the horizon", "Not the same as pitch attitude."],
+    ["Stall happens when…", "the angle of attack exceeds the critical value and flow separates", "speed exceeds Mach 1", "the engine stops", "lift equals weight", "Above about 15° on many aerofoils, C_L falls."],
+    ["Mach number is…", "speed divided by the local speed of sound", "speed times density", "altitude over speed", "the ratio of lift to drag", "M = V/a."],
+    ["The speed of sound in air depends on…", "temperature", "pressure only", "density only", "altitude only", "a = √(γRT)."],
+    ["Reynolds number compares…", "inertial to viscous forces", "lift to drag", "pressure to density", "thrust to weight", "Re = ρVL/μ."],
+    ["A cambered aerofoil at zero angle of attack…", "still produces lift", "produces no lift", "produces only drag", "stalls", "The zero-lift angle of a cambered section is negative."],
+    ["The aerodynamic centre of a subsonic aerofoil is at about…", "the quarter-chord point", "mid-chord", "the trailing edge", "the leading edge", "The pitching moment about c/4 hardly changes with α."],
+    ["Induced drag comes from…", "wing-tip vortices caused by lift", "skin friction", "shock waves", "engine pylons", "It falls as speed rises and as aspect ratio rises."],
+    ["Increasing the aspect ratio of a wing…", "reduces induced drag", "increases induced drag", "has no effect", "increases stall speed", "C_Di = C_L²/(πeAR)."],
+    ["Pressure altitude is the altitude in the standard atmosphere with the same…", "pressure", "temperature", "density", "speed of sound", "Density altitude uses density instead."],
+    ["Bernoulli's equation shows that faster flow over a wing has…", "lower static pressure", "higher static pressure", "higher temperature", "no change", "Lower pressure above the wing gives lift."],
+  ];
+  const QPROP = [
+    ["A turbojet produces thrust by…", "accelerating a small mass of air to high speed", "accelerating a large mass slowly", "pushing on the ground", "rotating the fuselage", "T = ṁ(V_e − V)."],
+    ["Turbofans are more efficient than turbojets at subsonic speeds because they…", "accelerate more air by a smaller amount", "burn hotter", "have no fan", "fly higher", "Propulsive efficiency is higher when exit speed is close to flight speed."],
+    ["For a propeller aircraft, power available is roughly…", "constant with speed", "proportional to V²", "zero at cruise", "proportional to 1/V", "So thrust available falls as speed rises (T = P/V)."],
+    ["For a jet, thrust available is roughly…", "constant with speed", "proportional to V", "proportional to 1/V", "zero", "So power available rises with speed (P = TV)."],
+    ["Thrust specific fuel consumption measures…", "fuel flow per unit thrust", "thrust per unit weight", "fuel per km", "air mass flow", "Lower TSFC is better."],
+    ["As altitude increases, jet engine thrust generally…", "falls with air density", "rises", "stays the same", "doubles", "Less dense air means less mass flow."],
+  ];
+  const QPERF = [
+    ["In straight and level flight…", "lift = weight and thrust = drag", "lift > weight", "thrust > drag", "lift = drag", "No acceleration means the forces balance."],
+    ["Minimum drag occurs where…", "induced drag equals parasite drag", "parasite drag is zero", "speed is maximum", "lift is zero", "That's also the point of maximum L/D."],
+    ["Best range for a jet is flown at…", "a speed a little faster than minimum drag", "minimum power speed", "stall speed", "maximum speed", "For a jet, max range is at maximum √C_L/C_D."],
+    ["Best endurance for a propeller aircraft is at…", "minimum power required", "minimum drag", "maximum speed", "stall speed", "Least power means least fuel flow per hour."],
+    ["The maximum rate of climb depends on…", "excess power", "excess thrust only", "wing area only", "fuel weight", "RoC = (P_A − P_R)/W."],
+    ["The steepest climb angle depends on…", "excess thrust", "excess power", "weight only", "altitude only", "sin γ = (T − D)/W."],
+    ["In a glide with no thrust, the glide ratio equals…", "L/D", "D/L", "W/S", "T/W", "Best glide is at (L/D)max."],
+    ["In a level turn, load factor n equals…", "1/cos φ", "cos φ", "tan φ", "1/sin φ", "At 60° bank n = 2."],
+    ["Stall speed in a turn compared with level flight…", "is higher by √n", "is lower", "is unchanged", "is doubled always", "V_s,turn = V_s√n."],
+    ["Ground effect during landing…", "reduces induced drag", "increases induced drag", "has no effect", "stalls the wing", "The ground restricts the tip vortices."],
+    ["Takeoff distance increases when…", "density altitude is high", "headwind increases", "weight decreases", "runway slopes downhill", "Thin air means less lift and thrust."],
+    ["The absolute ceiling is where…", "the maximum rate of climb is zero", "the engines stop", "Mach 1 is reached", "the air is 0 °C", "The service ceiling is where it falls to 100 ft/min."],
+    ["Wing loading is…", "weight divided by wing area", "lift divided by drag", "thrust divided by weight", "span squared over area", "High wing loading means a higher stall speed."],
+    ["A constraint diagram plots thrust-to-weight against…", "wing loading", "speed", "altitude", "range", "Each requirement draws a boundary; the design point sits in the allowed region."],
+  ];
+
+  ER.addTrainers("aero", [
+    { id: "a-isa", name: "Standard atmosphere", desc: "ISA temperature, pressure and density.", gen() {
+      const h = rs(0, 11000, 500), A = isa(h), k = pick(["T", "p", "r"]);
+      if (k === "T") return { q: `ISA temperature at ${h} m?`, a: A.T - 273.15, unit: "°C", tol: { abs: 0.3 }, ex: `T = 15 − 6.5 × ${h / 1000} = ${fix(A.T - 273.15, 1)} °C` };
+      if (k === "p") return { q: `ISA pressure at ${h} m, in kPa?`, a: A.p / 1000, unit: "kPa", ex: `p = 101.325 (T/288.15)^5.256 = ${sig(A.p / 1000)} kPa` };
+      return { q: `ISA air density at ${h} m?`, a: A.rho, unit: "kg/m³", ex: `ρ = p/(RT) = ${sig(A.p)}/(287 × ${sig(A.T)}) = ${sig(A.rho)} kg/m³` };
+    } },
+    { id: "a-q", name: "Dynamic pressure", desc: "q = ½ρV².", gen() {
+      const h = rs(0, 10000, 1000), V = ri(30, 250), A = isa(h), q = 0.5 * A.rho * V * V;
+      return { q: `Dynamic pressure at ${V} m/s and ${h} m (ρ = ${fix(A.rho, 3)} kg/m³), in kPa?`, a: q / 1000, unit: "kPa", ex: `q = ½ρV² = ½ × ${fix(A.rho, 3)} × ${V}² = ${sig(q / 1000)} kPa` };
+    } },
+    { id: "a-lift", name: "Lift equation", desc: "L = ½ρV²SC_L.", gen() {
+      const rho = 1.225, V = ri(25, 120), S = rf(10, 120, 1), CL = rf(0.2, 1.4, 2), k = pick(["L", "CL", "V"]);
+      const L = 0.5 * rho * V * V * S * CL;
+      if (k === "L") return { q: `Lift on a ${S} m² wing at ${V} m/s, C_L = ${CL}, sea level?`, a: L / 1000, unit: "kN", ex: `L = ½ρV²SC_L = ½ × 1.225 × ${V}² × ${S} × ${CL} = ${sig(L / 1000)} kN` };
+      if (k === "CL") return { q: `A ${sig(L / 9.81)} kg aircraft with a ${S} m² wing flies level at ${V} m/s at sea level. C_L?`, a: CL, tol: { abs: 0.02 }, ex: `C_L = 2W/(ρV²S) = ${CL}` };
+      return { q: `Speed needed for a ${sig(L / 1000)} kN aircraft (S = ${S} m², C_L = ${CL}) to fly level at sea level?`, a: V, unit: "m/s", ex: `V = √(2W/(ρSC_L)) = ${V} m/s` };
+    } },
+    { id: "a-stall", name: "Stall speed", desc: "V_s = √(2W/(ρSC_Lmax)).", gen() {
+      const m = ri(600, 80000), S = rf(10, 400, 0), CL = rf(1.2, 2.8, 1), V = Math.sqrt(2 * m * 9.81 / (1.225 * S * CL));
+      if (2 * m * 9.81 / S > 8000 || V < 20) return this.gen();
+      return { q: `Sea-level stall speed of a ${m} kg aircraft, S = ${S} m², C_Lmax = ${CL}?`, a: V, unit: "m/s", ex: `V_s = √(2mg/(ρSC_Lmax)) = ${sig(V)} m/s (${sig(V * 1.944)} kt)` };
+    } },
+    { id: "a-mach", name: "Mach number", desc: "a = √(γRT).", gen() {
+      const h = rs(0, 11000, 500), A = isa(h), a = Math.sqrt(1.4 * 287 * A.T), V = ri(100, 320), k = pick(["a", "M"]);
+      if (k === "a") return { q: `Speed of sound at ${h} m (T = ${fix(A.T, 1)} K)?`, a, unit: "m/s", ex: `a = √(γRT) = √(1.4 × 287 × ${fix(A.T, 1)}) = ${sig(a)} m/s` };
+      return { q: `Mach number at ${V} m/s and ${h} m (T = ${fix(A.T, 1)} K)?`, a: V / a, tol: { abs: 0.005 }, ex: `M = V/a = ${V}/${sig(a)} = ${fix(V / a, 3)}` };
+    } },
+    { id: "a-re", name: "Reynolds number", desc: "Re = ρVc/μ.", gen() {
+      const V = ri(20, 250), c = rf(0.5, 6, 1), Re = 1.225 * V * c / 1.789e-5;
+      return { q: `Reynolds number for a ${c} m chord at ${V} m/s, sea level (μ = 1.789×10⁻⁵ Pa·s), in millions?`, a: Re / 1e6, ex: `Re = ρVc/μ = 1.225 × ${V} × ${c}/1.789×10⁻⁵ = ${sig(Re / 1e6)} million` };
+    } },
+    { id: "a-ideas", name: "Aerodynamics ideas", desc: "Atmosphere, aerofoils, wings.", gen: quiz(QAERO) },
+    { id: "a-drag", name: "Drag polar", desc: "C_D = C_D0 + KC_L².", gen() {
+      const CD0 = rf(0.015, 0.035, 3), AR = rf(6, 12, 1), e = rf(0.7, 0.9, 2), K = 1 / (Math.PI * e * AR), k = pick(["cd", "ld"]);
+      if (k === "cd") { const CL = rf(0.2, 1.2, 2); return { q: `C_D0 = ${CD0}, AR = ${AR}, e = ${e}. Drag coefficient at C_L = ${CL}?`, a: CD0 + K * CL * CL, tol: { abs: 0.0005 }, ex: `K = 1/(πeAR) = ${fix(K, 4)}; C_D = ${CD0} + ${fix(K, 4)} × ${CL}² = ${fix(CD0 + K * CL * CL, 4)}` }; }
+      const LD = 1 / (2 * Math.sqrt(CD0 * K));
+      return { q: `C_D0 = ${CD0}, AR = ${AR}, e = ${e}. Maximum lift-to-drag ratio?`, a: LD, ex: `(L/D)max = 1/(2√(C_D0K)) = ${sig(LD)} at C_L = √(C_D0/K) = ${fix(Math.sqrt(CD0 / K), 3)}` };
+    } },
+    { id: "a-thrust", name: "Thrust and power", desc: "Momentum thrust, P = TV.", gen() {
+      const k = pick(["mom", "p"]);
+      if (k === "mom") { const m = ri(20, 300), V = ri(50, 250), Ve = V + ri(100, 500); return { q: `An engine takes in ${m} kg/s of air at ${V} m/s and exhausts it at ${Ve} m/s. Thrust (kN)?`, a: m * (Ve - V) / 1000, unit: "kN", ex: `T = ṁ(V_e − V) = ${m} × ${Ve - V} = ${sig(m * (Ve - V) / 1000)} kN` }; }
+      const T = ri(5, 200), V = ri(50, 250); return { q: `Power needed to give ${T} kN of thrust at ${V} m/s (MW)?`, a: T * V / 1000, unit: "MW", ex: `P = TV = ${T} × ${V} = ${sig(T * V / 1000)} MW` };
+    } },
+    { id: "a-prop", name: "Propulsion ideas", desc: "Props, jets and fans.", gen: quiz(QPROP) },
+    { id: "a-climb", name: "Climb and glide", desc: "Rate of climb, glide range.", gen() {
+      const k = pick(["roc", "glide", "angle"]);
+      if (k === "roc") { const W = ri(5, 400), Pa = ri(100, 9000), Pr = ri(50, Pa - 20); return { q: `Power available ${Pa} kW, power required ${Pr} kW, weight ${W} kN. Rate of climb (m/s)?`, a: (Pa - Pr) / W, unit: "m/s", ex: `RoC = (P_A − P_R)/W = ${Pa - Pr}/${W} = ${sig((Pa - Pr) / W)} m/s` }; }
+      if (k === "glide") { const LD = ri(8, 40), h = rs(500, 12000, 500); return { q: `A glider with L/D = ${LD} starts at ${h} m. Still-air glide range (km)?`, a: LD * h / 1000, unit: "km", ex: `Range = (L/D) × h = ${LD} × ${h} = ${sig(LD * h / 1000)} km` }; }
+      const T = ri(10, 200), D = ri(5, T - 2), W = ri(T + 50, 2000); return { q: `Thrust ${T} kN, drag ${D} kN, weight ${W} kN. Climb angle (degrees)?`, a: deg(Math.asin((T - D) / W)), unit: "°", tol: { abs: 0.2 }, ex: `sin γ = (T − D)/W = ${T - D}/${W} → γ = ${fix(deg(Math.asin((T - D) / W)), 2)}°` };
+    } },
+    { id: "a-range", name: "Range and endurance", desc: "Breguet range equation.", gen() {
+      const V = ri(150, 260), c = rf(0.5, 0.9, 2), LD = ri(12, 20), r = rf(1.1, 1.6, 2);
+      const R = V / (c / 3600) * LD * Math.log(r) / 1000;
+      return { q: `Jet: V = ${V} m/s, TSFC = ${c} /h, L/D = ${LD}, W_start/W_end = ${r}. Breguet range (km)?`, a: R, unit: "km", ex: `R = (V/c)(L/D) ln(W₀/W₁) = (${V}/${fix(c / 3600, 6)}) × ${LD} × ln ${r} = ${sig(R)} km` };
+    } },
+    { id: "a-turn", name: "Turns", desc: "Load factor, radius, turn rate.", gen() {
+      const phi = ri(15, 70), V = ri(40, 250), k = pick(["n", "r", "w"]);
+      const n = 1 / Math.cos(rad(phi)), r = V * V / (9.81 * Math.tan(rad(phi)));
+      if (k === "n") return { q: `Load factor in a level turn at ${phi}° of bank?`, a: n, tol: { abs: 0.01 }, ex: `n = 1/cos φ = 1/cos ${phi}° = ${fix(n, 3)}` };
+      if (k === "r") return { q: `Turn radius at ${V} m/s and ${phi}° bank (m)?`, a: r, unit: "m", ex: `r = V²/(g tan φ) = ${V}²/(9.81 × tan ${phi}°) = ${sig(r)} m` };
+      return { q: `Turn rate at ${V} m/s and ${phi}° bank (degrees per second)?`, a: deg(V / r), unit: "°/s", tol: { abs: 0.1 }, ex: `ω = V/r = g tan φ/V = ${fix(deg(V / r), 2)}°/s` };
+    } },
+    { id: "a-takeoff", name: "Takeoff and landing", desc: "Ground roll estimates.", gen() {
+      const V = ri(40, 90), a = rf(1.5, 4, 1);
+      return { q: `An aircraft accelerates at a steady ${a} m/s² to a lift-off speed of ${V} m/s. Ground roll (m)?`, a: V * V / (2 * a), unit: "m", ex: `s = V²/(2a) = ${V}²/(2 × ${a}) = ${sig(V * V / (2 * a))} m` };
+    } },
+    { id: "a-perf", name: "Performance ideas", desc: "Level flight, climb, range, turns.", gen: quiz(QPERF) },
+    { id: "a-wl", name: "Wing and power loading", desc: "W/S and T/W.", gen() {
+      const m = ri(800, 70000), S = rf(12, 360, 0), T = ri(3, 250), k = pick(["ws", "tw"]);
+      if (k === "ws") return { q: `Wing loading of a ${m} kg aircraft with ${S} m² of wing (N/m²)?`, a: m * 9.81 / S, unit: "N/m²", ex: `W/S = ${m} × 9.81/${S} = ${sig(m * 9.81 / S)} N/m²` };
+      return { q: `Thrust-to-weight ratio: ${T} kN of thrust, mass ${m} kg?`, a: T * 1000 / (m * 9.81), tol: { abs: 0.005 }, ex: `T/W = ${T * 1000}/(${m} × 9.81) = ${fix(T * 1000 / (m * 9.81), 3)}` };
+    } },
+  ]);
+})();
+
+// Airframe & Aircraft Systems trainers (FAA Aviation Maintenance Technician Handbook: Airframe, FAA-H-8083-31B).
+(function () {
+  "use strict";
+  const ER = window.ER, U = ER.U;
+  const { ri, rf, rs, pick, sig, fix, rad } = U;
+  const quiz = bank => () => { const r = pick(bank); return { q: r[0], choices: [r[1], r[2], r[3], r[4]].filter(Boolean), a: r[1], ex: r[5] || "" }; };
+
+  const QSTRUCT = [
+    ["The five major stresses on aircraft structure are tension, compression, torsion, bending and…", "shear", "fatigue", "creep", "corrosion", "Bending is a mix of tension and compression."],
+    ["A monocoque fuselage carries loads mainly in its…", "skin", "longerons", "trusses", "floor beams", "Semi-monocoque adds stringers, longerons and formers."],
+    ["Stringers and longerons run…", "lengthwise along the fuselage", "around the fuselage", "spanwise in the wing", "vertically", "Formers and bulkheads run around it."],
+    ["The main spanwise members of a wing are the…", "spars", "ribs", "stringers", "formers", "Ribs give the aerofoil shape and pass loads to the spars."],
+    ["A wing with internal bracing and no external struts is…", "cantilever", "semi-cantilever", "monocoque", "truss", "Struts make it semi-cantilever."],
+    ["The empennage is the…", "tail section", "engine mount", "landing gear", "cockpit", "Fin, rudder, stabiliser and elevator."],
+    ["Station numbers locate points along the fuselage measured from the…", "datum", "nose wheel", "wing root", "firewall", "Butt lines measure left/right, water lines up/down."],
+    ["A nacelle is a…", "streamlined enclosure for an engine", "control surface", "fuel tank", "landing gear door", "Its firewall separates the engine from the airframe."],
+    ["Primary flight controls are…", "ailerons, elevator and rudder", "flaps and slats", "spoilers and trim tabs", "speed brakes", "Secondary controls include flaps, slats, spoilers and tabs."],
+    ["Ailerons control movement about the…", "longitudinal axis (roll)", "lateral axis (pitch)", "vertical axis (yaw)", "datum", "The elevator controls pitch and the rudder yaw."],
+  ];
+  const QRIG = [
+    ["Dihedral improves…", "lateral (roll) stability", "pitch stability", "yaw control", "stall speed", "A sideslip raises the low wing's angle of attack."],
+    ["A trim tab moves…", "opposite to the control surface it trims", "the same way as the surface", "only on the ground", "with the flaps", "Its air load holds the main surface deflected."],
+    ["Adverse yaw is caused by…", "extra drag on the down-going aileron's wing", "the rudder", "the propeller", "the flaps", "Differential or Frise ailerons reduce it."],
+    ["Wing washout means the tip has…", "a lower angle of incidence than the root", "a higher angle than the root", "more camber", "no ailerons", "So the root stalls first and ailerons keep working."],
+    ["Cable tension in control systems is checked with a…", "tensiometer", "manometer", "micrometer", "torque wrench", "Temperature affects the correct tension."],
+    ["Helicopter collective pitch changes…", "the pitch of all main rotor blades together", "the tail rotor only", "cyclic tilt", "engine speed only", "Cyclic tilts the rotor disc."],
+    ["Dissymmetry of lift in forward flight is corrected by…", "blade flapping", "a bigger engine", "the tail rotor", "trim tabs", "The advancing blade flaps up, cutting its angle of attack."],
+    ["Torque reaction in a single-rotor helicopter is countered by the…", "tail rotor (anti-torque)", "collective", "main rotor brake", "skids", "Pedals change tail-rotor pitch."],
+  ];
+  const QFAB = [
+    ["Most modern fabric-covered aircraft use…", "polyester fabric", "cotton", "linen", "silk", "Polyester doesn't rot and is approved in STC processes."],
+    ["Fabric strength is checked with a…", "punch tester", "dye penetrant", "eddy current probe", "borescope", "Fabric below 70% of new strength must be replaced."],
+    ["Polyester fabric is tautened by…", "heat shrinking with an iron", "water", "nitrate dope only", "stretching by hand", "Calibrated irons shrink it to tension."],
+    ["Rib stitching attaches fabric to the…", "wing ribs", "spars", "fuselage formers", "ailerons only", "It keeps the fabric from ballooning in flight."],
+    ["Fabric must be protected from…", "ultraviolet light", "cold", "humidity only", "vibration", "UV degrades fabric; aluminium-pigmented coats block it."],
+  ];
+  const QMETAL = [
+    ["2024-T3 aluminium is commonly used for…", "fuselage skins", "engine exhausts", "firewalls", "landing gear axles", "Strong and fatigue-resistant; often Alclad."],
+    ["Alclad is aluminium alloy with a…", "thin pure-aluminium coating for corrosion protection", "steel core", "paint layer", "titanium coating", "The pure layer is anodic to the core."],
+    ["The 'AD' rivet (2117-T4) is popular because it…", "can be driven as received, without heat treatment", "is the strongest rivet", "is made of steel", "needs icebox storage", "DD (2024) rivets must be kept cold."],
+    ["Rivet edge distance is normally at least…", "2 × the rivet diameter", "1 × the diameter", "4 × the diameter", "half the diameter", "Minimum pitch is usually 3D."],
+    ["A bend allowance accounts for…", "the length of metal in the bend", "the springback", "the material hardness", "the rivet length", "BA = (π/180)(R + ½T)θ."],
+    ["Setback is the distance from the mold line to the…", "bend tangent line", "rivet line", "edge", "neutral axis", "For 90° bends SB = R + T."],
+    ["Relief holes at intersecting bends prevent…", "cracking", "corrosion", "rivet failure", "galvanic action", "They stop stress concentrating at the corner."],
+    ["A Cherrymax is an example of a…", "blind rivet", "solid rivet", "Hi-Lok", "screw", "Used where only one side can be reached."],
+  ];
+  const QWELD = [
+    ["The hottest part of an oxy-acetylene flame is the…", "tip of the inner cone", "outer envelope", "base of the torch", "feather", "About 3100 °C to 3500 °C."],
+    ["A neutral flame has…", "equal oxygen and acetylene", "excess acetylene", "excess oxygen", "no oxygen", "Used for most welding."],
+    ["TIG welding uses a…", "non-consumable tungsten electrode with inert gas", "consumable flux-coated rod", "oxy-acetylene flame", "laser", "Gas Tungsten Arc Welding, good for aluminium and stainless."],
+    ["Acetylene should not be used above…", "15 psi", "100 psi", "1 psi", "200 psi", "It becomes unstable at higher pressures."],
+    ["Brazing differs from welding because the…", "base metal is not melted", "filler is steel", "temperature is lower than soldering", "joint is mechanical", "Filler melts above 800 °F but below the base metal's melting point."],
+  ];
+  const QWOOD = [
+    ["The standard wood for aircraft structures is…", "Sitka spruce", "oak", "balsa", "pine", "It sets the reference for strength and weight."],
+    ["Maximum slope of grain allowed in aircraft spruce is about…", "1 in 15", "1 in 2", "1 in 100", "1 in 5", "Steeper slope weakens the wood."],
+    ["A scarf joint is used to…", "splice wood with a long tapered glue joint", "join metal to wood", "attach fabric", "drain water", "Typical slope 10–12 : 1."],
+    ["Dry rot and decay in wood show up as…", "soft, discoloured or crumbling wood", "hard shiny spots", "green paint", "loose rivets", "Probe suspect areas."],
+  ];
+  const QCOMP = [
+    ["A composite consists of a…", "fibre reinforcement in a matrix", "metal alloy", "single material", "foam only", "Fibres carry load; the matrix binds and transfers it."],
+    ["Carbon fibre in contact with aluminium causes…", "galvanic corrosion of the aluminium", "the carbon to rust", "nothing", "stronger joints", "Use an isolating fibreglass ply or sealant."],
+    ["The tap test detects…", "delamination and disbonds", "cracks in steel", "fuel leaks", "paint thickness", "A dull sound means separation."],
+    ["Prepreg materials are…", "fibres already impregnated with resin", "dry fibres", "metal sheets", "foams", "They are stored frozen to slow curing."],
+    ["Honeycomb sandwich structures give…", "high stiffness for low weight", "high weight", "low stiffness", "fire protection only", "Thin skins far apart on a light core."],
+    ["Warp direction of a fabric runs…", "parallel to the selvage edge", "across the roll", "at 45°", "randomly", "Fill (weft) fibres run across it."],
+    ["Vacuum bagging during a repair…", "applies even pressure while the resin cures", "removes paint", "cools the part", "tests for leaks only", "It also draws out air and excess resin."],
+  ];
+  const QPAINT = [
+    ["Before painting aluminium, the surface is usually treated with…", "conversion coating (e.g. Alodine) and primer", "oil", "wax", "water only", "Improves adhesion and corrosion resistance."],
+    ["Zinc chromate and epoxy primers are used to…", "inhibit corrosion", "add colour", "polish", "remove old paint", "Primer is the corrosion-protection layer."],
+    ["Orange peel in a paint finish is caused by…", "poor atomisation or wrong gun distance", "too much primer", "cold metal only", "sanding", "Adjust pressure, distance and thinning."],
+    ["Registration marks (N-numbers) must be…", "a minimum height set by the regulations", "any size", "on the wings only", "removed for flight", "Generally at least 12 in on most aircraft."],
+  ];
+  const QELEC = [
+    ["Aircraft DC generators and alternators are controlled by a…", "voltage regulator", "fuse", "circuit breaker", "battery", "It varies field current to hold voltage."],
+    ["A circuit breaker protects…", "the wiring from overheating", "the pilot", "the battery from discharge", "the generator brushes", "It trips on overcurrent and can be reset."],
+    ["Wire size is chosen to limit…", "voltage drop and heating", "colour", "weight only", "cost only", "Charts give allowable length for each gauge and current."],
+    ["A larger AWG number means a…", "thinner wire", "thicker wire", "longer wire", "shielded wire", "AWG 10 is thicker than AWG 20."],
+    ["Bonding jumpers are fitted to…", "give a low-resistance electrical path between parts", "hold panels on", "carry fuel", "insulate parts", "They reduce static and radio noise and help lightning protection."],
+    ["Nickel-cadmium batteries can suffer…", "thermal runaway", "sulphation only", "no faults", "freezing at 20 °C", "High charging current and heat feed each other."],
+    ["An inverter converts…", "DC to AC", "AC to DC", "AC to higher AC", "mechanical to electrical", "A rectifier does AC to DC."],
+  ];
+  const QINSTR = [
+    ["The pitot-static system feeds the…", "airspeed indicator, altimeter and VSI", "fuel gauge", "tachometer", "compass", "Only the ASI uses pitot pressure."],
+    ["An altimeter is an aneroid barometer that measures…", "static pressure", "dynamic pressure", "temperature", "airspeed", "Set to local pressure (QNH) for altitude."],
+    ["A blocked static port with a clear pitot makes the altimeter…", "freeze at one reading", "read too high always", "read zero", "spin", "Static pressure is trapped."],
+    ["Gyroscopic instruments rely on…", "rigidity in space and precession", "magnetism", "pressure difference", "centrifugal force only", "Attitude and heading indicators use rigidity; turn coordinators use precession."],
+    ["The magnetic compass shows errors from…", "variation and deviation", "humidity", "pitot pressure", "the gyro", "A compass correction card covers deviation."],
+    ["A thermocouple measures temperature from…", "the voltage at a junction of two dissimilar metals", "resistance change in a liquid", "pressure", "light", "Used for EGT and CHT."],
+    ["Glass cockpit displays use an AHRS, which replaces…", "mechanical gyros", "the pitot tube", "the engine", "the battery", "Solid-state sensors give attitude and heading."],
+  ];
+  const QNAV = [
+    ["VOR stations transmit in the…", "VHF band (108–117.95 MHz)", "HF band", "UHF band only", "LF band", "Line-of-sight range."],
+    ["An ILS localiser gives…", "lateral guidance to the runway centreline", "vertical guidance", "distance", "weather", "The glideslope gives vertical guidance."],
+    ["A transponder replies to…", "secondary surveillance radar interrogations", "VOR signals", "GPS satellites", "ATIS", "It sends the squawk code and altitude."],
+    ["An ELT transmits on…", "406 MHz (and 121.5 MHz homing)", "118 MHz", "1090 MHz", "2 MHz", "Emergency locator transmitter."],
+    ["ADS-B Out broadcasts the aircraft's…", "GPS position, altitude and velocity", "fuel quantity", "engine data", "weather radar image", "Received by ATC and other aircraft."],
+    ["Antennas should be mounted with a good…", "ground plane", "paint finish", "fuel line nearby", "heat source", "Usually the aircraft skin."],
+  ];
+  const QHYD = [
+    ["Pascal's law in hydraulics means pressure is…", "transmitted equally in all directions", "lost in pipes", "multiplied by flow", "only felt at the pump", "F = pA lets small forces lift big loads."],
+    ["Most transport-aircraft hydraulic fluid is…", "phosphate-ester (e.g. Skydrol)", "mineral oil (red)", "water", "vegetable oil", "Fire-resistant but attacks some paints and seals."],
+    ["Mixing hydraulic fluid types can…", "damage seals", "improve performance", "have no effect", "cool the system", "Seals are matched to a fluid type."],
+    ["An accumulator…", "stores fluid under pressure and damps surges", "filters the fluid", "cools the fluid", "drains the system", "Usually a gas-charged bladder or piston."],
+    ["A relief valve…", "limits maximum system pressure", "sets flow direction", "stores fluid", "measures pressure", "It protects the system from overpressure."],
+    ["A check valve allows flow…", "in one direction only", "in both directions", "only at high pressure", "only when hot", "Also called a non-return valve."],
+    ["An engine-driven hydraulic pump that varies its output to hold pressure is a…", "variable-displacement pump", "gear pump", "hand pump", "centrifugal pump", "Pistons change stroke via a swash plate."],
+  ];
+  const QGEAR = [
+    ["Oleo-pneumatic shock struts absorb landing loads with…", "oil forced through an orifice and compressed nitrogen", "springs only", "rubber discs", "air only", "Oil damps; gas acts as a spring."],
+    ["A shimmy damper is fitted to the…", "nose wheel steering", "main gear brakes", "tail skid", "flaps", "It stops fast oscillation of the nose wheel."],
+    ["An anti-skid system…", "releases brake pressure when a wheel starts to skid", "locks the wheels", "steers the aircraft", "deploys spoilers", "It compares wheel speed with aircraft speed."],
+    ["Tyre pressure should be checked…", "with the tyre cold", "right after landing", "only once a year", "with the tyre hot", "Hot tyres read high."],
+    ["Fusible plugs in wheels…", "melt to release pressure if the brakes overheat", "inflate the tyre", "show tread wear", "lock the wheel", "Prevents a tyre burst."],
+    ["Landing gear position is shown by…", "three green lights when down and locked", "a red light when down", "the fuel gauge", "the ASI", "Red or amber usually means in transit."],
+  ];
+  const QFUEL = [
+    ["Avgas 100LL is dyed…", "blue", "red", "green", "clear", "Jet fuel is clear to straw coloured."],
+    ["Fuel tanks are vented to…", "keep tank pressure near ambient", "cool the fuel", "drain water", "add oxygen", "A blocked vent can collapse a tank or stop fuel flow."],
+    ["Water in fuel collects at the…", "lowest point (sumps)", "top of the tank", "vent", "filler cap", "Drain sumps before flight."],
+    ["Fuel jettison systems let a large aircraft…", "dump fuel to reach a safe landing weight", "refuel in flight", "cool the engines", "balance the wings only", "Landing weight limits are lower than take-off limits."],
+    ["Jet fuel freezing point matters because…", "fuel can gel at high altitude", "it raises octane", "it evaporates", "it changes colour", "Fuel heaters and temperature limits manage it."],
+    ["A crossfeed valve allows…", "any engine to draw from any tank", "fuel dumping", "refuelling", "tank venting", "Used to balance fuel or after an engine failure."],
+  ];
+  const QICE = [
+    ["Pneumatic de-icing boots work by…", "inflating to crack ice off the leading edge", "heating the wing", "spraying alcohol", "vibrating", "Ice is broken off and blown away."],
+    ["Thermal anti-icing on jets usually uses…", "hot bleed air from the engine", "electric blankets only", "fluid", "exhaust gas", "It prevents ice from forming."],
+    ["Pitot tubes are protected by…", "electric heaters", "boots", "wipers", "fluid", "Pitot heat stops the probe icing over."],
+    ["Rain repellent and wipers keep…", "windshields clear", "pitot tubes clear", "engines dry", "fuel warm", "Some windows use hydrophobic coatings."],
+    ["Ground de-icing fluid Type IV is designed to…", "give long holdover times before take-off", "melt ice in flight", "clean windows", "cool brakes", "It is thicker and stays on until rotation."],
+  ];
+  const QCABIN = [
+    ["Pressurisation keeps cabin altitude at about…", "8000 ft or less", "20 000 ft", "sea level always", "35 000 ft", "The outflow valve controls cabin pressure."],
+    ["The outflow valve controls…", "cabin pressure by letting air out", "oxygen flow", "temperature only", "engine power", "More closed means a lower cabin altitude."],
+    ["An air-cycle machine cools air by…", "expanding it through a turbine", "freon compression", "adding water", "heating it", "The packs on jets are air-cycle machines."],
+    ["Vapour-cycle air conditioning uses a…", "refrigerant, compressor, condenser and evaporator", "turbine", "bleed air only", "ram air only", "Like a domestic fridge."],
+    ["Hypoxia is…", "a lack of oxygen in body tissues", "too much nitrogen", "carbon monoxide poisoning", "motion sickness", "Above 10 000–12 500 ft oxygen is needed."],
+    ["Differential pressure is the difference between…", "cabin and outside pressure", "two engines", "fuel and oil", "pitot and static", "Structure limits the maximum differential."],
+  ];
+  const QFIRE = [
+    ["Fire detection loops work by sensing a change in…", "resistance or capacitance with heat", "fuel flow", "air pressure only", "light", "Continuous-loop systems cover the whole zone."],
+    ["Halon in engine fire extinguishers is being replaced because it…", "harms the ozone layer", "is too heavy", "is toxic to metal", "freezes", "Alternatives are being adopted."],
+    ["A Class B fire involves…", "flammable liquids", "wood and paper", "electrical equipment", "metals", "Class C is electrical, Class D metals."],
+    ["Engine fire handles typically…", "shut off fuel, hydraulics and bleed, and arm the extinguishers", "start the APU", "open the cowl", "lower the gear", "Then the bottles are discharged."],
+    ["A thermal switch detector triggers when…", "a set temperature is reached at one spot", "smoke is seen", "pressure drops", "voltage rises", "Spot-type detectors."],
+    ["Lavatory smoke detectors and waste-bin extinguishers are…", "required on transport aircraft", "optional", "only on cargo aircraft", "for crew only", "Required after accidents with lavatory fires."],
+  ];
+
+  ER.addTrainers("airframe", [
+    { id: "af-struct", name: "Aircraft structures", desc: "Stresses, fuselage and wing parts.", gen: quiz(QSTRUCT) },
+    { id: "af-rig", name: "Controls and rigging", desc: "Stability, controls, helicopters.", gen: quiz(QRIG) },
+    { id: "af-fabric", name: "Fabric covering", desc: "Materials and inspection.", gen: quiz(QFAB) },
+    { id: "af-metal", name: "Sheet metal and rivets", desc: "Alloys, rivets, bends.", gen: quiz(QMETAL) },
+    { id: "af-bend", name: "Bend allowance", desc: "BA and setback for sheet metal.", gen() {
+      const T = pick([0.020, 0.025, 0.032, 0.040, 0.050, 0.063]), R = pick([0.0625, 0.125, 0.1875, 0.25]), th = pick([45, 60, 90, 120]), k = pick(["ba", "sb"]);
+      const BA = (Math.PI / 180) * (R + T / 2) * th;
+      if (k === "ba" || th !== 90) return { q: `Bend allowance for ${T} in sheet, ${R} in bend radius, ${th}° bend (inches)?`, a: BA, unit: "in", tol: { abs: 0.002 }, ex: `BA = (π/180)(R + ½T)θ = 0.01745 × (${R} + ${T / 2}) × ${th} = ${fix(BA, 4)} in` };
+      return { q: `Setback for a 90° bend in ${T} in sheet with a ${R} in radius (inches)?`, a: R + T, unit: "in", tol: { abs: 0.001 }, ex: `SB = K(R + T); K = 1 at 90°: ${fix(R + T, 4)} in` };
+    } },
+    { id: "af-rivet", name: "Rivet layout", desc: "Edge distance, pitch, number of rivets.", gen() {
+      const d = pick([3, 4, 5, 6, 8]), k = pick(["ed", "pitch", "n"]);
+      if (k === "ed") return { q: `Minimum edge distance for a ${d}/32 in rivet at 2D (inches)?`, a: 2 * d / 32, unit: "in", tol: { abs: 0.002 }, ex: `2 × ${d}/32 = ${fix(2 * d / 32, 4)} in` };
+      if (k === "pitch") return { q: `Minimum rivet pitch for a ${d}/32 in rivet at 3D (inches)?`, a: 3 * d / 32, unit: "in", tol: { abs: 0.002 }, ex: `3 × ${d}/32 = ${fix(3 * d / 32, 4)} in` };
+      const L = rf(3, 12, 1), p = 3 * d / 32, n = Math.floor((L - 4 * d / 32) / p) + 1;
+      return { q: `How many ${d}/32 in rivets fit in one row along a ${L} in seam with 2D edge distance at each end and 3D pitch?`, a: n, tol: { abs: 0.1 }, ex: `Usable length ${fix(L - 4 * d / 32, 3)} in ÷ pitch ${fix(p, 4)} in → ${n - 1} gaps, so ${n} rivets.` };
+    } },
+    { id: "af-weld", name: "Welding", desc: "Flames, TIG, brazing.", gen: quiz(QWELD) },
+    { id: "af-wood", name: "Wood structures", desc: "Spruce, grain, scarf joints.", gen: quiz(QWOOD) },
+    { id: "af-comp", name: "Composites", desc: "Fibres, resins, repairs.", gen: quiz(QCOMP) },
+    { id: "af-paint", name: "Painting and finishing", desc: "Primers, defects, markings.", gen: quiz(QPAINT) },
+    { id: "af-elec", name: "Aircraft electrical systems", desc: "Generation, protection, wiring.", gen: quiz(QELEC) },
+    { id: "af-wire", name: "Wiring calculations", desc: "Voltage drop and loads.", gen() {
+      const k = pick(["drop", "load", "bus"]);
+      if (k === "drop") { const I = ri(5, 60), L = ri(5, 60), r = pick([["AWG 20", 0.0101], ["AWG 16", 0.0040], ["AWG 12", 0.0016], ["AWG 10", 0.0010], ["AWG 8", 0.00064]]); const Vd = I * r[1] * L * 2; return { q: `${I} A flows ${L} ft out and ${L} ft back on ${r[0]} wire (${r[1]} Ω/ft). Voltage drop?`, a: Vd, unit: "V", ex: `V = IR = ${I} × ${r[1]} × ${2 * L} = ${sig(Vd)} V` }; }
+      if (k === "load") { const V = pick([14, 28]), P = ri(20, 900); return { q: `A ${P} W load on a ${V} V bus draws what current?`, a: P / V, unit: "A", ex: `I = P/V = ${P}/${V} = ${sig(P / V)} A` }; }
+      const n = ri(3, 6), loads = Array.from({ length: n }, () => ri(2, 25)); return { q: `Loads of ${loads.join(", ")} A on one bus. Total current?`, a: loads.reduce((a, b) => a + b, 0), unit: "A", ex: `Add them: ${loads.reduce((a, b) => a + b, 0)} A` };
+    } },
+    { id: "af-instr", name: "Aircraft instruments", desc: "Pitot-static, gyros, compass.", gen: quiz(QINSTR) },
+    { id: "af-nav", name: "Communication and navigation", desc: "VOR, ILS, transponders, ELTs.", gen: quiz(QNAV) },
+    { id: "af-hyd", name: "Hydraulics and pneumatics", desc: "Fluids, pumps, valves.", gen: quiz(QHYD) },
+    { id: "af-hydcalc", name: "Hydraulic calculations", desc: "F = pA, and actuator volume.", gen() {
+      const p = pick([1000, 1500, 3000, 5000]), d = pick([0.5, 1, 1.5, 2, 2.5, 3, 4]), A = Math.PI * d * d / 4, k = pick(["F", "V"]);
+      if (k === "F") return { q: `Force from a ${d} in bore actuator at ${p} psi (lb)?`, a: p * A, unit: "lb", ex: `F = pA = ${p} × π × ${d}²/4 = ${sig(p * A)} lb` };
+      const s = rf(2, 20, 1); return { q: `Fluid volume to extend a ${d} in bore actuator by ${s} in (cubic inches)?`, a: A * s, unit: "in³", ex: `V = A × stroke = ${sig(A)} × ${s} = ${sig(A * s)} in³` };
+    } },
+    { id: "af-gear", name: "Landing gear", desc: "Struts, brakes, tyres.", gen: quiz(QGEAR) },
+    { id: "af-fuel", name: "Fuel systems", desc: "Fuels, tanks, valves.", gen: quiz(QFUEL) },
+    { id: "af-fuelcalc", name: "Fuel weight", desc: "Gallons, litres and pounds.", gen() {
+      const k = pick(["avgas", "jet", "l"]);
+      if (k === "avgas") { const g = ri(10, 120); return { q: `Weight of ${g} US gal of avgas at 6 lb/gal?`, a: g * 6, unit: "lb", ex: `${g} × 6 = ${g * 6} lb` }; }
+      if (k === "jet") { const g = ri(100, 5000); return { q: `Weight of ${g} US gal of Jet A at 6.7 lb/gal?`, a: g * 6.7, unit: "lb", ex: `${g} × 6.7 = ${sig(g * 6.7)} lb` }; }
+      const L = ri(200, 20000); return { q: `Mass of ${L} L of Jet A-1 (density 0.8 kg/L)?`, a: L * 0.8, unit: "kg", ex: `${L} × 0.8 = ${sig(L * 0.8)} kg` };
+    } },
+    { id: "af-ice", name: "Ice and rain protection", desc: "Boots, bleed air, heaters.", gen: quiz(QICE) },
+    { id: "af-cabin", name: "Cabin environment", desc: "Pressurisation, air conditioning, oxygen.", gen: quiz(QCABIN) },
+    { id: "af-fire", name: "Fire protection", desc: "Detection and extinguishing.", gen: quiz(QFIRE) },
+  ]);
+})();
+
+// AC Power & Machines trainers (Kuphaldt, Lessons in Electric Circuits Vol. II).
+(function () {
+  "use strict";
+  const ER = window.ER, U = ER.U;
+  const { ri, rf, rs, pick, sig, fix, rad, deg } = U;
+  const quiz = bank => () => { const r = pick(bank); return { q: r[0], choices: [r[1], r[2], r[3], r[4]].filter(Boolean), a: r[1], ex: r[5] || "" }; };
+  const E12 = [10, 12, 15, 18, 22, 27, 33, 39, 47, 56, 68, 82];
+  const rE = (lo, hi) => pick(E12) * Math.pow(10, ri(lo, hi) - 1);
+  const ohm = r => r >= 1e6 ? sig(r / 1e6) + " MΩ" : r >= 1e3 ? sig(r / 1e3) + " kΩ" : sig(r) + " Ω";
+  const cap = c => c >= 1e-6 ? sig(c * 1e6) + " µF" : c >= 1e-9 ? sig(c * 1e9) + " nF" : sig(c * 1e12) + " pF";
+  const ind = l => l >= 1 ? sig(l) + " H" : l >= 1e-3 ? sig(l * 1e3) + " mH" : sig(l * 1e6) + " µH";
+
+  const QBASIC = [
+    ["The RMS value of a sine wave is…", "0.707 × peak", "0.637 × peak", "peak", "2 × peak", "V_rms = V_peak/√2."],
+    ["Average value of a full sine wave over one cycle is…", "zero", "0.637 × peak", "0.707 × peak", "peak", "The half-cycle average is 0.637 × peak."],
+    ["UK mains is 230 V RMS. Its peak is about…", "325 V", "230 V", "460 V", "163 V", "230 × √2."],
+    ["Frequency and period are related by…", "f = 1/T", "f = T", "f = 2πT", "f = T²", "50 Hz has a period of 20 ms."],
+    ["In a purely inductive circuit, current…", "lags voltage by 90°", "leads voltage by 90°", "is in phase", "lags by 180°", "ELI the ICE man."],
+    ["In a purely capacitive circuit, current…", "leads voltage by 90°", "lags by 90°", "is in phase", "is zero", "ICE: current before voltage in a capacitor."],
+    ["Inductive reactance increases with…", "frequency", "resistance", "capacitance", "time", "X_L = 2πfL."],
+    ["Capacitive reactance decreases as…", "frequency rises", "frequency falls", "voltage rises", "resistance rises", "X_C = 1/(2πfC)."],
+    ["Impedance is measured in…", "ohms", "henries", "farads", "watts", "Z combines resistance and reactance."],
+    ["j in AC circuit maths represents…", "a 90° rotation (√−1)", "current", "joules", "a constant", "Electrical engineers use j because i is current."],
+  ];
+  const QRES = [
+    ["At resonance in a series LC circuit, impedance is…", "minimum (just R)", "maximum", "infinite", "zero always", "X_L and X_C cancel."],
+    ["At resonance in an ideal parallel LC tank, impedance is…", "maximum (very high)", "minimum", "zero", "equal to R", "The tank currents circulate, drawing little from the source."],
+    ["A high Q factor means…", "a sharp, narrow resonance", "a wide bandwidth", "high resistance in series", "no resonance", "Bandwidth = f₀/Q."],
+    ["A low-pass filter passes…", "frequencies below its cutoff", "frequencies above its cutoff", "only DC", "a band in the middle", "Simple RC low-pass: R in series, C to ground."],
+    ["At the cutoff frequency of a first-order filter, the output is…", "70.7% of the input (−3 dB)", "50%", "0%", "100%", "Half-power point."],
+    ["A band-stop (notch) filter…", "rejects a narrow band of frequencies", "passes a narrow band", "passes all", "only passes DC", "Used to remove mains hum."],
+    ["A square wave contains…", "the fundamental plus odd harmonics", "only one frequency", "even harmonics only", "no harmonics", "Fourier series: 1, 3, 5, 7…"],
+  ];
+  const QPOWER = [
+    ["True power is measured in…", "watts", "VAR", "VA", "ohms", "Only resistance dissipates real power."],
+    ["Reactive power is measured in…", "VAR", "watts", "VA", "joules", "Energy that sloshes back and forth."],
+    ["Power factor equals…", "true power / apparent power", "apparent / true", "reactive / true", "voltage / current", "PF = cos φ."],
+    ["Power factor correction for an inductive load adds…", "capacitors in parallel", "inductors in series", "resistors", "fuses", "The capacitor supplies the reactive current locally."],
+    ["Low power factor is bad because it…", "increases line current for the same real power", "saves energy", "reduces voltage drop", "cools cables", "Extra current means more I²R loss."],
+    ["Three-phase line voltage in a star (Y) system is…", "√3 × phase voltage", "equal to phase voltage", "3 × phase voltage", "phase voltage / √3", "400 V line from 230 V phase."],
+    ["In a delta system, line current is…", "√3 × phase current", "equal to phase current", "3 × phase current", "zero", "Line voltage equals phase voltage."],
+    ["Three-phase phase sequence determines…", "a motor's direction of rotation", "frequency", "voltage", "power factor", "Swap two lines to reverse a motor."],
+  ];
+  const QMACH = [
+    ["A transformer works by…", "mutual induction between coils", "resistance", "capacitance", "permanent magnets", "Only changing current induces voltage, so it needs AC."],
+    ["A step-up transformer has…", "more secondary turns than primary", "fewer secondary turns", "equal turns", "no secondary", "V_s/V_p = N_s/N_p."],
+    ["Transformer eddy-current losses are reduced by…", "laminating the core", "a thicker core", "solid iron", "more turns", "Thin insulated sheets break the current loops."],
+    ["Power is transmitted at high voltage to…", "reduce current and I²R losses", "make it safer", "increase frequency", "reduce insulation", "Same power, lower current."],
+    ["An induction motor's rotor turns slightly slower than the field. This difference is…", "slip", "lag", "torque", "reactance", "Without slip no current is induced in the rotor."],
+    ["Synchronous speed of a 4-pole motor on 50 Hz is…", "1500 rpm", "3000 rpm", "1000 rpm", "750 rpm", "n = 120f/p."],
+    ["A squirrel-cage rotor has…", "bars shorted by end rings", "brushes and slip rings", "permanent magnets", "a commutator", "Robust and simple."],
+    ["A synchronous motor runs at…", "exactly synchronous speed", "slightly less than synchronous", "any speed", "twice synchronous", "Its rotor locks to the rotating field."],
+    ["Single-phase induction motors need a…", "starting winding or capacitor", "three-phase supply", "DC field", "brushes", "A single phase gives no rotating field by itself."],
+    ["A current transformer (CT) is used to…", "measure large AC currents safely", "step up voltage", "store energy", "filter harmonics", "Never open-circuit a loaded CT."],
+  ];
+  const QTL = [
+    ["Characteristic impedance of a transmission line depends on…", "its L and C per unit length", "its length", "the load", "the frequency only", "Z₀ = √(L/C) for a lossless line."],
+    ["A line terminated in its characteristic impedance…", "has no reflections", "reflects everything", "is a short circuit", "has standing waves", "The load absorbs all the power."],
+    ["A quarter-wave line shorted at the end looks like…", "an open circuit at the input", "a short", "a resistor", "a capacitor always", "Impedance inverts over λ/4."],
+    ["Standing waves are caused by…", "reflections from a mismatched load", "a matched load", "DC", "losses", "SWR measures the mismatch."],
+    ["Common coax impedances are…", "50 Ω and 75 Ω", "300 Ω and 600 Ω", "1 Ω", "1 kΩ", "50 Ω for RF, 75 Ω for video/TV."],
+  ];
+
+  ER.addTrainers("ac", [
+    { id: "ac-rms", name: "RMS, peak and frequency", desc: "Sine wave values.", gen() {
+      const k = pick(["rms", "peak", "pp", "T"]);
+      if (k === "rms") { const Vp = ri(5, 400); return { q: `A sine wave has a peak of ${Vp} V. RMS value?`, a: Vp / Math.SQRT2, unit: "V", ex: `V_rms = V_p/√2 = ${sig(Vp / Math.SQRT2)} V` }; }
+      if (k === "peak") { const V = pick([12, 24, 110, 120, 230, 240, 400]); return { q: `Peak value of a ${V} V RMS sine wave?`, a: V * Math.SQRT2, unit: "V", ex: `V_p = √2 × ${V} = ${sig(V * Math.SQRT2)} V` }; }
+      if (k === "pp") { const V = ri(5, 240); return { q: `Peak-to-peak value of a ${V} V RMS sine wave?`, a: 2 * V * Math.SQRT2, unit: "V", ex: `V_pp = 2√2 × ${V} = ${sig(2 * V * Math.SQRT2)} V` }; }
+      const f = pick([50, 60, 400, 1000, 2500, 10000]); return { q: `Period of a ${f} Hz signal in ms?`, a: 1000 / f, unit: "ms", ex: `T = 1/f = ${sig(1000 / f)} ms` };
+    } },
+    { id: "ac-react", name: "Reactance", desc: "X_L = 2πfL, X_C = 1/(2πfC).", gen() {
+      const f = pick([50, 60, 400, 1000, 10000, 100000]), k = pick(["L", "C"]);
+      if (k === "L") { const L = rE(-1, 1) * 1e-3; return { q: `Reactance of ${ind(L)} at ${f} Hz?`, a: 2 * Math.PI * f * L, unit: "Ω", ex: `X_L = 2πfL = 2π × ${f} × ${sig(L)} = ${sig(2 * Math.PI * f * L)} Ω` }; }
+      const C = rE(-1, 3) * 1e-9; return { q: `Reactance of ${cap(C)} at ${f} Hz?`, a: 1 / (2 * Math.PI * f * C), unit: "Ω", ex: `X_C = 1/(2πfC) = ${sig(1 / (2 * Math.PI * f * C))} Ω` };
+    } },
+    { id: "ac-imp", name: "Series impedance", desc: "Z = √(R² + X²) and phase angle.", gen() {
+      const R = rE(1, 3), X = rE(1, 3), k = pick(["Z", "ph", "I"]), Z = Math.hypot(R, X), ph = deg(Math.atan2(X, R));
+      if (k === "Z") return { q: `Series R = ${ohm(R)} and X_L = ${ohm(X)}. Impedance magnitude?`, a: Z, unit: "Ω", ex: `Z = √(R² + X²) = ${ohm(Z)}` };
+      if (k === "ph") return { q: `Series R = ${ohm(R)} and X_L = ${ohm(X)}. Phase angle (degrees)?`, a: ph, unit: "°", tol: { abs: 0.3 }, ex: `φ = atan(X/R) = ${fix(ph, 1)}°, current lagging` };
+      const V = pick([12, 24, 120, 230]); return { q: `${V} V AC across series R = ${ohm(R)}, X_L = ${ohm(X)}. Current in mA?`, a: V / Z * 1000, unit: "mA", ex: `I = V/Z = ${V}/${sig(Z)} = ${sig(V / Z * 1000)} mA` };
+    } },
+    { id: "ac-complex", name: "Complex numbers", desc: "Polar ↔ rectangular.", gen() {
+      const k = pick(["p2r", "r2p"]);
+      if (k === "p2r") { const m = ri(2, 200), a = ri(-85, 85), part = pick(["real", "imaginary"]); const v = part === "real" ? m * Math.cos(rad(a)) : m * Math.sin(rad(a)); return { q: `${m}∠${a}° in rectangular form: the ${part} part?`, a: v, ex: `${m}(cos ${a}° + j sin ${a}°) = ${sig(m * Math.cos(rad(a)))} + j${sig(m * Math.sin(rad(a)))}` }; }
+      const x = ri(-50, 50), y = ri(-50, 50); if (!x && !y) return this.gen(); return { q: `Magnitude of ${x} ${y < 0 ? "−" : "+"} j${Math.abs(y)}?`, a: Math.hypot(x, y), ex: `|z| = √(${x}² + ${y}²) = ${sig(Math.hypot(x, y))}, angle ${fix(deg(Math.atan2(y, x)), 1)}°` };
+    } },
+    { id: "ac-basics", name: "AC ideas", desc: "Waveforms, phase, reactance.", gen: quiz(QBASIC) },
+    { id: "ac-reson", name: "Resonance", desc: "f₀ = 1/(2π√(LC)).", gen() {
+      const L = rE(-1, 1) * 1e-3, C = rE(-1, 3) * 1e-9, f = 1 / (2 * Math.PI * Math.sqrt(L * C));
+      return { q: `Resonant frequency of ${ind(L)} with ${cap(C)} (kHz)?`, a: f / 1000, unit: "kHz", ex: `f₀ = 1/(2π√(LC)) = ${sig(f / 1000)} kHz` };
+    } },
+    { id: "ac-filter", name: "RC and RL filters", desc: "Cutoff frequency.", gen() {
+      const R = rE(2, 4), C = rE(-1, 3) * 1e-9, fc = 1 / (2 * Math.PI * R * C);
+      return { q: `Cutoff frequency of an RC filter with R = ${ohm(R)} and C = ${cap(C)} (Hz)?`, a: fc, unit: "Hz", ex: `f_c = 1/(2πRC) = ${sig(fc)} Hz` };
+    } },
+    { id: "ac-resq", name: "Resonance and filters ideas", desc: "Q, bandwidth, harmonics.", gen: quiz(QRES) },
+    { id: "ac-xfmr", name: "Transformers", desc: "Turns ratio, voltage and current.", gen() {
+      const Np = ri(50, 2000), Ns = ri(20, 2000), Vp = pick([120, 230, 400, 11000]), k = pick(["V", "I", "n"]);
+      const Vs = Vp * Ns / Np;
+      if (k === "V") return { q: `A transformer has ${Np} primary turns and ${Ns} secondary turns. ${Vp} V in. Secondary voltage?`, a: Vs, unit: "V", ex: `V_s = V_p N_s/N_p = ${Vp} × ${Ns}/${Np} = ${sig(Vs)} V` };
+      const Is = rf(0.5, 20, 1); if (k === "I") return { q: `Ideal transformer ${Np}:${Ns}. Secondary current ${Is} A. Primary current?`, a: Is * Ns / Np, unit: "A", ex: `I_p = I_s N_s/N_p = ${sig(Is * Ns / Np)} A` };
+      const V2 = pick([6, 12, 24, 48]); return { q: `Turns ratio N_p/N_s to get ${V2} V from ${Vp} V?`, a: Vp / V2, ex: `N_p/N_s = V_p/V_s = ${sig(Vp / V2)}` };
+    } },
+    { id: "ac-3ph", name: "Three-phase", desc: "Star and delta, √3, power.", gen() {
+      const k = pick(["line", "phase", "P"]);
+      if (k === "line") { const Vp = pick([120, 220, 230, 240, 277]); return { q: `Star-connected supply, ${Vp} V per phase. Line voltage?`, a: Vp * Math.sqrt(3), unit: "V", ex: `V_L = √3 V_ph = ${sig(Vp * Math.sqrt(3))} V` }; }
+      if (k === "phase") { const VL = pick([208, 400, 415, 480, 690]); return { q: `Star-connected, ${VL} V line voltage. Phase voltage?`, a: VL / Math.sqrt(3), unit: "V", ex: `V_ph = V_L/√3 = ${sig(VL / Math.sqrt(3))} V` }; }
+      const VL = pick([400, 415, 480]), I = ri(5, 200), pf = rf(0.7, 1, 2); return { q: `Three-phase load: ${VL} V line, ${I} A line current, power factor ${pf}. True power (kW)?`, a: Math.sqrt(3) * VL * I * pf / 1000, unit: "kW", ex: `P = √3 V_L I_L cos φ = ${sig(Math.sqrt(3) * VL * I * pf / 1000)} kW` };
+    } },
+    { id: "ac-pf", name: "Power factor", desc: "P, Q, S and correction.", gen() {
+      const S = ri(1, 500), pf = rf(0.5, 0.98, 2), k = pick(["P", "Q", "pf"]);
+      const P = S * pf, Q = S * Math.sqrt(1 - pf * pf);
+      if (k === "P") return { q: `Apparent power ${S} kVA at power factor ${pf}. True power?`, a: P, unit: "kW", ex: `P = S cos φ = ${sig(P)} kW` };
+      if (k === "Q") return { q: `Apparent power ${S} kVA at power factor ${pf}. Reactive power?`, a: Q, unit: "kVAR", ex: `Q = S sin φ = ${S} × ${fix(Math.sqrt(1 - pf * pf), 3)} = ${sig(Q)} kVAR` };
+      return { q: `A load uses ${sig(P)} kW and ${sig(Q)} kVAR. Power factor?`, a: pf, tol: { abs: 0.01 }, ex: `S = √(P² + Q²) = ${sig(S)} kVA; PF = P/S = ${pf}` };
+    } },
+    { id: "ac-powq", name: "Power and three-phase ideas", desc: "P, Q, S and polyphase.", gen: quiz(QPOWER) },
+    { id: "ac-motor", name: "Motor speed and slip", desc: "n_s = 120f/p.", gen() {
+      const f = pick([50, 60]), p = pick([2, 4, 6, 8]), ns = 120 * f / p, k = pick(["ns", "s"]);
+      if (k === "ns") return { q: `Synchronous speed of a ${p}-pole motor on ${f} Hz (rpm)?`, a: ns, unit: "rpm", ex: `n_s = 120f/p = 120 × ${f}/${p} = ${ns} rpm` };
+      const n = ns * (1 - rf(0.01, 0.06, 3)); return { q: `A ${p}-pole ${f} Hz induction motor runs at ${Math.round(n)} rpm. Slip (%)?`, a: 100 * (ns - Math.round(n)) / ns, unit: "%", tol: { abs: 0.1 }, ex: `s = (n_s − n)/n_s = (${ns} − ${Math.round(n)})/${ns} = ${fix(100 * (ns - Math.round(n)) / ns, 2)}%` };
+    } },
+    { id: "ac-machq", name: "Transformers and motors ideas", desc: "Induction, losses, motors.", gen: quiz(QMACH) },
+    { id: "ac-tline", name: "Transmission lines", desc: "Z₀, reflections, wavelength.", gen() {
+      const k = pick(["z0", "lam", "gam"]);
+      if (k === "z0") { const L = rf(0.2, 0.6, 2), C = ri(40, 120); return { q: `A line has ${L} µH/m and ${C} pF/m. Characteristic impedance?`, a: Math.sqrt(L * 1e-6 / (C * 1e-12)), unit: "Ω", ex: `Z₀ = √(L/C) = ${sig(Math.sqrt(L * 1e-6 / (C * 1e-12)))} Ω` }; }
+      if (k === "lam") { const f = pick([1, 10, 100, 433, 900]), vf = rf(0.66, 0.95, 2); return { q: `Wavelength in a cable at ${f} MHz with velocity factor ${vf} (m)?`, a: 3e8 * vf / (f * 1e6), unit: "m", ex: `λ = v/f = ${vf} × 3×10⁸/${f}×10⁶ = ${sig(3e8 * vf / (f * 1e6))} m` }; }
+      const Z0 = pick([50, 75]), ZL = pick([25, 50, 75, 100, 150, 300]); return { q: `Reflection coefficient for a ${Z0} Ω line into a ${ZL} Ω load?`, a: (ZL - Z0) / (ZL + Z0), tol: { abs: 0.005 }, ex: `Γ = (Z_L − Z₀)/(Z_L + Z₀) = ${fix((ZL - Z0) / (ZL + Z0), 3)}` };
+    } },
+    { id: "ac-tlq", name: "Transmission line ideas", desc: "Matching and standing waves.", gen: quiz(QTL) },
+  ]);
+})();
+
+// Electronics trainers (Kuphaldt, Lessons in Electric Circuits Vol. III: Semiconductors).
+(function () {
+  "use strict";
+  const ER = window.ER, U = ER.U;
+  const { ri, rf, pick, sig, fix } = U;
+  const quiz = bank => () => { const r = pick(bank); return { q: r[0], choices: [r[1], r[2], r[3], r[4]].filter(Boolean), a: r[1], ex: r[5] || "" }; };
+  const E12 = [10, 12, 15, 18, 22, 27, 33, 39, 47, 56, 68, 82];
+  const rE = (lo, hi) => pick(E12) * Math.pow(10, ri(lo, hi) - 1);
+  const ohm = r => r >= 1e6 ? sig(r / 1e6) + " MΩ" : r >= 1e3 ? sig(r / 1e3) + " kΩ" : sig(r) + " Ω";
+
+  const QAMP = [
+    ["Gain in decibels for a power ratio is…", "10 log(P_out/P_in)", "20 log(P_out/P_in)", "P_out/P_in", "log(P_in/P_out)", "Voltage gain in dB uses 20 log."],
+    ["An active device can…", "control a larger power with a smaller signal", "only dissipate power", "store charge only", "generate energy from nothing", "Transistors and tubes are active; resistors are passive."],
+    ["A gain of −3 dB means the power has…", "halved", "doubled", "dropped to zero", "tripled", "10 log(0.5) ≈ −3."],
+    ["Cascaded stage gains in dB are…", "added", "multiplied", "divided", "averaged", "That's why dB is handy."],
+  ];
+  const QSS = [
+    ["Silicon has how many valence electrons?", "4", "3", "5", "8", "Doping with 3- or 5-valent atoms makes P- or N-type."],
+    ["N-type semiconductor is doped with…", "pentavalent atoms (e.g. phosphorus)", "trivalent atoms (e.g. boron)", "copper", "nothing", "The extra electron is a free carrier."],
+    ["The majority carriers in P-type material are…", "holes", "electrons", "ions", "photons", "Trivalent dopants create holes."],
+    ["The depletion region of a PN junction…", "has no free carriers", "is full of electrons", "conducts well", "only exists in metals", "Diffusion leaves fixed ions and a barrier potential."],
+    ["The barrier potential of a silicon junction is about…", "0.7 V", "0.3 V", "1.5 V", "5 V", "Germanium is about 0.3 V."],
+    ["Raising temperature in a semiconductor…", "lowers its resistance", "raises its resistance", "has no effect", "stops conduction", "More carriers are freed (negative temperature coefficient)."],
+  ];
+  const QDIODE = [
+    ["A diode conducts when…", "forward biased above about 0.7 V (silicon)", "reverse biased", "at any voltage", "only with AC", "Anode positive with respect to cathode."],
+    ["A Zener diode is used mainly as a…", "voltage reference/regulator", "rectifier", "light source", "amplifier", "It holds a steady reverse breakdown voltage."],
+    ["A full-wave bridge rectifier uses…", "four diodes", "one diode", "two transistors", "a transformer only", "Two diodes conduct on each half-cycle."],
+    ["The filter capacitor after a rectifier…", "smooths the ripple", "raises the frequency", "blocks DC", "acts as a fuse", "Larger C means less ripple."],
+    ["An LED emits light when…", "forward biased", "reverse biased", "open circuit", "heated", "Electrons recombine with holes and release photons."],
+    ["A clamper circuit…", "shifts a waveform's DC level", "cuts the peaks off", "rectifies", "amplifies", "A clipper cuts the peaks."],
+    ["PIV (peak inverse voltage) is the…", "maximum reverse voltage a diode must withstand", "forward drop", "current rating", "LED colour", "Choose a diode rated above it."],
+  ];
+  const QBJT = [
+    ["The three terminals of a BJT are…", "emitter, base, collector", "source, gate, drain", "anode, cathode, gate", "input, output, ground", "FETs have source, gate and drain."],
+    ["In a BJT, a small base current controls a…", "larger collector current", "smaller collector current", "gate voltage", "base voltage only", "I_C = βI_B."],
+    ["A BJT used as a switch operates in…", "cutoff and saturation", "the active region only", "breakdown", "reverse bias", "Fully off or fully on."],
+    ["The common-emitter amplifier…", "inverts the signal and gives voltage gain", "has no gain", "is a voltage follower", "doesn't invert", "180° phase shift."],
+    ["An emitter follower (common collector) has voltage gain of about…", "1", "β", "100", "0", "Used as a buffer: high input, low output impedance."],
+    ["Voltage-divider bias is popular because it…", "makes the Q point stable against β changes", "uses no resistors", "needs no supply", "raises gain to infinity", "The base voltage is set by the divider."],
+  ];
+  const QFET = [
+    ["A JFET is controlled by…", "gate-source voltage", "base current", "drain current", "temperature", "It's a voltage-controlled device."],
+    ["A MOSFET's gate is…", "insulated from the channel by oxide", "connected directly", "a PN junction", "the drain", "Very high input impedance."],
+    ["An enhancement-mode MOSFET is…", "normally off until gate voltage is applied", "normally on", "always on", "a diode", "Depletion mode is normally on."],
+    ["MOSFETs are sensitive to…", "static discharge", "light", "magnetism", "humidity only", "The thin gate oxide can be punctured."],
+    ["Pinch-off in a JFET is where…", "the channel narrows so drain current levels off", "the device fails", "the gate conducts", "current reverses", "I_D saturates at I_DSS when V_GS = 0."],
+  ];
+  const QTHY = [
+    ["An SCR, once triggered, stays on until…", "current falls below the holding current", "the gate signal is removed", "voltage rises", "it cools", "It latches."],
+    ["A TRIAC can conduct…", "in both directions", "in one direction only", "only DC", "never", "Used in AC dimmers and motor speed control."],
+    ["A DIAC is often used to…", "trigger a TRIAC", "rectify", "amplify", "store energy", "It breaks over at a set voltage."],
+    ["Phase-angle control varies power by…", "changing when in each half-cycle the device turns on", "changing frequency", "changing voltage", "adding resistance", "Later firing means less power."],
+  ];
+  const QOPAMP = [
+    ["An ideal op-amp has…", "infinite gain and input impedance, zero output impedance", "unity gain", "zero input impedance", "no output", "Real op-amps come close."],
+    ["With negative feedback, an op-amp drives its inputs to…", "the same voltage (virtual short)", "opposite voltages", "zero current output", "the supply rails", "Golden rules: V+ = V−, no input current."],
+    ["A voltage follower has a gain of…", "1", "0", "−1", "infinity", "Output connected straight to inverting input."],
+    ["A comparator op-amp circuit uses…", "no negative feedback", "negative feedback", "a capacitor in feedback", "a Zener", "Output swings to a rail."],
+    ["An integrator has a…", "capacitor in the feedback path", "resistor in the feedback path", "diode", "inductor", "The output is proportional to the integral of the input."],
+    ["Slew rate limits…", "how fast the output can change", "the DC gain", "input impedance", "noise", "Measured in V/µs."],
+  ];
+  const QPRAC = [
+    ["A linear voltage regulator wastes power as…", "heat in the pass transistor", "light", "sound", "RF", "P = (V_in − V_out) × I."],
+    ["A switching (switch-mode) supply is more efficient because…", "its transistor is fully on or off", "it uses no inductor", "it runs at 50 Hz", "it has no capacitor", "Little voltage across while conducting, little current while off."],
+    ["Class A amplifiers conduct for…", "the full 360° of the signal", "180°", "less than 180°", "never", "Low distortion but poor efficiency."],
+    ["Class B push-pull amplifiers suffer from…", "crossover distortion", "no distortion", "too much efficiency", "oscillation always", "Class AB biasing fixes it."],
+    ["An oscillator needs positive feedback with a loop gain of…", "at least 1", "exactly 0", "less than 0.5", "−1", "Barkhausen criterion."],
+  ];
+
+  ER.addTrainers("semi", [
+    { id: "sm-db", name: "Decibels", desc: "Power and voltage gain in dB.", gen() {
+      const k = pick(["p", "v", "inv"]);
+      if (k === "p") { const r = pick([2, 4, 10, 20, 50, 100, 1000, 0.5, 0.1]); return { q: `Power gain of ${r} in dB?`, a: 10 * Math.log10(r), unit: "dB", tol: { abs: 0.1 }, ex: `10 log ${r} = ${fix(10 * Math.log10(r), 2)} dB` }; }
+      if (k === "v") { const r = pick([2, 5, 10, 31.6, 100, 0.5]); return { q: `Voltage gain of ${r} in dB?`, a: 20 * Math.log10(r), unit: "dB", tol: { abs: 0.1 }, ex: `20 log ${r} = ${fix(20 * Math.log10(r), 2)} dB` }; }
+      const d = pick([3, 6, 10, 20, 30, 40]); return { q: `What power ratio is ${d} dB?`, a: 10 ** (d / 10), ex: `10^(${d}/10) = ${sig(10 ** (d / 10))}` };
+    } },
+    { id: "sm-amp", name: "Amplifier ideas", desc: "Gain and active devices.", gen: quiz(QAMP) },
+    { id: "sm-ss", name: "Semiconductor theory", desc: "Doping, junctions, carriers.", gen: quiz(QSS) },
+    { id: "sm-diode", name: "Diode circuits", desc: "Series resistor, LED current, ripple.", gen() {
+      const k = pick(["led", "res", "rip"]);
+      if (k === "led") { const Vs = pick([5, 9, 12, 24]), Vf = pick([1.8, 2.0, 2.2, 3.2]), I = pick([10, 15, 20]); return { q: `LED (V_f = ${Vf} V) at ${I} mA from ${Vs} V. Series resistor?`, a: (Vs - Vf) / (I / 1000), unit: "Ω", ex: `R = (V_s − V_f)/I = (${Vs} − ${Vf})/${I / 1000} = ${sig((Vs - Vf) / (I / 1000))} Ω` }; }
+      if (k === "res") { const Vs = ri(3, 30), R = rE(2, 4); return { q: `A silicon diode in series with ${ohm(R)} across ${Vs} V (forward biased). Current in mA?`, a: (Vs - 0.7) / R * 1000, unit: "mA", ex: `I = (V − 0.7)/R = ${sig((Vs - 0.7) / R * 1000)} mA` }; }
+      const I = rf(0.1, 3, 1), f = pick([50, 60]), C = pick([1000, 2200, 4700, 10000]); return { q: `Full-wave rectifier, ${f} Hz mains, load ${I} A, smoothing ${C} µF. Peak-to-peak ripple (V)?`, a: I / (2 * f * C * 1e-6), unit: "V", ex: `V_r ≈ I/(2fC) = ${I}/(2 × ${f} × ${C}×10⁻⁶) = ${sig(I / (2 * f * C * 1e-6))} V` };
+    } },
+    { id: "sm-zener", name: "Zener regulators", desc: "Series resistor and currents.", gen() {
+      const Vin = pick([12, 15, 18, 24]), Vz = pick([5.1, 6.2, 9.1]), IL = ri(5, 50), Iz = ri(5, 20);
+      return { q: `Zener regulator: ${Vin} V in, ${Vz} V Zener, ${IL} mA load, ${Iz} mA Zener current. Series resistor?`, a: (Vin - Vz) / ((IL + Iz) / 1000), unit: "Ω", ex: `R = (V_in − V_z)/(I_L + I_z) = ${fix(Vin - Vz, 2)}/${(IL + Iz) / 1000} = ${sig((Vin - Vz) / ((IL + Iz) / 1000))} Ω` };
+    } },
+    { id: "sm-diodeq", name: "Diode ideas", desc: "Rectifiers, Zeners, LEDs.", gen: quiz(QDIODE) },
+    { id: "sm-bjt", name: "BJT calculations", desc: "β, switching, biasing.", gen() {
+      const k = pick(["beta", "sw", "vce"]);
+      if (k === "beta") { const b = ri(50, 300), IB = ri(5, 100); return { q: `A BJT with β = ${b} has ${IB} µA of base current. Collector current (mA)?`, a: b * IB / 1000, unit: "mA", ex: `I_C = βI_B = ${b} × ${IB} µA = ${sig(b * IB / 1000)} mA` }; }
+      if (k === "sw") { const IC = ri(20, 500), b = ri(50, 200), Vin = pick([3.3, 5]); const IB = 5 * IC / b; return { q: `Switch a ${IC} mA load with a BJT (β = ${b}) from ${Vin} V logic, overdriving the base ×5. Base resistor?`, a: (Vin - 0.7) / (IB / 1000), unit: "Ω", ex: `I_B = 5 × ${IC}/${b} = ${sig(IB)} mA; R_B = (${Vin} − 0.7)/${sig(IB / 1000)} = ${sig((Vin - 0.7) / (IB / 1000))} Ω` }; }
+      const Vcc = pick([9, 12, 15]), RC = rE(2, 3), IC = rf(0.5, Vcc / RC * 1000 * 0.9, 1); return { q: `V_CC = ${Vcc} V, R_C = ${ohm(RC)}, I_C = ${IC} mA. V_CE?`, a: Vcc - IC / 1000 * RC, unit: "V", ex: `V_CE = V_CC − I_C R_C = ${Vcc} − ${IC / 1000} × ${RC} = ${sig(Vcc - IC / 1000 * RC)} V` };
+    } },
+    { id: "sm-bjtq", name: "Transistor ideas", desc: "BJT regions and amplifiers.", gen: quiz(QBJT) },
+    { id: "sm-fet", name: "FET ideas", desc: "JFETs and MOSFETs.", gen: quiz(QFET) },
+    { id: "sm-jfet", name: "JFET current", desc: "Shockley's equation.", gen() {
+      const Idss = ri(4, 20), Vp = -rf(2, 6, 1), Vgs = -rf(0, Math.abs(Vp) - 0.2, 1), I = Idss * (1 - Vgs / Vp) ** 2;
+      return { q: `JFET: I_DSS = ${Idss} mA, V_P = ${Vp} V, V_GS = ${Vgs} V. Drain current (mA)?`, a: I, unit: "mA", ex: `I_D = I_DSS(1 − V_GS/V_P)² = ${Idss}(1 − ${Vgs}/${Vp})² = ${sig(I)} mA` };
+    } },
+    { id: "sm-thy", name: "Thyristor ideas", desc: "SCRs, TRIACs, DIACs.", gen: quiz(QTHY) },
+    { id: "sm-opamp", name: "Op-amp gain", desc: "Inverting and non-inverting.", gen() {
+      const Rf = rE(3, 5), Ri = rE(2, 4), k = pick(["inv", "non", "vo"]);
+      if (k === "inv") return { q: `Inverting amplifier: R_f = ${ohm(Rf)}, R_in = ${ohm(Ri)}. Voltage gain?`, a: -Rf / Ri, ex: `A = −R_f/R_in = ${sig(-Rf / Ri)}` };
+      if (k === "non") return { q: `Non-inverting amplifier: R_f = ${ohm(Rf)}, R_1 = ${ohm(Ri)}. Voltage gain?`, a: 1 + Rf / Ri, ex: `A = 1 + R_f/R_1 = ${sig(1 + Rf / Ri)}` };
+      const Vin = rf(0.01, 0.5, 2); return { q: `Inverting amp, R_f = ${ohm(Rf)}, R_in = ${ohm(Ri)}, input ${Vin} V. Output (ignore saturation)?`, a: -Vin * Rf / Ri, unit: "V", ex: `V_out = −(R_f/R_in)V_in = ${sig(-Vin * Rf / Ri)} V` };
+    } },
+    { id: "sm-opq", name: "Op-amp ideas", desc: "Golden rules and circuits.", gen: quiz(QOPAMP) },
+    { id: "sm-prac", name: "Practical circuit ideas", desc: "Regulators, amplifier classes, oscillators.", gen: quiz(QPRAC) },
+    { id: "sm-reg", name: "Regulator power", desc: "Heat in a linear regulator.", gen() {
+      const Vin = pick([9, 12, 15, 24]), Vo = pick([3.3, 5]), I = rf(0.05, 1.5, 2);
+      return { q: `A linear regulator drops ${Vin} V to ${Vo} V at ${I} A. Power wasted as heat?`, a: (Vin - Vo) * I, unit: "W", ex: `P = (V_in − V_out) I = ${fix(Vin - Vo, 2)} × ${I} = ${sig((Vin - Vo) * I)} W; efficiency ${fix(100 * Vo / Vin, 0)}%` };
+    } },
+  ]);
+})();
+
+// Digital & Logic trainers (Kuphaldt, Lessons in Electric Circuits Vol. IV: Digital).
+(function () {
+  "use strict";
+  const ER = window.ER, U = ER.U;
+  const { ri, pick, sig, fix } = U;
+  const quiz = bank => () => { const r = pick(bank); return { q: r[0], choices: [r[1], r[2], r[3], r[4]].filter(Boolean), a: r[1], ex: r[5] || "" }; };
+  const bin = (n, w) => n.toString(2).padStart(w || 1, "0");
+  const GATES = { AND: (a, b) => a & b, OR: (a, b) => a | b, NAND: (a, b) => 1 - (a & b), NOR: (a, b) => 1 - (a | b), XOR: (a, b) => a ^ b, XNOR: (a, b) => 1 - (a ^ b) };
+
+  const QNUM = [
+    ["Hexadecimal uses base…", "16", "8", "2", "10", "Digits 0–9 and A–F."],
+    ["One hex digit represents how many bits?", "4", "8", "2", "16", "A nibble."],
+    ["BCD stands for…", "binary-coded decimal", "base conversion digit", "bit count display", "byte carry digit", "Each decimal digit gets its own 4 bits."],
+    ["Two's complement is used to represent…", "negative binary numbers", "fractions", "letters", "hex digits", "Invert the bits and add one."],
+    ["An 8-bit unsigned number can hold values up to…", "255", "256", "127", "1024", "2⁸ − 1."],
+    ["Overflow in signed addition happens when…", "the result is too large for the bit width", "a carry-in occurs", "the numbers are equal", "you add zero", "e.g. two positives giving a negative."],
+  ];
+  const QGATE = [
+    ["A NAND gate output is 0 only when…", "all inputs are 1", "any input is 1", "all inputs are 0", "inputs differ", "NOT-AND."],
+    ["An XOR gate outputs 1 when…", "the inputs differ", "both are 1", "both are 0", "always", "Exclusive OR."],
+    ["NAND and NOR are called universal gates because…", "any logic function can be built from either one", "they are cheapest", "they are fastest", "they have three inputs", "You can make NOT, AND and OR from NANDs alone."],
+    ["TTL logic normally runs from…", "5 V", "12 V", "3.3 V only", "24 V", "CMOS runs from 3 to 15 V or lower."],
+    ["CMOS logic draws very little current when…", "it isn't switching", "it is switching", "it is hot", "outputs are high", "Static power is tiny."],
+    ["An open-collector output…", "can only pull low; it needs a pull-up resistor", "can only pull high", "is always high", "is tri-state", "Used for wired-AND buses."],
+    ["A tri-state output has states 0, 1 and…", "high impedance (disconnected)", "2", "undefined", "−1", "Lets many devices share a bus."],
+    ["Fan-out is…", "how many inputs one output can drive", "the number of gate inputs", "heat output", "speed", "Exceed it and logic levels fail."],
+  ];
+  const QBOOL = [
+    ["De Morgan: NOT(A AND B) equals…", "(NOT A) OR (NOT B)", "(NOT A) AND (NOT B)", "A OR B", "A AND B", "Break the bar, change the sign."],
+    ["A + 1 in Boolean algebra equals…", "1", "A", "0", "A + A", "OR with 1 is always 1."],
+    ["A · A̅ equals…", "0", "1", "A", "A̅", "A thing and its complement can't both be true."],
+    ["A + AB simplifies to…", "A", "B", "AB", "A + B", "Absorption."],
+    ["In a Karnaugh map, adjacent cells differ by…", "one variable", "two variables", "nothing", "all variables", "Gray-code ordering."],
+    ["K-map groups must contain…", "a power of 2 cells (1, 2, 4, 8…)", "any number of cells", "exactly 3 cells", "odd numbers", "Bigger groups give simpler terms."],
+    ["A 'don't care' cell can be treated as…", "0 or 1, whichever helps", "always 1", "always 0", "an error", "Shown as X or d."],
+    ["Sum-of-products form is a…", "set of AND terms ORed together", "set of OR terms ANDed together", "single gate", "truth table", "Product-of-sums is the reverse."],
+  ];
+  const QRELAY = [
+    ["In ladder logic, rungs are drawn between…", "two vertical power rails", "two horizontal lines", "two relays", "the PLC and the PC", "L1 and L2 (or + and −)."],
+    ["A normally open (NO) contact…", "closes when the coil is energised", "opens when energised", "is always closed", "is a fuse", "Normally means de-energised state."],
+    ["A seal-in (latching) circuit uses…", "a contact from the coil in parallel with the start button", "two coils", "a fuse", "a timer only", "The coil keeps itself on after the button is released."],
+    ["Interlocks in motor control stop…", "forward and reverse contactors closing together", "the motor starting", "overload", "lights", "Each contactor's NC contact is in the other's circuit."],
+    ["A time-delay relay with TON behaviour…", "closes its contact after a delay when energised", "opens instantly", "never closes", "counts pulses", "On-delay timer."],
+    ["Switch bounce is…", "rapid on-off chatter as contacts close", "the switch breaking", "a slow switch", "noise in relays only", "Debounce with RC filters, flip-flops or software."],
+  ];
+  const QSEQ = [
+    ["A flip-flop stores…", "one bit", "one byte", "an analogue voltage", "nothing", "The basic memory cell."],
+    ["An SR latch's invalid state is…", "S = 1 and R = 1 (for a NOR latch)", "S = 0, R = 0", "S = 1, R = 0", "S = 0, R = 1", "Both outputs would be forced the same."],
+    ["A D flip-flop copies D to Q…", "on the clock edge", "continuously", "never", "when Q is 1", "Edge-triggered storage."],
+    ["A JK flip-flop with J = K = 1…", "toggles on each clock", "resets", "sets", "holds", "Used to build counters."],
+    ["A ripple counter's main drawback is…", "propagation delay adding up through stages", "it can't count", "it needs no clock", "it uses too few flip-flops", "Synchronous counters clock all stages together."],
+    ["A shift register moves data…", "one position per clock pulse", "randomly", "only at power-up", "two bits at once always", "Used for serial ↔ parallel conversion."],
+    ["A 555 timer in astable mode produces…", "a continuous square wave", "one pulse", "DC", "a sine wave", "Monostable gives a single timed pulse."],
+    ["A mod-10 counter counts…", "0 to 9 then resets", "0 to 10", "0 to 15", "in tens", "Decade counter."],
+  ];
+  const QDAC = [
+    ["The resolution of an n-bit ADC is…", "full scale / 2ⁿ", "full scale × n", "2n", "n/full scale", "More bits, smaller steps."],
+    ["A successive-approximation ADC…", "tests each bit from MSB down", "counts up from zero every time", "uses no DAC", "is the slowest type", "n steps for n bits."],
+    ["A flash ADC is…", "the fastest, using a comparator per level", "the slowest", "single-comparator", "only 1-bit", "2ⁿ − 1 comparators."],
+    ["The Nyquist rate requires sampling at…", "more than twice the highest frequency", "the same frequency", "half the frequency", "10 Hz", "Otherwise aliasing occurs."],
+    ["Aliasing is prevented by…", "an anti-aliasing low-pass filter before the ADC", "a high-pass filter after", "more bits", "a faster CPU", "Remove frequencies above half the sample rate."],
+    ["An R-2R ladder is a type of…", "DAC", "ADC", "counter", "memory", "Only two resistor values needed."],
+  ];
+  const QCOMMS = [
+    ["Serial communication sends bits…", "one after another on one line", "all at once on many lines", "as analogue voltages", "only wirelessly", "Parallel uses many lines."],
+    ["Baud rate is…", "symbols per second", "bytes per minute", "voltage", "bits per byte", "For simple binary signalling it equals bits per second."],
+    ["RS-232 uses…", "single-ended voltages relative to ground", "differential pairs", "light", "current loops only", "RS-485 is differential and longer range."],
+    ["A parity bit detects…", "single-bit errors", "all errors", "no errors", "lost packets", "Even or odd parity."],
+    ["Half-duplex means…", "both directions, but one at a time", "one direction only", "both directions at once", "no communication", "Full duplex is simultaneous."],
+    ["RAM is…", "volatile read/write memory", "permanent memory", "read-only", "magnetic tape", "Loses data without power."],
+    ["EEPROM and flash memory are…", "non-volatile and electrically erasable", "volatile", "write-once", "mechanical", "Keep data with no power."],
+    ["The ALU in a CPU…", "performs arithmetic and logic operations", "stores programs", "fetches instructions only", "drives the display", "Arithmetic Logic Unit."],
+    ["A look-up table (LUT) can replace logic by…", "storing outputs at each input address", "using relays", "adding gates", "averaging", "Memory as a function generator; FPGAs use them."],
+  ];
+
+  ER.addTrainers("digital", [
+    { id: "dg-conv", name: "Number conversions", desc: "Binary, decimal, hex, octal.", gen() {
+      const n = ri(1, 255), k = pick(["d2b", "b2d", "d2h", "h2d", "d2o"]), h = n.toString(16).toUpperCase();
+      if (k === "d2b") return { q: `Convert ${n} to binary.`, accept: [bin(n), bin(n, 8)], ex: `${n} = ${bin(n, 8)}₂` };
+      if (k === "b2d") return { q: `Convert ${bin(n, 8)}₂ to decimal.`, a: n, ex: `Add the place values: ${n}` };
+      if (k === "d2h") return { q: `Convert ${n} to hexadecimal.`, accept: [h, "0x" + h, h.padStart(2, "0")], ex: `${n} = 0x${h.padStart(2, "0")}` };
+      if (k === "h2d") return { q: `Convert 0x${h} to decimal.`, a: n, ex: `0x${h} = ${n}` };
+      return { q: `Convert ${n} to octal.`, accept: [n.toString(8)], ex: `${n} = ${n.toString(8)}₈` };
+    } },
+    { id: "dg-arith", name: "Binary arithmetic", desc: "Addition and two's complement.", gen() {
+      const k = pick(["add", "tc", "tcv"]);
+      if (k === "add") { const a = ri(1, 120), b = ri(1, 120); return { q: `Add ${bin(a, 8)} + ${bin(b, 8)} (give the binary result).`, accept: [bin(a + b), bin(a + b, 8)], ex: `${a} + ${b} = ${a + b} = ${bin(a + b, 8)}` }; }
+      if (k === "tc") { const n = ri(1, 127); return { q: `8-bit two's complement of −${n}?`, accept: [bin(256 - n, 8)], ex: `${bin(n, 8)} → invert → add 1 → ${bin(256 - n, 8)}` }; }
+      const v = ri(128, 255); return { q: `Value of the signed 8-bit number ${bin(v, 8)}?`, a: v - 256, ex: `MSB is 1, so it's negative: ${v} − 256 = ${v - 256}` };
+    } },
+    { id: "dg-numq", name: "Number system ideas", desc: "Bases, BCD, complements.", gen: quiz(QNUM) },
+    { id: "dg-gate", name: "Gate outputs", desc: "Evaluate logic gates.", gen() {
+      const g = pick(Object.keys(GATES)), a = ri(0, 1), b = ri(0, 1);
+      return { q: `Output of a 2-input ${g} gate with A = ${a}, B = ${b}?`, a: GATES[g](a, b), tol: { abs: 0.1 }, ex: `${g}(${a}, ${b}) = ${GATES[g](a, b)}` };
+    } },
+    { id: "dg-expr", name: "Evaluate expressions", desc: "Boolean expressions with values.", gen() {
+      const A = ri(0, 1), B = ri(0, 1), C = ri(0, 1), n = x => 1 - x;
+      const E = pick([["A·B + C", (A & B) | C], ["(A + B)·C̅", (A | B) & n(C)], ["A̅·B + A·C", (n(A) & B) | (A & C)], ["A ⊕ B ⊕ C", A ^ B ^ C], ["(A·B)̅ + B·C", n(A & B) | (B & C)], ["A·(B + C̅)", A & (B | n(C))]]);
+      return { q: `Evaluate ${E[0]} for A = ${A}, B = ${B}, C = ${C}.`, a: E[1], tol: { abs: 0.1 }, ex: `Substitute and work inside out: result ${E[1]}.` };
+    } },
+    { id: "dg-gateq", name: "Gate ideas", desc: "Gate types and logic families.", gen: quiz(QGATE) },
+    { id: "dg-bool", name: "Boolean algebra", desc: "Laws and K-maps.", gen: quiz(QBOOL) },
+    { id: "dg-ladder", name: "Relays and ladder logic", desc: "Contacts, seal-in, interlocks.", gen: quiz(QRELAY) },
+    { id: "dg-seq", name: "Flip-flops and counters", desc: "Latches, counters, registers.", gen: quiz(QSEQ) },
+    { id: "dg-count", name: "Counter maths", desc: "Modulus, states, frequency division.", gen() {
+      const k = pick(["ff", "div", "max"]);
+      if (k === "ff") { const m = ri(3, 200); return { q: `Minimum number of flip-flops for a mod-${m} counter?`, a: Math.ceil(Math.log2(m)), ex: `2ⁿ ≥ ${m} → n = ${Math.ceil(Math.log2(m))}` }; }
+      if (k === "div") { const f = ri(1, 50) * 100, n = ri(2, 8); return { q: `A ${f} Hz clock drives a ${n}-stage binary ripple counter. Frequency at the last output?`, a: f / 2 ** n, unit: "Hz", ex: `Each stage halves it: ${f}/2^${n} = ${sig(f / 2 ** n)} Hz` }; }
+      const n = ri(2, 12); return { q: `Highest count of a ${n}-bit binary counter?`, a: 2 ** n - 1, ex: `2^${n} − 1 = ${2 ** n - 1}` };
+    } },
+    { id: "dg-555", name: "555 timer", desc: "Astable frequency and duty.", gen() {
+      const R1 = pick([1, 2.2, 4.7, 10, 22]) * 1000, R2 = pick([4.7, 10, 22, 47, 100]) * 1000, C = pick([10, 22, 47, 100]) * 1e-9, k = pick(["f", "d"]);
+      const f = 1.44 / ((R1 + 2 * R2) * C);
+      if (k === "f") return { q: `555 astable: R1 = ${R1 / 1000} kΩ, R2 = ${R2 / 1000} kΩ, C = ${C * 1e9} nF. Frequency?`, a: f, unit: "Hz", ex: `f = 1.44/((R1 + 2R2)C) = ${sig(f)} Hz` };
+      return { q: `555 astable: R1 = ${R1 / 1000} kΩ, R2 = ${R2 / 1000} kΩ. Duty cycle (%)?`, a: 100 * (R1 + R2) / (R1 + 2 * R2), unit: "%", tol: { abs: 0.3 }, ex: `D = (R1 + R2)/(R1 + 2R2) = ${fix(100 * (R1 + R2) / (R1 + 2 * R2), 1)}%` };
+    } },
+    { id: "dg-adc", name: "ADC and DAC maths", desc: "Resolution, codes, sampling.", gen() {
+      const n = pick([8, 10, 12, 16]), V = pick([3.3, 5, 10]), k = pick(["res", "code", "volt", "nyq"]);
+      const step = V / 2 ** n;
+      if (k === "res") return { q: `Step size of a ${n}-bit ADC with ${V} V full scale (mV)?`, a: step * 1000, unit: "mV", ex: `V/2ⁿ = ${V}/${2 ** n} = ${sig(step * 1000)} mV` };
+      if (k === "code") { const vin = +(Math.random() * V).toFixed(2); return { q: `${n}-bit ADC, ${V} V full scale. Output code (decimal) for ${vin} V?`, a: Math.floor(vin / step), tol: { abs: 1.1 }, ex: `code = floor(${vin}/${sig(step)}) = ${Math.floor(vin / step)}` }; }
+      if (k === "volt") { const c = ri(0, 2 ** n - 1); return { q: `${n}-bit DAC with ${V} V reference. Output for code ${c}?`, a: c * step, unit: "V", ex: `V = code × V_ref/2ⁿ = ${c} × ${sig(step)} = ${sig(c * step)} V` }; }
+      const f = pick([3, 4, 8, 15, 20]); return { q: `Minimum sampling rate for a ${f} kHz signal (kHz)?`, a: 2 * f, unit: "kHz", ex: `Nyquist: more than 2 × ${f} = ${2 * f} kHz` };
+    } },
+    { id: "dg-adcq", name: "Conversion ideas", desc: "ADC types, Nyquist, DACs.", gen: quiz(QDAC) },
+    { id: "dg-comms", name: "Communication, memory and computing", desc: "Serial links, memory types, CPUs.", gen: quiz(QCOMMS) },
+    { id: "dg-mem", name: "Memory size", desc: "Address lines and capacity.", gen() {
+      const a = ri(8, 32), w = pick([1, 4, 8, 16, 32]), k = pick(["loc", "bits"]);
+      if (k === "loc") return { q: `How many locations can ${a} address lines select?`, a: 2 ** a, ex: `2^${a} = ${(2 ** a).toLocaleString("en-GB")}` };
+      return { q: `A memory has ${a} address lines and ${w}-bit words. Total size in kilobits (1 kb = 1024 bits)?`, a: 2 ** a * w / 1024, unit: "kb", ex: `2^${a} × ${w} = ${(2 ** a * w).toLocaleString("en-GB")} bits = ${sig(2 ** a * w / 1024)} kb` };
+    } },
+  ]);
+})();
+
+// Instrumentation & Control trainers (Kuphaldt, Lessons in Industrial Instrumentation).
+(function () {
+  "use strict";
+  const ER = window.ER, U = ER.U;
+  const { ri, rf, rs, pick, sig, fix } = U;
+  const quiz = bank => () => { const r = pick(bank); return { q: r[0], choices: [r[1], r[2], r[3], r[4]].filter(Boolean), a: r[1], ex: r[5] || "" }; };
+
+  const QINTRO = [
+    ["The standard analogue instrument signal is…", "4–20 mA", "0–10 A", "0–230 V", "1–5 A", "A live zero at 4 mA lets you spot a broken wire."],
+    ["The 3–15 psi signal standard is used in…", "pneumatic instruments", "electronic transmitters", "fieldbus", "thermocouples", "20% of 15 psi gives the live zero."],
+    ["PV, SP and MV stand for…", "process variable, setpoint, manipulated variable", "pressure, speed, mass", "power, signal, meter", "primary, secondary, manual", "The controller compares PV with SP and adjusts MV."],
+    ["A transmitter…", "converts a measurement into a standard signal", "controls the process", "is a valve", "stores data", "e.g. pressure → 4–20 mA."],
+    ["The final control element is usually a…", "control valve", "transmitter", "recorder", "thermocouple", "It changes the process (flow, heat, etc.)."],
+    ["A P&ID shows…", "piping, instruments and control loops", "wiring terminals only", "the plant's cost", "maintenance schedules", "Piping and Instrumentation Diagram."],
+    ["In ISA tag 'FIC-101', the letters mean…", "Flow Indicating Controller", "Fuel Ignition Control", "Field Instrument Channel", "Fixed Integral Constant", "First letter = measured variable."],
+    ["In ISA tags, 'T' as the first letter means…", "temperature", "transmitter", "time", "torque", "As a later letter T means transmitter."],
+    ["A loop diagram shows…", "every wire and terminal in one control loop", "the plant layout", "the control strategy only", "pipe sizes", "Used for wiring and troubleshooting."],
+    ["HART communication…", "superimposes a digital signal on a 4–20 mA loop", "replaces 4–20 mA wiring", "uses fibre optics", "is pneumatic", "FSK at 1200/2200 Hz."],
+  ];
+  const QDISC = [
+    ["A discrete (on/off) sensor's 'normal' state means…", "its state with no stimulus present", "its usual operating state", "on", "off", "e.g. a normally open pressure switch at low pressure."],
+    ["A proximity sensor detects…", "nearby objects without contact", "pressure", "temperature", "flow", "Inductive for metal, capacitive for most materials."],
+    ["A sinking (NPN) sensor output…", "switches the load to ground", "switches the load to +V", "outputs 4–20 mA", "is pneumatic", "Sourcing (PNP) switches to +V."],
+    ["A PLC scan cycle is…", "read inputs, execute program, write outputs", "random", "outputs first", "only on demand", "Repeats every few milliseconds."],
+    ["In PLC ladder, an XIC instruction is true when…", "the bit is 1", "the bit is 0", "the input is broken", "the scan ends", "Examine If Closed."],
+    ["A PLC TON timer…", "turns its done bit on after the preset time with the rung true", "counts pulses", "resets at power-up only", "inverts inputs", "On-delay."],
+    ["A motor starter's overload relay protects against…", "sustained overcurrent", "short circuits only", "low voltage", "high speed", "Thermal or electronic heaters trip it."],
+    ["A solenoid valve is a…", "discrete (on/off) control element", "modulating valve", "sensor", "transmitter", "An electromagnet opens or closes it."],
+  ];
+  const QANA = [
+    ["A loop-powered transmitter gets its power from…", "the 4–20 mA loop itself", "a separate mains supply", "a battery always", "the PLC output", "Two-wire transmitters."],
+    ["A 250 Ω resistor in a 4–20 mA loop gives…", "1–5 V", "0–10 V", "4–20 V", "0–5 V", "V = IR."],
+    ["A pneumatic flapper-nozzle mechanism…", "converts small motion into a pressure change", "measures temperature", "drives motors", "is electrical", "Basis of pneumatic instruments."],
+    ["An I/P transducer converts…", "current to pneumatic pressure", "pressure to current", "voltage to current", "flow to pressure", "Drives pneumatic valves from a 4–20 mA signal."],
+    ["Calibration 'zero' adjusts the…", "output at the lowest range value", "slope of the response", "linearity", "noise", "Span adjusts the slope."],
+    ["An 'as-found' record during calibration documents…", "the instrument's errors before adjustment", "after adjustment", "the purchase date", "the operator", "As-left records the result after adjustment."],
+    ["Hysteresis error shows as…", "different readings going up and going down", "a constant offset", "a wrong slope", "random noise", "Often from friction or backlash."],
+  ];
+  const QMEAS = [
+    ["A manometer measures pressure from…", "the height of a liquid column", "electrical resistance", "a spring", "temperature", "p = ρgh."],
+    ["A Bourdon tube…", "straightens as internal pressure rises", "bends inward", "melts", "is a temperature sensor", "Classic pressure gauge element."],
+    ["Differential-pressure level measurement uses…", "the hydrostatic head of the liquid", "ultrasound", "radar", "floats only", "h = Δp/(ρg)."],
+    ["Radar and ultrasonic level sensors use…", "echo time of flight", "pressure", "weight", "conductivity", "Distance = speed × time / 2."],
+    ["A thermocouple produces a voltage from…", "the junction of two dissimilar metals (Seebeck effect)", "resistance change", "light", "pressure", "Needs cold-junction compensation."],
+    ["An RTD (e.g. Pt100) measures temperature by…", "resistance change of platinum", "voltage generated", "expansion of liquid", "infrared", "100 Ω at 0 °C."],
+    ["An orifice plate flowmeter: flow is proportional to…", "√(Δp)", "Δp", "Δp²", "1/Δp", "So a square-root extractor is needed."],
+    ["A magnetic flowmeter needs the fluid to be…", "electrically conductive", "a gas", "clean oil", "non-conductive", "Faraday's law: V = BLv."],
+    ["Coriolis flowmeters measure…", "mass flow directly", "volume only", "level", "pressure", "Also give density."],
+    ["A turbine flowmeter's pulse frequency is proportional to…", "volumetric flow rate", "pressure", "temperature", "density", "K-factor in pulses per unit volume."],
+  ];
+  const QVALVE = [
+    ["A fail-closed (air-to-open) valve on air loss…", "closes", "opens", "stays where it is", "vibrates", "Chosen for safety."],
+    ["A valve positioner…", "makes the valve stem match the control signal accurately", "measures flow", "replaces the actuator", "is a safety valve", "It overcomes friction and pressure forces."],
+    ["Cavitation in a control valve occurs when…", "pressure drops below vapour pressure then recovers", "the valve is fully open", "flow stops", "the fluid is a gas", "Bubbles collapse and erode the trim."],
+    ["Flow coefficient Cv is…", "US gal/min of water at 1 psi drop", "the valve's diameter", "pressure rating", "stem travel", "Q = Cv√(ΔP/SG)."],
+    ["An equal-percentage valve characteristic…", "gives the same % flow change for each equal step in travel", "is linear", "opens quickly", "never closes", "Common in process control."],
+    ["Variable-frequency drives control motor speed by…", "varying output frequency (and voltage)", "adding resistance", "changing poles", "reducing current only", "V/Hz control."],
+  ];
+  const QCTRL = [
+    ["Proportional-only control usually leaves a…", "steady-state offset", "perfect result", "oscillation always", "zero gain", "Integral action removes it."],
+    ["Integral action responds to…", "the accumulated error over time", "the rate of change of error", "the setpoint only", "noise", "Too much causes overshoot and oscillation."],
+    ["Derivative action responds to…", "the rate of change of the error or PV", "the total error", "the setpoint", "the valve position", "Adds damping; amplifies noise."],
+    ["A direct-acting controller…", "increases output as PV rises", "decreases output as PV rises", "has no output", "is manual only", "Choose action so the loop is negative feedback."],
+    ["Proportional band (%) relates to gain by…", "PB = 100/K_p", "PB = K_p", "PB = 100 × K_p", "PB = K_p²", "Small PB means high gain."],
+    ["Dead time in a process is…", "a delay before the PV starts to respond", "valve friction", "the setpoint", "noise", "Hard to control; limits gain."],
+    ["Cascade control uses…", "a primary controller setting the setpoint of a secondary loop", "two valves in series", "feedforward only", "manual mode", "The inner loop fixes fast disturbances."],
+    ["Feedforward control acts on…", "a measured disturbance before it affects the PV", "the PV error", "the output only", "nothing", "Usually combined with feedback."],
+    ["Ratio control keeps…", "one flow in proportion to another", "temperature constant", "level constant", "pressure zero", "e.g. fuel to air."],
+    ["The Ziegler–Nichols method is used for…", "tuning PID controllers", "calibrating transmitters", "sizing valves", "wiring loops", "Ultimate gain and period."],
+  ];
+  const QSAFE = [
+    ["A Safety Instrumented System (SIS)…", "is separate from the basic control system", "replaces the controller", "is a valve", "is optional", "Independent layer of protection."],
+    ["SIL stands for…", "Safety Integrity Level", "Standard Instrument Loop", "Signal Input Level", "System Interlock Logic", "SIL 1–4; higher is more reliable."],
+    ["Intrinsic safety works by…", "limiting energy so it can't ignite a hazardous atmosphere", "a flameproof box", "purging with air", "using no electricity", "Barriers limit voltage and current."],
+    ["A hazardous area Zone 0 has…", "explosive gas present continuously or for long periods", "no gas", "gas rarely", "only dust", "Zone 1 likely, Zone 2 unlikely."],
+    ["2-out-of-3 (2oo3) voting…", "trips when any two of three sensors agree", "needs all three", "uses one sensor", "never trips", "Balances safety and false trips."],
+    ["A rupture disc is a…", "one-time pressure relief device", "flow sensor", "valve positioner", "thermocouple", "Bursts at its rated pressure."],
+  ];
+
+  ER.addTrainers("inst", [
+    { id: "in-ma", name: "4–20 mA scaling", desc: "Signal ↔ process value.", gen() {
+      const lo = pick([0, 0, 50, -20, 100]), span = pick([100, 200, 250, 500, 1000, 150]), hi = lo + span, unit = pick(["°C", "kPa", "L/min", "%", "m³/h"]), k = pick(["toI", "toPV", "pct"]);
+      if (k === "toI") { const pv = +(lo + Math.random() * span).toFixed(1); const I = 4 + 16 * (pv - lo) / span; return { q: `A transmitter ranged ${lo}–${hi} ${unit} reads ${pv} ${unit}. Loop current?`, a: I, unit: "mA", tol: { abs: 0.03 }, ex: `I = 4 + 16 × (${pv} − ${lo})/${span} = ${fix(I, 3)} mA` }; }
+      if (k === "toPV") { const I = rf(4, 20, 2); return { q: `A ${lo}–${hi} ${unit} transmitter sends ${I} mA. Process value?`, a: lo + span * (I - 4) / 16, unit, ex: `PV = ${lo} + ${span} × (${I} − 4)/16 = ${sig(lo + span * (I - 4) / 16)} ${unit}` }; }
+      const I = rf(4, 20, 2); return { q: `${I} mA is what percent of range?`, a: 100 * (I - 4) / 16, unit: "%", tol: { abs: 0.2 }, ex: `(${I} − 4)/16 × 100 = ${fix(100 * (I - 4) / 16, 2)}%` };
+    } },
+    { id: "in-psi", name: "3–15 psi scaling", desc: "Pneumatic signals.", gen() {
+      const pct = ri(0, 100), k = pick(["toP", "toPct"]);
+      if (k === "toP") return { q: `What pneumatic signal (psi) is ${pct}% of range?`, a: 3 + 12 * pct / 100, unit: "psi", tol: { abs: 0.05 }, ex: `3 + 12 × ${pct}/100 = ${fix(3 + 12 * pct / 100, 2)} psi` };
+      const p = rf(3, 15, 1); return { q: `${p} psi is what % of a 3–15 psi range?`, a: 100 * (p - 3) / 12, unit: "%", tol: { abs: 0.2 }, ex: `(${p} − 3)/12 × 100 = ${fix(100 * (p - 3) / 12, 1)}%` };
+    } },
+    { id: "in-intro", name: "Instrumentation basics", desc: "Signals, loops, tags, documents.", gen: quiz(QINTRO) },
+    { id: "in-disc", name: "Discrete devices and PLCs", desc: "Switches, sensors, ladder, timers.", gen: quiz(QDISC) },
+    { id: "in-ana", name: "Analogue and pneumatic instruments", desc: "Transmitters, I/P, calibration.", gen: quiz(QANA) },
+    { id: "in-cal", name: "Calibration error", desc: "Error as % of span.", gen() {
+      const lo = 0, span = pick([100, 200, 250, 500]), pv = ri(0, span), I = 4 + 16 * pv / span, err = rf(-0.3, 0.3, 2), Im = I + err;
+      return { q: `Calibrating a 0–${span} kPa transmitter: input ${pv} kPa, ideal ${fix(I, 2)} mA, measured ${fix(Im, 2)} mA. Error as % of span?`, a: 100 * err / 16, unit: "%", tol: { abs: 0.03 }, ex: `(${fix(Im, 2)} − ${fix(I, 2)})/16 × 100 = ${fix(100 * err / 16, 3)}%` };
+    } },
+    { id: "in-press", name: "Pressure and level", desc: "Hydrostatic head and units.", gen() {
+      const k = pick(["h", "lvl", "conv"]);
+      if (k === "h") { const h = rf(0.5, 20, 1), sg = pick([1, 0.8, 1.2, 0.7]); return { q: `Pressure at the bottom of ${h} m of liquid with SG ${sg} (kPa)?`, a: 1000 * sg * 9.81 * h / 1000, unit: "kPa", ex: `p = ρgh = ${1000 * sg} × 9.81 × ${h} = ${sig(sg * 9.81 * h)} kPa` }; }
+      if (k === "lvl") { const dp = rf(5, 150, 1), sg = pick([1, 0.85, 1.1]); return { q: `A DP transmitter reads ${dp} kPa on a tank of SG ${sg}. Liquid level (m)?`, a: dp / (sg * 9.81), unit: "m", ex: `h = Δp/(ρg) = ${dp}/(${sg} × 9.81) = ${sig(dp / (sg * 9.81))} m` }; }
+      const p = ri(5, 500); return { q: `Convert ${p} psi to kPa.`, a: p * 6.895, unit: "kPa", ex: `${p} × 6.895 = ${sig(p * 6.895)} kPa` };
+    } },
+    { id: "in-temp", name: "Temperature sensors", desc: "RTD resistance.", gen() {
+      const T = ri(-50, 400), R = 100 * (1 + 0.00385 * T), k = pick(["R", "T"]);
+      if (k === "R") return { q: `Resistance of a Pt100 RTD (α = 0.00385) at ${T} °C?`, a: R, unit: "Ω", tol: { abs: 0.1 }, ex: `R = 100(1 + 0.00385 × ${T}) = ${fix(R, 2)} Ω` };
+      return { q: `A Pt100 (α = 0.00385) reads ${fix(R, 2)} Ω. Temperature?`, a: T, unit: "°C", tol: { abs: 0.3 }, ex: `T = (R/100 − 1)/0.00385 = ${T} °C` };
+    } },
+    { id: "in-flow", name: "Flow measurement", desc: "Square-root DP flow, K-factor.", gen() {
+      const k = pick(["dp", "kf"]);
+      if (k === "dp") { const Q1 = ri(50, 500), r = pick([0.25, 0.5, 2, 4, 0.81, 1.44]); return { q: `An orifice gives ${Q1} L/min at full DP. If DP changes to ${r}× full scale, flow?`, a: Q1 * Math.sqrt(r), unit: "L/min", ex: `Q ∝ √Δp: ${Q1} × √${r} = ${sig(Q1 * Math.sqrt(r))} L/min` }; }
+      const K = ri(10, 500), f = ri(10, 2000); return { q: `A turbine meter has K = ${K} pulses/L and outputs ${f} Hz. Flow in L/min?`, a: f / K * 60, unit: "L/min", ex: `Q = f/K × 60 = ${sig(f / K * 60)} L/min` };
+    } },
+    { id: "in-meas", name: "Measurement ideas", desc: "Pressure, level, temperature, flow.", gen: quiz(QMEAS) },
+    { id: "in-valve", name: "Valve sizing", desc: "Q = Cv√(ΔP/SG).", gen() {
+      const Cv = ri(2, 200), dp = rf(1, 50, 1), sg = pick([1, 0.8, 1.2]), k = pick(["Q", "Cv"]);
+      const Q = Cv * Math.sqrt(dp / sg);
+      if (k === "Q") return { q: `Valve Cv = ${Cv}, ΔP = ${dp} psi, SG = ${sg}. Flow (US gal/min)?`, a: Q, unit: "gpm", ex: `Q = Cv√(ΔP/SG) = ${Cv} × √(${dp}/${sg}) = ${sig(Q)} gpm` };
+      return { q: `What Cv passes ${sig(Q)} gpm of liquid (SG ${sg}) at ${dp} psi drop?`, a: Cv, ex: `Cv = Q/√(ΔP/SG) = ${Cv}` };
+    } },
+    { id: "in-valveq", name: "Valves and drives", desc: "Actuators, positioners, VFDs.", gen: quiz(QVALVE) },
+    { id: "in-pid", name: "PID output", desc: "P, I and band calculations.", gen() {
+      const k = pick(["p", "pb", "i"]);
+      if (k === "p") { const Kp = rf(0.5, 4, 1), sp = ri(40, 60), pv = sp + ri(-10, 10), bias = 50; return { q: `P-only controller, gain ${Kp}, bias ${bias}%, SP ${sp}%, PV ${pv}% (reverse acting). Output %?`, a: bias + Kp * (sp - pv), unit: "%", tol: { abs: 0.1 }, ex: `Out = bias + K_p(SP − PV) = ${bias} + ${Kp} × ${sp - pv} = ${fix(bias + Kp * (sp - pv), 1)}%` }; }
+      if (k === "pb") { const pb = pick([20, 25, 40, 50, 100, 200, 250]); return { q: `Gain of a controller with a proportional band of ${pb}%?`, a: 100 / pb, ex: `K_p = 100/PB = ${sig(100 / pb)}` }; }
+      const Kp = rf(0.5, 3, 1), Ti = ri(1, 10), e = ri(1, 10), t = ri(1, 10); return { q: `PI controller K_p = ${Kp}, T_i = ${Ti} min. A constant error of ${e}% lasts ${t} min. How much has the integral term added (%)?`, a: Kp * e * t / Ti, unit: "%", tol: { abs: 0.05 }, ex: `ΔOut = K_p × e × t/T_i = ${Kp} × ${e} × ${t}/${Ti} = ${sig(Kp * e * t / Ti)}%` };
+    } },
+    { id: "in-ctrl", name: "Control loop ideas", desc: "PID, dynamics, strategies.", gen: quiz(QCTRL) },
+    { id: "in-safe", name: "Process safety ideas", desc: "SIS, SIL, hazardous areas.", gen: quiz(QSAFE) },
+  ]);
+})();
+
+// Additive Manufacturing trainers (OpenStax, Additive Manufacturing Essentials).
+(function () {
+  "use strict";
+  const ER = window.ER, U = ER.U;
+  const { ri, rf, pick, sig, fix } = U;
+  const quiz = bank => () => { const r = pick(bank); return { q: r[0], choices: [r[1], r[2], r[3], r[4]].filter(Boolean), a: r[1], ex: r[5] || "" }; };
+
+  const QFUND = [
+    ["Additive manufacturing builds parts by…", "adding material layer by layer", "cutting away material", "casting in a mould", "forging", "Subtractive machining removes material instead."],
+    ["How many AM process categories does ISO/ASTM 52900 define?", "7", "3", "12", "5", "Binder jetting, DED, material extrusion, material jetting, powder bed fusion, sheet lamination, vat photopolymerisation."],
+    ["Fused filament fabrication (FFF) is an example of…", "material extrusion", "powder bed fusion", "vat photopolymerisation", "binder jetting", "A heated nozzle lays down thermoplastic."],
+    ["Stereolithography (SLA) cures…", "liquid photopolymer resin with light", "metal powder with a laser", "filament with heat", "paper with glue", "Vat photopolymerisation."],
+    ["Laser powder bed fusion is widely used for…", "metal parts", "paper models", "food", "concrete", "Selective laser melting of metal powder."],
+    ["Directed energy deposition (DED) is good for…", "repairing and adding features to large metal parts", "tiny resin parts", "plastics only", "sheet lamination", "Powder or wire fed into a melt pool."],
+    ["A key advantage of AM is…", "complex geometry with little extra cost", "the cheapest mass production", "no post-processing ever", "perfect surface finish", "Complexity is almost free; volume is not."],
+    ["The STL file format describes a part as…", "a mesh of triangles", "a set of G-code moves", "a photo", "a material list", "3MF is a richer modern alternative."],
+    ["Slicing converts a 3D model into…", "layers and toolpaths", "a mesh", "a drawing", "a material", "The slicer writes machine instructions."],
+    ["Binder jetting…", "glues powder with a liquid binder, then sinters", "melts powder with a laser", "extrudes plastic", "cuts paper", "Parts usually need sintering or infiltration."],
+  ];
+  const QMAT = [
+    ["PLA is a…", "biodegradable thermoplastic common in FFF", "metal alloy", "ceramic", "photopolymer resin", "Easy to print, low heat resistance."],
+    ["Ti-6Al-4V is popular in AM because it is…", "strong, light and biocompatible", "cheap", "magnetic", "a plastic", "Aerospace and medical implants."],
+    ["Powder flowability matters because it…", "affects how evenly each layer spreads", "changes the colour", "sets the laser power", "is irrelevant", "Spherical powders flow best."],
+    ["Anisotropy in AM parts means…", "properties differ with build direction", "the part is uniform", "the part is transparent", "no residual stress", "Layers are often weaker in Z."],
+    ["Residual stress in metal AM comes from…", "repeated heating and cooling of layers", "the slicer", "the powder colour", "low laser power only", "Heat treatment relieves it."],
+    ["Hot isostatic pressing (HIP) is used to…", "close internal porosity", "colour parts", "remove supports", "slice the model", "High pressure and temperature."],
+  ];
+  const QDFAM = [
+    ["Support structures are needed for…", "overhangs beyond the self-supporting angle", "every part", "vertical walls", "no parts", "Typically overhangs beyond about 45°."],
+    ["Topology optimisation…", "removes material where it carries little load", "adds material everywhere", "chooses colours", "makes STL files", "AM can build the organic shapes it produces."],
+    ["Lattice structures are used to…", "save weight while keeping stiffness", "increase weight", "make parts opaque", "speed up slicing only", "Also good for energy absorption."],
+    ["Part consolidation means…", "combining many parts into one printed part", "splitting a part", "painting", "heat treatment", "Fewer joints and fasteners."],
+    ["Build orientation affects…", "strength, surface finish, supports and build time", "nothing", "only colour", "only cost of powder", "Choose it early in design."],
+    ["Minimum feature size is limited by…", "the process resolution (nozzle, laser spot, layer)", "the CAD software", "the part's colour", "gravity only", "Thin walls and small holes may not form."],
+    ["Escape holes are needed in hollow parts made by…", "powder or resin processes", "machining", "forging", "casting", "Trapped powder or resin must get out."],
+  ];
+  const QQUAL = [
+    ["Qualification of an AM part shows that…", "the part reliably meets its requirements", "the printer works", "the CAD is finished", "the material is cheap", "Process, material and part are all controlled."],
+    ["Certification differs from qualification because it…", "is formal approval by an authority or body", "is done by the designer only", "has no paperwork", "is the same thing", "e.g. aviation authorities."],
+    ["CT scanning of AM parts finds…", "internal porosity and defects", "surface colour", "weight", "laser power", "Non-destructive inspection."],
+    ["In-situ monitoring watches…", "the build while it happens", "only the finished part", "the CAD model", "the invoice", "Melt-pool cameras, layer imaging."],
+    ["Witness coupons are…", "test specimens printed alongside the part", "invoices", "support structures", "slicer settings", "Tested to represent the build."],
+    ["A digital thread links…", "design, build and inspection data for a part", "only CAD files", "cables", "paper drawings", "Traceability from design to service."],
+    ["Cybersecurity matters in AM because…", "altered files can create weakened parts", "printers are noisy", "powder is expensive", "slicing is slow", "Protect file integrity."],
+  ];
+  const QBIZ = [
+    ["AM is usually most cost-effective for…", "low volumes, complex or custom parts", "millions of simple parts", "raw materials", "very large flat sheets", "Unit cost stays flat with volume."],
+    ["Spare parts on demand reduce…", "inventory and warehouse costs", "design time", "material strength", "safety", "Print parts when needed, near where needed."],
+    ["Machine utilisation affects AM part cost because…", "machine time is often the largest cost", "powder is free", "labour is zero", "energy is the only cost", "Pack builds to use each run fully."],
+    ["Post-processing in AM includes…", "support removal, heat treatment and machining", "only painting", "slicing", "file conversion", "It can be a large share of cost."],
+  ];
+
+  ER.addTrainers("mfg", [
+    { id: "mf-fund", name: "AM processes", desc: "The seven process families and basics.", gen: quiz(QFUND) },
+    { id: "mf-time", name: "Build time", desc: "Layers and print time estimates.", gen() {
+      const h = ri(10, 300), t = pick([0.05, 0.1, 0.15, 0.2, 0.3]), s = ri(10, 120), k = pick(["n", "t"]);
+      const n = Math.ceil(h / t);
+      if (k === "n") return { q: `How many layers to build a ${h} mm tall part at ${t} mm layers?`, a: n, ex: `${h}/${t} = ${n} layers` };
+      return { q: `A ${h} mm part at ${t} mm layers, ${s} s per layer. Build time (hours)?`, a: n * s / 3600, unit: "h", ex: `${n} layers × ${s} s = ${sig(n * s / 3600)} h` };
+    } },
+    { id: "mf-mass", name: "Material use", desc: "Part mass and cost.", gen() {
+      const V = ri(5, 800), m = pick([["PLA", 1.24, 25], ["ABS", 1.04, 25], ["nylon", 1.14, 60], ["Ti-6Al-4V", 4.43, 400], ["316L steel", 8.0, 80], ["AlSi10Mg", 2.67, 120]]), infill = pick([1, 0.2, 0.4, 0.6]), k = pick(["m", "c"]);
+      const mass = V * m[1] * (m[1] > 2 ? 1 : infill);
+      if (k === "m") return { q: `Mass of a ${V} cm³ ${m[0]} part (density ${m[1]} g/cm³${m[1] > 2 ? "" : `, ${infill * 100}% infill`})?`, a: mass, unit: "g", ex: `m = V × ρ${m[1] > 2 ? "" : " × infill"} = ${sig(mass)} g` };
+      return { q: `${m[0]} costs £${m[2]}/kg. Material cost for ${sig(mass)} g?`, a: mass / 1000 * m[2], unit: "£", tol: { abs: 0.02 }, ex: `${sig(mass / 1000)} kg × £${m[2]} = £${fix(mass / 1000 * m[2], 2)}` };
+    } },
+    { id: "mf-mat", name: "AM materials", desc: "Polymers, metals and properties.", gen: quiz(QMAT) },
+    { id: "mf-dfam", name: "Design for AM", desc: "Supports, lattices, orientation.", gen: quiz(QDFAM) },
+    { id: "mf-qual", name: "Qualification and digital thread", desc: "Inspection, certification, data.", gen: quiz(QQUAL) },
+    { id: "mf-biz", name: "AM business", desc: "Costs and when AM pays.", gen: quiz(QBIZ) },
+    { id: "mf-cost", name: "Break-even", desc: "AM vs moulding cost.", gen() {
+      const tool = ri(5, 60) * 1000, cm = rf(1, 10, 2), ca = rf(8, 60, 2);
+      return { q: `Moulding: £${tool} tooling + £${cm}/part. AM: £${ca}/part, no tooling. Break-even quantity?`, a: tool / (ca - cm), tol: { abs: 1 }, ex: `N = tooling/(AM − moulding) = ${tool}/(${fix(ca - cm, 2)}) = ${sig(tool / (ca - cm))} parts. Below this, AM is cheaper.` };
+    } },
+  ]);
+})();
+
+// Engineering Statistics trainers (OpenStax, Introductory Statistics 2e).
+(function () {
+  "use strict";
+  const ER = window.ER, U = ER.U;
+  const { ri, rf, pick, sig, fix } = U;
+  const quiz = bank => () => { const r = pick(bank); return { q: r[0], choices: [r[1], r[2], r[3], r[4]].filter(Boolean), a: r[1], ex: r[5] || "" }; };
+  const erf = x => { const t = 1 / (1 + 0.3275911 * Math.abs(x)), y = 1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-x * x); return x >= 0 ? y : -y; };
+  const Phi = z => 0.5 * (1 + erf(z / Math.SQRT2));
+  const C = (n, k) => { let r = 1; for (let i = 1; i <= k; i++) r = r * (n - k + i) / i; return r; };
+  const data = n => Array.from({ length: n }, () => ri(1, 50));
+
+  const QSAMP = [
+    ["A statistic describes a…", "sample", "population", "parameter", "census", "A parameter describes the whole population."],
+    ["A simple random sample gives every…", "group of n members an equal chance", "first n members", "volunteer a place", "member two chances", "Avoids selection bias."],
+    ["Stratified sampling…", "samples from each subgroup", "takes every kth item", "uses whole clusters", "uses volunteers", "Systematic takes every kth item."],
+    ["Quantitative continuous data example:", "a shaft diameter", "number of defects", "colour", "batch ID", "Counts are discrete."],
+    ["Bias in sampling means…", "the method favours some outcomes", "random error", "large samples", "no error", "Bigger samples don't fix bias."],
+  ];
+  const QDESC = [
+    ["The median is resistant to…", "outliers", "sample size", "units", "rounding", "The mean is pulled by extremes."],
+    ["Standard deviation measures…", "spread about the mean", "the centre", "the most common value", "skewness only", "Same units as the data."],
+    ["In a right-skewed distribution, usually…", "mean > median", "mean < median", "mean = median", "no median", "The tail pulls the mean."],
+    ["The IQR is…", "Q3 − Q1", "max − min", "Q2 − Q1", "the mean of quartiles", "Middle 50% spread."],
+    ["An outlier by the 1.5 × IQR rule lies…", "beyond Q1 − 1.5IQR or Q3 + 1.5IQR", "beyond 1 SD", "at the median", "inside the box", "Shown as points on a box plot."],
+  ];
+  const QPROB = [
+    ["P(A or B) for mutually exclusive events is…", "P(A) + P(B)", "P(A)P(B)", "P(A) − P(B)", "1", "They can't happen together."],
+    ["Independent events satisfy…", "P(A and B) = P(A)P(B)", "P(A and B) = 0", "P(A) = P(B)", "P(A|B) = 0", "Knowing one tells you nothing about the other."],
+    ["A binomial experiment needs…", "fixed n, two outcomes, constant p, independent trials", "continuous data", "a normal curve", "no trials", "Count successes in n trials."],
+    ["The Poisson distribution models…", "counts of events in a fixed interval", "heights", "proportions only", "continuous times", "Mean = variance = λ."],
+    ["For a continuous variable, P(X = exact value) is…", "0", "1", "0.5", "the pdf value", "Probabilities are areas over intervals."],
+    ["The exponential distribution is often used for…", "time between random failures", "counts", "test scores", "dice", "Memoryless."],
+  ];
+  const QINF = [
+    ["The central limit theorem says sample means are approximately…", "normal for large n", "uniform", "exponential", "identical", "Whatever the population shape."],
+    ["Standard error of the mean is…", "σ/√n", "σ√n", "σ/n", "σ²", "Bigger samples give tighter estimates."],
+    ["A 95% confidence interval means…", "95% of such intervals would contain the true mean", "the mean is 95% likely to be here", "95% of data lie inside", "the test failed", "It's about the method."],
+    ["Rejecting a true null hypothesis is a…", "Type I error", "Type II error", "correct decision", "p-value", "Its probability is α."],
+    ["A p-value below α means…", "reject H₀", "accept H₀ as true", "the test is invalid", "the data are normal", "Evidence against the null."],
+    ["Use a t-distribution instead of z when…", "σ is unknown and estimated from the sample", "n is huge", "data are categorical", "σ is known", "Degrees of freedom n − 1."],
+    ["A chi-square goodness-of-fit test compares…", "observed and expected counts", "two means", "variances only", "correlations", "χ² = Σ(O − E)²/E."],
+    ["ANOVA tests whether…", "several group means are equal", "two variances are equal", "data are normal", "a slope is zero", "Uses the F distribution."],
+    ["The correlation coefficient r ranges from…", "−1 to 1", "0 to 1", "0 to 100", "−∞ to ∞", "r² is the fraction of variation explained."],
+    ["Correlation does not imply…", "causation", "association", "linearity", "a relationship", "Watch for lurking variables."],
+  ];
+
+  ER.addTrainers("stats", [
+    { id: "st-samp", name: "Sampling and data", desc: "Types of data and sampling.", gen: quiz(QSAMP) },
+    { id: "st-desc", name: "Mean, median, SD", desc: "Describe a small data set.", gen() {
+      const d = data(ri(5, 8)), k = pick(["mean", "med", "sd", "range"]), s = d.slice().sort((a, b) => a - b), n = d.length;
+      const mean = d.reduce((a, b) => a + b, 0) / n, med = n % 2 ? s[(n - 1) / 2] : (s[n / 2 - 1] + s[n / 2]) / 2, sd = Math.sqrt(d.reduce((a, b) => a + (b - mean) ** 2, 0) / (n - 1));
+      const L = `Data: ${d.join(", ")}.`;
+      if (k === "mean") return { q: `${L} Mean?`, a: mean, ex: `Σx/n = ${d.reduce((a, b) => a + b, 0)}/${n} = ${sig(mean)}` };
+      if (k === "med") return { q: `${L} Median?`, a: med, ex: `Sorted: ${s.join(", ")} → median ${med}` };
+      if (k === "range") return { q: `${L} Range?`, a: s[n - 1] - s[0], ex: `${s[n - 1]} − ${s[0]} = ${s[n - 1] - s[0]}` };
+      return { q: `${L} Sample standard deviation?`, a: sd, ex: `s = √(Σ(x − x̄)²/(n − 1)) with x̄ = ${sig(mean)} → s = ${sig(sd)}` };
+    } },
+    { id: "st-descq", name: "Descriptive statistics ideas", desc: "Centre, spread, skew.", gen: quiz(QDESC) },
+    { id: "st-prob", name: "Probability rules", desc: "And, or, complement, conditional.", gen() {
+      const a = rf(0.1, 0.8, 2), b = rf(0.1, 0.8, 2), k = pick(["ind", "or", "comp", "cond"]);
+      if (k === "ind") return { q: `Independent events: P(A) = ${a}, P(B) = ${b}. P(A and B)?`, a: a * b, tol: { abs: 0.002 }, ex: `${a} × ${b} = ${fix(a * b, 4)}` };
+      if (k === "or") return { q: `Independent events: P(A) = ${a}, P(B) = ${b}. P(A or B)?`, a: a + b - a * b, tol: { abs: 0.002 }, ex: `P(A) + P(B) − P(A)P(B) = ${fix(a + b - a * b, 4)}` };
+      if (k === "comp") { const n = ri(2, 10); return { q: `A component fails with probability ${fix(a / 4, 3)}. Chance that none of ${n} independent components fail?`, a: (1 - a / 4) ** n, tol: { abs: 0.002 }, ex: `(1 − ${fix(a / 4, 3)})^${n} = ${fix((1 - a / 4) ** n, 4)}` }; }
+      const ab = +(Math.min(a, b) * rf(0.2, 0.9, 2)).toFixed(3); return { q: `P(A and B) = ${ab}, P(B) = ${b}. P(A | B)?`, a: ab / b, tol: { abs: 0.002 }, ex: `P(A|B) = P(A and B)/P(B) = ${fix(ab / b, 4)}` };
+    } },
+    { id: "st-binom", name: "Binomial and Poisson", desc: "Discrete distributions.", gen() {
+      const k = pick(["b", "bm", "p"]);
+      if (k === "b") { const n = ri(4, 12), p = rf(0.05, 0.5, 2), x = ri(0, Math.min(n, 4)); const P = C(n, x) * p ** x * (1 - p) ** (n - x); return { q: `n = ${n} trials, p = ${p}. P(X = ${x})?`, a: P, tol: { abs: 0.002 }, ex: `C(${n},${x}) p^${x}(1 − p)^${n - x} = ${fix(P, 4)}` }; }
+      if (k === "bm") { const n = ri(10, 500), p = rf(0.01, 0.5, 2); return { q: `Binomial n = ${n}, p = ${p}. Mean and SD: give the SD.`, a: Math.sqrt(n * p * (1 - p)), ex: `μ = np = ${sig(n * p)}; σ = √(np(1 − p)) = ${sig(Math.sqrt(n * p * (1 - p)))}` }; }
+      const l = rf(0.5, 6, 1), x = ri(0, 5); let f = 1; for (let i = 2; i <= x; i++) f *= i; const P = Math.exp(-l) * l ** x / f;
+      return { q: `Defects occur at an average of ${l} per batch (Poisson). P(exactly ${x})?`, a: P, tol: { abs: 0.002 }, ex: `e^(−λ)λ^x/x! = ${fix(P, 4)}` };
+    } },
+    { id: "st-probq", name: "Probability ideas", desc: "Rules and distributions.", gen: quiz(QPROB) },
+    { id: "st-normal", name: "Normal distribution", desc: "z-scores and probabilities.", gen() {
+      const mu = ri(20, 200), sd = ri(2, 20), x = mu + rf(-2.5, 2.5, 1) * sd, k = pick(["z", "below", "between"]), z = (x - mu) / sd;
+      if (k === "z") return { q: `μ = ${mu}, σ = ${sd}. z-score of x = ${fix(x, 1)}?`, a: z, tol: { abs: 0.01 }, ex: `z = (x − μ)/σ = ${fix(z, 3)}` };
+      if (k === "below") return { q: `Shaft diameters ~ N(${mu}, ${sd}²). P(X < ${fix(x, 1)})?`, a: Phi(z), tol: { abs: 0.003 }, ex: `z = ${fix(z, 2)} → Φ(z) = ${fix(Phi(z), 4)}` };
+      const a = mu - sd * rf(0.5, 2, 1), b = mu + sd * rf(0.5, 2, 1); return { q: `X ~ N(${mu}, ${sd}²). P(${fix(a, 1)} < X < ${fix(b, 1)})?`, a: Phi((b - mu) / sd) - Phi((a - mu) / sd), tol: { abs: 0.003 }, ex: `Φ(${fix((b - mu) / sd, 2)}) − Φ(${fix((a - mu) / sd, 2)}) = ${fix(Phi((b - mu) / sd) - Phi((a - mu) / sd), 4)}` };
+    } },
+    { id: "st-ci", name: "Confidence intervals", desc: "Margin of error and n.", gen() {
+      const sd = ri(2, 30), n = ri(16, 400), xb = ri(50, 500), z = pick([[90, 1.645], [95, 1.96], [99, 2.576]]), k = pick(["moe", "lo", "n"]);
+      const E = z[1] * sd / Math.sqrt(n);
+      if (k === "moe") return { q: `σ = ${sd}, n = ${n}. Margin of error for a ${z[0]}% interval?`, a: E, ex: `E = z σ/√n = ${z[1]} × ${sd}/√${n} = ${sig(E)}` };
+      if (k === "lo") return { q: `x̄ = ${xb}, σ = ${sd}, n = ${n}. Lower limit of the ${z[0]}% CI?`, a: xb - E, ex: `x̄ − zσ/√n = ${xb} − ${sig(E)} = ${sig(xb - E)}` };
+      const Et = rf(0.5, 5, 1); return { q: `σ = ${sd}. Sample size for a ${z[0]}% margin of error of ${Et}?`, a: Math.ceil((z[1] * sd / Et) ** 2), tol: { abs: 1.1 }, ex: `n = (zσ/E)² = ${sig((z[1] * sd / Et) ** 2)} → round up to ${Math.ceil((z[1] * sd / Et) ** 2)}` };
+    } },
+    { id: "st-test", name: "Hypothesis tests", desc: "Test statistics.", gen() {
+      const mu0 = ri(50, 200), sd = ri(3, 25), n = ri(10, 100), xb = mu0 + rf(-3, 3, 1) * sd / Math.sqrt(n), z = (xb - mu0) / (sd / Math.sqrt(n));
+      return { q: `H₀: μ = ${mu0}. Sample: n = ${n}, x̄ = ${fix(xb, 2)}, σ = ${sd}. Test statistic z?`, a: z, tol: { abs: 0.02 }, ex: `z = (x̄ − μ₀)/(σ/√n) = ${fix(z, 3)}. At α = 0.05 (two-tailed) ${Math.abs(z) > 1.96 ? "reject" : "do not reject"} H₀.` };
+    } },
+    { id: "st-reg", name: "Regression", desc: "Least-squares line.", gen() {
+      const n = ri(4, 6), m = rf(-3, 3, 1), c = ri(-10, 20), xs = Array.from({ length: n }, (_, i) => i + 1), ys = xs.map(x => Math.round(m * x + c + rf(-2, 2, 0)));
+      const mx = xs.reduce((a, b) => a + b, 0) / n, my = ys.reduce((a, b) => a + b, 0) / n;
+      const b = xs.reduce((s, x, i) => s + (x - mx) * (ys[i] - my), 0) / xs.reduce((s, x) => s + (x - mx) ** 2, 0), k = pick(["b", "a"]);
+      if (k === "b") return { q: `x: ${xs.join(", ")}; y: ${ys.join(", ")}. Least-squares slope?`, a: b, tol: { abs: 0.01 }, ex: `b = Σ(x − x̄)(y − ȳ)/Σ(x − x̄)² = ${fix(b, 3)}` };
+      return { q: `x: ${xs.join(", ")}; y: ${ys.join(", ")}. Intercept of the least-squares line?`, a: my - b * mx, tol: { abs: 0.02 }, ex: `a = ȳ − b x̄ = ${fix(my, 3)} − ${fix(b, 3)} × ${fix(mx, 2)} = ${fix(my - b * mx, 3)}` };
+    } },
+    { id: "st-chi", name: "Chi-square", desc: "Goodness of fit statistic.", gen() {
+      const k = ri(3, 5), E = ri(20, 60), O = Array.from({ length: k }, () => E + ri(-12, 12)), chi = O.reduce((s, o) => s + (o - E) ** 2 / E, 0);
+      return { q: `Observed counts ${O.join(", ")}; each expected ${E}. χ² statistic?`, a: chi, tol: { abs: 0.02 }, ex: `Σ(O − E)²/E = ${fix(chi, 3)} with ${k - 1} degrees of freedom` };
+    } },
+    { id: "st-infq", name: "Inference ideas", desc: "CLT, CIs, tests, regression.", gen: quiz(QINF) },
+  ]);
+})();
+
 (function () {
   const ER = window.ER;
   const all = Object.keys(ER.trainers).flatMap(f => ER.trainers[f]);

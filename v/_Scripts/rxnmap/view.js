@@ -33,7 +33,7 @@ if (typeof dv !== "undefined") {
     else if (sel) for (const e of edges) if (e.from === sel || e.to === sel) { hiE.add(e); hiN.add(e.from); hiN.add(e.to); }
     const pairs = {};
     for (const e of edges) { const k = [e.from, e.to].sort().join("|"); (pairs[k] = pairs[k] || []).push(e); }
-    let svg = `<svg viewBox="0 0 ${R.W} ${R.H}" class="rm-svg"><defs><marker id="rmA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#f5c542"/></marker></defs>`;
+    let svg = `<svg viewBox="0 0 ${R.W} ${R.H}" class="rm-svg"><defs><marker id="rmA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#a99bff"/></marker></defs>`;
     for (const k in pairs) {
       const [a, b] = k.split("|"), A = N[a], Bn = N[b];
       const on = pairs[k].some(e => hiE.has(e)), dim = (sel || path) && !on;

@@ -55,7 +55,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/University Papers/U05 
 | 17 (b) | k = AE/L = 1000×200e3/2000 = 100 kN/mm ✓ <br> u₂ = 40/100 = 0.4 mm ✓ <br> σ = 40e3/1000 = 40 MPa ✓ | 3 | AO2.8 |  |
 | 17 (c) | correct method / substitution ✓ <br> 0.9701 ✓ | 2 | AO2.8 | ALLOW answers within 1%. L = 4.123 m; c = Δx/L = 0.9701, s = Δy/L = -0.2425 |
 
-### Question 18 · Chapter 19: Optimum Structural Design
+### Question 18 · Chapter 19: Structural Design and Optimisation
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
 | 18 (a) | A = 90e3/150 = 600 mm² ✓ <br> V = 600e-6 × 3 = 1.8e-3 m³ ✓ <br> m = 14.1 kg ✓ | 3 | AO2.8 |  |
@@ -71,7 +71,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/University Papers/U05 
 | 19 (c) | correct method / substitution ✓ <br> 3498 m ✓ | 2 | AO2.8 | ALLOW answers within 1%. ΔN = d cosθ = 14.156 m → 3498.156 m |
 | 19 (d) | correct method / substitution ✓ <br> 40.5 kN/m ✓ | 2 | AO2.8 | ALLOW answers within 1%. ULS area load = 1.35×6.9 + 1.5×2.5 = 13.1 kN/m²; × 3.1 m = 40.5 kN/m |
 
-### Question 20 · Chapter 20: Programming the Finite Element Method
+### Question 20 · Chapter 20: Code-Based Design of Steel and Concrete
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
 | 20 (a) | L = 5 m ✓ <br> c = 0.8, s = 0.6 ✓ <br> AE/L = 20 000 kN/m ✓ | 3 | AO2.8 |  |
@@ -87,7 +87,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/University Papers/U05 
 | 21 (c) | correct method / substitution ✓ <br> 48 kN·m ✓ | 2 | AO2.8 | ALLOW answers within 1%. FEM = wL²/12 = 48 kN·m. These are the starting moments in slope-deflection and moment distribution. |
 | 21 (d) | correct method / substitution ✓ <br> 53.75 kN·m ✓ | 2 | AO2.8 | ALLOW answers within 1%. FEM = PL/8 = 53.8 kN·m |
 
-### Question 22 · Chapter 19: Optimum Structural Design
+### Question 22 · Chapter 19: Structural Design and Optimisation
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
 | 22 (a) | correct method / substitution ✓ <br> 0.01123 ✓ | 2 | AO2.8 | ALLOW answers within 1%. e = V²/(127R) − f = 0.1312 − 0.12 = 0.0112 |
@@ -103,7 +103,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/University Papers/U05 
 | 23 (c) | correct method / substitution ✓ <br> 31.05 m ✓ | 2 | AO2.8 | ALLOW answers within 1%. HPC = RL + BS = 34.383 m; RL~P~ = HPC − FS = 31.047 m |
 | 23 (d) | correct method / substitution ✓ <br> 3259 m ✓ | 2 | AO2.8 | ALLOW answers within 1%. ΔN = d cosθ = -216.289 m → 3258.711 m |
 
-### Question 24 · Chapter 20: Programming the Finite Element Method
+### Question 24 · Chapter 20: Code-Based Design of Steel and Concrete
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
 | 24 (a) | correct method / substitution ✓ <br> 4.825 ✓ | 2 | AO2.8 | ALLOW answers within 1%. FoS = 275/57 = 4.82 |
@@ -119,7 +119,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/University Papers/U05 
 | 25 (c) | correct method / substitution ✓ <br> 21 kN·m ✓ | 2 | AO2.8 | ALLOW answers within 1%. FEM = PL/8 = 21 kN·m |
 | 25 (d) | correct method / substitution ✓ <br> 331.2 kN·m ✓ | 2 | AO2.8 | ALLOW answers within 1%. M = 4EIθ/L = 331 kN·m. The far end gets half of this (2EIθ/L), the carry-over. |
 
-### Question 26 · Chapter 19: Optimum Structural Design
+### Question 26 · Chapter 19: Structural Design and Optimisation
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
 | 26 (a) | correct method / substitution ✓ <br> 84.23 m ✓ | 2 | AO2.8 | ALLOW answers within 1%. v = 19.44 m/s; reaction 29.2 m + braking 55.1 m = 84.2 m |

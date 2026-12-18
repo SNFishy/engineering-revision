@@ -6,9 +6,9 @@ const axes = (g, L = 1.25) => { [[L, 0, 0, "x"], [0, L, 0, "y"], [0, 0, L, "z"]]
 const levels = (L, sel, title) => { const W = 190, Hh = 120, ys = L.map(l => l.e), mn = Math.min(...ys), mx = Math.max(...ys), Y = e => 14 + (mx - e) / ((mx - mn) || 1) * (Hh - 30); const groups = {};
   L.forEach((l, i) => { const k = l.e.toFixed(3); (groups[k] = groups[k] || []).push(i); });
   let s = `<svg class="m3-curve" width="${W}" height="${Hh}" viewBox="0 0 ${W} ${Hh}"><text x="6" y="10" fill="#aab2c5" font-size="9">${title}</text><line x1="40" y1="${Y(0)}" x2="${W - 6}" y2="${Y(0)}" stroke="rgba(255,255,255,.15)" stroke-dasharray="3 3"/><text x="6" y="${Y(0) + 3}" fill="#8b93a7" font-size="9">α</text>`;
-  for (const k in groups) { const g = groups[k], n = g.length; g.forEach((i, j) => { const l = L[i], x0 = 50 + (j - (n - 1) / 2) * 44 + 30, y = Y(l.e), on = i === sel; s += `<line x1="${x0 - 16}" y1="${y}" x2="${x0 + 16}" y2="${y}" stroke="${on ? "#f5c542" : "#cbd5e1"}" stroke-width="${on ? 3 : 2}"/>`;
-    if (l.n >= 1) s += `<text x="${x0 - 6}" y="${y + 4}" fill="#f5c542" font-size="11" text-anchor="middle">↑</text>`; if (l.n >= 2) s += `<text x="${x0 + 6}" y="${y + 4}" fill="#f5c542" font-size="11" text-anchor="middle">↓</text>`;
-    s += `<text x="${x0 + 20}" y="${y + 3}" fill="${on ? "#f5c542" : "#8b93a7"}" font-size="9">${l.lab}</text>`; }); }
+  for (const k in groups) { const g = groups[k], n = g.length; g.forEach((i, j) => { const l = L[i], x0 = 50 + (j - (n - 1) / 2) * 44 + 30, y = Y(l.e), on = i === sel; s += `<line x1="${x0 - 16}" y1="${y}" x2="${x0 + 16}" y2="${y}" stroke="${on ? "#a99bff" : "#cbd5e1"}" stroke-width="${on ? 3 : 2}"/>`;
+    if (l.n >= 1) s += `<text x="${x0 - 6}" y="${y + 4}" fill="#a99bff" font-size="11" text-anchor="middle">↑</text>`; if (l.n >= 2) s += `<text x="${x0 + 6}" y="${y + 4}" fill="#a99bff" font-size="11" text-anchor="middle">↓</text>`;
+    s += `<text x="${x0 + 20}" y="${y + 3}" fill="${on ? "#a99bff" : "#8b93a7"}" font-size="9">${l.lab}</text>`; }); }
   return s + "</svg>"; };
 R({
   id: "ao", cat: "orb", ch: [1], title: "Atomic orbitals: s and p",
@@ -157,7 +157,7 @@ R({
     if (P.nu) { const a = 105 * Math.PI / 180, dir = [Math.cos(a), 0, Math.sin(a)], f = (t * 0.4) % 1, far = V.mul(dir, 3.0 * K), near = V.mul(dir, 1.2 * K);
       g.seg([0, 0, 0], V.mul([1, 0, 0], 0.55), "rgba(255,255,255,.25)", 1, 1, [3, 3]); g.seg([0, 0, 0], far, "rgba(52,211,153,.5)", 2, 1, [5, 4]);
       const pos = V.lerp(far, near, H.ease(f)); g.ball(pos, 0.11, "#34d399"); g.text(V.add(pos, [0, 0, 0.18]), "Nu:⁻", "#34d399", 12, true);
-      const arc = H.range(21, i => { const th = a * i / 20; return V.mul([Math.cos(th), 0, Math.sin(th)], 0.3); }); g.line(arc, "#f5c542", 1.5, 0.9); g.text(V.mul([Math.cos(a / 2), 0, Math.sin(a / 2)], 0.42), "≈105°", "#f5c542", 11, true); }
+      const arc = H.range(21, i => { const th = a * i / 20; return V.mul([Math.cos(th), 0, Math.sin(th)], 0.3); }); g.line(arc, "#a99bff", 1.5, 0.9); g.text(V.mul([Math.cos(a / 2), 0, Math.sin(a / 2)], 0.42), "≈105°", "#a99bff", 11, true); }
   },
   read(P) { return `<span><b>${P.o === "pi" ? "π: bigger on O" : "π*: bigger on C"}</b></span><span>attack angle <b>≈105°</b> to C=O</span>`; }
 });

@@ -18,7 +18,7 @@ if (typeof dv !== "undefined") {
   const pool = () => S.filter(x => kind === "mix" || x.kind === kind);
   const drawStats = () => {
     stats.innerHTML = Object.entries(SX_K).map(([k, t]) => { const r = Object.values(res).filter(x => x.kind === k), n = r.reduce((s, x) => s + x.n, 0), ok = r.reduce((s, x) => s + x.ok, 0), p = n ? Math.round(100 * ok / n) : null;
-      return `<div class="sx-st ${kind === k ? "is-on" : ""}"><span>${t}</span><b style="color:${p == null ? "var(--text-faint)" : p >= 75 ? "#2dd4bf" : p >= 50 ? "#f5c542" : "#fb7185"}">${p == null ? "–" : p + "%"}</b><em>${n} tries</em></div>`; }).join("") + `<div class="sx-st"><span>Streak</span><b>${streak}🔥</b><em>in a row</em></div>`;
+      return `<div class="sx-st ${kind === k ? "is-on" : ""}"><span>${t}</span><b style="color:${p == null ? "var(--text-faint)" : p >= 75 ? "#2dd4bf" : p >= 50 ? "#a99bff" : "#fb7185"}">${p == null ? "–" : p + "%"}</b><em>${n} tries</em></div>`; }).join("") + `<div class="sx-st"><span>Streak</span><b>${streak}🔥</b><em>in a row</em></div>`;
     for (const k in kB) kB[k].toggleClass("is-on", k === kind);
   };
   const choices = x => x.kind === "rs" ? ["R", "S"] : x.kind === "ez" ? ["E", "Z"] : x.kind === "chiral" ? ["chiral", "achiral"] : x.kind === "count" ? [0, 1, 2, 3, 4, 5, 6] : [1, 2, 3, 4, 6, 8, 16];

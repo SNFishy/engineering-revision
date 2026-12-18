@@ -17,11 +17,11 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], [null, "Chap
 # Chapters
 
 > [!lede]
-> All 78 chapters, straight from the five textbooks. Open one to read the book, the simple notes, its trainers, flashcards, questions and paper.
+> All 196 chapters, straight from the five textbooks. Open one to read the book, the simple notes, its trainers, flashcards, questions and paper.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/chapters", {"parts": [["⚙️ Mechanical & Aerospace · FAA Powerplant Handbook", 1, 11], ["🏗️ Civil & Structural · Rajan, Intermediate Structural Analysis and Design", 12, 20], ["⚡ Electrical & Electronics · Lessons in Electric Circuits, Vol. I", 21, 36], ["🤖 Robotics · Lynch & Park, Modern Robotics", 37, 49], ["📐 CAD · Moon, Introduction to CAD Using SOLIDWORKS (NJIT)", 50, 78]]})
+await dv.view("_Scripts/chapters", {"parts": [["⚙️ Mechanical & Aerospace · FAA Powerplant Handbook", 1, 11], ["🏗️ Civil & Structural · Rajan, Intermediate Structural Analysis and Design", 12, 20], ["⚡ Electrical & Electronics · Lessons in Electric Circuits, Vol. I", 21, 36], ["🤖 Robotics · Lynch & Park, Modern Robotics", 37, 49], ["📐 CAD · Moon, Introduction to CAD Using SOLIDWORKS (NJIT)", 50, 78], ["🧱 Statics & Mechanics · Baker & Haynes, Engineering Statics: Open and Interactive", 79, 88], ["🔥 Thermofluids · OpenStax University Physics (thermodynamics, fluids)", 89, 93], ["✈️ Aerodynamics & Flight · Marchman, Aerodynamics and Aircraft Performance", 94, 102], ["🛩️ Airframe & Aircraft Systems · FAA Airframe Handbook", 103, 119], ["🔌 AC Power & Machines · Lessons in Electric Circuits, Vol. II (AC)", 120, 133], ["💡 Electronics · Lessons in Electric Circuits, Vol. III (Semiconductors)", 134, 142], ["🔢 Digital & Logic · Lessons in Electric Circuits, Vol. IV (Digital)", 143, 158], ["🎛️ Instrumentation & Control · Kuphaldt, Lessons in Industrial Instrumentation", 159, 175], ["🏭 Additive Manufacturing · OpenStax, Additive Manufacturing Essentials", 176, 183], ["📈 Engineering Statistics · OpenStax, Introductory Statistics 2e", 184, 196]]})
 ```
 
 ## Across all chapters

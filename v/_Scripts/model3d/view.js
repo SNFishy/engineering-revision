@@ -32,14 +32,14 @@ if (typeof dv !== "undefined") {
       V, EL, ease, G: {},
       hsl: (h, s, l, a) => `hsla(${Math.round(h)},${Math.round(s)}%,${Math.round(l)}%,${a == null ? 1 : a})`,
       range: (n, f) => Array.from({ length: n }, (_, i) => f(i)),
-      C: { gold: "#f5c542", blue: "#60a5fa", red: "#fb7185", green: "#34d399", purple: "#a78bfa", orange: "#fb923c", cyan: "#22d3ee", grey: "#8b93a7", white: "#e6e8ee", pink: "#f472b6", arrow: "#e0245e", dim: "rgba(255,255,255,.22)", plus: "#3b82f6", minus: "#ef4444" },
+      C: { gold: "#a99bff", blue: "#60a5fa", red: "#fb7185", green: "#34d399", purple: "#a78bfa", orange: "#fb923c", cyan: "#22d3ee", grey: "#8b93a7", white: "#e6e8ee", pink: "#f472b6", arrow: "#e0245e", dim: "rgba(255,255,255,.22)", plus: "#3b82f6", minus: "#ef4444" },
       // piecewise keyframes: [[s0, value], [s1, value], ...] -> value at s (numbers or [x,y,z])
       kf: (K, s) => { if (!Array.isArray(K) || !Array.isArray(K[0])) return K; if (s <= K[0][0]) return K[0][1]; for (let i = 1; i < K.length; i++) if (s <= K[i][0]) { const a = K[i - 1], b = K[i], u = ease((s - a[0]) / ((b[0] - a[0]) || 1)); return typeof a[1] === "number" ? a[1] + (b[1] - a[1]) * u : V.lerp(a[1], b[1], u); } return K[K.length - 1][1]; },
       // three directions making angle `ang` (deg) with the axis, spread 120° round it (ang 109.5: the other three bonds of a tetrahedral atom whose fourth bond lies along the axis)
       tri: (axis, ang, phase = 0) => { const a = V.norm(axis), u = V.perp(a), w = V.cross(a, u), th = ang * Math.PI / 180; return [0, 1, 2].map(k => { const f = phase + k * 2 * Math.PI / 3; return V.norm(V.add(V.mul(a, Math.cos(th)), V.add(V.mul(u, Math.sin(th) * Math.cos(f)), V.mul(w, Math.sin(th) * Math.sin(f))))); }); },
       // energy curve as a small SVG for the HUD. pts: [[x 0..1, y 0..1]], at: x of the marker
       curve: (pts, at, o = {}) => { const W = o.w || 210, Hh = o.h || 82, X = x => 14 + x * (W - 28), Y = y => Hh - 16 - y * (Hh - 30); let d = ""; pts.forEach((p, i) => d += (i ? "L" : "M") + X(p[0]).toFixed(1) + "," + Y(p[1]).toFixed(1)); let my = pts[0][1]; for (let i = 1; i < pts.length; i++) if (pts[i][0] >= at) { const a = pts[i - 1], b = pts[i]; my = a[1] + (b[1] - a[1]) * ((at - a[0]) / ((b[0] - a[0]) || 1)); break; } else my = pts[i][1];
-        return `<svg class="m3-curve" width="${W}" height="${Hh}" viewBox="0 0 ${W} ${Hh}"><path d="${d}" fill="none" stroke="${o.col || "#f5c542"}" stroke-width="2"/>${(o.marks || []).map(([x, l]) => `<text x="${X(x)}" y="${Hh - 4}" fill="#8b93a7" font-size="9" text-anchor="middle">${l}</text>`).join("")}<circle cx="${X(at)}" cy="${Y(my)}" r="5" fill="#fff" stroke="${o.col || "#f5c542"}" stroke-width="2"/>${o.label ? `<text x="6" y="10" fill="#aab2c5" font-size="9">${o.label}</text>` : ""}</svg>`; },
+        return `<svg class="m3-curve" width="${W}" height="${Hh}" viewBox="0 0 ${W} ${Hh}"><path d="${d}" fill="none" stroke="${o.col || "#a99bff"}" stroke-width="2"/>${(o.marks || []).map(([x, l]) => `<text x="${X(x)}" y="${Hh - 4}" fill="#8b93a7" font-size="9" text-anchor="middle">${l}</text>`).join("")}<circle cx="${X(at)}" cy="${Y(my)}" r="5" fill="#fff" stroke="${o.col || "#a99bff"}" stroke-width="2"/>${o.label ? `<text x="6" y="10" fill="#aab2c5" font-size="9">${o.label}</text>` : ""}</svg>`; },
       // generic Hückel-style p-orbital lobe pair at c along axis n with coefficient k (sign = phase)
       lobe: (g, c, n, k, o = {}) => { if (Math.abs(k) < 0.02) return; const a = V.norm(n), L = (o.L || 0.55) * Math.sqrt(Math.abs(k)) * (o.boost || 1.6), w = L * 0.55, u = V.perp(a), v = V.cross(a, u);
         const up = k > 0 ? (o.pos || H.C.plus) : (o.neg || H.C.minus), dn = k > 0 ? (o.neg || H.C.minus) : (o.pos || H.C.plus);
@@ -56,7 +56,7 @@ if (typeof dv !== "undefined") {
           const pa = V.mul(a.p, k), pc = V.mul(c.p, k), al = Math.min(a.a == null ? 1 : a.a, c.a == null ? 1 : c.a) * (b[4] == null ? 1 : b[4]);
           const ca = bc || (EL[a.e] || EL.X)[0], cc = bc || (EL[c.e] || EL.X)[0], m = V.lerp(pa, pc, 0.5);
           const partial = ord % 1 !== 0 && ord < 1;
-          if (partial) { const dl = V.len(V.sub(a.p, c.p)); if (dl > 3.0) continue; g.seg(pa, pc, bc || "#f5c542", 2.5, al * Math.max(0.35, ord) * Math.min(1, (3.0 - dl) / 0.5), [5, 5]); continue; }  // no dashed line until the atoms are close enough to be bonding
+          if (partial) { const dl = V.len(V.sub(a.p, c.p)); if (dl > 3.0) continue; g.seg(pa, pc, bc || "#a99bff", 2.5, al * Math.max(0.35, ord) * Math.min(1, (3.0 - dl) / 0.5), [5, 5]); continue; }  // no dashed line until the atoms are close enough to be bonding
           if (ord >= 1.9 || (ord > 1 && ord < 1.9)) {
             // second (and third) line offset in the plane of a neighbour
             let nb = null; for (const q of B) { if (q[2] < 0.9) continue; const other = q[0] === i && q[1] !== j ? q[1] : q[1] === i && q[0] !== j ? q[0] : null; if (other != null && A[other]) { nb = A[other].p; break; } }
@@ -277,8 +277,8 @@ if (typeof dv !== "undefined") {
     const drawSel = (i) => {
       const v = viewers[i]; if (!v) return; v.removeAllShapes();
       const s = sel[i];
-      for (const a of s) v.addSphere({ center: { x: a.x, y: a.y, z: a.z }, radius: 0.42, color: "#f5c542", opacity: 0.6 });
-      for (let k = 0; k + 1 < s.length; k++) v.addCylinder({ start: { x: s[k].x, y: s[k].y, z: s[k].z }, end: { x: s[k + 1].x, y: s[k + 1].y, z: s[k + 1].z }, radius: 0.05, color: "#f5c542", dashed: true, fromCap: 1, toCap: 1 });
+      for (const a of s) v.addSphere({ center: { x: a.x, y: a.y, z: a.z }, radius: 0.42, color: "#a99bff", opacity: 0.6 });
+      for (let k = 0; k + 1 < s.length; k++) v.addCylinder({ start: { x: s[k].x, y: s[k].y, z: s[k].z }, end: { x: s[k + 1].x, y: s[k + 1].y, z: s[k + 1].z }, radius: 0.05, color: "#a99bff", dashed: true, fromCap: 1, toCap: 1 });
       v.render();
       const nm = a => `${a.elem}${a.index + 1}`;
       let h = "";
@@ -332,7 +332,7 @@ if (typeof dv !== "undefined") {
     let atoms = [], clicked = new Set(), cur = null, locked = false;
     const showMol = async (id, hl, col) => { atoms = await M.show(v, await M.sdf(`07 Molecules/sdf/${id}.sdf`), { style: "ball", labels: true, hl, hlCol: col }); v.setClickable({}, true, a => onClick(a)); };
     let onClick = () => {};
-    const redrawMarks = () => { v.removeAllShapes(); for (const i of clicked) { const a = atoms[i]; v.addSphere({ center: { x: a.x, y: a.y, z: a.z }, radius: 0.55, color: "#f5c542", opacity: 0.55 }); } v.render(); };
+    const redrawMarks = () => { v.removeAllShapes(); for (const i of clicked) { const a = atoms[i]; v.addSphere({ center: { x: a.x, y: a.y, z: a.z }, radius: 0.55, color: "#a99bff", opacity: 0.55 }); } v.render(); };
     const pool = arr => arr.filter(r => !ch || r[3].includes(ch));
     const next = async () => {
       locked = false; clicked = new Set(); v.removeAllShapes(); v.removeAllLabels();
@@ -356,7 +356,7 @@ if (typeof dv !== "undefined") {
         draw();
       } else if (mode === "rs") {
         const P = pool(QZ.chiral); if (!P.length) { side.innerHTML = `<p class="ot-muted">No molecules for this chapter.</p>`; return; }
-        cur = rnd(P); const c = rnd(cur[2]); await showMol(cur[0], [c[0]], "#f5c542");
+        cur = rnd(P); const c = rnd(cur[2]); await showMol(cur[0], [c[0]], "#a99bff");
         side.innerHTML = `<div class="m3-qq"><span class="m3-k">R or S?</span><h3>${esc(stripStereo(cur[1]))}</h3><p>Look at the carbon inside the gold sphere. Rank its four groups by the CIP rules, turn the model so the lowest-priority group points away from you, then decide.</p><div class="ot-row m3-rs"><button class="ot-btn" data-a="R">R (clockwise)</button><button class="ot-btn" data-a="S">S (anticlockwise)</button></div><div class="m3-fb"></div></div>`;
         onClick = () => {};
         side.querySelectorAll("[data-a]").forEach(b => b.onclick = async () => { if (locked) return; locked = true; const ok = b.dataset.a === c[1];

@@ -10,7 +10,7 @@ if (typeof dv !== "undefined") {
     const mod = await import(base);
     const THREE = mod.THREE, OrbitControls = mod.OrbitControls;
     const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
-    const C = { steel: 0xb8c0cc, dark: 0x3a4250, alu: 0xd9dee6, gold: 0xf5c542, red: 0xfb464c, blue: 0x4c9bff, green: 0x44cf6e, teal: 0x2dd4bf, orange: 0xfb923c, violet: 0xa78bfa, copper: 0xd08a52, concrete: 0x9aa1a8, wood: 0xa97a4a, black: 0x1d2128, white: 0xeeeeee };
+    const C = { steel: 0xb8c0cc, dark: 0x3a4250, alu: 0xd9dee6, gold: 0xa99bff, red: 0xfb464c, blue: 0x4c9bff, green: 0x44cf6e, teal: 0x2dd4bf, orange: 0xfb923c, violet: 0xa78bfa, copper: 0xd08a52, concrete: 0x9aa1a8, wood: 0xa97a4a, black: 0x1d2128, white: 0xeeeeee };
     const M = (c, o = {}) => new THREE.MeshStandardMaterial(Object.assign({ color: c, metalness: 0.35, roughness: 0.45 }, o));
     const glass = c => M(c, { transparent: true, opacity: 0.18, depthWrite: false, metalness: 0, roughness: 0.1, side: THREE.DoubleSide });
     const mesh = (g, m, x = 0, y = 0, z = 0) => { const o = new THREE.Mesh(g, m); o.position.set(x, y, z); o.castShadow = true; o.receiveShadow = true; return o; };
@@ -269,7 +269,7 @@ if (typeof dv !== "undefined") {
         const L = 5, b = 1.2, tf = 0.16, d = 2, tw = 0.1, mat = M(C.steel, { metalness: 0.6 });
         const tfl = box(L, tf, b, mat, 0, d / 2 - tf / 2, 0), bfl = box(L, tf, b, mat, 0, -d / 2 + tf / 2, 0), web = box(L, d - 2 * tf, tw, mat, 0, 0, 0); s.add(tfl, bfl, web);
         const arrs = []; for (let i = 0; i <= 10; i++) { const y = -d / 2 + i * d / 10; const a = arrow(V3(1, 0, 0), V3(L / 2, y, 0), 0.5, C.red); s.add(a); arrs.push(a); }
-        s.add(line([V3(-L / 2 - 0.3, 0, 0), V3(L / 2 + 1.6, 0, 0)], 0xf5c542, true));
+        s.add(line([V3(-L / 2 - 0.3, 0, 0), V3(L / 2 + 1.6, 0, 0)], 0xa99bff, true));
         return { parts: { "Flanges": [tfl, bfl], "Web": [web], "Stress arrows": arrs },
           update(dt, p) {
             arrs.forEach((a, i) => { const y = -1 + i / 5, v = y * p.M / 150; a.setDirection(V3(Math.sign(v) || 1, 0, 0)); a.setLength(Math.max(0.01, Math.abs(v) * 1.2), 0.18, 0.12); a.setColor(v > 0 ? C.blue : C.red); a.visible = Math.abs(v) > 0.02; });
@@ -778,7 +778,7 @@ if (typeof dv !== "undefined") {
           const was = hl === nm; hl = was ? null : nm;
           pl.querySelectorAll(".e3-part").forEach(x => x.classList.toggle("is-on", !was && x === b));
           root.traverse(o => { if (o.material && o.material.emissive && o.userData._em != null) { o.material.emissive.setHex(o.userData._em); o.material.emissiveIntensity = o.userData._ei; delete o.userData._em; } });
-          if (!was) { let objs = inst.parts && inst.parts[nm]; if (typeof objs === "function") objs = objs(); (objs || []).forEach(ob => ob && ob.traverse(o => { if (o.material && o.material.emissive) { if (!o.material.userData.cloned) { o.material = o.material.clone(); o.material.userData.cloned = 1; } o.userData._em = o.material.emissive.getHex(); o.userData._ei = o.material.emissiveIntensity; o.material.emissive.setHex(0xf5c542); o.material.emissiveIntensity = 0.55; } })); }
+          if (!was) { let objs = inst.parts && inst.parts[nm]; if (typeof objs === "function") objs = objs(); (objs || []).forEach(ob => ob && ob.traverse(o => { if (o.material && o.material.emissive) { if (!o.material.userData.cloned) { o.material = o.material.clone(); o.material.userData.cloned = 1; } o.userData._em = o.material.emissive.getHex(); o.userData._ei = o.material.emissiveIntensity; o.material.emissive.setHex(0xa99bff); o.material.emissiveIntensity = 0.55; } })); }
         };
       }
       const tools = side.createDiv({ cls: "e3-tools" });

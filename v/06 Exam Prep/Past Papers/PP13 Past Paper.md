@@ -179,7 +179,7 @@ You should spend a maximum of 15 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">13</span> This question is about structural design fundamentals: materials, stresses and loads. <span class="xch">ch 14</span>
+<span class="xq">13</span> This question is about stresses, materials and design for strength. <span class="xch">ch 14</span>
 
 <span class="xp">(a)</span> An RC beam has effective depth 450 mm and design moment 234 kN·m. Take z = 0.9d and f~yk~ = 500 MPa. Required tension steel area? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -235,7 +235,7 @@ You should spend a maximum of 15 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">17</span> This question is about optimum structural design. <span class="xch">ch 19</span>
+<span class="xq">17</span> This question is about structural design and optimisation. <span class="xch">ch 19</span>
 
 <span class="xp">(a)</span> A 3.8 m high retaining wall holds dry soil (γ = 19 kN/m³, φ' = 38°). Total active thrust per metre run? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -249,7 +249,7 @@ You should spend a maximum of 15 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">18</span> This question is about programming the finite element method. <span class="xch">ch 20</span>
+<span class="xq">18</span> This question is about code-based design of steel and concrete. <span class="xch">ch 20</span>
 
 <span class="xp">(a)</span> Fixed-end moment at each end of a fixed–fixed beam, span 10 m, UDL 27 kN/m? <span class="xm">[2]</span>
 > [!answerlines|3]

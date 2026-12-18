@@ -1,6 +1,6 @@
 // Spec checklist with two tabs: the OCR H432 spec and the Book spec (every section of the textbook).  await dv.view("_Scripts/spec")
 // Ratings: _Data/spec-ratings.json (OCR, unchanged ids) and _Data/book-spec-ratings.json (book).
-const SC_COL = { 1: "#ff6b78", 2: "#f5c542", 3: "#2dd4bf" };
+const SC_COL = { 1: "#ff6b78", 2: "#a99bff", 3: "#2dd4bf" };
 const SC_LAB = { 1: "Red", 2: "Yellow", 3: "Green" };
 const scEsc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const scBold = s => { const e = scEsc(s), m = e.match(/^([^:.]{2,58}[A-Za-z)]):\s(.*)$/); return m ? `<b>${m[1]}:</b> ${m[2]}` : e; };

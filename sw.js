@@ -1,8 +1,8 @@
 // EngRev service worker: the app works offline, and every page you open is kept for offline use.
 // Vault files are fetched with ?h=<content hash>, so a cached copy is always the right version.
-const VER = "nav2-1218a-s1";
+const VER = "zen-1797601566-s1";
 const SHELL = "er-shell-" + VER, VAULT = "er-v", FONTS = "er-fonts";
-const SHELL_FILES = ["./", "index.html", "manifest.webmanifest", "app/config.js", "app/base.css", "app/vault.css", "app/web.css", "app/polish.css", "app/nav.css", "app/nav.js", "app/store.js", "app/vault.js", "app/obsidian.js", "app/render.js", "app/main.js", "app/review.js", "app/sync.js", "app/pages.js", "app/offline.js", "app/extras.js",
+const SHELL_FILES = ["./", "index.html", "manifest.webmanifest", "app/config.js", "app/base.css", "app/vault.css", "app/web.css", "app/polish.css", "app/nav.css", "app/zen.css", "app/nav.js", "app/store.js", "app/vault.js", "app/obsidian.js", "app/render.js", "app/main.js", "app/review.js", "app/sync.js", "app/pages.js", "app/offline.js", "app/extras.js",
   "app/vendor/markdown-it.min.js", "app/vendor/katex.min.js", "app/vendor/katex.min.css", "app/vendor/mhchem.min.js", "icons/icon.svg", "icons/icon-192.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(SHELL).then(c => c.addAll(SHELL_FILES.map(f => f.endsWith("/") || f === "index.html" ? f : f + "?" + VER).concat(["index.html"])).catch(() => {})).then(() => self.skipWaiting()));

@@ -38,14 +38,14 @@ if (typeof dv !== "undefined") {
     const T = S.T, k = 2.08e10 * T * Math.exp(-dGa / (R * T)), K = Math.exp(-dG0 / (R * T)), half = Math.log(2) / k;
     const rds = S.steps === 2 ? (top.k === "ts1" ? "step 1 (forming the intermediate)" : "step 2 (intermediate → products)") : "the only step";
     const hammond = tss.map(t => { const before = P[P.indexOf(t) - 1], after = P[P.indexOf(t) + 1]; const nearer = Math.abs(t.g - before.g) < Math.abs(t.g - after.g) ? "reactant-like (early)" : "product-like (late)"; return `${t.lab}: ${nearer}`; }).join("; ");
-    let svg = `<svg viewBox="0 0 ${W} ${H}" class="en-svg"><defs><marker id="enA" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#f5c542"/></marker></defs>`;
+    let svg = `<svg viewBox="0 0 ${W} ${H}" class="en-svg"><defs><marker id="enA" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#a99bff"/></marker></defs>`;
     svg += `<line x1="${pad.l}" y1="${pad.t}" x2="${pad.l}" y2="${H - pad.b}" stroke="#64748b"/><line x1="${pad.l}" y1="${H - pad.b}" x2="${W - pad.r}" y2="${H - pad.b}" stroke="#64748b"/>`;
     svg += `<text x="16" y="${H / 2}" transform="rotate(-90 16 ${H / 2})" class="en-ax" text-anchor="middle">Free energy, G / kJ mol⁻¹</text><text x="${(W + pad.l) / 2}" y="${H - 10}" class="en-ax" text-anchor="middle">Reaction progress</text>`;
     for (let g = -80; g <= 150; g += 40) svg += `<line x1="${pad.l - 4}" x2="${W - pad.r}" y1="${yp(g)}" y2="${yp(g)}" stroke="#334155" stroke-dasharray="2 4"/><text x="${pad.l - 8}" y="${yp(g) + 4}" class="en-t" text-anchor="end">${g}</text>`;
     if (S.cat) { const Pn = (() => { const c = S.cat; S.cat = false; const q = pts(); S.cat = c; return q; })(); svg += `<path d="${curve(Pn)}" class="en-c is-ghost"/>`; }
     svg += `<path d="${curve(P)}" class="en-c"/>`;
     // ΔG‡ and ΔG° arrows
-    svg += `<line x1="${r.X}" y1="${r.Y}" x2="${top.X - 6}" y2="${r.Y}" stroke="#475569" stroke-dasharray="3 3"/><line x1="${top.X - 6}" y1="${r.Y}" x2="${top.X - 6}" y2="${top.Y + 4}" stroke="#f5c542" stroke-width="2" marker-end="url(#enA)" marker-start="url(#enA)"/><text x="${top.X - 12}" y="${(r.Y + top.Y) / 2}" class="en-l" text-anchor="end">ΔG‡ ${dGa.toFixed(0)}</text>`;
+    svg += `<line x1="${r.X}" y1="${r.Y}" x2="${top.X - 6}" y2="${r.Y}" stroke="#475569" stroke-dasharray="3 3"/><line x1="${top.X - 6}" y1="${r.Y}" x2="${top.X - 6}" y2="${top.Y + 4}" stroke="#a99bff" stroke-width="2" marker-end="url(#enA)" marker-start="url(#enA)"/><text x="${top.X - 12}" y="${(r.Y + top.Y) / 2}" class="en-l" text-anchor="end">ΔG‡ ${dGa.toFixed(0)}</text>`;
     svg += `<line x1="${r.X}" y1="${r.Y}" x2="${pr.X + 18}" y2="${r.Y}" stroke="#475569" stroke-dasharray="3 3"/>${Math.abs(dG0) > 4 ? `<line x1="${pr.X + 18}" y1="${r.Y}" x2="${pr.X + 18}" y2="${pr.Y}" stroke="#22d3ee" stroke-width="2" marker-end="url(#enA)" marker-start="url(#enA)"/>` : ""}<text x="${pr.X + 26}" y="${(r.Y + pr.Y) / 2 + 4}" class="en-l is-c" text-anchor="start">ΔG° ${dG0.toFixed(0)}</text>`;
     for (const p of P) {
       const drag = p.k !== "r"; const below = !p.k.startsWith("ts");

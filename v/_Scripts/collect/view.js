@@ -13,7 +13,7 @@ if (typeof dv !== "undefined") {
   const ex = {}; for (const m of D.motd) ex[m.sdf] = m; for (const p of D.chiral) for (const m of p.items) ex[m.sdf] = { name: m.label, formula: m.formula };
   for (const m of D.drugs) ex[m.sdf] = m; for (const m of D.poly) ex[m.sdf] = { name: m.name + " (short chain)", formula: "" };
   const root = dv.container.createDiv({ cls: "ex co" });
-  const COLS = ["#22d3ee", "#34d399", "#f472b6", "#a78bfa", "#f5c542", "#fb923c", "#60a5fa", "#2dd4bf", "#f87171", "#c084fc", "#a3e635", "#fbbf24"];
+  const COLS = ["#22d3ee", "#34d399", "#f472b6", "#a78bfa", "#a99bff", "#fb923c", "#60a5fa", "#2dd4bf", "#f87171", "#c084fc", "#a3e635", "#fbbf24"];
   const famsOf = m => (m[4].length ? m[4] : ["Other"]);
   const famNames = (() => { const c = {}; for (const m of mols) for (const f of famsOf(m)) c[f] = (c[f] || 0) + 1; return Object.keys(c).sort((a, b) => c[b] - c[a]); })();
   const colOf = f => f === "all" ? "#22d3ee" : COLS[famNames.indexOf(f) % COLS.length];

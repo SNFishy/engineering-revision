@@ -1,5 +1,5 @@
 // Named reactions index: search, filter, expand.  await dv.view("_Scripts/named")
-const NR_KIND = { reaction: ["Reaction", "#f5c542"], "synthesis method": ["Synthesis", "#4ade80"], rearrangement: ["Rearrangement", "#f5c542"], rule: ["Rule", "#f5c542"], test: ["Test", "#f5c542"] };
+const NR_KIND = { reaction: ["Reaction", "#a99bff"], "synthesis method": ["Synthesis", "#4ade80"], rearrangement: ["Rearrangement", "#a99bff"], rule: ["Rule", "#a99bff"], test: ["Test", "#a99bff"] };
 const nrEsc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 if (typeof dv !== "undefined") {
   const ad = app.vault.adapter;

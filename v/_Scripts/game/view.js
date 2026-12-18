@@ -3,7 +3,7 @@
 //   await dv.view("_Scripts/game", {strip: true})      -> one-line level + quests strip
 //   await dv.view("_Scripts/game", {panel: "overview" | "quests"})
 // Reads progress files only. Writes _Data/badges.json (unlock history + prestige) and daily PBs are derived.
-const GM_TIERS = [["Bronze", "#cd7f32", "#8a5523"], ["Silver", "#d9dde3", "#8e96a3"], ["Gold", "#f5c542", "#b8860b"], ["Platinum", "#a5f3fc", "#5aa9b8"], ["Diamond", "#f5c542", "#7c3aed"]];
+const GM_TIERS = [["Bronze", "#cd7f32", "#8a5523"], ["Silver", "#d9dde3", "#8e96a3"], ["Gold", "#a99bff", "#b8860b"], ["Platinum", "#a5f3fc", "#5aa9b8"], ["Diamond", "#a99bff", "#7c3aed"]];
 const GM_TITLES = [[0, "Apprentice"], [5, "Lab Technician"], [10, "Design Engineer"], [15, "Chartered Engineer"], [20, "Professor"], [30, "Chief Engineer"]];
 const GM_PRESTIGE = new Set(["time", "focus", "days", "qbank", "recallg", "underg", "calcg", "examg", "recall", "papers", "daily", "perfect", "quests", "srs", "derive", "mocks", "glossary", "cards"]);
 const GM_GROUPS = {"Recall": ["t-flip", "glossary", "t-define", "t-eqrecall", "t-symbols", "t-constants", "t-bodies", "t-cloze", "t-tf", "t-speed"], "Understanding": ["t-why", "t-concept", "t-oddone", "t-classify", "t-order", "t-cause", "t-mistake", "t-higher", "t-derive", "t-teach"], "Calculation": ["t-numeric", "t-kepler", "t-gravity", "t-tides", "t-radiation", "t-interior", "t-plasma", "t-units", "t-rearrange", "t-scaling"], "Exam Practice": ["qbank", "chq", "daily", "mini", "mock", "paper", "srs", "redo", "t-command", "t-examiner"]};

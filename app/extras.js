@@ -155,7 +155,7 @@
   const shareText = D => `I'm level ${D.l}${D.t ? " (" + D.t + ")" : ""} on EngRev, the engineering revision app: ${D.x.toLocaleString("en-GB")} XP, ${D.d} day${D.d === 1 ? "" : "s"} studied${D.s ? ", a " + D.s + "-day streak" : ""}. See my progress card:`;
   const drawCard = async D => {
     const W = 1080, H = 1350, c = document.createElement("canvas"); c.width = W; c.height = H; const x = c.getContext("2d");
-    const acc = (looks().acc) || "#f5c542";
+    const acc = (looks().acc) || "#a99bff";
     const g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, "#151a26"); g.addColorStop(1, "#0b0d14"); x.fillStyle = g; x.fillRect(0, 0, W, H);
     x.strokeStyle = acc; x.lineWidth = 3; x.globalAlpha = 0.12; for (let i = 0; i < 7; i++) { const cx = 860 + (i % 3) * 70, cy = 180 + i * 60, r = 46; x.beginPath(); for (let k = 0; k < 6; k++) { const a = Math.PI / 6 + k * Math.PI / 3; x.lineTo(cx + r * Math.cos(a), cy + r * Math.sin(a)); } x.closePath(); x.stroke(); } x.globalAlpha = 1;
     const font = (w, s) => `${w} ${s}px Inter, system-ui, sans-serif`;

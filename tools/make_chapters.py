@@ -59,5 +59,8 @@ for i, (x, p) in enumerate(t):
     for a, b in fix.items(): nm = nm.replace(a, b)
     end = (t[i + 1][1] - 1) if i + 1 < len(t) else fitz.open(books["njit"]["pdf"]).page_count
     add("njit", nm.replace("&", "and"), p, end)
+import sys; sys.path.insert(0, "tools"); import books2
+books2.run(books, add)
+books2.write_cfg(chapters)
 json.dump({"books": books, "chapters": chapters}, open("tools/chapters.json", "w"), indent=1, ensure_ascii=False)
 for c in chapters: print(c["n"], c["book"], c["start"], c["end"], c["title"])

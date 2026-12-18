@@ -18,7 +18,7 @@ R({
   view: { yaw: 0.4, pitch: 0.35, zoom: 1.15 },
   draw(g, P, t, S) {
     const key = "aa_" + P.a, G = H.G[key]; if (!G) return; const bb = backbone(G), hl = {}, lab = {};
-    G.e.forEach((e, i) => { if (!bb.set.has(i)) hl[i] = e === "H" ? "#fde68a" : "#f5c542"; });
+    G.e.forEach((e, i) => { if (!bb.set.has(i)) hl[i] = e === "H" ? "#fde68a" : "#a99bff"; });
     hl[bb.ca] = "#e6e8ee"; if (P.lab && G.cip[String(bb.ca)]) lab[bb.ca] = "Cα (" + G.cip[String(bb.ca)] + ")"; else if (P.lab) lab[bb.ca] = "Cα";
     H.geo(g, key, { k: K, hl, lab, tf: q => V.rot(V.sub(q, G.x[bb.ca]), [0, 0, 1], P.spin ? t * 0.4 : 0) });
     S.cip = G.cip[String(bb.ca)] || "achiral"; S.kind = KIND[P.a];
@@ -36,9 +36,9 @@ R({
     const cN = G.e.findIndex((e, i) => e === "N" && !G.q[i]), cC = nb(G, cN).find(j => G.e[j] === "C" && nb(G, j).some(k => G.e[k] === "O" && G.b.some(b => ((b[0] === j && b[1] === k) || (b[1] === j && b[0] === k)) && b[2] === 2)));
     const O = nb(G, cC).find(k => G.e[k] === "O"), ca1 = nb(G, cC).find(k => G.e[k] === "C"), ca2 = nb(G, cN).find(k => G.e[k] === "C" && k !== cC), hN = nb(G, cN).find(k => G.e[k] === "H");
     const c = V.mul(V.add(G.x[cC], G.x[cN]), 0.5), tf = q => V.rot(V.sub(q, c), [0, 0, 1], P.spin ? t * 0.35 : 0);
-    const hl = { [cC]: "#f5c542", [cN]: "#f5c542" };
+    const hl = { [cC]: "#a99bff", [cN]: "#a99bff" };
     H.geo(g, "glyala", { k: K, tf, hl });
-    if (P.plane) g.poly([ca1, cC, O, cC, cN, ca2, cN, hN].filter((x, i, a) => true).map(i => V.mul(tf(G.x[i]), K)).filter((_, i) => [0, 2, 5, 7].includes(i)), "rgba(245,197,66,.18)", 1, "rgba(245,197,66,.5)", 1);
+    if (P.plane) g.poly([ca1, cC, O, cC, cN, ca2, cN, hN].filter((x, i, a) => true).map(i => V.mul(tf(G.x[i]), K)).filter((_, i) => [0, 2, 5, 7].includes(i)), "rgba(169, 155, 255,.18)", 1, "rgba(169, 155, 255,.5)", 1);
     S.cn = V.len(V.sub(G.x[cC], G.x[cN]));
   },
   read(P, t, S) { return `<span>amide C–N <b>${S.cn.toFixed(2)} Å</b> (model)</span><span>typical C–N 1.47 Å · C=N 1.27 Å</span>`; }
@@ -58,7 +58,7 @@ R({
     for (let i = 0; i < n - 1; i++) { const a = ca(i), b = ca(i + 1), cp = V.lerp(a, b, 0.33), np = V.lerp(a, b, 0.67);
       idx.c[i] = A.length; A.push({ e: "C", p: cp }); idx.o[i] = A.length; A.push({ e: "O", p: V.add(cp, [0, 0, 1.2]) }); idx.n[i + 1] = A.length; A.push({ e: "N", p: np });
       B.push([idx.ca[i], idx.c[i], 1], [idx.c[i], idx.o[i], 2], [idx.c[i], idx.n[i + 1], 1], [idx.n[i + 1], idx.ca[i + 1], 1]); }
-    if (P.sc) for (let i = 0; i < n; i++) { const p = ca(i), out = V.norm([p[0], p[1], 0]); A.push({ e: "C", p: V.add(p, V.add(V.mul(out, 1.5), [0, 0, -0.5])), hl: "#f5c542" }); B.push([idx.ca[i], A.length - 1, 1]); }
+    if (P.sc) for (let i = 0; i < n; i++) { const p = ca(i), out = V.norm([p[0], p[1], 0]); A.push({ e: "C", p: V.add(p, V.add(V.mul(out, 1.5), [0, 0, -0.5])), hl: "#a99bff" }); B.push([idx.ca[i], A.length - 1, 1]); }
     H.atoms(g, A, B, { k, sw: 3.5, rs: 0.9 });
     if (P.hb) for (let i = 0; i + 4 < n; i++) if (idx.o[i] != null && idx.n[i + 4] != null) g.seg(V.mul(A[idx.o[i]].p, k), V.mul(A[idx.n[i + 4]].p, k), "#34d399", 1.8, 0.85, [3, 4]);
   },
@@ -76,7 +76,7 @@ R({
       for (let i = 0; i < L; i++) { const x = (i - (L - 1) / 2) * 3.4 * dir, z = i % 2 ? 0.45 : -0.45; A.push({ e: "C", p: [x, y, z], hl: "#cbd5e1" }); if (i) B.push([A.length - 2 - (i > 1 ? 1 : 0) * 0, A.length - 1, 1]); }
       // carbonyls / NH between Cα: alternate pointing ±y
       for (let i = 0; i < L - 1; i++) { const a = A[base + i].p, b = A[base + i + 1].p, m = V.lerp(a, b, 0.5), sg = i % 2 ? 1 : -1; A.push({ e: i % 2 ? "O" : "N", p: V.add(m, [0, sg * 1.2, 0]) }); B.push([base + i, A.length - 1, 0.95]); }
-      for (let i = 0; i < L; i++) { const a = A[base + i].p; A.push({ e: "C", p: V.add(a, [0, 0, a[2] > 0 ? 1.5 : -1.5]), hl: "#f5c542" }); B.push([base + i, A.length - 1, 1]); }
+      for (let i = 0; i < L; i++) { const a = A[base + i].p; A.push({ e: "C", p: V.add(a, [0, 0, a[2] > 0 ? 1.5 : -1.5]), hl: "#a99bff" }); B.push([base + i, A.length - 1, 1]); }
     }
     // backbone bonds were pushed inline; draw them as a chain per strand
     H.atoms(g, A, B.filter(b => b[2] === 1 || b[2] === 0.95).map(b => [b[0], b[1], 1]), { k, sw: 3.5 });
@@ -94,7 +94,7 @@ R({
     const G = H.G[P.p]; if (!G) return; const tf = q => V.rot(q, [1, 0, 0], P.spin ? Math.sin(t * 0.8) * 0.5 : 0);
     H.geo(g, P.p, { k: K * 0.85, tf });
     for (const [i, j, d] of G.hb) { const a = V.mul(tf(G.x[i]), K * 0.85), b = V.mul(tf(G.x[j]), K * 0.85); g.seg(a, b, "#34d399", 2.5, 0.95, [4, 4]); g.text(V.add(V.lerp(a, b, 0.5), [0, 0, 0.12]), d.toFixed(1) + " Å", "#34d399", 11, true); }
-    g.text(V.mul(tf([G.x[0][0] < 0 ? -5.5 : 5.5, 3.2, 0]), K * 0.85), P.p === "bp_AT" ? "A" : "G", "#f5c542", 16, true);
+    g.text(V.mul(tf([G.x[0][0] < 0 ? -5.5 : 5.5, 3.2, 0]), K * 0.85), P.p === "bp_AT" ? "A" : "G", "#a99bff", 16, true);
   },
   read(P) { return `<span><b>${P.p === "bp_AT" ? "A–T: 2" : "G–C: 3"}</b> hydrogen bonds</span><span>N···O / N···N ≈ <b>2.9 Å</b></span>`; }
 });
@@ -128,7 +128,7 @@ R({
   draw(g, P, t) {
     const sp = t * 0.25;
     if (P.m === "mic") { const D = fib(70), R0 = 1.55;
-      if (P.grease) g.sphere([0, 0, 0], 0.42, "#f5c542", 0.55, 10);
+      if (P.grease) g.sphere([0, 0, 0], 0.42, "#a99bff", 0.55, 10);
       D.forEach((d0, i) => { const d = V.rot(d0, [0, 0, 1], sp); if (P.cut && d[1] < -0.25) return; const head = V.mul(d, R0); g.ball(head, 0.1, "#f43f5e"); const pts = H.range(9, j => { const r = R0 - 0.13 - j * 0.12; const w = (j % 2 ? 0.035 : -0.035); return V.add(V.mul(d, r), V.mul(V.perp(d), w)); }); g.line(pts, "#9aa3b5", 2.2, 0.9); });
     } else { const N = 7, L = 0.42;
       for (const lf of [1, -1]) for (let a = 0; a < N; a++) for (let b = 0; b < N; b++) { const x = (a - (N - 1) / 2) * L, y = (b - (N - 1) / 2) * L; if (P.cut && y < -0.6) continue; const p0 = V.rot([x, y, lf * 1.0], [0, 0, 1], sp * 0.5);

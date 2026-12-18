@@ -159,7 +159,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Look Up", 
 > where simply supported unless stated.
 > Use for quick checks.
 
-> [!sec]- Ch 14 · Structural Design Fundamentals: Materials, Stresses and Loads (8)
+> [!sec]- Ch 14 · Stresses, Materials and Design for Strength (8)
 > **Hooke's law**
 > $$\sigma = E\varepsilon \qquad \tau = G\gamma \qquad G = \frac{E}{2(1+\nu)}$$
 > where $E$ Young's modulus, $G$ shear modulus, $\nu$ Poisson's ratio.
@@ -279,7 +279,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Look Up", 
 > where $K_G$ geometric stiffness.
 > Use for critical load factor.
 
-> [!sec]- Ch 19 · Optimum Structural Design (4)
+> [!sec]- Ch 19 · Structural Design and Optimisation (4)
 > **Standard optimisation problem**
 > $$\min f(\mathbf{x}) \text{ s.t. } g_j(\mathbf{x}) \le 0,\; \mathbf{x}_L \le \mathbf{x} \le \mathbf{x}_U$$
 > where $\mathbf x$ design variables.
@@ -300,7 +300,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Look Up", 
 > where $\rho$ density.
 > Use as objective.
 
-> [!sec]- Ch 20 · Programming the Finite Element Method (2)
+> [!sec]- Ch 20 · Code-Based Design of Steel and Concrete (2)
 > **Element length and cosines**
 > $$L = \sqrt{(x_j-x_i)^2 + (y_j-y_i)^2},\quad c = \frac{x_j-x_i}{L},\quad s = \frac{y_j-y_i}{L}$$
 > where nodes i and j.
@@ -793,6 +793,26 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Look Up", 
 > $$C = \frac{D}{d}$$
 > where usually 4–12.
 > Use to check manufacturability.
+
+## 🧱 Statics & Mechanics
+
+## 🔥 Thermofluids
+
+## ✈️ Aerodynamics & Flight
+
+## 🛩️ Airframe & Aircraft Systems
+
+## 🔌 AC Power & Machines
+
+## 💡 Electronics
+
+## 🔢 Digital & Logic
+
+## 🎛️ Instrumentation & Control
+
+## 🏭 Additive Manufacturing
+
+## 📈 Engineering Statistics
 
 > [!pagefoot]
 > [[Look Up|← Back to Look Up]] [[00 Home|⌂ Home]]

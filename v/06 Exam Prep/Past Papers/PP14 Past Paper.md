@@ -179,7 +179,7 @@ You should spend a maximum of 15 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">13</span> This question is about structural design fundamentals: materials, stresses and loads. <span class="xch">ch 14</span>
+<span class="xq">13</span> This question is about stresses, materials and design for strength. <span class="xch">ch 14</span>
 
 <span class="xp">(a)</span> An RC beam has effective depth 675 mm and design moment 166 kN·m. Take z = 0.9d and f~yk~ = 500 MPa. Required tension steel area? <span class="xm">[2]</span>
 > [!answerlines|3]
@@ -249,7 +249,7 @@ You should spend a maximum of 15 minutes on this section.
 > [!answerlines|3]
 >
 
-<span class="xq">18</span> This question is about programming the finite element method. <span class="xch">ch 20</span>
+<span class="xq">18</span> This question is about code-based design of steel and concrete. <span class="xch">ch 20</span>
 
 <span class="xp">(a)</span> Member from (0, 0) to (3, 4) m, A = 1500 mm², E = 200 GPa. Find the k~11~ term (AE/L)·c² of the global element stiffness matrix. <span class="xm">[2]</span>
 > [!answerlines|3]

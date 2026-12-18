@@ -35,7 +35,7 @@ if (typeof dv !== "undefined") {
   const tool = k => { const x = past.filter(e => e.k === k), s = x.filter(e => e.s != null); return { n: x.length, acc: s.length ? s.reduce((t, e) => t + e.s, 0) / s.length : null }; };
   const chs = Object.keys(chapters).map(Number).sort((a, b) => a - b);
   const byCh = {}; for (const e of past) if (e.c && e.s != null) { const x = byCh[e.c] = byCh[e.c] || { n: 0, s: 0 }; x.n++; x.s += e.s; }
-  const colr = v => v == null ? "rgba(255,255,255,.12)" : v >= .75 ? "#2dd4bf" : v >= .5 ? "#f5c542" : "#fb7185";
+  const colr = v => v == null ? "rgba(255,255,255,.12)" : v >= .75 ? "#2dd4bf" : v >= .5 ? "#a99bff" : "#fb7185";
   const lvPct = G && G.lv && G.lv.hi > G.lv.lo ? Math.max(0, Math.min(1, (G.xp - G.lv.lo) / (G.lv.hi - G.lv.lo))) : 0;
   let h = `<div class="at2-hero">
     <div class="at2-id"><div class="at2-lv"><b>${G ? G.lv.L : "–"}</b><span>LEVEL</span></div>
@@ -75,7 +75,7 @@ if (typeof dv !== "undefined") {
   h += `<div class="at2-two">${trainers}${side}</div>`;
   // chapters as tiles
   const done = chs.filter(c => byCh[c]).length;
-  h += `<div class="at2-card"><div class="at2-h"><b>Chapters</b><span>${done}/${chs.length} practised · tap one to open it</span><span class="at2-leg"><i style="background:#fb7185"></i>&lt;50% <i style="background:#f5c542"></i>50–74% <i style="background:#2dd4bf"></i>75%+</span></div>
+  h += `<div class="at2-card"><div class="at2-h"><b>Chapters</b><span>${done}/${chs.length} practised · tap one to open it</span><span class="at2-leg"><i style="background:#fb7185"></i>&lt;50% <i style="background:#a99bff"></i>50–74% <i style="background:#2dd4bf"></i>75%+</span></div>
     <div class="at2-chs">${chs.map(c => { const x = byCh[c], v = x ? x.s / x.n : null; return `<a class="at2-ch ${x ? "" : "is-off"}" data-l="${String(c).padStart(2, "0")} Simple Notes" style="--c:${colr(v)}" title="${atEsc((chapters[c] || {}).title || "")}"><div class="at2-cht"><b>${c}</b><span>${x ? pc(v) : "–"}</span></div><em>${atEsc((chapters[c] || {}).title || "")}</em><div class="at2-chb"><i style="width:${v == null ? 0 : Math.round(100 * v)}%"></i></div><small>${x ? `${x.n} answer${x.n === 1 ? "" : "s"}` : "not started"}</small></a>`; }).join("")}</div></div>`;
   // ---- sub-tabs: Overview | Questions
   const wrap = dv.container.createDiv({ cls: "ot at at2" });
@@ -136,7 +136,7 @@ if (typeof dv !== "undefined") {
       B.push({ i: tr.i, t: tr.t, p: tr.p, d: tr.n ? `${tr.n.toLocaleString()} in the pool · ${tr.g}` : tr.d, tried: tr.n ? Object.keys(R).length : a.n, tot: tr.n || null, unit: "answered", acc: a.acc, n: a.n, last: last(x.map(e => e.t)) });
     }
     const tq = B.filter(b => b.tot && !b.pp).reduce((s, b) => s + b.tot, 0), tt = B.filter(b => b.tot && !b.pp).reduce((s, b) => s + Math.min(b.tried, b.tot), 0), tn = B.reduce((s, b) => s + (b.n || 0), 0);
-    const col = v => v == null ? "var(--text-faint)" : v >= .75 ? "#2dd4bf" : v >= .5 ? "#f5c542" : "#fb7185";
+    const col = v => v == null ? "var(--text-faint)" : v >= .75 ? "#2dd4bf" : v >= .5 ? "#a99bff" : "#fb7185";
     let q = `<div class="at-qsum"><div><b>${tt.toLocaleString()}<small>/${tq.toLocaleString()}</small></b><span>questions tried in the banks</span></div><div><b>${tn.toLocaleString()}</b><span>answers marked, all trainers</span></div><div><b>${B.filter(b => b.tried).length}<small>/${B.length}</small></b><span>banks and trainers used</span></div></div>`;
     q += `<div class="at-qlist">${B.map((b, j) => `<div class="at-q ${b.tried ? "" : "is-off"}" data-j="${j}"><div class="at-qrow"><span class="at-i">${b.i}</span><div class="at-qt"><b>${atEsc(b.t)}</b><em>${atEsc(b.d)}${b.last ? ` · last ${fmtD(b.last)}` : ""}</em></div>
       <div class="at-qn"><b>${b.tried.toLocaleString()}</b>${b.tot ? `<small>/ ${b.tot.toLocaleString()}</small>` : `<small>${b.unit || ""}</small>`}</div>

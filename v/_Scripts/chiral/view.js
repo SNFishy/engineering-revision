@@ -17,8 +17,8 @@ if (typeof dv !== "undefined") {
     cap(p.items[0], ".cr-cap.a"); cap(p.items[1], ".cr-cap.b");
     root.querySelector(".cr-note").innerHTML = `<p>${X.esc(p.note)}</p>${X.ch(p.ch)}`;
     X.wire(root.querySelector(".cr-note"));
-    const va = await sa.show(p.items[0].sdf, { style, hl: p.items[0].hl, hlCol: "#f5c542", z: 1.1 });
-    const vb = await sb.show(p.items[1].sdf, { style, hl: p.items[1].hl, hlCol: "#f5c542", z: 1.1 });
+    const va = await sa.show(p.items[0].sdf, { style, hl: p.items[0].hl, hlCol: "#a99bff", z: 1.1 });
+    const vb = await sb.show(p.items[1].sdf, { style, hl: p.items[1].hl, hlCol: "#a99bff", z: 1.1 });
     if (spin) { if (va) va.spin("y", 1); if (vb) vb.spin("y", -1); }
   };
   root.querySelectorAll(".cr-pick .ex-chip").forEach(b => b.onclick = () => { i = Number(b.dataset.i); draw(); });

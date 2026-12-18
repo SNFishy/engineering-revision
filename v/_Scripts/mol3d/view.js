@@ -45,7 +45,7 @@ async function m3Show(slot, mol, h, style) {
   const atoms = viewer.getModel().selectedAtoms({});
   for (const [i, j] of mol.dashed || []) {
     const a = atoms[i], b = atoms[j];
-    if (a && b) viewer.addCylinder({ start: { x: a.x, y: a.y, z: a.z }, end: { x: b.x, y: b.y, z: b.z }, radius: 0.07, color: "#f5c542", dashed: true, fromCap: 1, toCap: 1, dashLength: 0.22, gapLength: 0.16 });
+    if (a && b) viewer.addCylinder({ start: { x: a.x, y: a.y, z: a.z }, end: { x: b.x, y: b.y, z: b.z }, radius: 0.07, color: "#a99bff", dashed: true, fromCap: 1, toCap: 1, dashLength: 0.22, gapLength: 0.16 });
   }
   if (mol.labels) viewer.addPropertyLabels("elem", { not: { elem: ["C", "H"] } }, { fontColor: "white", fontSize: 12, showBackground: false, alignment: "center" });
   viewer.zoomTo(); viewer.zoom(0.95); viewer.render();

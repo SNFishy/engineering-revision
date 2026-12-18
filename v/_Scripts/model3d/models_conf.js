@@ -12,7 +12,7 @@ function rotor(g, P, t, S, kind) {
   const A = [{ e: "C", p: C1 }, { e: "C", p: C2 }], B = [[0, 1, 1]];
   const add = (c, list, isFront) => list.forEach((q, k) => {
     const me = kind === "butane" && k === 0;
-    if (me) { const n = A.length; A.push({ e: "C", p: V.add(c, V.mul(V.norm(V.sub(q, c)), 1.53)), hl: "#f5c542" }); B.push([isFront ? 0 : 1, n, 1]); const cc = A[n].p; tet(cc, V.norm(V.sub(c, cc)), 1.09, 0.3).forEach(h => { A.push({ e: "H", p: h, a: 0.9 }); B.push([n, A.length - 1, 1]); }); }
+    if (me) { const n = A.length; A.push({ e: "C", p: V.add(c, V.mul(V.norm(V.sub(q, c)), 1.53)), hl: "#a99bff" }); B.push([isFront ? 0 : 1, n, 1]); const cc = A[n].p; tet(cc, V.norm(V.sub(c, cc)), 1.09, 0.3).forEach(h => { A.push({ e: "H", p: h, a: 0.9 }); B.push([n, A.length - 1, 1]); }); }
     else { A.push({ e: "H", p: q, hl: kind === "ethane" && k === 0 ? (isFront ? "#fb7185" : "#60a5fa") : null }); B.push([isFront ? 0 : 1, A.length - 1, 1]); }
   });
   add(C1, front, true); add(C2, back, false);
@@ -68,12 +68,12 @@ R({
     let x = P.auto ? (() => { const c = (t * 0.16) % 2; return c < 1 ? H.ease(Math.min(1, c * 1.25)) : H.ease(Math.min(1, (2 - c) * 1.25)); })() : P.x / 100;
     S.x = x; const th = x * Math.PI, C = ring(th, Math.PI / 6);
     if (S.pressed === "top") { g.aim([0, 1, 0.05]); S.pressed = null; }
-    const A = C.map((p, j) => ({ e: "C", p, hl: P.me && j === 0 ? "#f5c542" : null })), B = H.range(6, j => [j, (j + 1) % 6, 1]);
+    const A = C.map((p, j) => ({ e: "C", p, hl: P.me && j === 0 ? "#a99bff" : null })), B = H.range(6, j => [j, (j + 1) % 6, 1]);
     const axial = [];
     C.forEach((c, j) => { const [ha, hb] = hyd(C, j); [[ha, "#fb923c"], [hb, "#60a5fa"]].forEach(([h, col], k) => {
       const dir = V.norm(V.sub(h, c)), isAx = Math.abs(dir[2]) > 0.75;
       if (P.me && j === 0 && k === 1) { // methyl replaces the B (blue, starts equatorial) hydrogen
-        const mc = V.add(c, V.mul(dir, 1.53)); A.push({ e: "C", p: mc, hl: "#f5c542" }); B.push([0, A.length - 1, 1]); const m = A.length - 1;
+        const mc = V.add(c, V.mul(dir, 1.53)); A.push({ e: "C", p: mc, hl: "#a99bff" }); B.push([0, A.length - 1, 1]); const m = A.length - 1;
         tet(mc, V.norm(V.sub(c, mc)), 1.09, 0.4).forEach(q => { A.push({ e: "H", p: q }); B.push([m, A.length - 1, 1]); });
         S.meAx = isAx; S.meDir = dir; S.mc = mc; return; }
       A.push({ e: "H", p: h, hl: col }); B.push([j, A.length - 1, 1]); if (isAx) axial.push([j, h, dir]); }); });
@@ -104,7 +104,7 @@ R({
   params: [{ k: "m", l: "Anomer", opts: [["glc_b", "β-D-glucopyranose"], ["glc_a", "α-D-glucopyranose"]], v: "glc_b" }, { k: "spin", l: "Turn", bool: true, v: true }],
   look: ["Oxygens are red. The anomeric carbon C1 is gold.", "β: all five substituents equatorial, the least crowded arrangement. α: the C1 OH points straight up or down (axial).", "In water the two anomers interconvert through the open-chain form (mutarotation); the equilibrium is about 37% α : 63% β."],
   view: { yaw: 0.2, pitch: 0.5, zoom: 1.2 },
-  draw(g, P, t, S) { const G = H.G[P.m]; if (!G) return; H.geo(g, P.m, { k: 0.32, hl: { 4: "#f5c542", 5: "#fb7185" }, tf: q => V.rot(q, [0, 0, 1], P.spin ? t * 0.3 : 0) }); },
+  draw(g, P, t, S) { const G = H.G[P.m]; if (!G) return; H.geo(g, P.m, { k: 0.32, hl: { 4: "#a99bff", 5: "#fb7185" }, tf: q => V.rot(q, [0, 0, 1], P.spin ? t * 0.3 : 0) }); },
   read(P) { return `<span>${P.m === "glc_b" ? "<b>β</b>: C1–OH equatorial" : "<b>α</b>: C1–OH axial"}</span><span>equilibrium ≈ <b>37 α : 63 β</b></span>`; }
 });
 
@@ -163,7 +163,7 @@ R({
     if (M.empty) H.lobe(g, [0, 0, 0], spinZ([0, 0, 1], rot), 1, { L: 0.4, boost: 1, alpha: 0.18, pos: "#94a3b8", neg: "#94a3b8" });
     if (M.ang < 180) { // angle arc between the first two bonds
       const a = bd[0], b = bd[1], r = 0.42 * K / 0.36, pts = H.range(17, i => { const u = i / 16; return V.mul(V.norm(V.add(V.mul(a, 1 - u), V.mul(b, u))), r); });
-      g.line(pts, "#f5c542", 2, 0.9); g.text(V.mul(V.norm(V.add(a, b)), r + 0.18), M.ang + "°", "#f5c542", 13, true);
+      g.line(pts, "#a99bff", 2, 0.9); g.text(V.mul(V.norm(V.add(a, b)), r + 0.18), M.ang + "°", "#a99bff", 13, true);
     }
     S.M = M;
   },
@@ -197,7 +197,7 @@ R({
     addH(A, B, new Set(A.map((a, i) => a.e === "C" ? i : -1).filter(i => i >= 0)));
     H.atoms(g, A, B, { k: K * 0.85 });
     const k = K * 0.85; let n = 0;
-    mols.forEach((w, i) => { if (i < 3 && P.m !== "ether") { const a = V.mul(w.H1, k), b = V.mul(mols[i + 1].O, k); g.seg(a, b, "#f5c542", 2.5, 0.7 + 0.3 * Math.sin(t * 3 + i), [5, 4]); n++; } });
+    mols.forEach((w, i) => { if (i < 3 && P.m !== "ether") { const a = V.mul(w.H1, k), b = V.mul(mols[i + 1].O, k); g.seg(a, b, "#a99bff", 2.5, 0.7 + 0.3 * Math.sin(t * 3 + i), [5, 4]); n++; } });
     if (P.m === "ether") for (let i = 0; i < 3; i++) g.seg(V.mul(mols[i].O, k), V.mul(mols[i + 1].O, k), "rgba(148,163,184,.35)", 1.5, 0.6, [2, 6]);
     S.n = n;
   },
@@ -220,7 +220,7 @@ R({
     const ph = Math.sin(t * 1.4), sg = ph > 0 ? 1 : -1, xs = A.filter(a => a.e === "C").map(a => a.p[0]), x0 = Math.min(...xs), x1 = Math.max(...xs);
     for (const [mol, s2] of [[m1, sg], [m2, sg]]) { const cs = mol.A.filter(a => a.e === "C"); const lo = cs.reduce((a, b) => a.p[0] < b.p[0] ? a : b), hi = cs.reduce((a, b) => a.p[0] > b.p[0] ? a : b); if (Math.abs(ph) > 0.25) { (s2 > 0 ? hi : lo).q = "δ−"; (s2 > 0 ? lo : hi).q = "δ+"; } }
     H.atoms(g, A, B, { k });
-    let n = 0; if (P.c) for (const a of m1.A) if (a.e === "H") for (const b of m2.A) if (b.e === "H") { const d = V.len(V.sub(a.p, b.p)); if (d < 3.0) { n++; g.seg(V.mul(a.p, k), V.mul(b.p, k), "#f5c542", 1.5, 0.35 + 0.5 * (3.0 - d), [3, 4]); } }
+    let n = 0; if (P.c) for (const a of m1.A) if (a.e === "H") for (const b of m2.A) if (b.e === "H") { const d = V.len(V.sub(a.p, b.p)); if (d < 3.0) { n++; g.seg(V.mul(a.p, k), V.mul(b.p, k), "#a99bff", 1.5, 0.35 + 0.5 * (3.0 - d), [3, 4]); } }
     S.n = n;
   },
   read(P, t, S) { return `<span>close H···H contacts <b>${S.n}</b></span><span>boiling point <b>${P.m === "pent" ? "36 °C" : "10 °C"}</b></span>`; }
@@ -254,7 +254,7 @@ R({
     const X = IRB[P.b] || IRB.co, m = irMol(P.b), [i, j] = m.v, w = (P.amp ? 0.18 : 0.06) * Math.sin(t * X.wn / 180);
     const d = V.norm(V.sub(m.A[j].p, m.A[i].p)), mi = m.A[i].e === "H" ? 1 : 12, mj = m.A[j].e === "H" ? 1 : m.A[j].e === "O" ? 16 : 14;
     m.A[j].p = V.add(m.A[j].p, V.mul(d, w * mi / (mi + mj) * 2)); m.A[i].p = V.sub(m.A[i].p, V.mul(d, w * mj / (mi + mj) * 2));
-    m.A[j].hl = X.col; m.A[i].hl = m.A[i].e === "C" ? "#f5c542" : null;
+    m.A[j].hl = X.col; m.A[i].hl = m.A[i].e === "C" ? "#a99bff" : null;
     if (P.b !== "oh" && P.b !== "ch") addH(m.A, m.B);
     H.atoms(g, m.A, m.B, { k: K, lab: true }); S.X = X;
   },
@@ -281,10 +281,10 @@ R({
       else { A.push({ e: "H", p: V.mul(d, 1.09) }); B.push([0, A.length - 1, 1]); } });
     H.atoms(g, A, B, { k: K });
     H.lobe(g, [0, 0, 0], [0, 0, 1], 1, { L: 0.5, boost: 1, alpha: 0.22, pos: "#94a3b8", neg: "#94a3b8" });
-    if (P.push) me.forEach(([ci, d], i) => { const f = (t * 0.8 + i * 0.3) % 1; g.arrow(V.mul(V.mul(d, 1.35 - 0.5 * f), K), V.mul(V.mul(d, 0.95 - 0.5 * f), K), "#f5c542", 3, 1 - f * 0.6); });
+    if (P.push) me.forEach(([ci, d], i) => { const f = (t * 0.8 + i * 0.3) % 1; g.arrow(V.mul(V.mul(d, 1.35 - 0.5 * f), K), V.mul(V.mul(d, 0.95 - 0.5 * f), K), "#a99bff", 3, 1 - f * 0.6); });
     S.n = n;
   },
-  read(P, t, S) { const nm = ["methyl", "primary", "secondary", "tertiary"][S.n || 0]; const bar = H.range(4, i => `<i style="display:inline-block;width:18px;height:8px;margin-right:3px;border-radius:2px;background:${i <= (S.n || 0) ? "#f5c542" : "#2d3340"}"></i>`).join(""); return `<span><b>${nm}</b> carbocation</span><span>alkyl groups pushing <b>${S.n || 0}</b></span><span>stability ${bar}</span>`; }
+  read(P, t, S) { const nm = ["methyl", "primary", "secondary", "tertiary"][S.n || 0]; const bar = H.range(4, i => `<i style="display:inline-block;width:18px;height:8px;margin-right:3px;border-radius:2px;background:${i <= (S.n || 0) ? "#a99bff" : "#2d3340"}"></i>`).join(""); return `<span><b>${nm}</b> carbocation</span><span>alkyl groups pushing <b>${S.n || 0}</b></span><span>stability ${bar}</span>`; }
 });
 
 // ---------------------------------------------------------------- optical activity
@@ -302,7 +302,7 @@ R({
     // polariser and analyser
     g.disc([-2.6 * k, 0, 0], [1, 0, 0], 0.85 * k, "#64748b", 0.25); g.seg([-2.6 * k, 0, -0.8 * k], [-2.6 * k, 0, 0.8 * k], "#e6e8ee", 2, 0.8);
     g.text([-2.6 * k, 0, 1.15 * k], "polariser", "#8b93a7", 11); g.text([2.6 * k, 0, 1.15 * k], "analyser", "#8b93a7", 11);
-    g.disc([2.6 * k, 0, 0], [1, 0, 0], 0.85 * k, "#64748b", 0.25); g.seg([2.6 * k, -0.8 * k * Math.sin(tot), 0.8 * k * Math.cos(tot)].map((q, i) => q), [2.6 * k, 0.8 * k * Math.sin(tot), -0.8 * k * Math.cos(tot)], "#f5c542", 2.5, 0.9);
+    g.disc([2.6 * k, 0, 0], [1, 0, 0], 0.85 * k, "#64748b", 0.25); g.seg([2.6 * k, -0.8 * k * Math.sin(tot), 0.8 * k * Math.cos(tot)].map((q, i) => q), [2.6 * k, 0.8 * k * Math.sin(tot), -0.8 * k * Math.cos(tot)], "#a99bff", 2.5, 0.9);
     g.seg([x0 * k, 0, 0], [x1 * k, 0, 0], "rgba(255,255,255,.25)", 1);
     // light wave: E field in the plane at angle phi(x)
     const pts = [], phi = x => x < t0 ? 0 : x > t1 ? tot : tot * (x - t0) / (t1 - t0);

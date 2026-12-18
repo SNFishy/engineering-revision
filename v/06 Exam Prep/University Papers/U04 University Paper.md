@@ -254,7 +254,7 @@ Answer **all** questions. Show your working: method marks are given even if the 
 > [!answerlines|5]
 >
 
-<span class="xq">20</span> **Structural Design Fundamentals: Materials, Stresses and Loads** (Chapter 14)
+<span class="xq">20</span> **Stresses, Materials and Design for Strength** (Chapter 14)
 
 <span class="xp">(a)</span> At a point σx = 80 MPa, σy = 0, τxy = 30 MPa. Find principal stresses and the von Mises stress. <span class="xm">[4]</span>
 > [!answerlines|6]
@@ -336,7 +336,7 @@ Answer **all** questions. Show your working: method marks are given even if the 
 > [!answerlines|4]
 >
 
-<span class="xq">25</span> **Structural Design Fundamentals: Materials, Stresses and Loads** (Chapter 14)
+<span class="xq">25</span> **Stresses, Materials and Design for Strength** (Chapter 14)
 
 <span class="xp">(a)</span> Dynamic wind pressure for a wind speed of 17 m/s (ρ = 1.226 kg/m³)? <span class="xm">[2]</span>
 > [!answerlines|4]

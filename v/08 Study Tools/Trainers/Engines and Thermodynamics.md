@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Engines and Thermodynamics
 
 > [!lede]
-> Power, cycles, gases and fuel · 235 in the pool · Calculation
+> Power, cycles, gases and fuel · 259 in the pool · Calculation
 
 > [!about]- How this page works
 > Horsepower, displacement, compression ratio, Otto and Carnot efficiency, gas laws, fuel and heat.

@@ -3,8 +3,8 @@
 // Put it on an "All" page. It reads every chapter page in the same folder
 // (e.g. "08 Definitions.md"), takes the "## <kind> this chapter" section and shows
 // each "### item" as a card, with chapter filters and a search box.
-const RF_GROUP = n => n <= 8 ? "#f5c542" : n <= 14 ? "#f5c542" : n <= 20 ? "#f5c542" : n <= 24 ? "#f5c542" : n <= 29 ? "#4ade80" : "#f5c542";
-const RF_COLORS = { PHAS0019: "#f5c542", PHAS0021: "#f5c542", PHAS0022: "#f5c542", PHAS0025: "#f5c542", StatPhys: "#f87171", MathsPA: "#22d3ee", PracAstro: "#4ade80", AstroProc: "#f5c542" };
+const RF_GROUP = n => n <= 8 ? "#a99bff" : n <= 14 ? "#a99bff" : n <= 20 ? "#a99bff" : n <= 24 ? "#a99bff" : n <= 29 ? "#4ade80" : "#a99bff";
+const RF_COLORS = { PHAS0019: "#a99bff", PHAS0021: "#a99bff", PHAS0022: "#a99bff", PHAS0025: "#a99bff", StatPhys: "#f87171", MathsPA: "#22d3ee", PracAstro: "#4ade80", AstroProc: "#a99bff" };
 const RF_ICON = { Definitions: "📖", Equations: "🧮", Derivations: "✍️" };
 
 function rfParse(text, kind) {
@@ -27,7 +27,7 @@ if (typeof dv !== "undefined") {
   const kind = opts.kind, cur = dv.current(), here = cur.file.path, folder = here.split("/").slice(0, -1).join("/");
   const fm = cur.file.frontmatter || {}, cls = [].concat(fm.cssclasses || []).join(" ");
   const code = (cls.match(/m-(\w+)/) || [])[1] || "";
-  const color = RF_COLORS[code] || "#f5c542";
+  const color = RF_COLORS[code] || "#a99bff";
   const one = !!opts.chapter;                           // chapter page: just this page's items, as cards
   const files = one ? [app.vault.getAbstractFileByPath(here)] : app.vault.getMarkdownFiles().filter(f => f.parent && f.parent.path === folder && f.path !== here && new RegExp(`^\\d+ ${kind}$`).test(f.basename))
     .sort((x, y) => x.basename.localeCompare(y.basename, undefined, { numeric: true }));

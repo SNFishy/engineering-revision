@@ -9,7 +9,7 @@ if (typeof dv !== "undefined") {
   const keys = Object.keys(M).map(Number).sort((a, b) => a - b).map(String);
   let ch = String((input && input.ch) || localStorage.getItem("oc-mm-ch") || keys[0]);
   if (!M[ch]) ch = keys[0];
-  const COLS = ["#60a5fa", "#34d399", "#f472b6", "#a78bfa", "#f5c542", "#fb923c", "#22d3ee", "#2dd4bf", "#f87171", "#c084fc", "#a3e635", "#fbbf24"];
+  const COLS = ["#60a5fa", "#34d399", "#f472b6", "#a78bfa", "#a99bff", "#fb923c", "#22d3ee", "#2dd4bf", "#f87171", "#c084fc", "#a3e635", "#fbbf24"];
   const wrap = (t, n, max = 3) => { const w = String(t).split(" "), out = []; let cur = ""; for (const x of w) { if ((cur + " " + x).trim().length > n && cur) { out.push(cur); cur = x; } else cur = (cur + " " + x).trim(); } if (cur) out.push(cur); if (out.length > max) { out.length = max; out[max - 1] = out[max - 1].replace(/.?$/, "…"); } return out; };
   const tw = (s, px) => s.length * px;                       // rough text width
   const cut = (s, n) => s.length > n ? s.slice(0, n - 1) + "…" : s;

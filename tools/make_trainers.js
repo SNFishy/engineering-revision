@@ -23,7 +23,7 @@ const bundle = `// EngRev trainer generators (built by tools/make_trainers.js). 
 ${helpers}
 })();
 ${rd("legacy/js/figs.js")}
-${["mech", "civil", "elec", "robo", "cad"].map(f => rd(`legacy/trainers/${f}.js`)).join("\n")}
+${["mech", "civil", "elec", "robo", "cad", "statics", "thermo", "aero", "airframe", "ac", "semi", "digital", "inst", "mfg", "stats"].map(f => rd(`legacy/trainers/${f}.js`)).join("\n")}
 (function () {
   const ER = window.ER;
   const all = Object.keys(ER.trainers).flatMap(f => ER.trainers[f]);

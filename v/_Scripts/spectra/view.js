@@ -4,7 +4,7 @@ const SL_esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "
 const SL_sub = f => String(f).replace(/(\d+)/g, m => [...m].map(d => "₀₁₂₃₄₅₆₇₈₉"[d]).join(""));
 const SL_page = u => "Spectra/" + u.name.replace(/[\\/:#^|\[\]]/g, " ").replace(/\s+/g, " ").trim();
 const SL_hash = s => { let h = 2166136261; for (const c of s) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return () => { h ^= h << 13; h ^= h >>> 17; h ^= h << 5; return ((h >>> 0) % 10000) / 10000; }; };
-const SLC = { ink: "#e6e8ee", dim: "#8b93a7", grid: "#2d3340", line: "#c3c8d4", gold: "#f5c542", red: "#ff6b78" };
+const SLC = { ink: "#e6e8ee", dim: "#8b93a7", grid: "#2d3340", line: "#c3c8d4", gold: "#a99bff", red: "#ff6b78" };
 
 function SL_axis(W, H, P, x0, x1, ticks, lab, fmt) {
   const X = v => P.l + (x0 - v) / (x0 - x1) * (W - P.l - P.r);
@@ -164,7 +164,7 @@ if (typeof dv !== "undefined") {
     const chips = root.createDiv({ cls: "sl-chips" });
     const list = root.createDiv();
     const drawChips = () => {
-      chips.innerHTML = [["all", "All", S.length, "#f5c542"]].concat(order.map(g => [g, g, S.filter(u => grp(u) === g).length, GC[g]]).filter(x => x[2])).map(([k, lab, n, c]) => `<button class="sl-chip ${gSel === k ? "is-on" : ""}" data-g="${SL_esc(k)}" style="--c:${c}">${SL_esc(lab)} <span>${n}</span></button>`).join("");
+      chips.innerHTML = [["all", "All", S.length, "#a99bff"]].concat(order.map(g => [g, g, S.filter(u => grp(u) === g).length, GC[g]]).filter(x => x[2])).map(([k, lab, n, c]) => `<button class="sl-chip ${gSel === k ? "is-on" : ""}" data-g="${SL_esc(k)}" style="--c:${c}">${SL_esc(lab)} <span>${n}</span></button>`).join("");
       chips.querySelectorAll(".sl-chip").forEach(b => b.onclick = () => { gSel = b.dataset.g; drawChips(); draw(); });
     };
     const draw = () => {

@@ -5,7 +5,7 @@ if (typeof dv !== "undefined") {
   const box = dv.container.createDiv({ cls: "ot el" });
   const f = (x, d = 3) => { if (!isFinite(x)) return "—"; const a = Math.abs(x); return a !== 0 && (a >= 1e5 || a < 1e-3) ? x.toExponential(2) : (+x.toPrecision(d)).toLocaleString(); };
   const css = n => getComputedStyle(document.body).getPropertyValue(n).trim();
-  const COL = { a: "#f5c542", b: "#2dd4bf", c: "#f472b6", d: "#60a5fa", e: "#fb923c" };
+  const COL = { a: "#a99bff", b: "#2dd4bf", c: "#f472b6", d: "#60a5fa", e: "#fb923c" };
 
   const LABS = {
     engine: {
@@ -16,7 +16,7 @@ if (typeof dv !== "undefined") {
       draw: (c, W, H, v, r) => { const mx = r.v1 * 1.1, my = Math.max(...r.pts.map(p => p[1])) * 1.1, X = x => 50 + (W - 70) * x / mx, Y = y => H - 30 - (H - 50) * y / my;
         axes(c, W, H, "V (m³/kg)", "p (kPa)"); c.strokeStyle = COL.a; c.lineWidth = 2.5; c.beginPath();
         const [a, b, cc, d] = r.pts; const curve = (P, Q, first) => { for (let i = 0; i <= 40; i++) { const vv = P[0] + (Q[0] - P[0]) * i / 40, pp = P[1] * (P[0] / vv) ** v.g; i || !first ? c.lineTo(X(vv), Y(pp)) : c.moveTo(X(vv), Y(pp)); } };
-        curve(a, b, true); c.lineTo(X(cc[0]), Y(cc[1])); curve(cc, d, false); c.closePath(); c.fillStyle = "rgba(245,197,66,.15)"; c.fill(); c.stroke();
+        curve(a, b, true); c.lineTo(X(cc[0]), Y(cc[1])); curve(cc, d, false); c.closePath(); c.fillStyle = "rgba(169, 155, 255,.15)"; c.fill(); c.stroke();
         ["1", "2", "3", "4"].forEach((t, i) => dot(c, X(r.pts[i][0]), Y(r.pts[i][1]), t)); }
     },
     flight: {

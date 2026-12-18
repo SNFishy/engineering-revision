@@ -1,0 +1,28 @@
+---
+cssclasses: ["oc-page", "oc-site", "oc-book"]
+chapter: 106
+page: "trainers"
+field: "airframe"
+tags: ["oc/ch106", "oc/trainers", "oc/trainers"]
+---
+
+> [!site]
+> [[00 Home|⚙ EngRev]] [[Search|Search chapters, terms, formulas…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Look Up|Look Up]] [[3D Models|3D]] [[Explore|Explore]] [[Exam Prep|Exams]] [[Progress|Progress]]
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters", "Chapters"], [null, "Chapter 106"]]})
+```
+
+> [!tabs]
+> [[106 Source Notes|Source]] [[106 Simple Notes|Simple]] **Trainers** [[106 Derivations|Derivs]] [[106 Flashcards|Flashcards]] [[106 Practice Questions|Questions]] [[106 Exam Paper|Paper]] [[106 Definitions|Defs]] [[106 Equations|Eqns]] [[105 Trainers|◀ 105]] [[107 Trainers|107 ▶]]
+
+# 106 · Aircraft Metal Structural Repair · Trainers
+
+> [!lede]
+> 40 trainers for chapter 106, in four sets of ten: recall, exam practice, calculate and apply, understand. Each round is auto-marked and you can always mark it yourself.
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/ctrain", {"chapter": 106, "ids": ["af-metal", "af-bend", "af-rivet"]})
+```

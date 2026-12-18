@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Fluids, Flight and Dynamics
 
 > [!lede]
-> Flow, lift, motion and machines · 292 in the pool · Calculation
+> Flow, lift, motion and machines · 340 in the pool · Calculation
 
 > [!about]- How this page works
 > Bernoulli, continuity, pressure, lift, load factor, propellers, motion, gears and moments.

@@ -29,11 +29,11 @@ R({
     const ax = [0, 0, 1], pc = G.x[c];
     const tfL = q => V.rot(V.sub(q, pc), ax, sp), tfR = q => V.rot(V.sub([-q[0], q[1], q[2]], [-pc[0], pc[1], pc[2]]), ax, -sp);
     const slide = p.try ? Math.min(1, (S.tt = (S.tt || 0) + g.dt * 0.5)) : (S.tt = 0);
-    const hl = { [c]: "#f5c542" };
+    const hl = { [c]: "#a99bff" };
     H.geo(g, key, { k: K, tf: tfL, shift: [-d * (1 - slide * 0.98), 0, 0], hl });
     H.geo(g, key, { k: K, tf: tfR, shift: [d * (1 - slide * 0.98), 0, 0], hl, alpha: slide > 0.5 ? G.x.map(() => 0.55) : null });
     if (!p.try) { const hgt = 1.3, wd = 1.5; g.poly([[0, -wd, -hgt], [0, wd, -hgt], [0, wd, hgt], [0, -wd, hgt]].map(q => V.mul(q, 1)), "rgba(148,197,255,.10)", 1, "rgba(148,197,255,.35)", 1); g.text([0, 0, hgt + 0.15], "mirror", "#93c5fd", 11); }
-    if (p.lab) { const labL = G.cip[c], labR = labL === "R" ? "S" : "R"; g.text(V.add(V.mul(tfL(pc), K), [-d * (1 - slide * 0.98) * K, 0, 0.75]), labL, "#f5c542", 18, true); if (slide < 0.5) g.text(V.add(V.mul(tfR(pc), K), [d * K, 0, 0.75]), labR, "#f5c542", 18, true); }
+    if (p.lab) { const labL = G.cip[c], labR = labL === "R" ? "S" : "R"; g.text(V.add(V.mul(tfL(pc), K), [-d * (1 - slide * 0.98) * K, 0, 0.75]), labL, "#a99bff", 18, true); if (slide < 0.5) g.text(V.add(V.mul(tfR(pc), K), [d * K, 0, 0.75]), labR, "#a99bff", 18, true); }
     S.lab = G.cip[c];
   },
   read(p, t, S) { return `<span>left: <b>(${S.lab})</b></span><span>right: <b>(${S.lab === "R" ? "S" : "R"})</b></span><span>same formula and connectivity · <b>non-superimposable</b></span>`; }
@@ -47,11 +47,11 @@ R({
   draw(g, p, t, S) {
     const G = H.G[p.m]; if (!G) return; const c = centreOf(G), pri = G.pri[String(c)];
     if (S.pressed === "away") { const v4 = V.sub(P(G, pri[3], p.mir), P(G, c, p.mir)); g.aim(v4); S.pressed = null; }
-    const lab = {}, hl = { [c]: "#f5c542" }; pri.forEach((i, n) => { lab[i] = String(n + 1); hl[i] = ["#f43f5e", "#fb923c", "#34d399", "#60a5fa"][n]; });
+    const lab = {}, hl = { [c]: "#a99bff" }; pri.forEach((i, n) => { lab[i] = String(n + 1); hl[i] = ["#f43f5e", "#fb923c", "#34d399", "#60a5fa"][n]; });
     const A = H.geo(g, p.m, { k: K, mirror: p.mir, hl, lab });
     let code = G.cip[String(c)]; if (p.mir) code = code === "R" ? "S" : "R"; S.code = code;
-    if (p.arc) cipArc(g, G, c, pri, p.mir, "#f5c542");
-    g.text(V.add(V.mul(P(G, c, p.mir), K), [0, 0, 0.55]), code, "#f5c542", 20, true);
+    if (p.arc) cipArc(g, G, c, pri, p.mir, "#a99bff");
+    g.text(V.add(V.mul(P(G, c, p.mir), K), [0, 0, 0.55]), code, "#a99bff", 20, true);
   },
   read(p, t, S) { return `<span><i style="background:#f43f5e"></i>1</span><span><i style="background:#fb923c"></i>2</span><span><i style="background:#34d399"></i>3</span><span><i style="background:#60a5fa"></i>4 (lowest)</span><span>this centre is <b>${S.code}</b> (${S.code === "R" ? "clockwise" : "anticlockwise"} with 4 at the back)</span>`; }
 });
@@ -67,7 +67,7 @@ R({
     const db = G.b.find(b => b[2] === 2), i = db[0], j = db[1], right = side(G, j, i);
     const tw = p.tw * Math.PI / 180, ax = V.norm(V.sub(G.x[j], G.x[i])), o = G.x[j];
     const tf = (q, n) => right.has(n) && n !== j ? V.add(V.rot(V.sub(q, o), ax, tw), o) : q;
-    const hl = {}; G.e.forEach((e, n) => { if (e === "C" && n !== i && n !== j) hl[n] = "#f5c542"; });
+    const hl = {}; G.e.forEach((e, n) => { if (e === "C" && n !== i && n !== j) hl[n] = "#a99bff"; });
     H.geo(g, key, { k: K, tf, hl });
     if (p.porb) { // p orbitals: normal to the plane of each sp2 carbon
       const pl = (c, ex) => { const nb = nbrs(G, c).map(n => tf(G.x[n], n)); return V.norm(V.cross(V.sub(nb[0], G.x[c]), V.sub(nb[1], G.x[c]))); };
@@ -88,9 +88,9 @@ R({
   draw(g, p, t, S) {
     const L = p.m === "pair" ? ["tart_RR", "tart_SS"] : p.m === "meso" ? ["tart_meso"] : ["tart_RR", "tart_SS", "tart_meso"];
     const gap = 3.3; L.forEach((k, n) => { const G = H.G[k]; if (!G) return; const x0 = (n - (L.length - 1) / 2) * gap, hl = {}, lab = {};
-      for (const [a, c] of Object.entries(G.cip)) { hl[a] = "#f5c542"; }
+      for (const [a, c] of Object.entries(G.cip)) { hl[a] = "#a99bff"; }
       H.geo(g, k, { k: K, tf: q => V.rot(q, [0, 0, 1], p.spin ? t * 0.5 * (n % 2 ? -1 : 1) : 0), shift: [x0 / K, 0, 0], hl });
-      g.text([x0, 0, -1.25], k === "tart_meso" ? "meso (R,S)" : `(${Object.values(G.cip).join(",")})`, "#f5c542", 14, true); });
+      g.text([x0, 0, -1.25], k === "tart_meso" ? "meso (R,S)" : `(${Object.values(G.cip).join(",")})`, "#a99bff", 14, true); });
   },
   read() { return `<span>(R,R) ↔ (S,S): <b>enantiomers</b></span><span>(R,R) ↔ meso: <b>diastereomers</b></span><span>meso: <b>achiral</b>, [α] = 0</span>`; }
 });
@@ -102,7 +102,7 @@ R({
   view: { yaw: 0.4, pitch: 0.6, zoom: 1.35 },
   draw(g, p, t, S) {
     const key = "dimecy_" + p.m, G = H.G[key]; if (!G) return; const hl = {}, lab = {};
-    G.e.forEach((e, n) => { if (e === "C" && nbrs(G, n).filter(x => G.e[x] === "C").length === 1) hl[n] = "#f5c542"; });
+    G.e.forEach((e, n) => { if (e === "C" && nbrs(G, n).filter(x => G.e[x] === "C").length === 1) hl[n] = "#a99bff"; });
     if (p.lab) for (const [a, c] of Object.entries(G.cip)) lab[a] = c;
     H.geo(g, key, { k: K, tf: q => V.rot(q, [0, 0, 1], p.spin ? t * 0.4 : 0), hl, lab });
     S.c = Object.values(G.cip).join(",");
@@ -120,12 +120,12 @@ R({
     const face = p.f === "re" ? -1 : 1; // seen from -z, O -> Et -> Me runs clockwise: that is the Re face
     const cyc = (t * 0.45) % 1.6, s = Math.min(1, cyc), hz = 3 - 2.0 * H.ease(s), Hp = [0, -1.22, face * hz];
     const pyr = H.ease(Math.max(0, (s - 0.55) / 0.45)) * 0.35;
-    const A = [{ e: "O", p: V.add(O, [0, 0, -face * pyr]) }, { e: "C", p: C, hl: "#f5c542" }, { e: "C", p: V.add(Et, [0, 0, -face * pyr]) }, { e: "C", p: V.add(Me, [0, 0, -face * pyr]) }, { e: "C", p: V.add(Et2, [0, 0, -face * pyr]) }, { e: "H", p: Hp, hl: "#22d3ee", lab: "H⁻" }];
+    const A = [{ e: "O", p: V.add(O, [0, 0, -face * pyr]) }, { e: "C", p: C, hl: "#a99bff" }, { e: "C", p: V.add(Et, [0, 0, -face * pyr]) }, { e: "C", p: V.add(Me, [0, 0, -face * pyr]) }, { e: "C", p: V.add(Et2, [0, 0, -face * pyr]) }, { e: "H", p: Hp, hl: "#22d3ee", lab: "H⁻" }];
     H.atoms(g, A, [[0, 1, 2 - H.ease(Math.max(0, (s - 0.5) / 0.5))], [1, 2, 1], [1, 3, 1], [2, 4, 1], [1, 5, s > 0.55 ? 1 : 0.5]], { k: K });
     const quad = [[-2.4, -3.8, 0], [2.4, -3.8, 0], [2.4, 1, 0], [-2.4, 1, 0]].map(q => V.mul(q, K));
     g.poly(quad, face > 0 ? "rgba(96,165,250,.12)" : "rgba(244,114,182,.12)", 1, face > 0 ? "rgba(96,165,250,.4)" : "rgba(244,114,182,.4)", 1);
     g.text(V.mul([2.2, 0.7, face * 0.3], K), face > 0 ? "Re face (this side)" : "Si face (this side)", face > 0 ? "#93c5fd" : "#f9a8d4", 12, true);
-    ["1", "2", "3"].forEach((l, k) => g.text(V.add(V.mul([O, Et, Me][k], K), [0, 0, 0.28]), l, "#f5c542", 13, true));
+    ["1", "2", "3"].forEach((l, k) => g.text(V.add(V.mul([O, Et, Me][k], K), [0, 0, 0.28]), l, "#a99bff", 13, true));
     S.prod = p.f === "re" ? "S" : "R"; S.s = s;
   },
   read(p, t, S) { return `<span>attack from the <b>${p.f === "re" ? "Re" : "Si"}</b> face</span><span>product <b>(${S.prod})-butan-2-ol</b></span>`; }

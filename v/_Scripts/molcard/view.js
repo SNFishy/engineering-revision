@@ -9,7 +9,7 @@
   const K = window.ocCard = { v: 1 }, ad = app.vault.adapter;
   const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const sub = f => String(f || "").replace(/(\d+)/g, m => [...m].map(d => "₀₁₂₃₄₅₆₇₈₉"[d]).join("")).replace(/([+-])$/, "<sup>$1</sup>");
-  const COL = ["#22d3ee", "#a78bfa", "#f472b6", "#34d399", "#f5c542", "#fb923c", "#60a5fa"];
+  const COL = ["#22d3ee", "#a78bfa", "#f472b6", "#34d399", "#a99bff", "#fb923c", "#60a5fa"];
   let data = null;
   const load = async () => {
     if (data) return data;

@@ -41,7 +41,7 @@ MA.player = async (el, mech, opt = {}) => {
       if (info.frm && L) {
         const [i0, j0, x1, y1, x2, y2, ex] = info.frm, ns = "http://www.w3.org/2000/svg";
         if (ex) { a.glow = bondPaths(i0, j0); }
-        else { const ln = document.createElementNS(ns, "line"); ln.setAttribute("x1", x1); ln.setAttribute("y1", y1); ln.setAttribute("x2", x2); ln.setAttribute("y2", y2); ln.setAttribute("stroke", "#f5c542"); ln.setAttribute("stroke-width", "2.4"); ln.setAttribute("stroke-linecap", "round"); ln.setAttribute("class", "ma-new"); L.insertBefore(ln, L.firstChild.nextSibling); a.frm = { ln, L: Math.hypot(x2 - x1, y2 - y1) }; }
+        else { const ln = document.createElementNS(ns, "line"); ln.setAttribute("x1", x1); ln.setAttribute("y1", y1); ln.setAttribute("x2", x2); ln.setAttribute("y2", y2); ln.setAttribute("stroke", "#a99bff"); ln.setAttribute("stroke-width", "2.4"); ln.setAttribute("stroke-linecap", "round"); ln.setAttribute("class", "ma-new"); L.insertBefore(ln, L.firstChild.nextSibling); a.frm = { ln, L: Math.hypot(x2 - x1, y2 - y1) }; }
       }
       S.arrows.push(a);
     }
@@ -60,7 +60,7 @@ MA.player = async (el, mech, opt = {}) => {
       if (a.head) a.head.style.opacity = x >= 0.97 ? 1 : 0;
       a.brk.forEach(p => { p.style.opacity = String(1 - 0.85 * x); });
       if (a.frm) { const y = ease((tm - t0 - ARW * 0.35) / (ARW * 0.65)); a.frm.ln.style.strokeDasharray = `${a.frm.L * y} ${a.frm.L}`; a.frm.ln.style.opacity = y > 0 ? 1 : 0; }
-      if (a.glow) a.glow.forEach(p => { p.style.filter = x > 0.3 && x < 1 ? "drop-shadow(0 0 3px #f5c542)" : ""; });
+      if (a.glow) a.glow.forEach(p => { p.style.filter = x > 0.3 && x < 1 ? "drop-shadow(0 0 3px #a99bff)" : ""; });
     });
     const f = ease((tm - S.tB) / FADE);
     S.after.forEach(e => { e.style.opacity = String(f); e.style.transform = `translateX(${(1 - f) * -14}px)`; });

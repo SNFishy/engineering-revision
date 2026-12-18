@@ -226,7 +226,7 @@ Answer **all** questions. Show your working: method marks are given even if the 
 > [!answerlines|4]
 >
 
-<span class="xq">18</span> **Optimum Structural Design** (Chapter 19)
+<span class="xq">18</span> **Structural Design and Optimisation** (Chapter 19)
 
 <span class="xp">(a)</span> Find the minimum area of a tie carrying 90 kN if σ_allow = 150 MPa, and its mass for L = 3 m (ρ = 7850 kg/m³). <span class="xm">[3]</span>
 > [!answerlines|5]
@@ -262,7 +262,7 @@ Answer **all** questions. Show your working: method marks are given even if the 
 > [!answerlines|4]
 >
 
-<span class="xq">20</span> **Programming the Finite Element Method** (Chapter 20)
+<span class="xq">20</span> **Code-Based Design of Steel and Concrete** (Chapter 20)
 
 <span class="xp">(a)</span> An element joins node 1 (0, 0) and node 2 (4, 3) with AE = 100 000 kN. Find L, c, s and AE/L. <span class="xm">[3]</span>
 > [!answerlines|5]
@@ -298,7 +298,7 @@ Answer **all** questions. Show your working: method marks are given even if the 
 > [!answerlines|4]
 >
 
-<span class="xq">22</span> **Optimum Structural Design** (Chapter 19)
+<span class="xq">22</span> **Structural Design and Optimisation** (Chapter 19)
 
 <span class="xp">(a)</span> A 600 m radius curve, design speed 100 km/h, side friction 0.12. Superelevation needed (as a decimal)? <span class="xm">[2]</span>
 > [!answerlines|4]
@@ -334,7 +334,7 @@ Answer **all** questions. Show your working: method marks are given even if the 
 > [!answerlines|4]
 >
 
-<span class="xq">24</span> **Programming the Finite Element Method** (Chapter 20)
+<span class="xq">24</span> **Code-Based Design of Steel and Concrete** (Chapter 20)
 
 <span class="xp">(a)</span> FEA shows a peak von Mises stress of 57 MPa in a part with yield strength 275 MPa. Factor of safety? <span class="xm">[2]</span>
 > [!answerlines|4]
@@ -370,7 +370,7 @@ Answer **all** questions. Show your working: method marks are given even if the 
 > [!answerlines|4]
 >
 
-<span class="xq">26</span> **Optimum Structural Design** (Chapter 19)
+<span class="xq">26</span> **Structural Design and Optimisation** (Chapter 19)
 
 <span class="xp">(a)</span> Design speed 70 km/h, reaction time 1.5 s, braking friction 0.35. Stopping sight distance? <span class="xm">[2]</span>
 > [!answerlines|4]

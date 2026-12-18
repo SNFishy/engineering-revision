@@ -9,7 +9,7 @@ if (typeof dv !== "undefined") {
   const T = (ep.topics || {}).OC || {}, P = ep.papers || {};
   const num = s => { const t = String(s == null ? "" : s).trim(), f = t.match(/^(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)/); if (f) return 100 * f[1] / f[2]; const p = t.match(/^(\d+(?:\.\d+)?)\s*%?$/); return p ? Number(p[1]) : null; };
   const nn = n => String(n).padStart(2, "0");
-  const ring = (v, S = 40, w = 3.5) => { const r = (S - w) / 2, C = 2 * Math.PI * r; return `<svg width="${S}" height="${S}" viewBox="0 0 ${S} ${S}"><circle cx="${S / 2}" cy="${S / 2}" r="${r}" fill="none" stroke="currentColor" stroke-opacity=".14" stroke-width="${w}"/>${v > 0 ? `<circle cx="${S / 2}" cy="${S / 2}" r="${r}" fill="none" stroke="var(--oc-accent, #f5c542)" stroke-width="${w}" stroke-linecap="round" stroke-dasharray="${(C * v).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 ${S / 2} ${S / 2})"/>` : ""}</svg>`; };
+  const ring = (v, S = 40, w = 3.5) => { const r = (S - w) / 2, C = 2 * Math.PI * r; return `<svg width="${S}" height="${S}" viewBox="0 0 ${S} ${S}"><circle cx="${S / 2}" cy="${S / 2}" r="${r}" fill="none" stroke="currentColor" stroke-opacity=".14" stroke-width="${w}"/>${v > 0 ? `<circle cx="${S / 2}" cy="${S / 2}" r="${r}" fill="none" stroke="var(--oc-accent, #a99bff)" stroke-width="${w}" stroke-linecap="round" stroke-dasharray="${(C * v).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 ${S / 2} ${S / 2})"/>` : ""}</svg>`; };
   const parts = (input && input.parts) || [["All chapters", 1, 99]];
   let filter = localStorage.getItem("oc-chf") || "All";
   const root = dv.container.createDiv({ cls: "cp" });
