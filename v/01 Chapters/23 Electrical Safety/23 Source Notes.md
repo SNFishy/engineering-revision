@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 23})
 ```
 
-## Contents
-[[#3.1 The importance of electrical safety|3.1]] · [[#3.2 Physiological effects of electricity|3.2]] · [[#3.3 Shock current path|3.3]] · [[#3.4 Ohm’s Law (again!)|3.4]] · [[#3.5 Safe practices|3.5]] · [[#3.6 Emergency response|3.6]] · [[#3.7 Common sources of hazard|3.7]] · [[#3.8 Safe circuit design|3.8]] · [[#3.9 Safe meter usage|3.9]] · [[#3.10 Electric shock data|3.10]] · [[#3.11 Contributors|3.11]] · [[#Bibliography|Bibliography]]
+> [!toc]- Contents · 12 sections
+> [[#3.1 The importance of electrical safety|3.1]] [[#3.2 Physiological effects of electricity|3.2]] [[#3.3 Shock current path|3.3]] [[#3.4 Ohm’s Law (again!)|3.4]] [[#3.5 Safe practices|3.5]] [[#3.6 Emergency response|3.6]] [[#3.7 Common sources of hazard|3.7]] [[#3.8 Safe circuit design|3.8]] [[#3.9 Safe meter usage|3.9]] [[#3.10 Electric shock data|3.10]] [[#3.11 Contributors|3.11]] [[#Bibliography|Bibliography]]
 
 ## 3.1 The importance of electrical safety
 

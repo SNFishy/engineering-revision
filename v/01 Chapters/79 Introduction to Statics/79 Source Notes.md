@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 79})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#1.1 Newton’s Laws of Motion|1.1]] · [[#1.2 Units|1.2]] · [[#1.3 Forces|1.3]] · [[#1.4 Problem Solving|1.4]]
+> [!toc]- Contents · 5 sections
+> [[#Introduction|Introduction]] [[#1.1 Newton’s Laws of Motion|1.1]] [[#1.2 Units|1.2]] [[#1.3 Forces|1.3]] [[#1.4 Problem Solving|1.4]]
 
 ## Introduction
 

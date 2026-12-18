@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 25})
 ```
 
-## Contents
-[[#5.1 What are ”series” and ”parallel” circuits?|5.1]] · [[#5.2 Simple series circuits|5.2]] · [[#5.3 Simple parallel circuits|5.3]] · [[#5.4 Conductance|5.4]] · [[#5.5 Power calculations|5.5]] · [[#5.6 Correct use of Ohm’s Law|5.6]] · [[#5.7 Component failure analysis|5.7]] · [[#5.8 Building simple resistor circuits|5.8]] · [[#5.9 Contributors|5.9]]
+> [!toc]- Contents · 9 sections
+> [[#5.1 What are ”series” and ”parallel” circuits?|5.1]] [[#5.2 Simple series circuits|5.2]] [[#5.3 Simple parallel circuits|5.3]] [[#5.4 Conductance|5.4]] [[#5.5 Power calculations|5.5]] [[#5.6 Correct use of Ohm’s Law|5.6]] [[#5.7 Component failure analysis|5.7]] [[#5.8 Building simple resistor circuits|5.8]] [[#5.9 Contributors|5.9]]
 
 ## 5.1 What are ”series” and ”parallel” circuits?
 

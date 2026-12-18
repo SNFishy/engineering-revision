@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 40})
 ```
 
-## Contents
-[[#4.1 Product of exponentials formula|4.1]] · [[#4.2 The Universal Robot Description Format|4.2]]
+> [!toc]- Contents · 2 sections
+> [[#4.1 Product of exponentials formula|4.1]] [[#4.2 The Universal Robot Description Format|4.2]]
 
 ## 4.1 Product of exponentials formula
 

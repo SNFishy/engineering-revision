@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 134})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#1.1 From electric to electronic|1.1]] · [[#1.2 Active versus passive devices|1.2]] · [[#1.3 Amplifiers|1.3]] · [[#1.4 Amplifier gain|1.4]] · [[#1.5 Decibels|1.5]] · [[#1.6 Absolute dB scales|1.6]] · [[#1.7 Attenuators|1.7]]
+> [!toc]- Contents · 8 sections
+> [[#Introduction|Introduction]] [[#1.1 From electric to electronic|1.1]] [[#1.2 Active versus passive devices|1.2]] [[#1.3 Amplifiers|1.3]] [[#1.4 Amplifier gain|1.4]] [[#1.5 Decibels|1.5]] [[#1.6 Absolute dB scales|1.6]] [[#1.7 Attenuators|1.7]]
 
 ## Introduction
 

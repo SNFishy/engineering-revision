@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 121})
 ```
 
-## Contents
-[[#2.1 Introduction|2.1]] · [[#2.2 Vectors and AC waveforms|2.2]] · [[#2.3 Simple vector addition|2.3]] · [[#2.4 Complex vector addition|2.4]] · [[#2.5 Polar and rectangular notation|2.5]] · [[#2.6 Complex number arithmetic|2.6]] · [[#2.7 More on AC ”polarity”|2.7]] · [[#2.8 Some examples with AC circuits|2.8]] · [[#2.9 Contributors|2.9]]
+> [!toc]- Contents · 9 sections
+> [[#2.1 Introduction|2.1]] [[#2.2 Vectors and AC waveforms|2.2]] [[#2.3 Simple vector addition|2.3]] [[#2.4 Complex vector addition|2.4]] [[#2.5 Polar and rectangular notation|2.5]] [[#2.6 Complex number arithmetic|2.6]] [[#2.7 More on AC ”polarity”|2.7]] [[#2.8 Some examples with AC circuits|2.8]] [[#2.9 Contributors|2.9]]
 
 ## 2.1 Introduction
 

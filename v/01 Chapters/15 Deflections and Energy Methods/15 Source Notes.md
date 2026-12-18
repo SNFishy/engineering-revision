@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 15})
 ```
 
-## Contents
-[[#4.1 Beam deflection differential equation|4.1]] · [[#4.2 Energy principles|4.2]] · [[#4.3 Principle of virtual work|4.3]]
+> [!toc]- Contents · 3 sections
+> [[#4.1 Beam deflection differential equation|4.1]] [[#4.2 Energy principles|4.2]] [[#4.3 Principle of virtual work|4.3]]
 
 ## 4.1 Beam deflection differential equation
 

@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 48})
 ```
 
-## Contents
-[[#12.1 Contact kinematics|12.1]] · [[#12.2 Contact forces and friction|12.2]] · [[#12.3 Manipulation|12.3]]
+> [!toc]- Contents · 3 sections
+> [[#12.1 Contact kinematics|12.1]] [[#12.2 Contact forces and friction|12.2]] [[#12.3 Manipulation|12.3]]
 
 ## 12.1 Contact kinematics
 

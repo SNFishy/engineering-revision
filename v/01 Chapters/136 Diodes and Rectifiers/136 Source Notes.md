@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 136})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#3.1 Introduction|3.1]] · [[#3.2 Meter check of a diode|3.2]] · [[#3.3 Diode ratings|3.3]] · [[#3.4 Rectifier circuits|3.4]] · [[#3.5 Peak detector|3.5]] · [[#3.6 Clipper circuits|3.6]] · [[#3.7 Clamper circuits|3.7]] · [[#3.8 Voltage multipliers|3.8]] · [[#3.9 Inductor commutating circuits|3.9]] · [[#3.10 Diode switching circuits|3.10]] · [[#3.11 Zener diodes|3.11]] · [[#3.12 Special-purpose diodes|3.12]] · [[#3.13 Other diode technologies|3.13]] · [[#3.14 SPICE models|3.14]] · [[#Bibliography|Bibliography]]
+> [!toc]- Contents · 16 sections
+> [[#Introduction|Introduction]] [[#3.1 Introduction|3.1]] [[#3.2 Meter check of a diode|3.2]] [[#3.3 Diode ratings|3.3]] [[#3.4 Rectifier circuits|3.4]] [[#3.5 Peak detector|3.5]] [[#3.6 Clipper circuits|3.6]] [[#3.7 Clamper circuits|3.7]] [[#3.8 Voltage multipliers|3.8]] [[#3.9 Inductor commutating circuits|3.9]] [[#3.10 Diode switching circuits|3.10]] [[#3.11 Zener diodes|3.11]] [[#3.12 Special-purpose diodes|3.12]] [[#3.13 Other diode technologies|3.13]] [[#3.14 SPICE models|3.14]] [[#Bibliography|Bibliography]]
 
 ## Introduction
 

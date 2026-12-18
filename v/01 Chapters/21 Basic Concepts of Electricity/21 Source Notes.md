@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 21})
 ```
 
-## Contents
-[[#1.1 Static electricity|1.1]] · [[#1.2 Conductors, insulators, and electron flow|1.2]] · [[#1.3 Electric circuits|1.3]] · [[#1.4 Voltage and current|1.4]] · [[#1.5 Resistance|1.5]] · [[#1.6 Voltage and current in a practical circuit|1.6]] · [[#1.7 Conventional versus electron flow|1.7]] · [[#1.8 Contributors|1.8]]
+> [!toc]- Contents · 8 sections
+> [[#1.1 Static electricity|1.1]] [[#1.2 Conductors, insulators, and electron flow|1.2]] [[#1.3 Electric circuits|1.3]] [[#1.4 Voltage and current|1.4]] [[#1.5 Resistance|1.5]] [[#1.6 Voltage and current in a practical circuit|1.6]] [[#1.7 Conventional versus electron flow|1.7]] [[#1.8 Contributors|1.8]]
 
 ## 1.1 Static electricity
 

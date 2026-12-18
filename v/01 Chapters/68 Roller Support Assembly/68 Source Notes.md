@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 68})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Roller Support Assembly: Full Workflow|Roller Support Assembly: Full Workflow]] · [[#Assembly File Setup|Assembly File Setup]] · [[#Mate constraint creation Strategy|Mate constraint creation Strategy]] · [[#Visibility Management|Visibility Management]] · [[#Subcomponent Integration|Subcomponent Integration]] · [[#Material Assignment|Material Assignment]] · [[#Appearance Control|Appearance Control]] · [[#Exploded View Creation|Exploded View Creation]] · [[#Engineering Context|Engineering Context]] · [[#Create the Assembly: Roller Assembly|Create the Assembly: Roller Assembly]] · [[#Creating Exploded Views|Creating Exploded Views]] · [[#Chapter Summary|Chapter Summary]]
+> [!toc]- Contents · 13 sections
+> [[#Introduction|Introduction]] [[#Roller Support Assembly: Full Workflow|Roller Support Assembly: Full Workflow]] [[#Assembly File Setup|Assembly File Setup]] [[#Mate constraint creation Strategy|Mate constraint creation Strategy]] [[#Visibility Management|Visibility Management]] [[#Subcomponent Integration|Subcomponent Integration]] [[#Material Assignment|Material Assignment]] [[#Appearance Control|Appearance Control]] [[#Exploded View Creation|Exploded View Creation]] [[#Engineering Context|Engineering Context]] [[#Create the Assembly: Roller Assembly|Create the Assembly: Roller Assembly]] [[#Creating Exploded Views|Creating Exploded Views]] [[#Chapter Summary|Chapter Summary]]
 
 ## Introduction
 

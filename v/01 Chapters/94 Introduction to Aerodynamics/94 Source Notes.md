@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 94})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#1.1 Aerodynamics|1.1]] · [[#1.2 Air, Our Flight Environment|1.2]] · [[#1.3 Units|1.3]] · [[#1.4 The Standard Atmosphere|1.4]] · [[#1.5 The Troposphere|1.5]] · [[#1.6 The Stratosphere|1.6]] · [[#1.7 Altitude Measurement|1.7]] · [[#1.8 Bernoulli’s Equation|1.8]] · [[#1.9 Airspeed Measurement|1.9]] · [[#1.10 Bernoulli’s Equation for Compressible Flow|1.10]] · [[#1.11 Forces in a Fluid|1.11]] · [[#1.12 Force Coefficients|1.12]] · [[#1.13 “Similarity Parameters”|1.13]] · [[#1.14 Airfoils and Their Aerodynamic Coefficients|1.14]] · [[#1.15 Angle of Attack|1.15]] · [[#1.16 NACA Airfoils|1.16]] · [[#1.17 Pitching Moment|1.17]] · [[#1.18 Camber and Flaps, and Flight at Reduced Speeds|1.18]] · [[#1.19 Transonic and Supersonic Airfoils and Wings|1.19]] · [[#1.20 Wing Sweep|1.20]] · [[#1.21 Supercritical Airfoils|1.21]] · [[#1.22 Three Dimensional Aerodynamics|1.22]] · [[#Homework 1|Homework 1]] · [[#References|References]]
+> [!toc]- Contents · 25 sections
+> [[#Introduction|Introduction]] [[#1.1 Aerodynamics|1.1]] [[#1.2 Air, Our Flight Environment|1.2]] [[#1.3 Units|1.3]] [[#1.4 The Standard Atmosphere|1.4]] [[#1.5 The Troposphere|1.5]] [[#1.6 The Stratosphere|1.6]] [[#1.7 Altitude Measurement|1.7]] [[#1.8 Bernoulli’s Equation|1.8]] [[#1.9 Airspeed Measurement|1.9]] [[#1.10 Bernoulli’s Equation for Compressible Flow|1.10]] [[#1.11 Forces in a Fluid|1.11]] [[#1.12 Force Coefficients|1.12]] [[#1.13 “Similarity Parameters”|1.13]] [[#1.14 Airfoils and Their Aerodynamic Coefficients|1.14]] [[#1.15 Angle of Attack|1.15]] [[#1.16 NACA Airfoils|1.16]] [[#1.17 Pitching Moment|1.17]] [[#1.18 Camber and Flaps, and Flight at Reduced Speeds|1.18]] [[#1.19 Transonic and Supersonic Airfoils and Wings|1.19]] [[#1.20 Wing Sweep|1.20]] [[#1.21 Supercritical Airfoils|1.21]] [[#1.22 Three Dimensional Aerodynamics|1.22]] [[#Homework 1|Homework 1]] [[#References|References]]
 
 ## Introduction
 

@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 81})
 ```
 
-## Contents
-[[#3.1 Equilibrium|3.1]] · [[#3.2 Particles|3.2]] · [[#3.3 1D Particle Equilibrium|3.3]] · [[#3.4 2D Particle Equilibrium|3.4]] · [[#3.5 3D Particle Equilibrium|3.5]] · [[#3.6 Exercises (Ch. 3)|3.6]]
+> [!toc]- Contents · 6 sections
+> [[#3.1 Equilibrium|3.1]] [[#3.2 Particles|3.2]] [[#3.3 1D Particle Equilibrium|3.3]] [[#3.4 2D Particle Equilibrium|3.4]] [[#3.5 3D Particle Equilibrium|3.5]] [[#3.6 Exercises (Ch. 3)|3.6]]
 
 ## 3.1 Equilibrium
 

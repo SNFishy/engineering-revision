@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 137})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#4.1 Introduction|4.1]] · [[#4.2 The transistor as a switch|4.2]] · [[#4.3 Meter check of a transistor|4.3]] · [[#4.4 Active mode operation|4.4]] · [[#4.5 The common-emitter amplifier|4.5]] · [[#4.6 The common-collector amplifier|4.6]] · [[#4.7 The common-base amplifier|4.7]] · [[#4.8 The cascode amplifier|4.8]] · [[#4.9 Biasing techniques|4.9]] · [[#4.10 Biasing calculations|4.10]] · [[#4.11 Input and output coupling|4.11]] · [[#4.12 Feedback|4.12]] · [[#4.13 Amplifier impedances|4.13]] · [[#4.14 Current mirrors|4.14]] · [[#4.15 Transistor ratings and packages|4.15]] · [[#4.16 BJT quirks|4.16]] · [[#Bibliography|Bibliography]]
+> [!toc]- Contents · 18 sections
+> [[#Introduction|Introduction]] [[#4.1 Introduction|4.1]] [[#4.2 The transistor as a switch|4.2]] [[#4.3 Meter check of a transistor|4.3]] [[#4.4 Active mode operation|4.4]] [[#4.5 The common-emitter amplifier|4.5]] [[#4.6 The common-collector amplifier|4.6]] [[#4.7 The common-base amplifier|4.7]] [[#4.8 The cascode amplifier|4.8]] [[#4.9 Biasing techniques|4.9]] [[#4.10 Biasing calculations|4.10]] [[#4.11 Input and output coupling|4.11]] [[#4.12 Feedback|4.12]] [[#4.13 Amplifier impedances|4.13]] [[#4.14 Current mirrors|4.14]] [[#4.15 Transistor ratings and packages|4.15]] [[#4.16 BJT quirks|4.16]] [[#Bibliography|Bibliography]]
 
 ## Introduction
 

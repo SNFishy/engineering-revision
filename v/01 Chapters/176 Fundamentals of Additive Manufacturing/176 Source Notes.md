@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 176})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Chapter Outline|Chapter Outline]] · [[#1.1 The Components and Processes of of Additive Manufacturing|1.1]] · [[#1.2 Additive Manufacturing Processes|1.2]] · [[#Summary|Summary]] · [[#Discussion Questions|Discussion Questions]]
+> [!toc]- Contents · 6 sections
+> [[#Introduction|Introduction]] [[#Chapter Outline|Chapter Outline]] [[#1.1 The Components and Processes of of Additive Manufacturing|1.1]] [[#1.2 Additive Manufacturing Processes|1.2]] [[#Summary|Summary]] [[#Discussion Questions|Discussion Questions]]
 
 ## Introduction
 

@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 13})
 ```
 
-## Contents
-[[#2.1 Components of structural systems|2.1]] · [[#2.2 Free-body diagrams|2.2]] · [[#2.3 Equilibrium|2.3]] · [[#2.4 Determinacy|2.4]] · [[#2.5–2.6 Simple determinate structures and stability|2.5–2.6 Simple determinate structures …]] · [[#2.7 Planar truss analysis|2.7]] · [[#2.8 Planar frame analysis|2.8]]
+> [!toc]- Contents · 7 sections
+> [[#2.1 Components of structural systems|2.1]] [[#2.2 Free-body diagrams|2.2]] [[#2.3 Equilibrium|2.3]] [[#2.4 Determinacy|2.4]] [[#2.5–2.6 Simple determinate structures and stability|2.5–2.6 Simple determinate structures …]] [[#2.7 Planar truss analysis|2.7]] [[#2.8 Planar frame analysis|2.8]]
 
 ## 2.1 Components of structural systems
 

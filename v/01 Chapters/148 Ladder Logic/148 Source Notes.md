@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 148})
 ```
 
-## Contents
-[[#6.1 ”Ladder” diagrams|6.1]] · [[#6.2 Digital logic functions|6.2]] · [[#6.3 Permissive and interlock circuits|6.3]] · [[#6.4 Motor control circuits|6.4]] · [[#6.5 Fail-safe design|6.5]] · [[#6.6 Programmable logic controllers|6.6]] · [[#6.7 Contributors|6.7]]
+> [!toc]- Contents · 7 sections
+> [[#6.1 ”Ladder” diagrams|6.1]] [[#6.2 Digital logic functions|6.2]] [[#6.3 Permissive and interlock circuits|6.3]] [[#6.4 Motor control circuits|6.4]] [[#6.5 Fail-safe design|6.5]] [[#6.6 Programmable logic controllers|6.6]] [[#6.7 Contributors|6.7]]
 
 ## 6.1 ”Ladder” diagrams
 

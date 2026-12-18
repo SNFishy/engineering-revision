@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 100})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Introduction|Introduction]] · [[#7.1 Takeoff Performance|7.1]] · [[#7.2 Minimum take-off ground run:|7.2]] · [[#7.2.1 Airplane design note|7.2.1]] · [[#7.2.2 Power based engine performance|7.2.2]] · [[#7.3 Takeoff Without Rotation|7.3]] · [[#7.4 Thrust Augmented Take-off|7.4]] · [[#7.5 Ground Wind Effects|7.5]] · [[#7.6 Landing|7.6]] · [[#7.7 Effect of Wind on Landing Ground Roll|7.7]] · [[#7.8 FAA AND OTHER DEFINITIONS OF TAKEOFF AND LANDING PARAMETERS|7.8]] · [[#7.8.1 Takeoff|7.8.1]] · [[#7.8.2 Landing|7.8.2]] · [[#Homework 7|Homework 7]] · [[#References|References]]
+> [!toc]- Contents · 16 sections
+> [[#Introduction|Introduction]] [[#Introduction|Introduction]] [[#7.1 Takeoff Performance|7.1]] [[#7.2 Minimum take-off ground run:|7.2]] [[#7.2.1 Airplane design note|7.2.1]] [[#7.2.2 Power based engine performance|7.2.2]] [[#7.3 Takeoff Without Rotation|7.3]] [[#7.4 Thrust Augmented Take-off|7.4]] [[#7.5 Ground Wind Effects|7.5]] [[#7.6 Landing|7.6]] [[#7.7 Effect of Wind on Landing Ground Roll|7.7]] [[#7.8 FAA AND OTHER DEFINITIONS OF TAKEOFF AND LANDING PARAMETERS|7.8]] [[#7.8.1 Takeoff|7.8.1]] [[#7.8.2 Landing|7.8.2]] [[#Homework 7|Homework 7]] [[#References|References]]
 
 ## Introduction
 

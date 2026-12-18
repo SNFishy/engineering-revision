@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 186})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Chapter Objectives|Chapter Objectives]] · [[#3.1 Terminology|3.1]] · [[#3.2 Independent and Mutually Exclusive Events|3.2]] · [[#3.3 Two Basic Rules of Probability|3.3]] · [[#3.4 Contingency Tables|3.4]] · [[#3.5 Tree and Venn Diagrams|3.5]] · [[#3.6 Probability Topics|3.6]] · [[#Probability Topics Class time:|Probability Topics Class time:]] · [[#Key Terms|Key Terms]] · [[#Homework|Homework]] · [[#Bringing It Together: Homework|Bringing It Together: Homework]] · [[#References|References]]
+> [!toc]- Contents · 13 sections
+> [[#Introduction|Introduction]] [[#Chapter Objectives|Chapter Objectives]] [[#3.1 Terminology|3.1]] [[#3.2 Independent and Mutually Exclusive Events|3.2]] [[#3.3 Two Basic Rules of Probability|3.3]] [[#3.4 Contingency Tables|3.4]] [[#3.5 Tree and Venn Diagrams|3.5]] [[#3.6 Probability Topics|3.6]] [[#Probability Topics Class time:|Probability Topics Class time:]] [[#Key Terms|Key Terms]] [[#Homework|Homework]] [[#Bringing It Together: Homework|Bringing It Together: Homework]] [[#References|References]]
 
 ## Introduction
 

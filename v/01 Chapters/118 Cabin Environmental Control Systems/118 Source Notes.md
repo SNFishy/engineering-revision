@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 118})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Physiology of Flight|Physiology of Flight]] · [[#Aircraft Oxygen Systems|Aircraft Oxygen Systems]] · [[#Aircraft Pressurization Systems|Aircraft Pressurization Systems]] · [[#Air Conditioning Systems|Air Conditioning Systems]] · [[#Aircraft Heaters|Aircraft Heaters]]
+> [!toc]- Contents · 6 sections
+> [[#Introduction|Introduction]] [[#Physiology of Flight|Physiology of Flight]] [[#Aircraft Oxygen Systems|Aircraft Oxygen Systems]] [[#Aircraft Pressurization Systems|Aircraft Pressurization Systems]] [[#Air Conditioning Systems|Air Conditioning Systems]] [[#Aircraft Heaters|Aircraft Heaters]]
 
 ## Introduction
 

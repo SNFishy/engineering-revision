@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 152})
 ```
 
-## Contents
-[[#10.1 Digital logic with feedback|10.1]] · [[#10.2 The S-R latch|10.2]] · [[#10.3 The gated S-R latch|10.3]] · [[#10.4 The D latch|10.4]] · [[#10.5 Edge-triggered latches: Flip-Flops|10.5]] · [[#10.6 The J-K flip-flop|10.6]] · [[#10.7 Asynchronous flip-flop inputs|10.7]] · [[#10.8 Monostable multivibrators|10.8]]
+> [!toc]- Contents · 8 sections
+> [[#10.1 Digital logic with feedback|10.1]] [[#10.2 The S-R latch|10.2]] [[#10.3 The gated S-R latch|10.3]] [[#10.4 The D latch|10.4]] [[#10.5 Edge-triggered latches: Flip-Flops|10.5]] [[#10.6 The J-K flip-flop|10.6]] [[#10.7 Asynchronous flip-flop inputs|10.7]] [[#10.8 Monostable multivibrators|10.8]]
 
 ## 10.1 Digital logic with feedback
 

@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 126})
 ```
 
-## Contents
-[[#7.1 Introduction|7.1]] · [[#7.2 Square wave signals|7.2]] · [[#7.3 Other waveshapes|7.3]] · [[#7.4 More on spectrum analysis|7.4]] · [[#7.5 Circuit effects|7.5]] · [[#7.6 Contributors|7.6]]
+> [!toc]- Contents · 6 sections
+> [[#7.1 Introduction|7.1]] [[#7.2 Square wave signals|7.2]] [[#7.3 Other waveshapes|7.3]] [[#7.4 More on spectrum analysis|7.4]] [[#7.5 Circuit effects|7.5]] [[#7.6 Contributors|7.6]]
 
 ## 7.1 Introduction
 

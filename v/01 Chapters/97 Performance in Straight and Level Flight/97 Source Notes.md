@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 97})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Introduction|Introduction]] · [[#4.1 Static Balance of Forces|4.1]] · [[#4.2 Aerodynamic Stall|4.2]] · [[#4.3 Perspectives on Stall|4.3]] · [[#4.4 Drag and Thrust Required|4.4]] · [[#4.5 Minimum Drag|4.5]] · [[#4.6 Minimum Drag Summary|4.6]] · [[#4.7 Review: Minimum Drag Conditions for a Parabolic Drag Polar|4.7]] · [[#4.8 Flying at Minimum Drag|4.8]] · [[#4.9 Drag in Compressible Flow|4.9]] · [[#4.10 Review|4.10]] · [[#4.11 Thrust|4.11]] · [[#4.12 Minimum and Maximum Speeds|4.12]] · [[#4.13 Special Case of Constant Thrust|4.13]] · [[#4.14 Review for Constant Thrust|4.14]] · [[#4.15 Performance in Terms of Power|4.15]] · [[#4.16 Power Required|4.16]] · [[#4.17 Review|4.17]] · [[#4.18 Summary|4.18]] · [[#Homework 4|Homework 4]] · [[#References|References]]
+> [!toc]- Contents · 22 sections
+> [[#Introduction|Introduction]] [[#Introduction|Introduction]] [[#4.1 Static Balance of Forces|4.1]] [[#4.2 Aerodynamic Stall|4.2]] [[#4.3 Perspectives on Stall|4.3]] [[#4.4 Drag and Thrust Required|4.4]] [[#4.5 Minimum Drag|4.5]] [[#4.6 Minimum Drag Summary|4.6]] [[#4.7 Review: Minimum Drag Conditions for a Parabolic Drag Polar|4.7]] [[#4.8 Flying at Minimum Drag|4.8]] [[#4.9 Drag in Compressible Flow|4.9]] [[#4.10 Review|4.10]] [[#4.11 Thrust|4.11]] [[#4.12 Minimum and Maximum Speeds|4.12]] [[#4.13 Special Case of Constant Thrust|4.13]] [[#4.14 Review for Constant Thrust|4.14]] [[#4.15 Performance in Terms of Power|4.15]] [[#4.16 Power Required|4.16]] [[#4.17 Review|4.17]] [[#4.18 Summary|4.18]] [[#Homework 4|Homework 4]] [[#References|References]]
 
 ## Introduction
 

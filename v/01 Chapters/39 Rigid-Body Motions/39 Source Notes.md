@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 39})
 ```
 
-## Contents
-[[#3.1 Rigid-body motions in the plane|3.1]] · [[#3.2 Rotations and angular velocities|3.2]] · [[#3.3 Rigid-body motions and twists|3.3]] · [[#3.4 Wrenches|3.4]]
+> [!toc]- Contents · 4 sections
+> [[#3.1 Rigid-body motions in the plane|3.1]] [[#3.2 Rotations and angular velocities|3.2]] [[#3.3 Rigid-body motions and twists|3.3]] [[#3.4 Wrenches|3.4]]
 
 ## 3.1 Rigid-body motions in the plane
 

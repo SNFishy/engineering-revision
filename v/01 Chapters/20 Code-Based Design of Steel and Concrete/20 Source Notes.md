@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 20})
 ```
 
-## Contents
-[[#9.1 Software development|9.1]] · [[#9.2 Program for planar truss analysis|9.2]] · [[#9.3–9.6 Extensions|9.3–9.6 Extensions]]
+> [!toc]- Contents · 3 sections
+> [[#9.1 Software development|9.1]] [[#9.2 Program for planar truss analysis|9.2]] [[#9.3–9.6 Extensions|9.3–9.6 Extensions]]
 
 ## 9.1 Software development
 

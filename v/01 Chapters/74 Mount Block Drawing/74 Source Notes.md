@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 74})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Create a New Drawing File|Create a New Drawing File]] · [[#Edit the Drawing Sheet Format|Edit the Drawing Sheet Format]] · [[#Export as a PDF file|Export as a PDF file]]
+> [!toc]- Contents · 4 sections
+> [[#Introduction|Introduction]] [[#Create a New Drawing File|Create a New Drawing File]] [[#Edit the Drawing Sheet Format|Edit the Drawing Sheet Format]] [[#Export as a PDF file|Export as a PDF file]]
 
 ## Introduction
 

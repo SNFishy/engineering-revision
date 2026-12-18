@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 189})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Chapter Objectives|Chapter Objectives]] · [[#6.1 The Standard Normal Distribution|6.1]] · [[#6.2 Using the Normal Distribution|6.2]] · [[#6.3 Normal Distribution (Lap Times)|6.3]] · [[#Normal Distribution (Lap Times) Class Time:|Normal Distribution (Lap Times) Class …]] · [[#6.4 Normal Distribution (Pinkie Length)|6.4]] · [[#Normal Distribution (Pinkie Length) Class Time:|Normal Distribution (Pinkie Length) Cl…]] · [[#Key Terms|Key Terms]] · [[#Practice|Practice]] · [[#Homework|Homework]] · [[#References|References]]
+> [!toc]- Contents · 12 sections
+> [[#Introduction|Introduction]] [[#Chapter Objectives|Chapter Objectives]] [[#6.1 The Standard Normal Distribution|6.1]] [[#6.2 Using the Normal Distribution|6.2]] [[#6.3 Normal Distribution (Lap Times)|6.3]] [[#Normal Distribution (Lap Times) Class Time:|Normal Distribution (Lap Times) Class …]] [[#6.4 Normal Distribution (Pinkie Length)|6.4]] [[#Normal Distribution (Pinkie Length) Class Time:|Normal Distribution (Pinkie Length) Cl…]] [[#Key Terms|Key Terms]] [[#Practice|Practice]] [[#Homework|Homework]] [[#References|References]]
 
 ## Introduction
 

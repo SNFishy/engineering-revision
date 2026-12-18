@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 116})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Basic Fuel System Requirements|Basic Fuel System Requirements]] · [[#Fuel Storage System|Fuel Storage System]] · [[#Fuel Storage Refilling or Recharging System|Fuel Storage Refilling or Recharging S…]] · [[#Types of Aviation Fuel|Types of Aviation Fuel]] · [[#Aircraft Fuel Systems|Aircraft Fuel Systems]] · [[#Fuel System Components|Fuel System Components]] · [[#Fuel System Repair|Fuel System Repair]] · [[#Fuel System Servicing|Fuel System Servicing]] · [[#Fueling & Defueling Procedures|Fueling & Defueling Procedures]]
+> [!toc]- Contents · 10 sections
+> [[#Introduction|Introduction]] [[#Basic Fuel System Requirements|Basic Fuel System Requirements]] [[#Fuel Storage System|Fuel Storage System]] [[#Fuel Storage Refilling or Recharging System|Fuel Storage Refilling or Recharging S…]] [[#Types of Aviation Fuel|Types of Aviation Fuel]] [[#Aircraft Fuel Systems|Aircraft Fuel Systems]] [[#Fuel System Components|Fuel System Components]] [[#Fuel System Repair|Fuel System Repair]] [[#Fuel System Servicing|Fuel System Servicing]] [[#Fueling & Defueling Procedures|Fueling & Defueling Procedures]]
 
 ## Introduction
 

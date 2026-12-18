@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 105})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#General History|General History]] · [[#Fabric Terms|Fabric Terms]] · [[#Legal Aspects of Fabric Covering|Legal Aspects of Fabric Covering]] · [[#Approved Materials|Approved Materials]] · [[#Available Covering Processes|Available Covering Processes]] · [[#Determining Fabric Condition—Repair or Recover?|Determining Fabric Condition—Repair or…]] · [[#Fabric Strength|Fabric Strength]] · [[#General Fabric Covering Process|General Fabric Covering Process]] · [[#Polyester Fabric Repairs|Polyester Fabric Repairs]] · [[#Cotton-Covered Aircraft|Cotton-Covered Aircraft]] · [[#Fiberglass Coverings|Fiberglass Coverings]]
+> [!toc]- Contents · 12 sections
+> [[#Introduction|Introduction]] [[#General History|General History]] [[#Fabric Terms|Fabric Terms]] [[#Legal Aspects of Fabric Covering|Legal Aspects of Fabric Covering]] [[#Approved Materials|Approved Materials]] [[#Available Covering Processes|Available Covering Processes]] [[#Determining Fabric Condition—Repair or Recover?|Determining Fabric Condition—Repair or…]] [[#Fabric Strength|Fabric Strength]] [[#General Fabric Covering Process|General Fabric Covering Process]] [[#Polyester Fabric Repairs|Polyester Fabric Repairs]] [[#Cotton-Covered Aircraft|Cotton-Covered Aircraft]] [[#Fiberglass Coverings|Fiberglass Coverings]]
 
 ## Introduction
 

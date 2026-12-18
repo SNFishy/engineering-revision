@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 130})
 ```
 
-## Contents
-[[#11.1 Power in resistive and reactive AC circuits|11.1]] · [[#11.2 True, Reactive, and Apparent power|11.2]] · [[#11.3 Calculating power factor|11.3]] · [[#11.4 Practical power factor correction|11.4]] · [[#11.5 Contributors|11.5]]
+> [!toc]- Contents · 5 sections
+> [[#11.1 Power in resistive and reactive AC circuits|11.1]] [[#11.2 True, Reactive, and Apparent power|11.2]] [[#11.3 Calculating power factor|11.3]] [[#11.4 Practical power factor correction|11.4]] [[#11.5 Contributors|11.5]]
 
 ## 11.1 Power in resistive and reactive AC circuits
 

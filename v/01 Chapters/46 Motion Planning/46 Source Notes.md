@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 46})
 ```
 
-## Contents
-[[#10.1 Overview of motion planning|10.1]] · [[#10.2 Foundations|10.2]] · [[#10.3 Complete path planners|10.3]] · [[#10.4 Grid methods|10.4]] · [[#10.5 Sampling methods|10.5]] · [[#10.6–10.8 Potential fields, optimisation, smoothing|10.6–10.8 Potential fields, optimisati…]]
+> [!toc]- Contents · 6 sections
+> [[#10.1 Overview of motion planning|10.1]] [[#10.2 Foundations|10.2]] [[#10.3 Complete path planners|10.3]] [[#10.4 Grid methods|10.4]] [[#10.5 Sampling methods|10.5]] [[#10.6–10.8 Potential fields, optimisation, smoothing|10.6–10.8 Potential fields, optimisati…]]
 
 ## 10.1 Overview of motion planning
 

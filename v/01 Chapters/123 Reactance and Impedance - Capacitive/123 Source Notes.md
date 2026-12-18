@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 123})
 ```
 
-## Contents
-[[#4.1 AC resistor circuits|4.1]] · [[#4.2 AC capacitor circuits|4.2]] · [[#4.3 Series resistor-capacitor circuits|4.3]] · [[#4.4 Parallel resistor-capacitor circuits|4.4]] · [[#4.5 Capacitor quirks|4.5]] · [[#4.6 Contributors|4.6]]
+> [!toc]- Contents · 6 sections
+> [[#4.1 AC resistor circuits|4.1]] [[#4.2 AC capacitor circuits|4.2]] [[#4.3 Series resistor-capacitor circuits|4.3]] [[#4.4 Parallel resistor-capacitor circuits|4.4]] [[#4.5 Capacitor quirks|4.5]] [[#4.6 Contributors|4.6]]
 
 ## 4.1 AC resistor circuits
 

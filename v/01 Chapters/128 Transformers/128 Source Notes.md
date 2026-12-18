@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 128})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#9.1 Mutual inductance and basic operation|9.1]] · [[#9.2 Step-up and step-down transformers|9.2]] · [[#9.3 Electrical isolation|9.3]] · [[#9.4 Phasing|9.4]] · [[#9.5 Winding configurations|9.5]] · [[#9.6 Voltage regulation|9.6]] · [[#9.7 Special transformers and applications|9.7]] · [[#9.8 Practical considerations|9.8]] · [[#9.9 Contributors|9.9]] · [[#Bibliography|Bibliography]]
+> [!toc]- Contents · 11 sections
+> [[#Introduction|Introduction]] [[#9.1 Mutual inductance and basic operation|9.1]] [[#9.2 Step-up and step-down transformers|9.2]] [[#9.3 Electrical isolation|9.3]] [[#9.4 Phasing|9.4]] [[#9.5 Winding configurations|9.5]] [[#9.6 Voltage regulation|9.6]] [[#9.7 Special transformers and applications|9.7]] [[#9.8 Practical considerations|9.8]] [[#9.9 Contributors|9.9]] [[#Bibliography|Bibliography]]
 
 ## Introduction
 

@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 59})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Spatial Tube Frame Element|Spatial Tube Frame Element]] · [[#Create a New Part Start SolidWorks.|Create a New Part Start SolidWorks.]] · [[#Set Overall Drafting Standard, Units System, and|Set Overall Drafting Standard, Units S…]] · [[#Precision|Precision]] · [[#Create the Part|Create the Part]] · [[#Chapter Summary|Chapter Summary]]
+> [!toc]- Contents · 7 sections
+> [[#Introduction|Introduction]] [[#Spatial Tube Frame Element|Spatial Tube Frame Element]] [[#Create a New Part Start SolidWorks.|Create a New Part Start SolidWorks.]] [[#Set Overall Drafting Standard, Units System, and|Set Overall Drafting Standard, Units S…]] [[#Precision|Precision]] [[#Create the Part|Create the Part]] [[#Chapter Summary|Chapter Summary]]
 
 ## Introduction
 

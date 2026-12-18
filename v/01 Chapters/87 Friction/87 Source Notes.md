@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 87})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#9.1 Dry Friction|9.1]] · [[#9.2 Slipping vs. Tipping|9.2]] · [[#9.3 Wedges|9.3]] · [[#9.4 Screw Threads|9.4]] · [[#9.5 Flexible Belts|9.5]] · [[#9.6 Journal Bearings|9.6]] · [[#9.7 Rotating Discs|9.7]] · [[#9.8 Exercises (Ch. 9)|9.8]]
+> [!toc]- Contents · 9 sections
+> [[#Introduction|Introduction]] [[#9.1 Dry Friction|9.1]] [[#9.2 Slipping vs. Tipping|9.2]] [[#9.3 Wedges|9.3]] [[#9.4 Screw Threads|9.4]] [[#9.5 Flexible Belts|9.5]] [[#9.6 Journal Bearings|9.6]] [[#9.7 Rotating Discs|9.7]] [[#9.8 Exercises (Ch. 9)|9.8]]
 
 ## Introduction
 

@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 164})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#13.2 Relating 4 to 20 mA signals to instrument variables|13.2]] · [[#13.3 Controller output current loops|13.3]] · [[#13.4 4-wire (“self-powered”) transmitter current loops|13.4]] · [[#13.5 2-wire (“loop-powered”) transmitter current loops|13.5]] · [[#13.6 4-wire “passive” versus “active” output transmitters|13.6]] · [[#13.7 Troubleshooting current loops|13.7]] · [[#13.8 Review of fundamental principles|13.8]]
+> [!toc]- Contents · 8 sections
+> [[#Introduction|Introduction]] [[#13.2 Relating 4 to 20 mA signals to instrument variables|13.2]] [[#13.3 Controller output current loops|13.3]] [[#13.4 4-wire (“self-powered”) transmitter current loops|13.4]] [[#13.5 2-wire (“loop-powered”) transmitter current loops|13.5]] [[#13.6 4-wire “passive” versus “active” output transmitters|13.6]] [[#13.7 Troubleshooting current loops|13.7]] [[#13.8 Review of fundamental principles|13.8]]
 
 ## Introduction
 

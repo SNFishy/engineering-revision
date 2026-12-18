@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 71})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Using the SolidWorks Toolbox and McMaster-Carr Repository|Using the SolidWorks Toolbox and McMas…]] · [[#Chapter Learning Objectives|Chapter Learning Objectives]] · [[#Chapter Overview|Chapter Overview]] · [[#Using SolidWorks Toolbox|Using SolidWorks Toolbox]] · [[#Alternative Method to Add Fasteners to Assembly|Alternative Method to Add Fasteners to…]] · [[#Retrieving Components from the McMaster-Carr Repository|Retrieving Components from the McMaste…]] · [[#Chapter Summary|Chapter Summary]]
+> [!toc]- Contents · 8 sections
+> [[#Introduction|Introduction]] [[#Using the SolidWorks Toolbox and McMaster-Carr Repository|Using the SolidWorks Toolbox and McMas…]] [[#Chapter Learning Objectives|Chapter Learning Objectives]] [[#Chapter Overview|Chapter Overview]] [[#Using SolidWorks Toolbox|Using SolidWorks Toolbox]] [[#Alternative Method to Add Fasteners to Assembly|Alternative Method to Add Fasteners to…]] [[#Retrieving Components from the McMaster-Carr Repository|Retrieving Components from the McMaste…]] [[#Chapter Summary|Chapter Summary]]
 
 ## Introduction
 

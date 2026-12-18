@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 113})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Introduction|Introduction]] · [[#Fundamentals of Electronics|Fundamentals of Electronics]] · [[#Radio Communication|Radio Communication]] · [[#Radio Navigation|Radio Navigation]] · [[#Inertial Navigation System (INS)/Inertial Reference System (IRS)|Inertial Navigation System (INS)/Inert…]] · [[#Installation of Communication & Navigation Equipment|Installation of Communication & Naviga…]] · [[#Reducing Radio Interference|Reducing Radio Interference]] · [[#Installation of Aircraft Antenna Systems|Installation of Aircraft Antenna Syste…]]
+> [!toc]- Contents · 9 sections
+> [[#Introduction|Introduction]] [[#Introduction|Introduction]] [[#Fundamentals of Electronics|Fundamentals of Electronics]] [[#Radio Communication|Radio Communication]] [[#Radio Navigation|Radio Navigation]] [[#Inertial Navigation System (INS)/Inertial Reference System (IRS)|Inertial Navigation System (INS)/Inert…]] [[#Installation of Communication & Navigation Equipment|Installation of Communication & Naviga…]] [[#Reducing Radio Interference|Reducing Radio Interference]] [[#Installation of Aircraft Antenna Systems|Installation of Aircraft Antenna Syste…]]
 
 ## Introduction
 

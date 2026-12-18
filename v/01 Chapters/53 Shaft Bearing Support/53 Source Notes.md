@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 53})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Chapter Learning Objectives|Chapter Learning Objectives]] · [[#Create a New Part|Create a New Part]] · [[#Set Overall Drafting Standard, Units System, and|Set Overall Drafting Standard, Units S…]] · [[#Precision|Precision]] · [[#Create the Part|Create the Part]]
+> [!toc]- Contents · 6 sections
+> [[#Introduction|Introduction]] [[#Chapter Learning Objectives|Chapter Learning Objectives]] [[#Create a New Part|Create a New Part]] [[#Set Overall Drafting Standard, Units System, and|Set Overall Drafting Standard, Units S…]] [[#Precision|Precision]] [[#Create the Part|Create the Part]]
 
 ## Introduction
 

@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 35})
 ```
 
-## Contents
-[[#15.1 Magnetic fields and inductance|15.1]] · [[#15.2 Inductors and calculus|15.2]] · [[#15.3 Factors affecting inductance|15.3]] · [[#15.4 Series and parallel inductors|15.4]] · [[#15.5 Practical considerations|15.5]] · [[#15.6 Contributors|15.6]]
+> [!toc]- Contents · 6 sections
+> [[#15.1 Magnetic fields and inductance|15.1]] [[#15.2 Inductors and calculus|15.2]] [[#15.3 Factors affecting inductance|15.3]] [[#15.4 Series and parallel inductors|15.4]] [[#15.5 Practical considerations|15.5]] [[#15.6 Contributors|15.6]]
 
 ## 15.1 Magnetic fields and inductance
 

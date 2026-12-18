@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 127})
 ```
 
-## Contents
-[[#8.1 What is a filter?|8.1]] · [[#8.2 Low-pass filters|8.2]] · [[#8.3 High-pass filters|8.3]] · [[#8.4 Band-pass filters|8.4]] · [[#8.5 Band-stop filters|8.5]] · [[#8.6 Resonant filters|8.6]] · [[#8.7 Summary|8.7]] · [[#8.8 Contributors|8.8]]
+> [!toc]- Contents · 8 sections
+> [[#8.1 What is a filter?|8.1]] [[#8.2 Low-pass filters|8.2]] [[#8.3 High-pass filters|8.3]] [[#8.4 Band-pass filters|8.4]] [[#8.5 Band-stop filters|8.5]] [[#8.6 Resonant filters|8.6]] [[#8.7 Summary|8.7]] [[#8.8 Contributors|8.8]]
 
 ## 8.1 What is a filter?
 

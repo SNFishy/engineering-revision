@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 77})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Set Overall Drafting Standard, Units System, and|Set Overall Drafting Standard, Units S…]] · [[#Precision|Precision]] · [[#Creating the Cover|Creating the Cover]]
+> [!toc]- Contents · 4 sections
+> [[#Introduction|Introduction]] [[#Set Overall Drafting Standard, Units System, and|Set Overall Drafting Standard, Units S…]] [[#Precision|Precision]] [[#Creating the Cover|Creating the Cover]]
 
 ## Introduction
 

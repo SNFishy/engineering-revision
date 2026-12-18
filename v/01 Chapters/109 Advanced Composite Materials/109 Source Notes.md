@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 109})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Description of Composite Structures|Description of Composite Structures]] · [[#Description of Sandwich Structures|Description of Sandwich Structures]] · [[#Manufacturing & In-Service Damage|Manufacturing & In-Service Damage]] · [[#Nondestructive Inspection (NDI) of Composites|Nondestructive Inspection (NDI) of Com…]] · [[#Composite Repairs|Composite Repairs]] · [[#Composite Honeycomb Sandwich Repairs|Composite Honeycomb Sandwich Repairs]] · [[#Transparent Plastics|Transparent Plastics]]
+> [!toc]- Contents · 8 sections
+> [[#Introduction|Introduction]] [[#Description of Composite Structures|Description of Composite Structures]] [[#Description of Sandwich Structures|Description of Sandwich Structures]] [[#Manufacturing & In-Service Damage|Manufacturing & In-Service Damage]] [[#Nondestructive Inspection (NDI) of Composites|Nondestructive Inspection (NDI) of Com…]] [[#Composite Repairs|Composite Repairs]] [[#Composite Honeycomb Sandwich Repairs|Composite Honeycomb Sandwich Repairs]] [[#Transparent Plastics|Transparent Plastics]]
 
 ## Introduction
 

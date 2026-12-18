@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 83})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#5.1 Degree of Freedom|5.1]] · [[#5.2 Free-Body Diagrams|5.2]] · [[#5.3 Equations of Equilibrium|5.3]] · [[#5.4 2D Rigid Body Equilibrium|5.4]] · [[#5.5 3D Rigid Body Equilibrium|5.5]] · [[#5.6 Stability and Determinacy|5.6]] · [[#5.7 Equilibrium Examples|5.7]] · [[#5.8 Exercises (Ch. 5)|5.8]]
+> [!toc]- Contents · 9 sections
+> [[#Introduction|Introduction]] [[#5.1 Degree of Freedom|5.1]] [[#5.2 Free-Body Diagrams|5.2]] [[#5.3 Equations of Equilibrium|5.3]] [[#5.4 2D Rigid Body Equilibrium|5.4]] [[#5.5 3D Rigid Body Equilibrium|5.5]] [[#5.6 Stability and Determinacy|5.6]] [[#5.7 Equilibrium Examples|5.7]] [[#5.8 Exercises (Ch. 5)|5.8]]
 
 ## Introduction
 

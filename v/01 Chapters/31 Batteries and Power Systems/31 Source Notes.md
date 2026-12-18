@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 31})
 ```
 
-## Contents
-[[#11.1 Electron activity in chemical reactions|11.1]] · [[#11.2 Battery construction|11.2]] · [[#11.3 Battery ratings|11.3]] · [[#11.4 Special-purpose batteries|11.4]] · [[#11.5 Practical considerations|11.5]] · [[#11.6 Contributors|11.6]] · [[#Bibliography|Bibliography]]
+> [!toc]- Contents · 7 sections
+> [[#11.1 Electron activity in chemical reactions|11.1]] [[#11.2 Battery construction|11.2]] [[#11.3 Battery ratings|11.3]] [[#11.4 Special-purpose batteries|11.4]] [[#11.5 Practical considerations|11.5]] [[#11.6 Contributors|11.6]] [[#Bibliography|Bibliography]]
 
 ## 11.1 Electron activity in chemical reactions
 

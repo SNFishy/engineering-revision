@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 73})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Assembly Drawing and Bill of Materials|Assembly Drawing and Bill of Materials]] · [[#Assembly Preparation|Assembly Preparation]] · [[#Drawing Creation from an Assembly|Drawing Creation from an Assembly]] · [[#Balloon Annotation|Balloon Annotation]] · [[#Bill of Materials (BOM)|Bill of Materials (BOM)]] · [[#Sheet Formatting|Sheet Formatting]] · [[#Export and File Management|Export and File Management]] · [[#Engineering Context|Engineering Context]] · [[#Prepare the Assembly for Drawing Start SolidWorks.|Prepare the Assembly for Drawing Start…]] · [[#Create a New Drawing|Create a New Drawing]] · [[#Add Bill of Materials|Add Bill of Materials]] · [[#Modify the Text Size of Dwg No. Roller Assembly|Modify the Text Size of Dwg No. Roller…]] · [[#Export as a PDF file|Export as a PDF file]]
+> [!toc]- Contents · 14 sections
+> [[#Introduction|Introduction]] [[#Assembly Drawing and Bill of Materials|Assembly Drawing and Bill of Materials]] [[#Assembly Preparation|Assembly Preparation]] [[#Drawing Creation from an Assembly|Drawing Creation from an Assembly]] [[#Balloon Annotation|Balloon Annotation]] [[#Bill of Materials (BOM)|Bill of Materials (BOM)]] [[#Sheet Formatting|Sheet Formatting]] [[#Export and File Management|Export and File Management]] [[#Engineering Context|Engineering Context]] [[#Prepare the Assembly for Drawing Start SolidWorks.|Prepare the Assembly for Drawing Start…]] [[#Create a New Drawing|Create a New Drawing]] [[#Add Bill of Materials|Add Bill of Materials]] [[#Modify the Text Size of Dwg No. Roller Assembly|Modify the Text Size of Dwg No. Roller…]] [[#Export as a PDF file|Export as a PDF file]]
 
 ## Introduction
 

@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 19})
 ```
 
-## Contents
-[[#8.1–8.2 Background and types of mathematical programming problems|8.1–8.2 Background and types of mathem…]] · [[#8.3 Nonlinear programming|8.3]] · [[#8.4 Genetic algorithm|8.4]] · [[#8.5–8.6 Design examples and linking analysis with design|8.5–8.6 Design examples and linking an…]] · [[#8.7 Structural optimisation|8.7]] · [[#8.8 Design examples|8.8]]
+> [!toc]- Contents · 6 sections
+> [[#8.1–8.2 Background and types of mathematical programming problems|8.1–8.2 Background and types of mathem…]] [[#8.3 Nonlinear programming|8.3]] [[#8.4 Genetic algorithm|8.4]] [[#8.5–8.6 Design examples and linking analysis with design|8.5–8.6 Design examples and linking an…]] [[#8.7 Structural optimisation|8.7]] [[#8.8 Design examples|8.8]]
 
 ## 8.1–8.2 Background and types of mathematical programming problems
 

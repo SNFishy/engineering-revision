@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 38})
 ```
 
-## Contents
-[[#2.1 Degrees of freedom of a rigid body|2.1]] · [[#2.2 Degrees of freedom of a robot|2.2]] · [[#2.3 Configuration space: topology and representation|2.3]] · [[#2.4 Configuration and velocity constraints|2.4]] · [[#2.5 Task space and workspace|2.5]]
+> [!toc]- Contents · 5 sections
+> [[#2.1 Degrees of freedom of a rigid body|2.1]] [[#2.2 Degrees of freedom of a robot|2.2]] [[#2.3 Configuration space: topology and representation|2.3]] [[#2.4 Configuration and velocity constraints|2.4]] [[#2.5 Task space and workspace|2.5]]
 
 ## 2.1 Degrees of freedom of a rigid body
 

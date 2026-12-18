@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 88})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#10.1 Integral Properties of Shapes|10.1]] · [[#10.2 Moments of Inertia of Common Shapes|10.2]] · [[#10.3 Parallel Axis Theorem|10.3]] · [[#10.4 Composite Shapes|10.4]] · [[#10.5 Polar Moment of Inertia|10.5]] · [[#10.6 Radius of Gyration|10.6]] · [[#10.7 Products of Inertia|10.7]] · [[#10.8 Mass Moment of Inertia|10.8]] · [[#10.9 Exercises (Ch. 10)|10.9]]
+> [!toc]- Contents · 10 sections
+> [[#Introduction|Introduction]] [[#10.1 Integral Properties of Shapes|10.1]] [[#10.2 Moments of Inertia of Common Shapes|10.2]] [[#10.3 Parallel Axis Theorem|10.3]] [[#10.4 Composite Shapes|10.4]] [[#10.5 Polar Moment of Inertia|10.5]] [[#10.6 Radius of Gyration|10.6]] [[#10.7 Products of Inertia|10.7]] [[#10.8 Mass Moment of Inertia|10.8]] [[#10.9 Exercises (Ch. 10)|10.9]]
 
 ## Introduction
 

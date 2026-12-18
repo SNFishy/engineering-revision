@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 16})
 ```
 
-## Contents
-[[#5.1 Force method|5.1]] · [[#5.2 Slope-deflection method|5.2]]
+> [!toc]- Contents · 2 sections
+> [[#5.1 Force method|5.1]] [[#5.2 Slope-deflection method|5.2]]
 
 ## 5.1 Force method
 

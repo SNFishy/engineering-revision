@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 159})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#6.1 Example: boiler water level control system|6.1]] · [[#6.2 Example: wastewater disinfection|6.2]] · [[#6.3 Example: chemical reactor temperature control|6.3]] · [[#6.4 Other types of instruments|6.4]] · [[#6.5 Summary|6.5]] · [[#6.6 Review of fundamental principles|6.6]]
+> [!toc]- Contents · 7 sections
+> [[#Introduction|Introduction]] [[#6.1 Example: boiler water level control system|6.1]] [[#6.2 Example: wastewater disinfection|6.2]] [[#6.3 Example: chemical reactor temperature control|6.3]] [[#6.4 Other types of instruments|6.4]] [[#6.5 Summary|6.5]] [[#6.6 Review of fundamental principles|6.6]]
 
 ## Introduction
 

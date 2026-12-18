@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 61})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#The Basics of 3D-Print Preparation using PrusaSlicer|The Basics of 3D-Print Preparation usi…]] · [[#Chapter Learning Objectives|Chapter Learning Objectives]] · [[#Installing PrusaSlicer|Installing PrusaSlicer]] · [[#Using PrusaSlicer|Using PrusaSlicer]] · [[#User Interface Overview|User Interface Overview]] · [[#Preparing a Print|Preparing a Print]] · [[#Exporting a Print|Exporting a Print]] · [[#Saving a Print Project|Saving a Print Project]]
+> [!toc]- Contents · 9 sections
+> [[#Introduction|Introduction]] [[#The Basics of 3D-Print Preparation using PrusaSlicer|The Basics of 3D-Print Preparation usi…]] [[#Chapter Learning Objectives|Chapter Learning Objectives]] [[#Installing PrusaSlicer|Installing PrusaSlicer]] [[#Using PrusaSlicer|Using PrusaSlicer]] [[#User Interface Overview|User Interface Overview]] [[#Preparing a Print|Preparing a Print]] [[#Exporting a Print|Exporting a Print]] [[#Saving a Print Project|Saving a Print Project]]
 
 ## Introduction
 

@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 51})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Support Mount: Introduction to Sketching and Basic Features in SolidWorks|Support Mount: Introduction to Sketchi…]] · [[#Create a New Part|Create a New Part]] · [[#Set Overall Drafting Standard, Units System, and|Set Overall Drafting Standard, Units S…]] · [[#Precision|Precision]]
+> [!toc]- Contents · 5 sections
+> [[#Introduction|Introduction]] [[#Support Mount: Introduction to Sketching and Basic Features in SolidWorks|Support Mount: Introduction to Sketchi…]] [[#Create a New Part|Create a New Part]] [[#Set Overall Drafting Standard, Units System, and|Set Overall Drafting Standard, Units S…]] [[#Precision|Precision]]
 
 ## Introduction
 

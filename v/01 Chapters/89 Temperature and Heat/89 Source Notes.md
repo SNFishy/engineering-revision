@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 89})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#1.1 Temperature and Thermal Equilibrium|1.1]] · [[#1.2 Thermometers and Temperature Scales|1.2]] · [[#1.3 Thermal Expansion|1.3]] · [[#1.4 Heat Transfer, Specific Heat, and Calorimetry|1.4]] · [[#1.5 Phase Changes|1.5]] · [[#1.6 Mechanisms of Heat Transfer|1.6]] · [[#Chapter Review|Chapter Review]]
+> [!toc]- Contents · 8 sections
+> [[#Introduction|Introduction]] [[#1.1 Temperature and Thermal Equilibrium|1.1]] [[#1.2 Thermometers and Temperature Scales|1.2]] [[#1.3 Thermal Expansion|1.3]] [[#1.4 Heat Transfer, Specific Heat, and Calorimetry|1.4]] [[#1.5 Phase Changes|1.5]] [[#1.6 Mechanisms of Heat Transfer|1.6]] [[#Chapter Review|Chapter Review]]
 
 ## Introduction
 

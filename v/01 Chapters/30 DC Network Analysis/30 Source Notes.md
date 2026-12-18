@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 30})
 ```
 
-## Contents
-[[#10.1 What is network analysis?|10.1]] · [[#10.2 Branch current method|10.2]] · [[#10.3 Mesh current method|10.3]] · [[#10.4 Node voltage method|10.4]] · [[#10.5 Introduction to network theorems|10.5]] · [[#10.6 Millman’s Theorem|10.6]] · [[#10.7 Superposition Theorem|10.7]] · [[#10.8 Thevenin’s Theorem|10.8]] · [[#10.9 Norton’s Theorem|10.9]] · [[#10.10 Thevenin-Norton equivalencies|10.10]] · [[#10.11 Millman’s Theorem revisited|10.11]] · [[#10.12 Maximum Power Transfer Theorem|10.12]] · [[#10.13 ∆-Y and Y-∆conversions|10.13]] · [[#10.14 Contributors|10.14]] · [[#Bibliography|Bibliography]]
+> [!toc]- Contents · 15 sections
+> [[#10.1 What is network analysis?|10.1]] [[#10.2 Branch current method|10.2]] [[#10.3 Mesh current method|10.3]] [[#10.4 Node voltage method|10.4]] [[#10.5 Introduction to network theorems|10.5]] [[#10.6 Millman’s Theorem|10.6]] [[#10.7 Superposition Theorem|10.7]] [[#10.8 Thevenin’s Theorem|10.8]] [[#10.9 Norton’s Theorem|10.9]] [[#10.10 Thevenin-Norton equivalencies|10.10]] [[#10.11 Millman’s Theorem revisited|10.11]] [[#10.12 Maximum Power Transfer Theorem|10.12]] [[#10.13 ∆-Y and Y-∆conversions|10.13]] [[#10.14 Contributors|10.14]] [[#Bibliography|Bibliography]]
 
 ## 10.1 What is network analysis?
 

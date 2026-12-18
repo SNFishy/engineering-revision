@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 111})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Introduction|Introduction]] · [[#Aircraft Batteries|Aircraft Batteries]] · [[#Aircraft Electrical Systems|Aircraft Electrical Systems]] · [[#Wiring Installation|Wiring Installation]] · [[#Electrical System Components|Electrical System Components]] · [[#Aircraft Lighting Systems|Aircraft Lighting Systems]]
+> [!toc]- Contents · 7 sections
+> [[#Introduction|Introduction]] [[#Introduction|Introduction]] [[#Aircraft Batteries|Aircraft Batteries]] [[#Aircraft Electrical Systems|Aircraft Electrical Systems]] [[#Wiring Installation|Wiring Installation]] [[#Electrical System Components|Electrical System Components]] [[#Aircraft Lighting Systems|Aircraft Lighting Systems]]
 
 ## Introduction
 

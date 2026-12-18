@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 158})
 ```
 
-## Contents
-[[#16.1 A binary adder|16.1]] · [[#16.2 Look-up tables|16.2]] · [[#16.3 Finite-state machines|16.3]] · [[#16.4 Microprocessors|16.4]] · [[#16.5 Microprocessor programming|16.5]]
+> [!toc]- Contents · 5 sections
+> [[#16.1 A binary adder|16.1]] [[#16.2 Look-up tables|16.2]] [[#16.3 Finite-state machines|16.3]] [[#16.4 Microprocessors|16.4]] [[#16.5 Microprocessor programming|16.5]]
 
 ## 16.1 A binary adder
 

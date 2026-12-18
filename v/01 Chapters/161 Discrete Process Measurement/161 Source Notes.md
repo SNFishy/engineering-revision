@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 161})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#9.1 “Normal” status of a switch|9.1]] · [[#9.2 Hand switches|9.2]] · [[#9.3 Limit switches|9.3]] · [[#9.4 Proximity switches|9.4]] · [[#9.5 Pressure switches|9.5]] · [[#9.6 Level switches|9.6]] · [[#9.7 Temperature switches|9.7]] · [[#9.8 Flow switches|9.8]] · [[#9.9 Review of fundamental principles|9.9]]
+> [!toc]- Contents · 10 sections
+> [[#Introduction|Introduction]] [[#9.1 “Normal” status of a switch|9.1]] [[#9.2 Hand switches|9.2]] [[#9.3 Limit switches|9.3]] [[#9.4 Proximity switches|9.4]] [[#9.5 Pressure switches|9.5]] [[#9.6 Level switches|9.6]] [[#9.7 Temperature switches|9.7]] [[#9.8 Flow switches|9.8]] [[#9.9 Review of fundamental principles|9.9]]
 
 ## Introduction
 

@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 14})
 ```
 
-## Contents
-[[#3.1 Material behaviour|3.1]] · [[#3.2 Stress and strain computations|3.2]] · [[#3.3 Theories of failure|3.3]] · [[#3.4 Commonly used structural materials|3.4]] · [[#3.5 Modelling the structure and the loads|3.5]] · [[#3.6 Design specifications|3.6]] · [[#3.7 Simple design examples|3.7]]
+> [!toc]- Contents · 7 sections
+> [[#3.1 Material behaviour|3.1]] [[#3.2 Stress and strain computations|3.2]] [[#3.3 Theories of failure|3.3]] [[#3.4 Commonly used structural materials|3.4]] [[#3.5 Modelling the structure and the loads|3.5]] [[#3.6 Design specifications|3.6]] [[#3.7 Simple design examples|3.7]]
 
 ## 3.1 Material behaviour
 

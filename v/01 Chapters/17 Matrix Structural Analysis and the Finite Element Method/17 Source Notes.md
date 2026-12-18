@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 17})
 ```
 
-## Contents
-[[#6.1 Fundamentals of matrix algebra|6.1]] · [[#6.2 Direct stiffness method|6.2]] · [[#6.3 Theorem of minimum potential energy|6.3]] · [[#6.4 Finite element method|6.4]] · [[#6.5 Advanced topics|6.5]]
+> [!toc]- Contents · 5 sections
+> [[#6.1 Fundamentals of matrix algebra|6.1]] [[#6.2 Direct stiffness method|6.2]] [[#6.3 Theorem of minimum potential energy|6.3]] [[#6.4 Finite element method|6.4]] [[#6.5 Advanced topics|6.5]]
 
 ## 6.1 Fundamentals of matrix algebra
 

@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 119})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Introduction|Introduction]] · [[#Fire Detection/Overheat Systems|Fire Detection/Overheat Systems]] · [[#Smoke, Flame, & Carbon Monoxide Detection Systems|Smoke, Flame, & Carbon Monoxide Detect…]] · [[#Extinguishing Agents & Portable Fire Extinguishers|Extinguishing Agents & Portable Fire E…]] · [[#Installed Fire Extinguishing Systems|Installed Fire Extinguishing Systems]] · [[#Cargo Fire Detection|Cargo Fire Detection]] · [[#Lavatory Smoke Detectors|Lavatory Smoke Detectors]] · [[#Fire Detection System Maintenance|Fire Detection System Maintenance]] · [[#Fire Detection System Troubleshooting|Fire Detection System Troubleshooting]] · [[#Fire Extinguisher System Maintenance|Fire Extinguisher System Maintenance]] · [[#Fire Prevention|Fire Prevention]]
+> [!toc]- Contents · 12 sections
+> [[#Introduction|Introduction]] [[#Introduction|Introduction]] [[#Fire Detection/Overheat Systems|Fire Detection/Overheat Systems]] [[#Smoke, Flame, & Carbon Monoxide Detection Systems|Smoke, Flame, & Carbon Monoxide Detect…]] [[#Extinguishing Agents & Portable Fire Extinguishers|Extinguishing Agents & Portable Fire E…]] [[#Installed Fire Extinguishing Systems|Installed Fire Extinguishing Systems]] [[#Cargo Fire Detection|Cargo Fire Detection]] [[#Lavatory Smoke Detectors|Lavatory Smoke Detectors]] [[#Fire Detection System Maintenance|Fire Detection System Maintenance]] [[#Fire Detection System Troubleshooting|Fire Detection System Troubleshooting]] [[#Fire Extinguisher System Maintenance|Fire Extinguisher System Maintenance]] [[#Fire Prevention|Fire Prevention]]
 
 ## Introduction
 

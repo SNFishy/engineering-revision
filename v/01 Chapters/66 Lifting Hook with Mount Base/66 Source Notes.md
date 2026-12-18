@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 66})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Lifting Hook with Mounting Base|Lifting Hook with Mounting Base]] · [[#Create a New Part: Hook|Create a New Part: Hook]] · [[#Set Overall Drafting Standard, Units System, and|Set Overall Drafting Standard, Units S…]] · [[#Precision|Precision]] · [[#Create the Part|Create the Part]] · [[#Chapter Summary|Chapter Summary]]
+> [!toc]- Contents · 7 sections
+> [[#Introduction|Introduction]] [[#Lifting Hook with Mounting Base|Lifting Hook with Mounting Base]] [[#Create a New Part: Hook|Create a New Part: Hook]] [[#Set Overall Drafting Standard, Units System, and|Set Overall Drafting Standard, Units S…]] [[#Precision|Precision]] [[#Create the Part|Create the Part]] [[#Chapter Summary|Chapter Summary]]
 
 ## Introduction
 

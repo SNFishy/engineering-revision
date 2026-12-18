@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 196})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Chapter Objectives|Chapter Objectives]] · [[#13.3 Facts About the F Distribution|13.3]] · [[#13.4 Test of Two Variances|13.4]] · [[#13.5 Lab: One-Way ANOVA|13.5]] · [[#Key Terms|Key Terms]] · [[#Practice|Practice]] · [[#References|References]]
+> [!toc]- Contents · 8 sections
+> [[#Introduction|Introduction]] [[#Chapter Objectives|Chapter Objectives]] [[#13.3 Facts About the F Distribution|13.3]] [[#13.4 Test of Two Variances|13.4]] [[#13.5 Lab: One-Way ANOVA|13.5]] [[#Key Terms|Key Terms]] [[#Practice|Practice]] [[#References|References]]
 
 ## Introduction
 

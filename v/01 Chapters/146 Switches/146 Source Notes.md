@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 146})
 ```
 
-## Contents
-[[#4.1 Switch types|4.1]] · [[#4.2 Switch contact design|4.2]] · [[#4.3 Contact ”normal” state and make/break sequence|4.3]] · [[#4.4 Contact ”bounce”|4.4]]
+> [!toc]- Contents · 4 sections
+> [[#4.1 Switch types|4.1]] [[#4.2 Switch contact design|4.2]] [[#4.3 Contact ”normal” state and make/break sequence|4.3]] [[#4.4 Contact ”bounce”|4.4]]
 
 ## 4.1 Switch types
 

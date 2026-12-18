@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 171})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#27.1 Sliding-stem valves|27.1]] · [[#27.2 Rotary-stem valves|27.2]] · [[#27.3 Dampers and louvres|27.3]] · [[#27.4 Valve packing|27.4]] · [[#27.5 Valve seat leakage|27.5]] · [[#27.6 Control valve actuators|27.6]] · [[#27.7 Valve failure mode|27.7]] · [[#27.8 Actuator bench-set|27.8]] · [[#27.9 Pneumatic actuator response|27.9]] · [[#27.10 Valve positioners|27.10]] · [[#27.11 Split-ranging|27.11]] · [[#27.12 Control valve sizing|27.12]] · [[#27.13 Control valve characterization|27.13]] · [[#27.14 Control valve problems|27.14]] · [[#27.15 Review of fundamental principles|27.15]]
+> [!toc]- Contents · 16 sections
+> [[#Introduction|Introduction]] [[#27.1 Sliding-stem valves|27.1]] [[#27.2 Rotary-stem valves|27.2]] [[#27.3 Dampers and louvres|27.3]] [[#27.4 Valve packing|27.4]] [[#27.5 Valve seat leakage|27.5]] [[#27.6 Control valve actuators|27.6]] [[#27.7 Valve failure mode|27.7]] [[#27.8 Actuator bench-set|27.8]] [[#27.9 Pneumatic actuator response|27.9]] [[#27.10 Valve positioners|27.10]] [[#27.11 Split-ranging|27.11]] [[#27.12 Control valve sizing|27.12]] [[#27.13 Control valve characterization|27.13]] [[#27.14 Control valve problems|27.14]] [[#27.15 Review of fundamental principles|27.15]]
 
 ## Introduction
 

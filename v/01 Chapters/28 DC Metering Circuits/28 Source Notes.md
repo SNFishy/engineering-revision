@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 28})
 ```
 
-## Contents
-[[#8.1 What is a meter?|8.1]] · [[#8.2 Voltmeter design|8.2]] · [[#8.3 Voltmeter impact on measured circuit|8.3]] · [[#8.4 Ammeter design|8.4]] · [[#8.5 Ammeter impact on measured circuit|8.5]] · [[#8.6 Ohmmeter design|8.6]] · [[#8.7 High voltage ohmmeters|8.7]] · [[#8.8 Multimeters|8.8]] · [[#8.9 Kelvin (4-wire) resistance measurement|8.9]] · [[#8.10 Bridge circuits|8.10]] · [[#8.11 Wattmeter design|8.11]] · [[#8.12 Creating custom calibration resistances|8.12]] · [[#8.13 Contributors|8.13]]
+> [!toc]- Contents · 13 sections
+> [[#8.1 What is a meter?|8.1]] [[#8.2 Voltmeter design|8.2]] [[#8.3 Voltmeter impact on measured circuit|8.3]] [[#8.4 Ammeter design|8.4]] [[#8.5 Ammeter impact on measured circuit|8.5]] [[#8.6 Ohmmeter design|8.6]] [[#8.7 High voltage ohmmeters|8.7]] [[#8.8 Multimeters|8.8]] [[#8.9 Kelvin (4-wire) resistance measurement|8.9]] [[#8.10 Bridge circuits|8.10]] [[#8.11 Wattmeter design|8.11]] [[#8.12 Creating custom calibration resistances|8.12]] [[#8.13 Contributors|8.13]]
 
 ## 8.1 What is a meter?
 

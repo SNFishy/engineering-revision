@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 99})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#A Little Background|A Little Background]] · [[#6.1 Fuel Usage and Weight|6.1]] · [[#6.2 Range and Endurance: Jet|6.2]] · [[#6.3 Approximate Solutions for Range and Endurance for a Jet|6.3]] · [[#6.4 Range and Endurance: Prop|6.4]] · [[#6.5 Approximate Solutions for Range and Endurance for a Prop Aircraft|6.5]] · [[#6.6 Wind Effects|6.6]] · [[#6.7 Let the Buyer Beware|6.7]] · [[#Homework 6|Homework 6]] · [[#References|References]]
+> [!toc]- Contents · 11 sections
+> [[#Introduction|Introduction]] [[#A Little Background|A Little Background]] [[#6.1 Fuel Usage and Weight|6.1]] [[#6.2 Range and Endurance: Jet|6.2]] [[#6.3 Approximate Solutions for Range and Endurance for a Jet|6.3]] [[#6.4 Range and Endurance: Prop|6.4]] [[#6.5 Approximate Solutions for Range and Endurance for a Prop Aircraft|6.5]] [[#6.6 Wind Effects|6.6]] [[#6.7 Let the Buyer Beware|6.7]] [[#Homework 6|Homework 6]] [[#References|References]]
 
 ## Introduction
 

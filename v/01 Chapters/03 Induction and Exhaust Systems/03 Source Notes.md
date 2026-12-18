@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 3})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Reciprocating Engine Induction Systems|Reciprocating Engine Induction Systems]] · [[#Turbine Engine Inlet Systems|Turbine Engine Inlet Systems]] · [[#Reciprocating Engine Exhaust Systems|Reciprocating Engine Exhaust Systems]] · [[#Exhaust Systems with Turbocharger|Exhaust Systems with Turbocharger]] · [[#Thrust Reversers|Thrust Reversers]] · [[#Afterburning/Thrust Augmentation|Afterburning/Thrust Augmentation]] · [[#Thrust Vectoring|Thrust Vectoring]] · [[#Engine Noise Suppression|Engine Noise Suppression]] · [[#Turbine Engine Emissions|Turbine Engine Emissions]]
+> [!toc]- Contents · 10 sections
+> [[#Introduction|Introduction]] [[#Reciprocating Engine Induction Systems|Reciprocating Engine Induction Systems]] [[#Turbine Engine Inlet Systems|Turbine Engine Inlet Systems]] [[#Reciprocating Engine Exhaust Systems|Reciprocating Engine Exhaust Systems]] [[#Exhaust Systems with Turbocharger|Exhaust Systems with Turbocharger]] [[#Thrust Reversers|Thrust Reversers]] [[#Afterburning/Thrust Augmentation|Afterburning/Thrust Augmentation]] [[#Thrust Vectoring|Thrust Vectoring]] [[#Engine Noise Suppression|Engine Noise Suppression]] [[#Turbine Engine Emissions|Turbine Engine Emissions]]
 
 ## Introduction
 

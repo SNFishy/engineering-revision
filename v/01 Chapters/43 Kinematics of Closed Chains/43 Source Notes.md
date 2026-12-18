@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 43})
 ```
 
-## Contents
-[[#7.1 Inverse and forward kinematics of closed chains|7.1]] · [[#7.2 Differential kinematics|7.2]] · [[#7.3 Singularities|7.3]]
+> [!toc]- Contents · 3 sections
+> [[#7.1 Inverse and forward kinematics of closed chains|7.1]] [[#7.2 Differential kinematics|7.2]] [[#7.3 Singularities|7.3]]
 
 ## 7.1 Inverse and forward kinematics of closed chains
 

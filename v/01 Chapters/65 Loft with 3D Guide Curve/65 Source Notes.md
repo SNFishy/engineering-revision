@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 65})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Lofted Solid with 3D Guide Curve|Lofted Solid with 3D Guide Curve]] · [[#Create a New Part: Loft Example|Create a New Part: Loft Example]] · [[#Set Overall Drafting Standard, Units System, and|Set Overall Drafting Standard, Units S…]] · [[#Precision|Precision]] · [[#Create the Part|Create the Part]] · [[#Conclusion|Conclusion]]
+> [!toc]- Contents · 7 sections
+> [[#Introduction|Introduction]] [[#Lofted Solid with 3D Guide Curve|Lofted Solid with 3D Guide Curve]] [[#Create a New Part: Loft Example|Create a New Part: Loft Example]] [[#Set Overall Drafting Standard, Units System, and|Set Overall Drafting Standard, Units S…]] [[#Precision|Precision]] [[#Create the Part|Create the Part]] [[#Conclusion|Conclusion]]
 
 ## Introduction
 

@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 54})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Create a New Part: Revolve Example|Create a New Part: Revolve Example]] · [[#Set Overall Drafting Standard, Units System, and|Set Overall Drafting Standard, Units S…]] · [[#Precision|Precision]] · [[#Create the Part|Create the Part]]
+> [!toc]- Contents · 5 sections
+> [[#Introduction|Introduction]] [[#Create a New Part: Revolve Example|Create a New Part: Revolve Example]] [[#Set Overall Drafting Standard, Units System, and|Set Overall Drafting Standard, Units S…]] [[#Precision|Precision]] [[#Create the Part|Create the Part]]
 
 ## Introduction
 

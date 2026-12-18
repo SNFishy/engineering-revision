@@ -12,3 +12,35 @@
     icon: function (id, size) { size = size || 22; return '<svg width="' + size + '" height="' + size + '" aria-hidden="true"><use href="#' + id + '"/></svg>'; }
   };
 })();
+// chapter-tab and branch glyphs (drawn for EngRev): Learn / Practise / Test, each sub-page, and Airframe
+(function () {
+  var A = ' fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"', F = ' fill="currentColor" opacity=".22"';
+  var S = {
+    "t-learn": '<path' + F + ' d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5z"/><path' + A + ' d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5M12 6.5c2-1.5 5-1.9 8-1.5v13c-3-.4-6 0-8 1.5M12 6.5v13"/>',
+    "t-prac": '<circle cx="12" cy="12" r="8"' + F + '/><circle cx="12" cy="12" r="8"' + A + '/><circle cx="12" cy="12" r="4.2"' + A + '/><path' + A + ' d="M12 12l6.5-6.5M16 5.5h2.5V8"/>',
+    "t-test": '<rect x="5" y="4.5" width="14" height="16" rx="2.5"' + F + '/><rect x="5" y="4.5" width="14" height="16" rx="2.5"' + A + '/><path' + A + ' d="M9 3.5h6v2.5H9zM8.5 13l2.2 2.2 4.8-4.8"/>',
+    "t-simple": '<path' + F + ' d="M6 3.5h8l4 4v13H6z"/><path' + A + ' d="M6 3.5h8l4 4v13H6zM14 3.5v4h4M9 11.5h6M9 14.5h6M9 17.5h3.5"/>',
+    "t-text": '<path' + F + ' d="M5 4.5h11a2 2 0 0 1 2 2V20H7a2 2 0 0 1-2-2z"/><path' + A + ' d="M5 18V4.5h11a2 2 0 0 1 2 2V20H7a2 2 0 0 1-2-2 2 2 0 0 1 2-2h11M9.5 4.5v6l2-1.5 2 1.5v-6"/>',
+    "t-defs": '<rect x="3.5" y="4.5" width="17" height="15" rx="3"' + F + '/><rect x="3.5" y="4.5" width="17" height="15" rx="3"' + A + '/><path' + A + ' d="M7 16l2.6-7 2.6 7M8 13.6h3.2M14.5 10.5h3M14.5 13.5h3"/>',
+    "t-eqn": '<rect x="3.5" y="4.5" width="17" height="15" rx="3"' + F + '/><rect x="3.5" y="4.5" width="17" height="15" rx="3"' + A + '/><path' + A + ' d="M10.5 8.5c-1.5-.4-2.4.3-2.6 1.8L7 16M6.5 12h3.5M12.5 10.5l4 4.5M16.5 10.5l-4 4.5"/>',
+    "t-deriv": '<path' + F + ' d="M4 18h5v-4.5h5V9h6v11H4z"/><path' + A + ' d="M4 18h5v-4.5h5V9h6M16.5 4.5H20V8M20 4.5l-4.5 4.5"/>',
+    "t-cards": '<rect x="7.5" y="3.5" width="12" height="15" rx="2.2"' + F + '/><rect x="7.5" y="3.5" width="12" height="15" rx="2.2"' + A + '/><path' + A + ' d="M7.5 6.5l-3 .8 3.3 12.4 8.5-2.3M11 9.5h5M11 12.5h3.5"/>',
+    "t-qs": '<path' + F + ' d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-6l-4.5 3.5V17H6a2 2 0 0 1-2-2z"/><path' + A + ' d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-6l-4.5 3.5V17H6a2 2 0 0 1-2-2zM10 8.6a2.1 2.1 0 1 1 2.6 2c-.4.2-.6.5-.6 1v.4M12 14.4v.1"/>',
+    "t-train": '<path' + F + ' d="M3 9.5h3v5H3zM18 9.5h3v5h-3z"/><path' + A + ' d="M6 7v10M18 7v10M3 9.5h3v5H3zM18 9.5h3v5h-3zM6 12h12"/>',
+    "t-paper": '<path' + F + ' d="M6 3.5h12v17H6z"/><path' + A + ' d="M6 3.5h12v17H6zM9 7.5h6M9 10.5h6M9 13.5h3M14.5 16.8l1.2 1.2 2.3-2.4"/>',
+    "t-mark": '<circle cx="12" cy="10" r="6"' + F + '/><circle cx="12" cy="10" r="6"' + A + '/><path' + A + ' d="M9.4 10l1.8 1.8 3.5-3.6M8.5 15l-1.5 5.5 5-2 5 2-1.5-5.5"/>',
+    "i-grid": '<path' + A + ' d="M4.5 4.5h6v6h-6zM13.5 4.5h6v6h-6zM4.5 13.5h6v6h-6zM13.5 13.5h6v6h-6z"/>',
+    "i-down": '<path' + A + ' d="M6 9.5l6 6 6-6"/>',
+    "e-wing": '<path' + F + ' d="M3 13.5l7-1.5 4-7h2l-1.5 6.5L20 10.5c1 0 1.5.6 1.3 1.3l-1.8.7-5 1-1.5 6.5h-2l-1.5-5.5-5.5 1z"/><path' + A + ' d="M3 13.5l7-1.5 4-7h2l-1.5 6.5L20 10.5c1 0 1.5.6 1.3 1.3l-1.8.7-5 1-1.5 6.5h-2l-1.5-5.5-5.5 1z"/>'
+  };
+  var h = '<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs>';
+  for (var k in S) h += '<symbol id="' + k + '" viewBox="0 0 24 24">' + S[k] + '</symbol>';
+  var put = function () { var d = document.createElement("div"); d.innerHTML = h + '</defs></svg>'; document.body.prepend(d.firstChild); };
+  if (document.body) put(); else document.addEventListener("DOMContentLoaded", put);
+  // each branch: its own glyph and colour
+  window.OCG.BR = { mech: ["e-gear", 0], civil: ["e-bridge", 2], elec: ["e-bolt", 2], robo: ["e-robot", 1], cad: ["e-tri", 3], statics: ["e-beam", 6], thermo: ["e-flame", 6],
+    aero: ["e-plane", 5], airframe: ["e-wing", 1], ac: ["e-wave", 4], semi: ["e-chip", 4], digital: ["e-logic", 0], inst: ["e-dial", 5], mfg: ["e-factory", 3], stats: ["e-chart", 1] };
+  window.OCG.br = function (k, size, cls) { var b = this.BR[k] || ["g-star", 0]; size = size || 18; return '<span class="oc-gi ' + (cls || "") + '" style="background:' + this.grad(b[1]) + '"><svg width="' + size + '" height="' + size + '" aria-hidden="true"><use href="#' + b[0] + '"/></svg></span>'; };
+  window.OCG.TAB = { learn: "t-learn", practise: "t-prac", test: "t-test", "Simple Notes": "t-simple", "Source Notes": "t-text", Definitions: "t-defs", Equations: "t-eqn", Derivations: "t-deriv",
+    Flashcards: "t-cards", "Practice Questions": "t-qs", Trainers: "t-train", "Exam Paper": "t-paper", "Mark Scheme": "t-mark" };
+})();

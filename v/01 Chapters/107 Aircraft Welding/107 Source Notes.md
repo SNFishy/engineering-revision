@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 107})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Introduction|Introduction]] · [[#Types of Welding|Types of Welding]] · [[#Gas Welding & Cutting Equipment|Gas Welding & Cutting Equipment]] · [[#Oxy-acetylene Cutting|Oxy-acetylene Cutting]] · [[#Gas Welding Procedures & Techniques|Gas Welding Procedures & Techniques]] · [[#Oxy-Acetylene Welding of Ferrous Metals|Oxy-Acetylene Welding of Ferrous Metals]] · [[#Oxy-Acetylene Welding of Nonferrous Metals|Oxy-Acetylene Welding of Nonferrous Me…]] · [[#Brazing & Soldering|Brazing & Soldering]] · [[#Gas Tungsten Arc Welding (TIG Welding)|Gas Tungsten Arc Welding (TIG Welding)]] · [[#Arc Welding Procedures, Techniques, & Welding Safety Equipment|Arc Welding Procedures, Techniques, & …]] · [[#Expansion & Contraction of Metals|Expansion & Contraction of Metals]] · [[#Welded Joints Using Oxy-Acetylene Torch|Welded Joints Using Oxy-Acetylene Torch]] · [[#Repair of Steel Tubing Aircraft Structure by Welding|Repair of Steel Tubing Aircraft Struct…]]
+> [!toc]- Contents · 14 sections
+> [[#Introduction|Introduction]] [[#Introduction|Introduction]] [[#Types of Welding|Types of Welding]] [[#Gas Welding & Cutting Equipment|Gas Welding & Cutting Equipment]] [[#Oxy-acetylene Cutting|Oxy-acetylene Cutting]] [[#Gas Welding Procedures & Techniques|Gas Welding Procedures & Techniques]] [[#Oxy-Acetylene Welding of Ferrous Metals|Oxy-Acetylene Welding of Ferrous Metals]] [[#Oxy-Acetylene Welding of Nonferrous Metals|Oxy-Acetylene Welding of Nonferrous Me…]] [[#Brazing & Soldering|Brazing & Soldering]] [[#Gas Tungsten Arc Welding (TIG Welding)|Gas Tungsten Arc Welding (TIG Welding)]] [[#Arc Welding Procedures, Techniques, & Welding Safety Equipment|Arc Welding Procedures, Techniques, & …]] [[#Expansion & Contraction of Metals|Expansion & Contraction of Metals]] [[#Welded Joints Using Oxy-Acetylene Torch|Welded Joints Using Oxy-Acetylene Torch]] [[#Repair of Steel Tubing Aircraft Structure by Welding|Repair of Steel Tubing Aircraft Struct…]]
 
 ## Introduction
 

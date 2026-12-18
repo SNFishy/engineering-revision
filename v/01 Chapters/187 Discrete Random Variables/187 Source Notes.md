@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 187})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Chapter Objectives|Chapter Objectives]] · [[#4.1 Probability Distribution Function (PDF) for a Discrete Random Variable|4.1]] · [[#4.2 Mean or Expected Value and Standard Deviation|4.2]] · [[#4.3 Binomial Distribution|4.3]] · [[#4.4 Geometric Distribution|4.4]] · [[#4.5 Hypergeometric Distribution|4.5]] · [[#4.6 Poisson Distribution|4.6]] · [[#4.7 Discrete Distribution (Playing Card Experiment)|4.7]] · [[#Discrete Distribution (Playing Card Experiment) Class Time:|Discrete Distribution (Playing Card Ex…]] · [[#4.8 Discrete Distribution (Dice Experiment Using Three Regular Dice)|4.8]] · [[#Discrete Distribution (Dice Experiment Using Three Regular Dice) Class Time:|Discrete Distribution (Dice Experiment…]] · [[#Key Terms|Key Terms]] · [[#References|References]]
+> [!toc]- Contents · 14 sections
+> [[#Introduction|Introduction]] [[#Chapter Objectives|Chapter Objectives]] [[#4.1 Probability Distribution Function (PDF) for a Discrete Random Variable|4.1]] [[#4.2 Mean or Expected Value and Standard Deviation|4.2]] [[#4.3 Binomial Distribution|4.3]] [[#4.4 Geometric Distribution|4.4]] [[#4.5 Hypergeometric Distribution|4.5]] [[#4.6 Poisson Distribution|4.6]] [[#4.7 Discrete Distribution (Playing Card Experiment)|4.7]] [[#Discrete Distribution (Playing Card Experiment) Class Time:|Discrete Distribution (Playing Card Ex…]] [[#4.8 Discrete Distribution (Dice Experiment Using Three Regular Dice)|4.8]] [[#Discrete Distribution (Dice Experiment Using Three Regular Dice) Class Time:|Discrete Distribution (Dice Experiment…]] [[#Key Terms|Key Terms]] [[#References|References]]
 
 ## Introduction
 

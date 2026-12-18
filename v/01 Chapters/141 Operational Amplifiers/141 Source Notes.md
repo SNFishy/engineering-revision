@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 141})
 ```
 
-## Contents
-[[#8.1 Introduction|8.1]] · [[#8.2 Single-ended and differential amplifiers|8.2]] · [[#8.3 The ”operational” amplifier|8.3]] · [[#8.4 Negative feedback|8.4]] · [[#8.5 Divided feedback|8.5]] · [[#8.6 An analogy for divided feedback|8.6]] · [[#8.7 Voltage-to-current signal conversion|8.7]] · [[#8.8 Averager and summer circuits|8.8]] · [[#8.9 Building a differential amplifier|8.9]] · [[#8.10 The instrumentation amplifier|8.10]] · [[#8.11 Differentiator and integrator circuits|8.11]] · [[#8.12 Positive feedback|8.12]] · [[#8.13 Practical considerations|8.13]] · [[#8.14 Operational amplifier models|8.14]] · [[#8.15 Data|8.15]]
+> [!toc]- Contents · 15 sections
+> [[#8.1 Introduction|8.1]] [[#8.2 Single-ended and differential amplifiers|8.2]] [[#8.3 The ”operational” amplifier|8.3]] [[#8.4 Negative feedback|8.4]] [[#8.5 Divided feedback|8.5]] [[#8.6 An analogy for divided feedback|8.6]] [[#8.7 Voltage-to-current signal conversion|8.7]] [[#8.8 Averager and summer circuits|8.8]] [[#8.9 Building a differential amplifier|8.9]] [[#8.10 The instrumentation amplifier|8.10]] [[#8.11 Differentiator and integrator circuits|8.11]] [[#8.12 Positive feedback|8.12]] [[#8.13 Practical considerations|8.13]] [[#8.14 Operational amplifier models|8.14]] [[#8.15 Data|8.15]]
 
 ## 8.1 Introduction
 

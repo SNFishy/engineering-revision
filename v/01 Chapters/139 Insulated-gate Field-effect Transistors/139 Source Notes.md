@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 139})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#6.1 Introduction|6.1]] · [[#6.2 Depletion-type IGFETs|6.2]] · [[#6.3 Enhancement-type IGFETs – PENDING|6.3]] · [[#6.4 Active-mode operation – PENDING|6.4]] · [[#6.5 The common-source amplifier – PENDING|6.5]] · [[#6.6 The common-drain amplifier – PENDING|6.6]] · [[#6.7 The common-gate amplifier – PENDING|6.7]] · [[#6.8 Biasing techniques – PENDING|6.8]] · [[#6.9 Transistor ratings and packages – PENDING|6.9]] · [[#6.10 IGFET quirks – PENDING|6.10]] · [[#6.11 MESFETs – PENDING|6.11]] · [[#6.12 IGBTs|6.12]]
+> [!toc]- Contents · 13 sections
+> [[#Introduction|Introduction]] [[#6.1 Introduction|6.1]] [[#6.2 Depletion-type IGFETs|6.2]] [[#6.3 Enhancement-type IGFETs – PENDING|6.3]] [[#6.4 Active-mode operation – PENDING|6.4]] [[#6.5 The common-source amplifier – PENDING|6.5]] [[#6.6 The common-drain amplifier – PENDING|6.6]] [[#6.7 The common-gate amplifier – PENDING|6.7]] [[#6.8 Biasing techniques – PENDING|6.8]] [[#6.9 Transistor ratings and packages – PENDING|6.9]] [[#6.10 IGFET quirks – PENDING|6.10]] [[#6.11 MESFETs – PENDING|6.11]] [[#6.12 IGBTs|6.12]]
 
 ## Introduction
 

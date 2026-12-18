@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 192})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Chapter Objectives|Chapter Objectives]] · [[#9.1 Null and Alternative Hypotheses|9.1]] · [[#9.2 Outcomes and the Type I and Type II Errors|9.2]] · [[#9.3 Probability Distribution Needed for Hypothesis Testing|9.3]] · [[#9.4 Rare Events, the Sample, Decision and Conclusion|9.4]] · [[#9.5 Additional Information and Full Hypothesis Test Examples|9.5]] · [[#9.6 Hypothesis Testing of a Single Mean and Single Proportion|9.6]] · [[#Hypothesis Testing of a Single Mean and Single Proportion Class Time:|Hypothesis Testing of a Single Mean an…]] · [[#Key Terms|Key Terms]] · [[#Practice|Practice]]
+> [!toc]- Contents · 11 sections
+> [[#Introduction|Introduction]] [[#Chapter Objectives|Chapter Objectives]] [[#9.1 Null and Alternative Hypotheses|9.1]] [[#9.2 Outcomes and the Type I and Type II Errors|9.2]] [[#9.3 Probability Distribution Needed for Hypothesis Testing|9.3]] [[#9.4 Rare Events, the Sample, Decision and Conclusion|9.4]] [[#9.5 Additional Information and Full Hypothesis Test Examples|9.5]] [[#9.6 Hypothesis Testing of a Single Mean and Single Proportion|9.6]] [[#Hypothesis Testing of a Single Mean and Single Proportion Class Time:|Hypothesis Testing of a Single Mean an…]] [[#Key Terms|Key Terms]] [[#Practice|Practice]]
 
 ## Introduction
 

@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 177})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Chapter Outline|Chapter Outline]] · [[#2.2 Vat-based Processes|2.2]] · [[#Summary|Summary]]
+> [!toc]- Contents · 4 sections
+> [[#Introduction|Introduction]] [[#Chapter Outline|Chapter Outline]] [[#2.2 Vat-based Processes|2.2]] [[#Summary|Summary]]
 
 ## Introduction
 

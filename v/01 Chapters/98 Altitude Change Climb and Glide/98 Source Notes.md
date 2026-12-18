@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 98})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Introduction|Introduction]] · [[#5.1 Gliding Flight|5.1]] · [[#5.1.1 Range in a Glide|5.1.1]] · [[#5.2 Time to Descend|5.2]] · [[#5.3 Climbing Flight|5.3]] · [[#5.3.1.1 Special Case: Constant Thrust|5.3.1.1]] · [[#5.4 Time to Climb|5.4]] · [[#5.5 Power Variation with Altitude|5.5]] · [[#5.6 Ceiling Altitudes|5.6]] · [[#Homework 5|Homework 5]] · [[#References|References]]
+> [!toc]- Contents · 12 sections
+> [[#Introduction|Introduction]] [[#Introduction|Introduction]] [[#5.1 Gliding Flight|5.1]] [[#5.1.1 Range in a Glide|5.1.1]] [[#5.2 Time to Descend|5.2]] [[#5.3 Climbing Flight|5.3]] [[#5.3.1.1 Special Case: Constant Thrust|5.3.1.1]] [[#5.4 Time to Climb|5.4]] [[#5.5 Power Variation with Altitude|5.5]] [[#5.6 Ceiling Altitudes|5.6]] [[#Homework 5|Homework 5]] [[#References|References]]
 
 ## Introduction
 

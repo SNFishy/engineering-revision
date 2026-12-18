@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 142})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#9.1 ElectroStatic Discharge|9.1]] · [[#9.2 Power Supply circuits|9.2]] · [[#9.3 Amplifier circuits – PENDING|9.3]] · [[#9.4 Oscillator circuits – INCOMPLETE|9.4]] · [[#9.5 Phase-locked loops – PENDING|9.5]] · [[#9.6 Radio circuits – INCOMPLETE|9.6]] · [[#9.7 Computational circuits|9.7]] · [[#9.8 Measurement circuits – INCOMPLETE|9.8]] · [[#9.9 Control circuits – PENDING|9.9]] · [[#Bibliography|Bibliography]]
+> [!toc]- Contents · 11 sections
+> [[#Introduction|Introduction]] [[#9.1 ElectroStatic Discharge|9.1]] [[#9.2 Power Supply circuits|9.2]] [[#9.3 Amplifier circuits – PENDING|9.3]] [[#9.4 Oscillator circuits – INCOMPLETE|9.4]] [[#9.5 Phase-locked loops – PENDING|9.5]] [[#9.6 Radio circuits – INCOMPLETE|9.6]] [[#9.7 Computational circuits|9.7]] [[#9.8 Measurement circuits – INCOMPLETE|9.8]] [[#9.9 Control circuits – PENDING|9.9]] [[#Bibliography|Bibliography]]
 
 ## Introduction
 

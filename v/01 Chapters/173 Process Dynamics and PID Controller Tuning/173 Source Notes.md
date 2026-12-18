@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 173})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#30.1 Process characteristics|30.1]] · [[#30.2 Before you tune . . .|30.2]] · [[#30.3 Quantitative PID tuning procedures|30.3]] · [[#30.4 Heuristic PID tuning procedures|30.4]] · [[#30.5 Tuning techniques compared|30.5]] · [[#30.6 Note to students|30.6]] · [[#30.7 Review of fundamental principles|30.7]]
+> [!toc]- Contents · 8 sections
+> [[#Introduction|Introduction]] [[#30.1 Process characteristics|30.1]] [[#30.2 Before you tune . . .|30.2]] [[#30.3 Quantitative PID tuning procedures|30.3]] [[#30.4 Heuristic PID tuning procedures|30.4]] [[#30.5 Tuning techniques compared|30.5]] [[#30.6 Note to students|30.6]] [[#30.7 Review of fundamental principles|30.7]]
 
 ## Introduction
 

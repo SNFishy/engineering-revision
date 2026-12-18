@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 82})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#4.1 Moment of Force|4.1]] · [[#4.2 Scalar Addition of Moments|4.2]] · [[#4.3 Varignon’s Theorem|4.3]] · [[#4.4 3D Moments|4.4]] · [[#4.5 Couples|4.5]] · [[#4.6 Equivalent Transformations|4.6]] · [[#4.7 Statically Equivalent Systems|4.7]] · [[#4.8 Exercises (Ch. 4)|4.8]]
+> [!toc]- Contents · 9 sections
+> [[#Introduction|Introduction]] [[#4.1 Moment of Force|4.1]] [[#4.2 Scalar Addition of Moments|4.2]] [[#4.3 Varignon’s Theorem|4.3]] [[#4.4 3D Moments|4.4]] [[#4.5 Couples|4.5]] [[#4.6 Equivalent Transformations|4.6]] [[#4.7 Statically Equivalent Systems|4.7]] [[#4.8 Exercises (Ch. 4)|4.8]]
 
 ## Introduction
 

@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 160})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#7.1 Process Flow Diagrams|7.1]] · [[#7.2 Process and Instrument Diagrams|7.2]] · [[#7.3 Loop diagrams|7.3]] · [[#7.4 Functional diagrams|7.4]] · [[#7.5 Instrument and process equipment symbols|7.5]] · [[#7.6 Instrument identification tags|7.6]]
+> [!toc]- Contents · 7 sections
+> [[#Introduction|Introduction]] [[#7.1 Process Flow Diagrams|7.1]] [[#7.2 Process and Instrument Diagrams|7.2]] [[#7.3 Loop diagrams|7.3]] [[#7.4 Functional diagrams|7.4]] [[#7.5 Instrument and process equipment symbols|7.5]] [[#7.6 Instrument identification tags|7.6]]
 
 ## Introduction
 

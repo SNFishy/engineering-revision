@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 157})
 ```
 
-## Contents
-[[#15.1 Why digital?|15.1]] · [[#15.2 Digital memory terms and concepts|15.2]] · [[#15.3 Modern nonmechanical memory|15.3]] · [[#15.4 Historical, nonmechanical memory technologies|15.4]] · [[#15.5 Read-only memory|15.5]] · [[#15.6 Memory with moving parts: ”Drives”|15.6]]
+> [!toc]- Contents · 6 sections
+> [[#15.1 Why digital?|15.1]] [[#15.2 Digital memory terms and concepts|15.2]] [[#15.3 Modern nonmechanical memory|15.3]] [[#15.4 Historical, nonmechanical memory technologies|15.4]] [[#15.5 Read-only memory|15.5]] [[#15.6 Memory with moving parts: ”Drives”|15.6]]
 
 ## 15.1 Why digital?
 

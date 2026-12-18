@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 72})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Designing Parts in Context: Top-Down Assembly Modeling in|Designing Parts in Context: Top-Down A…]] · [[#SolidWorks|SolidWorks]] · [[#Designing Parts in Context: Top-Down Assembly Modeling in SolidWorks|Designing Parts in Context: Top-Down A…]] · [[#Chapter Learning Objectives|Chapter Learning Objectives]] · [[#Bottom-Up vs. Top-Down Assembly Design Approaches|Bottom-Up vs. Top-Down Assembly Design…]] · [[#Designing a propeller protector as part of the drone assembly|Designing a propeller protector as par…]] · [[#Chapter Conclusion|Chapter Conclusion]]
+> [!toc]- Contents · 8 sections
+> [[#Introduction|Introduction]] [[#Designing Parts in Context: Top-Down Assembly Modeling in|Designing Parts in Context: Top-Down A…]] [[#SolidWorks|SolidWorks]] [[#Designing Parts in Context: Top-Down Assembly Modeling in SolidWorks|Designing Parts in Context: Top-Down A…]] [[#Chapter Learning Objectives|Chapter Learning Objectives]] [[#Bottom-Up vs. Top-Down Assembly Design Approaches|Bottom-Up vs. Top-Down Assembly Design…]] [[#Designing a propeller protector as part of the drone assembly|Designing a propeller protector as par…]] [[#Chapter Conclusion|Chapter Conclusion]]
 
 ## Introduction
 

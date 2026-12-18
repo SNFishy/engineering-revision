@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 156})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#14.1 Introduction|14.1]] · [[#14.2 Networks and busses|14.2]] · [[#14.3 Data flow|14.3]] · [[#14.4 Electrical signal types|14.4]] · [[#14.5 Optical data communication|14.5]] · [[#14.6 Network topology|14.6]] · [[#14.7 Network protocols|14.7]] · [[#14.8 Practical considerations|14.8]]
+> [!toc]- Contents · 9 sections
+> [[#Introduction|Introduction]] [[#14.1 Introduction|14.1]] [[#14.2 Networks and busses|14.2]] [[#14.3 Data flow|14.3]] [[#14.4 Electrical signal types|14.4]] [[#14.5 Optical data communication|14.5]] [[#14.6 Network topology|14.6]] [[#14.7 Network protocols|14.7]] [[#14.8 Practical considerations|14.8]]
 
 ## Introduction
 

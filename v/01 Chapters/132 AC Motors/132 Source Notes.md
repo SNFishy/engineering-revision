@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 132})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#13.1 Introduction|13.1]] · [[#13.2 Synchronous Motors|13.2]] · [[#13.3 Synchronous condenser|13.3]] · [[#13.4 Reluctance motor|13.4]] · [[#13.5 Stepper motors|13.5]] · [[#13.6 Brushless DC motor|13.6]] · [[#13.7 Tesla polyphase induction motors|13.7]] · [[#13.8 Wound rotor induction motors|13.8]] · [[#13.9 Single-phase induction motors|13.9]] · [[#13.10 Other specialized motors|13.10]] · [[#13.11 Selsyn (synchro) motors|13.11]] · [[#13.12 AC commutator motors|13.12]] · [[#Bibliography|Bibliography]]
+> [!toc]- Contents · 14 sections
+> [[#Introduction|Introduction]] [[#13.1 Introduction|13.1]] [[#13.2 Synchronous Motors|13.2]] [[#13.3 Synchronous condenser|13.3]] [[#13.4 Reluctance motor|13.4]] [[#13.5 Stepper motors|13.5]] [[#13.6 Brushless DC motor|13.6]] [[#13.7 Tesla polyphase induction motors|13.7]] [[#13.8 Wound rotor induction motors|13.8]] [[#13.9 Single-phase induction motors|13.9]] [[#13.10 Other specialized motors|13.10]] [[#13.11 Selsyn (synchro) motors|13.11]] [[#13.12 AC commutator motors|13.12]] [[#Bibliography|Bibliography]]
 
 ## Introduction
 

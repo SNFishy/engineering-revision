@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 106})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Aircraft Metal Structural Repair|Aircraft Metal Structural Repair]] · [[#Tools for Sheet Metal Construction & Repair|Tools for Sheet Metal Construction & R…]] · [[#Hole Drilling|Hole Drilling]] · [[#Forming Tools|Forming Tools]] · [[#Sheet Metal Holding Devices|Sheet Metal Holding Devices]] · [[#Aluminum Alloys|Aluminum Alloys]] · [[#Structural Fasteners|Structural Fasteners]] · [[#Forming Process|Forming Process]] · [[#Forming Operations & Terms|Forming Operations & Terms]] · [[#Layout & Forming|Layout & Forming]] · [[#Basic Principles of Sheet Metal Repair|Basic Principles of Sheet Metal Repair]] · [[#Repairability of Sheet Metal Structure|Repairability of Sheet Metal Structure]]
+> [!toc]- Contents · 13 sections
+> [[#Introduction|Introduction]] [[#Aircraft Metal Structural Repair|Aircraft Metal Structural Repair]] [[#Tools for Sheet Metal Construction & Repair|Tools for Sheet Metal Construction & R…]] [[#Hole Drilling|Hole Drilling]] [[#Forming Tools|Forming Tools]] [[#Sheet Metal Holding Devices|Sheet Metal Holding Devices]] [[#Aluminum Alloys|Aluminum Alloys]] [[#Structural Fasteners|Structural Fasteners]] [[#Forming Process|Forming Process]] [[#Forming Operations & Terms|Forming Operations & Terms]] [[#Layout & Forming|Layout & Forming]] [[#Basic Principles of Sheet Metal Repair|Basic Principles of Sheet Metal Repair]] [[#Repairability of Sheet Metal Structure|Repairability of Sheet Metal Structure]]
 
 ## Introduction
 

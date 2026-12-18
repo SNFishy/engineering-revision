@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 135})
 ```
 
-## Contents
-[[#2.1 Introduction|2.1]] · [[#2.2 Quantum physics|2.2]] · [[#2.3 Valence and Crystal structure|2.3]] · [[#2.4 Band theory of solids|2.4]] · [[#2.5 Electrons and “holes”|2.5]] · [[#2.6 The P-N junction|2.6]] · [[#2.7 Junction diodes|2.7]] · [[#2.8 Bipolar junction transistors|2.8]] · [[#2.9 Junction field-effect transistors|2.9]] · [[#2.10 Insulated-gate field-effect transistors (MOSFET)|2.10]] · [[#2.11 Thyristors|2.11]] · [[#2.12 Semiconductor manufacturing techniques|2.12]] · [[#2.13 Superconducting devices|2.13]] · [[#2.14 Quantum devices|2.14]] · [[#2.15 Semiconductor devices in SPICE|2.15]] · [[#Bibliography|Bibliography]]
+> [!toc]- Contents · 16 sections
+> [[#2.1 Introduction|2.1]] [[#2.2 Quantum physics|2.2]] [[#2.3 Valence and Crystal structure|2.3]] [[#2.4 Band theory of solids|2.4]] [[#2.5 Electrons and “holes”|2.5]] [[#2.6 The P-N junction|2.6]] [[#2.7 Junction diodes|2.7]] [[#2.8 Bipolar junction transistors|2.8]] [[#2.9 Junction field-effect transistors|2.9]] [[#2.10 Insulated-gate field-effect transistors (MOSFET)|2.10]] [[#2.11 Thyristors|2.11]] [[#2.12 Semiconductor manufacturing techniques|2.12]] [[#2.13 Superconducting devices|2.13]] [[#2.14 Quantum devices|2.14]] [[#2.15 Semiconductor devices in SPICE|2.15]] [[#Bibliography|Bibliography]]
 
 ## 2.1 Introduction
 

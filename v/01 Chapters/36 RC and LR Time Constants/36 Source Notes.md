@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 36})
 ```
 
-## Contents
-[[#16.1 Electrical transients|16.1]] · [[#16.2 Capacitor transient response|16.2]] · [[#16.3 Inductor transient response|16.3]] · [[#16.4 Voltage and current calculations|16.4]] · [[#16.5 Why L/R and not LR?|16.5]] · [[#16.6 Complex voltage and current calculations|16.6]] · [[#16.7 Complex circuits|16.7]] · [[#16.8 Solving for unknown time|16.8]] · [[#16.9 Contributors|16.9]]
+> [!toc]- Contents · 9 sections
+> [[#16.1 Electrical transients|16.1]] [[#16.2 Capacitor transient response|16.2]] [[#16.3 Inductor transient response|16.3]] [[#16.4 Voltage and current calculations|16.4]] [[#16.5 Why L/R and not LR?|16.5]] [[#16.6 Complex voltage and current calculations|16.6]] [[#16.7 Complex circuits|16.7]] [[#16.8 Solving for unknown time|16.8]] [[#16.9 Contributors|16.9]]
 
 ## 16.1 Electrical transients
 

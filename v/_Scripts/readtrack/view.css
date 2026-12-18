@@ -54,3 +54,7 @@ body .markdown-rendered .callout[data-callout="sec"] > .callout-title > button.r
 body .markdown-rendered .callout[data-callout="sec"] > .callout-title > button.rt-secbtn:hover { color: #34d399 !important; border-color: rgba(52, 211, 153, .5) !important; }
 body .markdown-rendered .callout[data-callout="sec"] > .callout-title > button.rt-secbtn.is-on { color: #34d399 !important; background: rgba(52, 211, 153, .12) !important; border-color: rgba(52, 211, 153, .5) !important; }
 .callout[data-callout="sec"].rt-done > .callout-title { border-color: rgba(52, 211, 153, .35) !important; }
+body .rt button.rt-more-b { flex: none; height: auto !important; padding: 9px 16px !important; border-radius: 99px !important; font-weight: 700; font-size: .85em; cursor: pointer; background: var(--z-card2, rgba(255,255,255,.06)) !important; color: var(--z-muted, inherit) !important; border: 0 !important; box-shadow: none !important; margin-left: auto; }
+body .rt .rt-head .rt-mark { margin-left: 8px; }
+body .rt .rt-more[hidden] { display: none !important; }
+body .rt .rt-ri svg, body .rt .rt-tick svg { vertical-align: -3px; color: var(--z-accent, #8b7cf6); }

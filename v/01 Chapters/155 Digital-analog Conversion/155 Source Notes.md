@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 155})
 ```
 
-## Contents
-[[#13.1 Introduction|13.1]] · [[#13.2 The R/2nR DAC|13.2]] · [[#13.3 The R/2R DAC|13.3]] · [[#13.4 Flash ADC|13.4]] · [[#13.5 Digital ramp ADC|13.5]] · [[#13.6 Successive approximation ADC|13.6]] · [[#13.7 Tracking ADC|13.7]] · [[#13.8 Slope (integrating) ADC|13.8]] · [[#13.9 Delta-Sigma (∆Σ) ADC|13.9]] · [[#13.10 Practical considerations of ADC circuits|13.10]]
+> [!toc]- Contents · 10 sections
+> [[#13.1 Introduction|13.1]] [[#13.2 The R/2nR DAC|13.2]] [[#13.3 The R/2R DAC|13.3]] [[#13.4 Flash ADC|13.4]] [[#13.5 Digital ramp ADC|13.5]] [[#13.6 Successive approximation ADC|13.6]] [[#13.7 Tracking ADC|13.7]] [[#13.8 Slope (integrating) ADC|13.8]] [[#13.9 Delta-Sigma (∆Σ) ADC|13.9]] [[#13.10 Practical considerations of ADC circuits|13.10]]
 
 ## 13.1 Introduction
 

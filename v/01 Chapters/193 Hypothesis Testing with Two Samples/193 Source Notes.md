@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 193})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Chapter Objectives|Chapter Objectives]] · [[#10.2 Two Population Means with Known Standard Deviations|10.2]] · [[#10.3 Comparing Two Independent Population Proportions|10.3]] · [[#10.4 Matched or Paired Samples|10.4]] · [[#10.5 Hypothesis Testing for Two Means and Two Proportions|10.5]] · [[#Hypothesis Testing for Two Means and Two Proportions Class Time:|Hypothesis Testing for Two Means and T…]] · [[#Key Terms|Key Terms]] · [[#Chapter Review|Chapter Review]] · [[#Practice|Practice]] · [[#Bringing It Together: Homework|Bringing It Together: Homework]] · [[#References|References]]
+> [!toc]- Contents · 12 sections
+> [[#Introduction|Introduction]] [[#Chapter Objectives|Chapter Objectives]] [[#10.2 Two Population Means with Known Standard Deviations|10.2]] [[#10.3 Comparing Two Independent Population Proportions|10.3]] [[#10.4 Matched or Paired Samples|10.4]] [[#10.5 Hypothesis Testing for Two Means and Two Proportions|10.5]] [[#Hypothesis Testing for Two Means and Two Proportions Class Time:|Hypothesis Testing for Two Means and T…]] [[#Key Terms|Key Terms]] [[#Chapter Review|Chapter Review]] [[#Practice|Practice]] [[#Bringing It Together: Homework|Bringing It Together: Homework]] [[#References|References]]
 
 ## Introduction
 

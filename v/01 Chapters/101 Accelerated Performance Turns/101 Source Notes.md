@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 101})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Historical Introduction|Historical Introduction]] · [[#8.1 The Mechanics of a Turn|8.1]] · [[#8.2 Load factor (n)|8.2]] · [[#8.3 The two-minute turn|8.3]] · [[#8.4 The Turn-Slip Indicator|8.4]] · [[#8.5 Instantaneous versus sustained turn conditions|8.5]] · [[#8.6 The V‑n or V‑g Diagram|8.6]] · [[#Homework 8|Homework 8]] · [[#References|References]]
+> [!toc]- Contents · 10 sections
+> [[#Introduction|Introduction]] [[#Historical Introduction|Historical Introduction]] [[#8.1 The Mechanics of a Turn|8.1]] [[#8.2 Load factor (n)|8.2]] [[#8.3 The two-minute turn|8.3]] [[#8.4 The Turn-Slip Indicator|8.4]] [[#8.5 Instantaneous versus sustained turn conditions|8.5]] [[#8.6 The V‑n or V‑g Diagram|8.6]] [[#Homework 8|Homework 8]] [[#References|References]]
 
 ## Introduction
 

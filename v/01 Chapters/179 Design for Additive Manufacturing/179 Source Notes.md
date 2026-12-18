@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 179})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Chapter Outline|Chapter Outline]] · [[#Summary|Summary]]
+> [!toc]- Contents · 3 sections
+> [[#Introduction|Introduction]] [[#Chapter Outline|Chapter Outline]] [[#Summary|Summary]]
 
 ## Introduction
 

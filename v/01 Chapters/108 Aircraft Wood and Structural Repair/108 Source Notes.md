@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 108})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Introduction|Introduction]] · [[#Wood Aircraft Construction & Repairs|Wood Aircraft Construction & Repairs]] · [[#Repair of Wood Aircraft Structures|Repair of Wood Aircraft Structures]]
+> [!toc]- Contents · 4 sections
+> [[#Introduction|Introduction]] [[#Introduction|Introduction]] [[#Wood Aircraft Construction & Repairs|Wood Aircraft Construction & Repairs]] [[#Repair of Wood Aircraft Structures|Repair of Wood Aircraft Structures]]
 
 ## Introduction
 

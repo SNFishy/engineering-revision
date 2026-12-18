@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 92})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#4.1 Reversible and Irreversible Processes|4.1]] · [[#4.2 Heat Engines|4.2]] · [[#4.3 Refrigerators and Heat Pumps|4.3]] · [[#4.4 Statements of the Second Law of Thermodynamics|4.4]] · [[#4.5 The Carnot Cycle|4.5]] · [[#4.6 Entropy|4.6]] · [[#4.7 Entropy on a Microscopic Scale|4.7]] · [[#Chapter Review|Chapter Review]]
+> [!toc]- Contents · 9 sections
+> [[#Introduction|Introduction]] [[#4.1 Reversible and Irreversible Processes|4.1]] [[#4.2 Heat Engines|4.2]] [[#4.3 Refrigerators and Heat Pumps|4.3]] [[#4.4 Statements of the Second Law of Thermodynamics|4.4]] [[#4.5 The Carnot Cycle|4.5]] [[#4.6 Entropy|4.6]] [[#4.7 Entropy on a Microscopic Scale|4.7]] [[#Chapter Review|Chapter Review]]
 
 ## Introduction
 

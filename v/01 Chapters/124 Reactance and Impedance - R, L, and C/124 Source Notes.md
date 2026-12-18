@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 124})
 ```
 
-## Contents
-[[#5.1 Review of R, X, and Z|5.1]] · [[#5.2 Series R, L, and C|5.2]] · [[#5.3 Parallel R, L, and C|5.3]] · [[#5.4 Series-parallel R, L, and C|5.4]] · [[#5.5 Susceptance and Admittance|5.5]] · [[#5.6 Summary|5.6]] · [[#5.7 Contributors|5.7]]
+> [!toc]- Contents · 7 sections
+> [[#5.1 Review of R, X, and Z|5.1]] [[#5.2 Series R, L, and C|5.2]] [[#5.3 Parallel R, L, and C|5.3]] [[#5.4 Series-parallel R, L, and C|5.4]] [[#5.5 Susceptance and Admittance|5.5]] [[#5.6 Summary|5.6]] [[#5.7 Contributors|5.7]]
 
 ## 5.1 Review of R, X, and Z
 

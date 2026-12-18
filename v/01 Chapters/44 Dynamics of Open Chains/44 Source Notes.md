@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 44})
 ```
 
-## Contents
-[[#8.1 Lagrangian formulation|8.1]] · [[#8.2 Dynamics of a single rigid body|8.2]] · [[#8.3 Newton–Euler inverse dynamics|8.3]] · [[#8.4–8.6 Closed form, forward dynamics, task space|8.4–8.6 Closed form, forward dynamics,…]] · [[#8.7–8.9 Constrained dynamics, URDF, actuation|8.7–8.9 Constrained dynamics, URDF, ac…]]
+> [!toc]- Contents · 5 sections
+> [[#8.1 Lagrangian formulation|8.1]] [[#8.2 Dynamics of a single rigid body|8.2]] [[#8.3 Newton–Euler inverse dynamics|8.3]] [[#8.4–8.6 Closed form, forward dynamics, task space|8.4–8.6 Closed form, forward dynamics,…]] [[#8.7–8.9 Constrained dynamics, URDF, actuation|8.7–8.9 Constrained dynamics, URDF, ac…]]
 
 ## 8.1 Lagrangian formulation
 

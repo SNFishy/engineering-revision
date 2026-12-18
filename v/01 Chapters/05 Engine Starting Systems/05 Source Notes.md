@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 5})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Introduction|Introduction]] · [[#Reciprocating Engine Starting Systems|Reciprocating Engine Starting Systems]] · [[#Gas Turbine Engine Starters|Gas Turbine Engine Starters]] · [[#Electric Starting Systems & Starter Generator Starting System|Electric Starting Systems & Starter Ge…]] · [[#Air Turbine Starters|Air Turbine Starters]]
+> [!toc]- Contents · 6 sections
+> [[#Introduction|Introduction]] [[#Introduction|Introduction]] [[#Reciprocating Engine Starting Systems|Reciprocating Engine Starting Systems]] [[#Gas Turbine Engine Starters|Gas Turbine Engine Starters]] [[#Electric Starting Systems & Starter Generator Starting System|Electric Starting Systems & Starter Ge…]] [[#Air Turbine Starters|Air Turbine Starters]]
 
 ## Introduction
 

@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 170})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#22.1 Pressure-based flowmeters|22.1]] · [[#22.2 Laminar flowmeters|22.2]] · [[#22.3 Variable-area flowmeters|22.3]] · [[#22.4 Velocity-based flowmeters|22.4]] · [[#22.5 Positive displacement flowmeters|22.5]] · [[#22.6 Standardized volumetric flow|22.6]] · [[#22.7 True mass flowmeters|22.7]] · [[#22.8 Weighfeeders|22.8]] · [[#22.9 Change-of-quantity flow measurement|22.9]] · [[#22.10 Insertion flowmeters|22.10]] · [[#22.11 Process/instrument suitability|22.11]] · [[#22.12 Review of fundamental principles|22.12]]
+> [!toc]- Contents · 13 sections
+> [[#Introduction|Introduction]] [[#22.1 Pressure-based flowmeters|22.1]] [[#22.2 Laminar flowmeters|22.2]] [[#22.3 Variable-area flowmeters|22.3]] [[#22.4 Velocity-based flowmeters|22.4]] [[#22.5 Positive displacement flowmeters|22.5]] [[#22.6 Standardized volumetric flow|22.6]] [[#22.7 True mass flowmeters|22.7]] [[#22.8 Weighfeeders|22.8]] [[#22.9 Change-of-quantity flow measurement|22.9]] [[#22.10 Insertion flowmeters|22.10]] [[#22.11 Process/instrument suitability|22.11]] [[#22.12 Review of fundamental principles|22.12]]
 
 ## Introduction
 

@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 95})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Introduction|Introduction]] · [[#2.1 Jet Engines|2.1]] · [[#2.2 Propeller Engines|2.2]] · [[#2.3 Thrust and Power|2.3]] · [[#2.4 Thrust and Conservation Laws|2.4]] · [[#2.4.1 Mass Conservation|2.4.1]] · [[#2.4.2 Thrust|2.4.2]] · [[#2.4.3 Momentum conservation|2.4.3]] · [[#2.4.4 The Momentum Equation|2.4.4]] · [[#2.4.5 Thrust (again)|2.4.5]] · [[#2.4.6 Propeller Thrust|2.4.6]] · [[#Homework 2|Homework 2]] · [[#References|References]]
+> [!toc]- Contents · 14 sections
+> [[#Introduction|Introduction]] [[#Introduction|Introduction]] [[#2.1 Jet Engines|2.1]] [[#2.2 Propeller Engines|2.2]] [[#2.3 Thrust and Power|2.3]] [[#2.4 Thrust and Conservation Laws|2.4]] [[#2.4.1 Mass Conservation|2.4.1]] [[#2.4.2 Thrust|2.4.2]] [[#2.4.3 Momentum conservation|2.4.3]] [[#2.4.4 The Momentum Equation|2.4.4]] [[#2.4.5 Thrust (again)|2.4.5]] [[#2.4.6 Propeller Thrust|2.4.6]] [[#Homework 2|Homework 2]] [[#References|References]]
 
 ## Introduction
 

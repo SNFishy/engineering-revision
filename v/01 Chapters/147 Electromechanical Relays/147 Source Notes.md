@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 147})
 ```
 
-## Contents
-[[#5.1 Relay construction|5.1]] · [[#5.2 Contactors|5.2]] · [[#5.3 Time-delay relays|5.3]] · [[#5.4 Protective relays|5.4]] · [[#5.5 Solid-state relays|5.5]]
+> [!toc]- Contents · 5 sections
+> [[#5.1 Relay construction|5.1]] [[#5.2 Contactors|5.2]] [[#5.3 Time-delay relays|5.3]] [[#5.4 Protective relays|5.4]] [[#5.5 Solid-state relays|5.5]]
 
 ## 5.1 Relay construction
 

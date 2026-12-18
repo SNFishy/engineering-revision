@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 191})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Chapter Objectives|Chapter Objectives]] · [[#8.1 A Single Population Mean using the Normal Distribution|8.1]] · [[#8.2 A Single Population Mean using the Student t Distribution|8.2]] · [[#8.3 A Population Proportion|8.3]] · [[#8.4 Confidence Interval (Home Costs)|8.4]] · [[#Confidence Interval (Home Costs) Class Time:|Confidence Interval (Home Costs) Class…]] · [[#8.5 Confidence Interval (Place of Birth)|8.5]] · [[#Confidence Interval (Place of Birth) Class Time:|Confidence Interval (Place of Birth) C…]] · [[#8.6 Confidence Interval (Women's Heights)|8.6]] · [[#Confidence Interval (Women's Heights) Class Time:|Confidence Interval (Women's Heights) …]] · [[#Key Terms|Key Terms]] · [[#Chapter Review|Chapter Review]] · [[#Practice|Practice]]
+> [!toc]- Contents · 14 sections
+> [[#Introduction|Introduction]] [[#Chapter Objectives|Chapter Objectives]] [[#8.1 A Single Population Mean using the Normal Distribution|8.1]] [[#8.2 A Single Population Mean using the Student t Distribution|8.2]] [[#8.3 A Population Proportion|8.3]] [[#8.4 Confidence Interval (Home Costs)|8.4]] [[#Confidence Interval (Home Costs) Class Time:|Confidence Interval (Home Costs) Class…]] [[#8.5 Confidence Interval (Place of Birth)|8.5]] [[#Confidence Interval (Place of Birth) Class Time:|Confidence Interval (Place of Birth) C…]] [[#8.6 Confidence Interval (Women's Heights)|8.6]] [[#Confidence Interval (Women's Heights) Class Time:|Confidence Interval (Women's Heights) …]] [[#Key Terms|Key Terms]] [[#Chapter Review|Chapter Review]] [[#Practice|Practice]]
 
 ## Introduction
 

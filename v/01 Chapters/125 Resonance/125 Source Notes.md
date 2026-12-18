@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 125})
 ```
 
-## Contents
-[[#6.1 An electric pendulum|6.1]] · [[#6.2 Simple parallel (tank circuit) resonance|6.2]] · [[#6.3 Simple series resonance|6.3]] · [[#6.4 Applications of resonance|6.4]] · [[#6.5 Resonance in series-parallel circuits|6.5]] · [[#6.6 Q and bandwidth of a resonant circuit|6.6]] · [[#6.7 Contributors|6.7]]
+> [!toc]- Contents · 7 sections
+> [[#6.1 An electric pendulum|6.1]] [[#6.2 Simple parallel (tank circuit) resonance|6.2]] [[#6.3 Simple series resonance|6.3]] [[#6.4 Applications of resonance|6.4]] [[#6.5 Resonance in series-parallel circuits|6.5]] [[#6.6 Q and bandwidth of a resonant circuit|6.6]] [[#6.7 Contributors|6.7]]
 
 ## 6.1 An electric pendulum
 

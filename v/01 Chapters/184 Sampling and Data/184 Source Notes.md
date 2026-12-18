@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 184})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Chapter Objectives|Chapter Objectives]] · [[#1.2 Data, Sampling, and Variation in Data and Sampling|1.2]] · [[#1.3 Frequency, Frequency Tables, and Levels of Measurement|1.3]] · [[#1.4 Experimental Design and Ethics|1.4]] · [[#1.5 Data Collection Experiment|1.5]] · [[#Data Collection Experiment Class Time:|Data Collection Experiment Class Time:]] · [[#1.6 Sampling Experiment|1.6]] · [[#Sampling Experiment Class Time:|Sampling Experiment Class Time:]] · [[#Key Terms|Key Terms]] · [[#Homework|Homework]] · [[#Bringing It Together: Homework|Bringing It Together: Homework]]
+> [!toc]- Contents · 12 sections
+> [[#Introduction|Introduction]] [[#Chapter Objectives|Chapter Objectives]] [[#1.2 Data, Sampling, and Variation in Data and Sampling|1.2]] [[#1.3 Frequency, Frequency Tables, and Levels of Measurement|1.3]] [[#1.4 Experimental Design and Ethics|1.4]] [[#1.5 Data Collection Experiment|1.5]] [[#Data Collection Experiment Class Time:|Data Collection Experiment Class Time:]] [[#1.6 Sampling Experiment|1.6]] [[#Sampling Experiment Class Time:|Sampling Experiment Class Time:]] [[#Key Terms|Key Terms]] [[#Homework|Homework]] [[#Bringing It Together: Homework|Bringing It Together: Homework]]
 
 ## Introduction
 

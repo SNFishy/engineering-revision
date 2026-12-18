@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 58})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Learning Objectives CAD Environment|Learning Objectives CAD Environment]] · [[#Create a New Part: Anchor Bracket|Create a New Part: Anchor Bracket]] · [[#Set Overall Drafting Standard, Units System, and|Set Overall Drafting Standard, Units S…]] · [[#Precision|Precision]] · [[#Create the Part|Create the Part]]
+> [!toc]- Contents · 6 sections
+> [[#Introduction|Introduction]] [[#Learning Objectives CAD Environment|Learning Objectives CAD Environment]] [[#Create a New Part: Anchor Bracket|Create a New Part: Anchor Bracket]] [[#Set Overall Drafting Standard, Units System, and|Set Overall Drafting Standard, Units S…]] [[#Precision|Precision]] [[#Create the Part|Create the Part]]
 
 ## Introduction
 

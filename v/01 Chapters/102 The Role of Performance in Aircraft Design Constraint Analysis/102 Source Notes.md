@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 102})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Introduction|Introduction]] · [[#9.1 Constraint Analysis|9.1]] · [[#9.2 Specific Excess Power|9.2]] · [[#9.3 Straight and level flight|9.3]] · [[#9.4 Climb|9.4]] · [[#9.4.1 Caution|9.4.1]] · [[#9.5 Altitude effects|9.5]] · [[#9.6 Other Design Objectives Including Take-off|9.6]] · [[#9.7 Landing|9.7]] · [[#9.8 Optimum design points|9.8]] · [[#9.9 The design process|9.9]] · [[#Homework 9|Homework 9]] · [[#References|References]]
+> [!toc]- Contents · 14 sections
+> [[#Introduction|Introduction]] [[#Introduction|Introduction]] [[#9.1 Constraint Analysis|9.1]] [[#9.2 Specific Excess Power|9.2]] [[#9.3 Straight and level flight|9.3]] [[#9.4 Climb|9.4]] [[#9.4.1 Caution|9.4.1]] [[#9.5 Altitude effects|9.5]] [[#9.6 Other Design Objectives Including Take-off|9.6]] [[#9.7 Landing|9.7]] [[#9.8 Optimum design points|9.8]] [[#9.9 The design process|9.9]] [[#Homework 9|Homework 9]] [[#References|References]]
 
 ## Introduction
 

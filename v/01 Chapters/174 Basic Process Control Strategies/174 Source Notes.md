@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 174})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#31.1 Supervisory control|31.1]] · [[#31.2 Cascade control|31.2]] · [[#31.3 Ratio control|31.3]] · [[#31.4 Relation control|31.4]] · [[#31.5 Feedforward control|31.5]] · [[#31.6 Feedforward with dynamic compensation|31.6]] · [[#31.7 Limit, Selector, and Override controls|31.7]] · [[#31.8 Techniques for analyzing control strategies|31.8]] · [[#31.9 Review of fundamental principles|31.9]]
+> [!toc]- Contents · 10 sections
+> [[#Introduction|Introduction]] [[#31.1 Supervisory control|31.1]] [[#31.2 Cascade control|31.2]] [[#31.3 Ratio control|31.3]] [[#31.4 Relation control|31.4]] [[#31.5 Feedforward control|31.5]] [[#31.6 Feedforward with dynamic compensation|31.6]] [[#31.7 Limit, Selector, and Override controls|31.7]] [[#31.8 Techniques for analyzing control strategies|31.8]] [[#31.9 Review of fundamental principles|31.9]]
 
 ## Introduction
 

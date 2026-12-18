@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 138})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#5.1 Introduction|5.1]] · [[#5.2 The transistor as a switch|5.2]] · [[#5.3 Meter check of a transistor|5.3]] · [[#5.4 Active-mode operation|5.4]] · [[#5.5 The common-source amplifier – PENDING|5.5]] · [[#5.6 The common-drain amplifier – PENDING|5.6]] · [[#5.7 The common-gate amplifier – PENDING|5.7]] · [[#5.8 Biasing techniques – PENDING|5.8]] · [[#5.9 Transistor ratings and packages – PENDING|5.9]] · [[#5.10 JFET quirks – PENDING|5.10]]
+> [!toc]- Contents · 11 sections
+> [[#Introduction|Introduction]] [[#5.1 Introduction|5.1]] [[#5.2 The transistor as a switch|5.2]] [[#5.3 Meter check of a transistor|5.3]] [[#5.4 Active-mode operation|5.4]] [[#5.5 The common-source amplifier – PENDING|5.5]] [[#5.6 The common-drain amplifier – PENDING|5.6]] [[#5.7 The common-gate amplifier – PENDING|5.7]] [[#5.8 Biasing techniques – PENDING|5.8]] [[#5.9 Transistor ratings and packages – PENDING|5.9]] [[#5.10 JFET quirks – PENDING|5.10]]
 
 ## Introduction
 

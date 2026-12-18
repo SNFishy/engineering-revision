@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 49})
 ```
 
-## Contents
-[[#13.1 Types of wheeled mobile robots|13.1]] · [[#13.2 Omnidirectional wheeled mobile robots|13.2]] · [[#13.3 Nonholonomic wheeled mobile robots|13.3]] · [[#13.4 Odometry|13.4]] · [[#13.5 Mobile manipulation|13.5]]
+> [!toc]- Contents · 5 sections
+> [[#13.1 Types of wheeled mobile robots|13.1]] [[#13.2 Omnidirectional wheeled mobile robots|13.2]] [[#13.3 Nonholonomic wheeled mobile robots|13.3]] [[#13.4 Odometry|13.4]] [[#13.5 Mobile manipulation|13.5]]
 
 ## 13.1 Types of wheeled mobile robots
 

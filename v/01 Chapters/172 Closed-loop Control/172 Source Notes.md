@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 172})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#29.1 Basic feedback control principles|29.1]] · [[#29.2 Diagnosing feedback control problems|29.2]] · [[#29.4 Proportional-only control|29.4]] · [[#29.6 Integral (reset) control|29.6]] · [[#29.7 Derivative (rate) control|29.7]] · [[#29.8 Summary of PID control terms|29.8]] · [[#29.9 P, I, and D responses graphed|29.9]] · [[#29.11 Pneumatic PID controllers|29.11]] · [[#29.12 Analog electronic PID controllers|29.12]] · [[#29.13 Digital PID controllers|29.13]] · [[#29.14 Practical PID controller features|29.14]] · [[#29.15 Digital PID algorithms|29.15]] · [[#29.16 Note to students|29.16]] · [[#29.17 Review of fundamental principles|29.17]]
+> [!toc]- Contents · 15 sections
+> [[#Introduction|Introduction]] [[#29.1 Basic feedback control principles|29.1]] [[#29.2 Diagnosing feedback control problems|29.2]] [[#29.4 Proportional-only control|29.4]] [[#29.6 Integral (reset) control|29.6]] [[#29.7 Derivative (rate) control|29.7]] [[#29.8 Summary of PID control terms|29.8]] [[#29.9 P, I, and D responses graphed|29.9]] [[#29.11 Pneumatic PID controllers|29.11]] [[#29.12 Analog electronic PID controllers|29.12]] [[#29.13 Digital PID controllers|29.13]] [[#29.14 Practical PID controller features|29.14]] [[#29.15 Digital PID algorithms|29.15]] [[#29.16 Note to students|29.16]] [[#29.17 Review of fundamental principles|29.17]]
 
 ## Introduction
 

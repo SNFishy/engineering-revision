@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 129})
 ```
 
-## Contents
-[[#10.1 Single-phase power systems|10.1]] · [[#10.2 Three-phase power systems|10.2]] · [[#10.3 Phase rotation|10.3]] · [[#10.4 Polyphase motor design|10.4]] · [[#10.5 Three-phase Y and Delta configurations|10.5]] · [[#10.6 Three-phase transformer circuits|10.6]] · [[#10.7 Harmonics in polyphase power systems|10.7]] · [[#10.8 Harmonic phase sequences|10.8]] · [[#10.9 Contributors|10.9]]
+> [!toc]- Contents · 9 sections
+> [[#10.1 Single-phase power systems|10.1]] [[#10.2 Three-phase power systems|10.2]] [[#10.3 Phase rotation|10.3]] [[#10.4 Polyphase motor design|10.4]] [[#10.5 Three-phase Y and Delta configurations|10.5]] [[#10.6 Three-phase transformer circuits|10.6]] [[#10.7 Harmonics in polyphase power systems|10.7]] [[#10.8 Harmonic phase sequences|10.8]] [[#10.9 Contributors|10.9]]
 
 ## 10.1 Single-phase power systems
 

@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 29})
 ```
 
-## Contents
-[[#9.1 Analog and digital signals|9.1]] · [[#9.2 Voltage signal systems|9.2]] · [[#9.3 Current signal systems|9.3]] · [[#9.4 Tachogenerators|9.4]] · [[#9.5 Thermocouples|9.5]] · [[#9.6 pH measurement|9.6]] · [[#9.7 Strain gauges|9.7]] · [[#9.8 Contributors|9.8]]
+> [!toc]- Contents · 8 sections
+> [[#9.1 Analog and digital signals|9.1]] [[#9.2 Voltage signal systems|9.2]] [[#9.3 Current signal systems|9.3]] [[#9.4 Tachogenerators|9.4]] [[#9.5 Thermocouples|9.5]] [[#9.6 pH measurement|9.6]] [[#9.7 Strain gauges|9.7]] [[#9.8 Contributors|9.8]]
 
 ## 9.1 Analog and digital signals
 

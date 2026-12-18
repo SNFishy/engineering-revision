@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 26})
 ```
 
-## Contents
-[[#6.1 Voltage divider circuits|6.1]] · [[#6.2 Kirchhoff’s Voltage Law (KVL)|6.2]] · [[#6.3 Current divider circuits|6.3]] · [[#6.4 Kirchhoff’s Current Law (KCL)|6.4]] · [[#6.5 Contributors|6.5]]
+> [!toc]- Contents · 5 sections
+> [[#6.1 Voltage divider circuits|6.1]] [[#6.2 Kirchhoff’s Voltage Law (KVL)|6.2]] [[#6.3 Current divider circuits|6.3]] [[#6.4 Kirchhoff’s Current Law (KCL)|6.4]] [[#6.5 Contributors|6.5]]
 
 ## 6.1 Voltage divider circuits
 

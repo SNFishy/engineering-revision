@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 52})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Parametric modeling|Parametric modeling]] · [[#Design Intent: Choosing the initial sketch plane|Design Intent: Choosing the initial sk…]] · [[#Create a New Part File|Create a New Part File]] · [[#Set Overall Drafting Standard, Units System, and|Set Overall Drafting Standard, Units S…]] · [[#Precision|Precision]] · [[#Create the Part|Create the Part]]
+> [!toc]- Contents · 7 sections
+> [[#Introduction|Introduction]] [[#Parametric modeling|Parametric modeling]] [[#Design Intent: Choosing the initial sketch plane|Design Intent: Choosing the initial sk…]] [[#Create a New Part File|Create a New Part File]] [[#Set Overall Drafting Standard, Units System, and|Set Overall Drafting Standard, Units S…]] [[#Precision|Precision]] [[#Create the Part|Create the Part]]
 
 ## Introduction
 

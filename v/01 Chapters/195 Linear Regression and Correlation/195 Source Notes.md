@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 195})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Chapter Objectives|Chapter Objectives]] · [[#12.2 Scatter Plots|12.2]] · [[#12.6 Outliers|12.6]] · [[#12.7 Regression (Distance from School)|12.7]] · [[#Regression (Distance from School) Class Time:|Regression (Distance from School) Clas…]] · [[#12.8 Regression (Textbook Cost)|12.8]] · [[#Regression (Textbook Cost) Class Time:|Regression (Textbook Cost) Class Time:]] · [[#12.9 Regression (Fuel Efficiency)|12.9]] · [[#Regression (Fuel Efficiency) Class Time:|Regression (Fuel Efficiency) Class Tim…]] · [[#Key Terms|Key Terms]] · [[#References|References]]
+> [!toc]- Contents · 12 sections
+> [[#Introduction|Introduction]] [[#Chapter Objectives|Chapter Objectives]] [[#12.2 Scatter Plots|12.2]] [[#12.6 Outliers|12.6]] [[#12.7 Regression (Distance from School)|12.7]] [[#Regression (Distance from School) Class Time:|Regression (Distance from School) Clas…]] [[#12.8 Regression (Textbook Cost)|12.8]] [[#Regression (Textbook Cost) Class Time:|Regression (Textbook Cost) Class Time:]] [[#12.9 Regression (Fuel Efficiency)|12.9]] [[#Regression (Fuel Efficiency) Class Time:|Regression (Fuel Efficiency) Class Tim…]] [[#Key Terms|Key Terms]] [[#References|References]]
 
 ## Introduction
 

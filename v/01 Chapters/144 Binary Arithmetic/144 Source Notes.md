@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 144})
 ```
 
-## Contents
-[[#2.1 Numbers versus numeration|2.1]] · [[#2.2 Binary addition|2.2]] · [[#2.3 Negative binary numbers|2.3]] · [[#2.4 Subtraction|2.4]] · [[#2.5 Overflow|2.5]] · [[#2.6 Bit groupings|2.6]]
+> [!toc]- Contents · 6 sections
+> [[#2.1 Numbers versus numeration|2.1]] [[#2.2 Binary addition|2.2]] [[#2.3 Negative binary numbers|2.3]] [[#2.4 Subtraction|2.4]] [[#2.5 Overflow|2.5]] [[#2.6 Bit groupings|2.6]]
 
 ## 2.1 Numbers versus numeration
 

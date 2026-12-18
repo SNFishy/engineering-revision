@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 62})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Photorealistic Product Rendering Using SOLIDWORKS Visualize|Photorealistic Product Rendering Using…]] · [[#Chapter Learning Objectives|Chapter Learning Objectives]] · [[#SOLIDWORKS Visualize|SOLIDWORKS Visualize]] · [[#Using SolidWorks Visualize|Using SolidWorks Visualize]] · [[#Conclusion|Conclusion]] · [[#Bibliography|Bibliography]]
+> [!toc]- Contents · 7 sections
+> [[#Introduction|Introduction]] [[#Photorealistic Product Rendering Using SOLIDWORKS Visualize|Photorealistic Product Rendering Using…]] [[#Chapter Learning Objectives|Chapter Learning Objectives]] [[#SOLIDWORKS Visualize|SOLIDWORKS Visualize]] [[#Using SolidWorks Visualize|Using SolidWorks Visualize]] [[#Conclusion|Conclusion]] [[#Bibliography|Bibliography]]
 
 ## Introduction
 

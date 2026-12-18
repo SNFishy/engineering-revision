@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 42})
 ```
 
-## Contents
-[[#6.1 Analytic inverse kinematics|6.1]] · [[#6.2 Numerical inverse kinematics|6.2]] · [[#6.3 Inverse velocity kinematics|6.3]] · [[#6.4 A note on closed loops|6.4]]
+> [!toc]- Contents · 4 sections
+> [[#6.1 Analytic inverse kinematics|6.1]] [[#6.2 Numerical inverse kinematics|6.2]] [[#6.3 Inverse velocity kinematics|6.3]] [[#6.4 A note on closed loops|6.4]]
 
 ## 6.1 Analytic inverse kinematics
 

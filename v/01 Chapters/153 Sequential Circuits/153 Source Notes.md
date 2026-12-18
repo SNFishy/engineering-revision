@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 153})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#11.1 Binary count sequence|11.1]] · [[#11.2 Asynchronous counters|11.2]] · [[#11.3 Synchronous counters|11.3]] · [[#11.4 Counter modulus|11.4]] · [[#11.5 Finite State Machines|11.5]] · [[#Bibliography|Bibliography]]
+> [!toc]- Contents · 7 sections
+> [[#Introduction|Introduction]] [[#11.1 Binary count sequence|11.1]] [[#11.2 Asynchronous counters|11.2]] [[#11.3 Synchronous counters|11.3]] [[#11.4 Counter modulus|11.4]] [[#11.5 Finite State Machines|11.5]] [[#Bibliography|Bibliography]]
 
 ## Introduction
 

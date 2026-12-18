@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 93})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#14.1 Fluids, Density, and Pressure|14.1]] · [[#14.2 Measuring Pressure|14.2]] · [[#Measuring Pressure|Measuring Pressure]] · [[#14.3 Pascal's Principle and Hydraulics|14.3]] · [[#14.4 Archimedes’ Principle and Buoyancy|14.4]] · [[#14.5 Fluid Dynamics|14.5]] · [[#14.6 Bernoulli’s Equation|14.6]] · [[#14.7 Viscosity and Turbulence|14.7]] · [[#Chapter Review|Chapter Review]]
+> [!toc]- Contents · 10 sections
+> [[#Introduction|Introduction]] [[#14.1 Fluids, Density, and Pressure|14.1]] [[#14.2 Measuring Pressure|14.2]] [[#Measuring Pressure|Measuring Pressure]] [[#14.3 Pascal's Principle and Hydraulics|14.3]] [[#14.4 Archimedes’ Principle and Buoyancy|14.4]] [[#14.5 Fluid Dynamics|14.5]] [[#14.6 Bernoulli’s Equation|14.6]] [[#14.7 Viscosity and Turbulence|14.7]] [[#Chapter Review|Chapter Review]]
 
 ## Introduction
 

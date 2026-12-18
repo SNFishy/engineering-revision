@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 133})
 ```
 
-## Contents
-[[#14.1 A 50-ohm cable?|14.1]] · [[#14.2 Circuits and the speed of light|14.2]] · [[#14.3 Characteristic impedance|14.3]] · [[#14.4 Finite-length transmission lines|14.4]] · [[#14.5 “Long” and “short” transmission lines|14.5]] · [[#14.6 Standing waves and resonance|14.6]] · [[#14.7 Impedance transformation|14.7]] · [[#14.8 Waveguides|14.8]]
+> [!toc]- Contents · 8 sections
+> [[#14.1 A 50-ohm cable?|14.1]] [[#14.2 Circuits and the speed of light|14.2]] [[#14.3 Characteristic impedance|14.3]] [[#14.4 Finite-length transmission lines|14.4]] [[#14.5 “Long” and “short” transmission lines|14.5]] [[#14.6 Standing waves and resonance|14.6]] [[#14.7 Impedance transformation|14.7]] [[#14.8 Waveguides|14.8]]
 
 ## 14.1 A 50-ohm cable?
 

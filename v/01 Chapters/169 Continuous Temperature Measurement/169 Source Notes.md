@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 169})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#21.1 Bi-metal temperature sensors|21.1]] · [[#21.2 Filled-bulb temperature sensors|21.2]] · [[#21.3 Thermistors and Resistance Temperature Detectors (RTDs)|21.3]] · [[#21.4 Thermocouples|21.4]] · [[#21.5 Non-contact temperature sensors|21.5]] · [[#21.6 Temperature sensor accessories|21.6]] · [[#21.7 Process/instrument suitability|21.7]] · [[#21.8 Review of fundamental principles|21.8]]
+> [!toc]- Contents · 9 sections
+> [[#Introduction|Introduction]] [[#21.1 Bi-metal temperature sensors|21.1]] [[#21.2 Filled-bulb temperature sensors|21.2]] [[#21.3 Thermistors and Resistance Temperature Detectors (RTDs)|21.3]] [[#21.4 Thermocouples|21.4]] [[#21.5 Non-contact temperature sensors|21.5]] [[#21.6 Temperature sensor accessories|21.6]] [[#21.7 Process/instrument suitability|21.7]] [[#21.8 Review of fundamental principles|21.8]]
 
 ## Introduction
 

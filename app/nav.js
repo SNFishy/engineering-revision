@@ -16,11 +16,13 @@
   ];
   const TABLAB = { Source: ["Source Notes", "Textbook"], Simple: ["Simple Notes", "Simple Notes"], Trainers: ["Trainers", "Trainers"], Derivs: ["Derivations", "Derivations"],
     Flashcards: ["Flashcards", "Flashcards"], Questions: ["Practice Questions", "Questions"], Paper: ["Exam Paper", "Exam Paper"], Defs: ["Definitions", "Definitions"], Eqns: ["Equations", "Equations"] };
+  const TI = (k, w) => window.OCG && OCG.TAB[k] ? `<svg class="oc-ti" width="${w || 16}" height="${w || 16}" aria-hidden="true"><use href="#${OCG.TAB[k]}"/></svg>` : "";
   const groupOf = page => (GROUPS.find(g => g.pages.some(p => p[0] === page)) || GROUPS[0]);
 
   const load = () => loading || (loading = (async () => {
     try { CH = JSON.parse(await V.read("_Data/chapters.json")); } catch (e) { CH = {}; }
     try { FIELDS = JSON.parse(await V.read("_Data/fields.json")); } catch (e) { FIELDS = []; }
+    if (!Object.keys(CH || {}).length) loading = null; // vault not ready yet: try again on the next paint
     if (!FIELDS.length) { const seen = {}; for (const n in CH) { const f = CH[n].field; if (!seen[f]) { seen[f] = 1; FIELDS.push({ k: f, name: f, icon: "•" }); } } }
   })());
 
@@ -58,7 +60,7 @@
       const ns = Object.keys(CH).map(Number).filter(n => CH[n].field === f.k).sort((a, b) => a - b);
       if (!ns.length) continue;
       const open = st.open[f.k] != null ? st.open[f.k] : f.k === curF;
-      h += `<div class="oc-side-f${open ? " is-open" : ""}${f.k === curF ? " is-cur" : ""}" data-fk="${esc(f.k)}"><a href="#" data-f="${esc(f.k)}" class="oc-side-fh"><i>${f.icon || "•"}</i><span>${esc(f.name)}</span><small>${ns.length}</small><b>›</b></a><div class="oc-side-chs">`;
+      h += `<div class="oc-side-f${open ? " is-open" : ""}${f.k === curF ? " is-cur" : ""}" data-fk="${esc(f.k)}"><a href="#" data-f="${esc(f.k)}" class="oc-side-fh">${window.OCG ? OCG.br(f.k, 15, "oc-gi-s") : `<i>${f.icon || "•"}</i>`}<span>${esc(f.name)}</span><small>${ns.length}</small><b>›</b></a><div class="oc-side-chs">`;
       for (const n of ns) {
         const on = n === cur.n;
         h += `<a class="oc-side-ch${on ? " is-on" : ""}" href="${chLink(n, has(n, "Simple Notes") ? "Simple Notes" : "Source Notes")}" data-t="${esc((CH[n].title || "").toLowerCase())}"><em>${n}</em>${esc(CH[n].title)}</a>`;
@@ -68,7 +70,7 @@
           for (const g of GROUPS) {
             const items = g.pages.filter(([pg]) => links[pg]);
             if (!items.length) continue;
-            h += `<div class="oc-side-g">${g.icon} ${g.label}</div>` + items.map(([pg, lab]) => `<a href="${links[pg]}" class="${cur.page === pg ? "is-on" : ""}">${esc(lab)}</a>`).join("");
+            h += `<div class="oc-side-g">${TI(g.k, 13)} ${g.label}</div>` + items.map(([pg, lab]) => `<a href="${links[pg]}" class="${cur.page === pg ? "is-on" : ""}">${TI(pg, 15)}${esc(lab)}</a>`).join("");
           }
           h += `</div>`;
         }
@@ -113,9 +115,9 @@
     const prev = [...p.querySelectorAll("a")].find(a => /◀/.test(a.textContent)), next = [...p.querySelectorAll("a")].find(a => /▶/.test(a.textContent));
     let h = `<span class="oc-tg">` + GROUPS.map(G => {
       const first = G.pages.find(([pg]) => links[pg]);
-      return first ? `<a href="${links[first[0]]}" class="oc-tg-b${G === g ? " is-on" : ""}"><i>${G.icon}</i>${G.label}</a>` : "";
+      return first ? `<a href="${links[first[0]]}" class="oc-tg-b${G === g ? " is-on" : ""}">${TI(G.k, 17)}${G.label}</a>` : "";
     }).join("") + `</span><span class="oc-ts">` + g.pages.filter(([pg]) => links[pg]).map(([pg, lab]) =>
-      pg === cur.page ? `<strong>${esc(lab)}</strong>` : `<a href="${links[pg]}">${esc(lab)}</a>`).join("") + `</span>`;
+      pg === cur.page ? `<strong>${TI(pg)}${esc(lab)}</strong>` : `<a href="${links[pg]}">${TI(pg)}${esc(lab)}</a>`).join("") + `</span>`;
     h += `<span class="oc-tn">` + (prev ? `<a href="${prev.getAttribute("href")}" title="Previous topic">◀ ${cur.n - 1}</a>` : "") + (next ? `<a href="${next.getAttribute("href")}" title="Next topic">${cur.n + 1} ▶</a>` : "") + `</span>`;
     p.innerHTML = h;
     p.closest(".callout").classList.add("oc-tabs2");
@@ -179,19 +181,39 @@
   };
   const name = () => { try { return (localStorage.getItem("oc-share-name") || "").trim(); } catch (e) { return ""; } };
   const dueCount = () => { try { return (window.OCDue && OCDue()) || 0; } catch (e) { return 0; } };
+  // branch switcher: a dropdown of every branch of engineering (like OrgChem's field switcher)
+  const curField = () => { const c = curInfo(); if (c.n && CH[c.n]) return CH[c.n].field; try { return localStorage.getItem("oc-field") || "all"; } catch (e) { return "all"; } };
+  const setField = k => { try { localStorage.setItem("oc-field", k); } catch (e) {} window.dispatchEvent(new CustomEvent("oc-field", { detail: k })); paintFS(); };
+  const fCount = k => Object.keys(CH || {}).filter(n => CH[n].field === k).length;
+  const BRI = (k, w) => window.OCG ? (k === "all" ? `<span class="oc-gi oc-gi-s" style="background:${OCG.grad(0)}">${I("i-grid", w || 15)}</span>` : OCG.br(k, w || 15, "oc-gi-s")) : "";
+  const paintFS = () => {
+    for (const box of document.querySelectorAll(".oc-fs")) {
+      const k = curField(), f = (FIELDS || []).find(x => x.k === k);
+      box.querySelector(".oc-fs-b").innerHTML = `${BRI(k)}<span>${esc(f ? f.name : "All branches")}</span>${I("i-down", 14)}`;
+      box.querySelector(".oc-fs-menu").innerHTML = `<small>Switch branch</small>` + [{ k: "all", name: "All branches" }].concat(FIELDS || []).map(x =>
+        `<a href="#/Chapters" data-fk="${esc(x.k)}" class="${x.k === k ? "is-on" : ""}">${BRI(x.k, 17)}<span><b>${esc(x.name)}</b><small>${x.k === "all" ? Object.keys(CH || {}).length : fCount(x.k)} topics</small></span></a>`).join("");
+    }
+  };
+  document.addEventListener("click", e => {
+    const b = e.target.closest(".oc-fs-b"), a = e.target.closest(".oc-fs-menu a[data-fk]");
+    if (a) { setField(a.dataset.fk); a.closest(".oc-fs").classList.remove("is-open"); return; }
+    if (b) { e.preventDefault(); b.closest(".oc-fs").classList.toggle("is-open"); return; }
+    for (const x of document.querySelectorAll(".oc-fs.is-open")) if (!x.contains(e.target)) x.classList.remove("is-open");
+  });
   const paintTop = () => {
     const host = $("#oc-page .markdown-preview-sizer") || $("#oc-page");
     if (!host || host.querySelector(":scope > #oc-top")) return;
     const t = document.createElement("div"); t.id = "oc-top";
     const n = name();
     t.innerHTML = `<a class="oc-top-menu" href="#" data-topics aria-label="Topics">${I("n-more", 22)}</a>` +
-      `<a class="oc-top-search internal-link" data-href="Search" href="#/Search">${I("i-search", 18)}<span>Search chapters, equations, terms…</span><kbd>Ctrl K</kbd></a><div class="oc-top-grow"></div>` +
+      `<a class="oc-top-search internal-link" data-href="Search" href="#/Search">${I("i-search", 18)}<span>Search chapters, equations, terms…</span><kbd>Ctrl K</kbd></a>` +
+      `<div class="oc-fs"><button class="oc-fs-b" aria-haspopup="true" title="Switch branch"></button><div class="oc-fs-menu" role="menu"></div></div><div class="oc-top-grow"></div>` +
       `<button class="oc-top-btn oc-theme" title="Light or dark" aria-label="Switch light or dark">${I(isDark() ? "i-sun" : "i-moon", 20)}</button>` +
       `<a class="oc-top-btn oc-bell internal-link" data-href="Spaced Review" href="#/Spaced Review" title="Due for review" aria-label="Due for review">${I("i-bell", 20)}<i class="oc-bell-dot"></i></a>` +
       `<a class="oc-top-av" href="#!settings" title="Settings, sync and your name" aria-label="Settings">${esc((n || "E")[0].toUpperCase())}<i class="oc-syncdot"></i></a>`;
     t.querySelector(".oc-theme").onclick = () => setTheme(!isDark());
     t.querySelector("[data-topics]").onclick = e => { e.preventDefault(); toggle(); };
-    host.prepend(t);
+    host.prepend(t); paintFS();
     window.OCSync && window.OCSync.paintDot && window.OCSync.paintDot();
   };
 
@@ -215,7 +237,7 @@
 
   window.OCNav = {
     paint: async () => { await load(); apply(); tabLinks(); paintSide(); paintTabs(); paintRail(); paintTop(); paintBar(); seen(); const d = Number(localStorage.getItem("oc-due") || 0); for (const x of document.querySelectorAll(".oc-bell")) x.classList.toggle("has-due", d > 0); },
-    GROUPS,
+    GROUPS, setField, curField, BRI,
     setTheme, isDark,
     open, close, toggle,
   };

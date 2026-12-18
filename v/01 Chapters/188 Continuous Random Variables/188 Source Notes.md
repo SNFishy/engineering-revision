@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 188})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Chapter Objectives|Chapter Objectives]] · [[#5.2 The Uniform Distribution|5.2]] · [[#5.3 The Exponential Distribution|5.3]] · [[#5.4 Continuous Distribution|5.4]] · [[#Continuous Distribution Class Time:|Continuous Distribution Class Time:]] · [[#Key Terms|Key Terms]] · [[#Chapter Review|Chapter Review]] · [[#Practice|Practice]] · [[#Homework|Homework]] · [[#References|References]]
+> [!toc]- Contents · 11 sections
+> [[#Introduction|Introduction]] [[#Chapter Objectives|Chapter Objectives]] [[#5.2 The Uniform Distribution|5.2]] [[#5.3 The Exponential Distribution|5.3]] [[#5.4 Continuous Distribution|5.4]] [[#Continuous Distribution Class Time:|Continuous Distribution Class Time:]] [[#Key Terms|Key Terms]] [[#Chapter Review|Chapter Review]] [[#Practice|Practice]] [[#Homework|Homework]] [[#References|References]]
 
 ## Introduction
 

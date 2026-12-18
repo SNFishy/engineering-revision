@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 69})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Drone Arm Assembly Modeling|Drone Arm Assembly Modeling]] · [[#Chapter Learning Objectives|Chapter Learning Objectives]] · [[#Create a New Assembly|Create a New Assembly]] · [[#Conclusion|Conclusion]]
+> [!toc]- Contents · 5 sections
+> [[#Introduction|Introduction]] [[#Drone Arm Assembly Modeling|Drone Arm Assembly Modeling]] [[#Chapter Learning Objectives|Chapter Learning Objectives]] [[#Create a New Assembly|Create a New Assembly]] [[#Conclusion|Conclusion]]
 
 ## Introduction
 

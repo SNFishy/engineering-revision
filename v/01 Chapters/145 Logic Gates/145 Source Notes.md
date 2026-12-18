@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 145})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#3.1 Digital signals and gates|3.1]] · [[#3.2 The NOT gate|3.2]] · [[#3.3 The ”buffer” gate|3.3]] · [[#3.4 Multiple-input gates|3.4]] · [[#3.5 TTL NAND and AND gates|3.5]] · [[#3.6 TTL NOR and OR gates|3.6]] · [[#3.7 CMOS gate circuitry|3.7]] · [[#3.8 Special-output gates|3.8]] · [[#3.9 Gate universality|3.9]] · [[#3.10 Logic signal voltage levels|3.10]] · [[#3.11 DIP gate packaging|3.11]] · [[#3.12 Contributors|3.12]]
+> [!toc]- Contents · 13 sections
+> [[#Introduction|Introduction]] [[#3.1 Digital signals and gates|3.1]] [[#3.2 The NOT gate|3.2]] [[#3.3 The ”buffer” gate|3.3]] [[#3.4 Multiple-input gates|3.4]] [[#3.5 TTL NAND and AND gates|3.5]] [[#3.6 TTL NOR and OR gates|3.6]] [[#3.7 CMOS gate circuitry|3.7]] [[#3.8 Special-output gates|3.8]] [[#3.9 Gate universality|3.9]] [[#3.10 Logic signal voltage levels|3.10]] [[#3.11 DIP gate packaging|3.11]] [[#3.12 Contributors|3.12]]
 
 ## Introduction
 

@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 110})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Introduction|Introduction]] · [[#Finishing Materials|Finishing Materials]] · [[#Primers|Primers]] · [[#Identification of Paints|Identification of Paints]] · [[#Methods of Applying Finish|Methods of Applying Finish]] · [[#Finishing Equipment|Finishing Equipment]] · [[#Preparation|Preparation]] · [[#Spray Gun Operation|Spray Gun Operation]] · [[#Sequence for Painting a Single-Engine or Light Twin Airplane|Sequence for Painting a Single-Engine …]] · [[#Common Paint Troubles|Common Paint Troubles]] · [[#Painting Trim & Identification Marks|Painting Trim & Identification Marks]] · [[#Decals|Decals]] · [[#Paint System Compatibility|Paint System Compatibility]] · [[#Safety in the Paint Shop|Safety in the Paint Shop]] · [[#Protective Equipment for Personnel|Protective Equipment for Personnel]]
+> [!toc]- Contents · 16 sections
+> [[#Introduction|Introduction]] [[#Introduction|Introduction]] [[#Finishing Materials|Finishing Materials]] [[#Primers|Primers]] [[#Identification of Paints|Identification of Paints]] [[#Methods of Applying Finish|Methods of Applying Finish]] [[#Finishing Equipment|Finishing Equipment]] [[#Preparation|Preparation]] [[#Spray Gun Operation|Spray Gun Operation]] [[#Sequence for Painting a Single-Engine or Light Twin Airplane|Sequence for Painting a Single-Engine …]] [[#Common Paint Troubles|Common Paint Troubles]] [[#Painting Trim & Identification Marks|Painting Trim & Identification Marks]] [[#Decals|Decals]] [[#Paint System Compatibility|Paint System Compatibility]] [[#Safety in the Paint Shop|Safety in the Paint Shop]] [[#Protective Equipment for Personnel|Protective Equipment for Personnel]]
 
 ## Introduction
 

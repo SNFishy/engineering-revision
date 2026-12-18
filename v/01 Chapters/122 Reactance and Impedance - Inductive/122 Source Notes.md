@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 122})
 ```
 
-## Contents
-[[#3.1 AC resistor circuits|3.1]] · [[#3.2 AC inductor circuits|3.2]] · [[#3.3 Series resistor-inductor circuits|3.3]] · [[#3.4 Parallel resistor-inductor circuits|3.4]] · [[#3.5 Inductor quirks|3.5]] · [[#3.6 More on the “skin effect”|3.6]] · [[#3.7 Contributors|3.7]]
+> [!toc]- Contents · 7 sections
+> [[#3.1 AC resistor circuits|3.1]] [[#3.2 AC inductor circuits|3.2]] [[#3.3 Series resistor-inductor circuits|3.3]] [[#3.4 Parallel resistor-inductor circuits|3.4]] [[#3.5 Inductor quirks|3.5]] [[#3.6 More on the “skin effect”|3.6]] [[#3.7 Contributors|3.7]]
 
 ## 3.1 AC resistor circuits
 

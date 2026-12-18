@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 117})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Ice Control Systems|Ice Control Systems]] · [[#Ice Detector System|Ice Detector System]] · [[#Wing & Stabilizer Anti-Icing Systems|Wing & Stabilizer Anti-Icing Systems]] · [[#Wing & Stabilizer Deicing Systems|Wing & Stabilizer Deicing Systems]] · [[#Propeller Deice System|Propeller Deice System]] · [[#Ground Deicing of Aircraft|Ground Deicing of Aircraft]] · [[#Rain Control Systems|Rain Control Systems]] · [[#Windshield Frost, Fog, & Ice Control Systems|Windshield Frost, Fog, & Ice Control S…]] · [[#Water & Waste Tank Ice Prevention|Water & Waste Tank Ice Prevention]]
+> [!toc]- Contents · 10 sections
+> [[#Introduction|Introduction]] [[#Ice Control Systems|Ice Control Systems]] [[#Ice Detector System|Ice Detector System]] [[#Wing & Stabilizer Anti-Icing Systems|Wing & Stabilizer Anti-Icing Systems]] [[#Wing & Stabilizer Deicing Systems|Wing & Stabilizer Deicing Systems]] [[#Propeller Deice System|Propeller Deice System]] [[#Ground Deicing of Aircraft|Ground Deicing of Aircraft]] [[#Rain Control Systems|Rain Control Systems]] [[#Windshield Frost, Fog, & Ice Control Systems|Windshield Frost, Fog, & Ice Control S…]] [[#Water & Waste Tank Ice Prevention|Water & Waste Tank Ice Prevention]]
 
 ## Introduction
 

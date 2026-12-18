@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 91})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#3.1 Thermodynamic Systems|3.1]] · [[#3.2 Work, Heat, and Internal Energy|3.2]] · [[#3.3 First Law of Thermodynamics|3.3]] · [[#FIRST LAW OF THERMODYNAMICS|FIRST LAW OF THERMODYNAMICS]] · [[#3.4 Thermodynamic Processes|3.4]] · [[#3.5 Heat Capacities of an Ideal Gas|3.5]] · [[#3.6 Adiabatic Processes for an Ideal Gas|3.6]] · [[#Chapter Review|Chapter Review]]
+> [!toc]- Contents · 9 sections
+> [[#Introduction|Introduction]] [[#3.1 Thermodynamic Systems|3.1]] [[#3.2 Work, Heat, and Internal Energy|3.2]] [[#3.3 First Law of Thermodynamics|3.3]] [[#FIRST LAW OF THERMODYNAMICS|FIRST LAW OF THERMODYNAMICS]] [[#3.4 Thermodynamic Processes|3.4]] [[#3.5 Heat Capacities of an Ideal Gas|3.5]] [[#3.6 Adiabatic Processes for an Ideal Gas|3.6]] [[#Chapter Review|Chapter Review]]
 
 ## Introduction
 

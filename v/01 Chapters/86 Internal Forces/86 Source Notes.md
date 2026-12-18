@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 86})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#8.2 Sign Conventions|8.2]] · [[#8.3 Internal Forces at a Point|8.3]] · [[#8.4 Shear and Bending Moment Diagrams|8.4]] · [[#8.5 Relations between Loading, Shear and Moment|8.5]] · [[#8.6 Section Cut Method|8.6]] · [[#8.7 Graphical Method|8.7]] · [[#8.8 Integration Method|8.8]] · [[#8.9 Geogebra Interactives|8.9]] · [[#8.10 Summary|8.10]] · [[#8.11 Exercises (Ch. 8)|8.11]]
+> [!toc]- Contents · 11 sections
+> [[#Introduction|Introduction]] [[#8.2 Sign Conventions|8.2]] [[#8.3 Internal Forces at a Point|8.3]] [[#8.4 Shear and Bending Moment Diagrams|8.4]] [[#8.5 Relations between Loading, Shear and Moment|8.5]] [[#8.6 Section Cut Method|8.6]] [[#8.7 Graphical Method|8.7]] [[#8.8 Integration Method|8.8]] [[#8.9 Geogebra Interactives|8.9]] [[#8.10 Summary|8.10]] [[#8.11 Exercises (Ch. 8)|8.11]]
 
 ## Introduction
 

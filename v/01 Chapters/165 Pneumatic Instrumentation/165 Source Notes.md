@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 165})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#14.1 Pneumatic sensing elements|14.1]] · [[#14.2 Self-balancing pneumatic instrument principles|14.2]] · [[#14.3 Pilot valves and pneumatic amplifying relays|14.3]] · [[#14.4 Analogy to opamp circuits|14.4]] · [[#14.5 Analysis of practical pneumatic instruments|14.5]] · [[#14.6 Proper care and feeding of pneumatic instruments|14.6]] · [[#14.7 Advantages and disadvantages of pneumatic instruments|14.7]] · [[#14.8 Review of fundamental principles|14.8]]
+> [!toc]- Contents · 9 sections
+> [[#Introduction|Introduction]] [[#14.1 Pneumatic sensing elements|14.1]] [[#14.2 Self-balancing pneumatic instrument principles|14.2]] [[#14.3 Pilot valves and pneumatic amplifying relays|14.3]] [[#14.4 Analogy to opamp circuits|14.4]] [[#14.5 Analysis of practical pneumatic instruments|14.5]] [[#14.6 Proper care and feeding of pneumatic instruments|14.6]] [[#14.7 Advantages and disadvantages of pneumatic instruments|14.7]] [[#14.8 Review of fundamental principles|14.8]]
 
 ## Introduction
 

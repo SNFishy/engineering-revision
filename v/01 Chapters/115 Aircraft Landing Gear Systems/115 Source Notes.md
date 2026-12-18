@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 115})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Landing Gear Types|Landing Gear Types]] · [[#Landing Gear Alignment, Support, & Retraction|Landing Gear Alignment, Support, & Ret…]] · [[#Landing Gear System Maintenance|Landing Gear System Maintenance]] · [[#Nose Wheel Steering Systems|Nose Wheel Steering Systems]] · [[#Aircraft Wheels|Aircraft Wheels]] · [[#Aircraft Brakes|Aircraft Brakes]] · [[#Aircraft Tires & Tubes|Aircraft Tires & Tubes]] · [[#Operation & Handling Tips|Operation & Handling Tips]]
+> [!toc]- Contents · 9 sections
+> [[#Introduction|Introduction]] [[#Landing Gear Types|Landing Gear Types]] [[#Landing Gear Alignment, Support, & Retraction|Landing Gear Alignment, Support, & Ret…]] [[#Landing Gear System Maintenance|Landing Gear System Maintenance]] [[#Nose Wheel Steering Systems|Nose Wheel Steering Systems]] [[#Aircraft Wheels|Aircraft Wheels]] [[#Aircraft Brakes|Aircraft Brakes]] [[#Aircraft Tires & Tubes|Aircraft Tires & Tubes]] [[#Operation & Handling Tips|Operation & Handling Tips]]
 
 ## Introduction
 

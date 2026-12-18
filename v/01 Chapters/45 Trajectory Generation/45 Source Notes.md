@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 45})
 ```
 
-## Contents
-[[#9.1 Definitions|9.1]] · [[#9.2 Point-to-point trajectories|9.2]] · [[#9.3 Polynomial via point trajectories|9.3]] · [[#9.4 Time-optimal time scaling|9.4]]
+> [!toc]- Contents · 4 sections
+> [[#9.1 Definitions|9.1]] [[#9.2 Point-to-point trajectories|9.2]] [[#9.3 Polynomial via point trajectories|9.3]] [[#9.4 Time-optimal time scaling|9.4]]
 
 ## 9.1 Definitions
 

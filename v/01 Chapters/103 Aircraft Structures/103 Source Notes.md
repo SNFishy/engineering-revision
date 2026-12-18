@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 103})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#A Brief History of Aircraft Structures|A Brief History of Aircraft Structures]] · [[#General|General]] · [[#Major Structural Stresses|Major Structural Stresses]] · [[#Fixed-Wing Aircraft|Fixed-Wing Aircraft]] · [[#Wings|Wings]] · [[#Empennage|Empennage]] · [[#Flight Control Surfaces|Flight Control Surfaces]] · [[#Landing Gear|Landing Gear]] · [[#Maintaining the Aircraft|Maintaining the Aircraft]] · [[#Helicopter Structures|Helicopter Structures]]
+> [!toc]- Contents · 11 sections
+> [[#Introduction|Introduction]] [[#A Brief History of Aircraft Structures|A Brief History of Aircraft Structures]] [[#General|General]] [[#Major Structural Stresses|Major Structural Stresses]] [[#Fixed-Wing Aircraft|Fixed-Wing Aircraft]] [[#Wings|Wings]] [[#Empennage|Empennage]] [[#Flight Control Surfaces|Flight Control Surfaces]] [[#Landing Gear|Landing Gear]] [[#Maintaining the Aircraft|Maintaining the Aircraft]] [[#Helicopter Structures|Helicopter Structures]]
 
 ## Introduction
 

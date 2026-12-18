@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 168})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#20.1 Level gauges (sightglasses)|20.1]] · [[#20.2 Float|20.2]] · [[#20.3 Hydrostatic pressure|20.3]] · [[#20.4 Displacement|20.4]] · [[#20.5 Echo|20.5]] · [[#20.6 Weight|20.6]] · [[#20.7 Capacitive|20.7]] · [[#20.8 Radiation|20.8]] · [[#20.9 Level sensor accessories|20.9]] · [[#20.10 Review of fundamental principles|20.10]]
+> [!toc]- Contents · 11 sections
+> [[#Introduction|Introduction]] [[#20.1 Level gauges (sightglasses)|20.1]] [[#20.2 Float|20.2]] [[#20.3 Hydrostatic pressure|20.3]] [[#20.4 Displacement|20.4]] [[#20.5 Echo|20.5]] [[#20.6 Weight|20.6]] [[#20.7 Capacitive|20.7]] [[#20.8 Radiation|20.8]] [[#20.9 Level sensor accessories|20.9]] [[#20.10 Review of fundamental principles|20.10]]
 
 ## Introduction
 

@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 12})
 ```
 
-## Contents
-[[#1.1 Structural engineering|1.1]] · [[#1.2 Types of structural systems|1.2]] · [[#1.3 Structural analysis|1.3]] · [[#1.4 Structural design|1.4]]
+> [!toc]- Contents · 4 sections
+> [[#1.1 Structural engineering|1.1]] [[#1.2 Types of structural systems|1.2]] [[#1.3 Structural analysis|1.3]] [[#1.4 Structural design|1.4]]
 
 ## 1.1 Structural engineering
 

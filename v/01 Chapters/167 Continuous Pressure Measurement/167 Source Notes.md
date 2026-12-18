@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 167})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#19.1 Manometers|19.1]] · [[#19.2 Mechanical pressure elements|19.2]] · [[#19.3 Electrical pressure elements|19.3]] · [[#19.4 Force-balance pressure transmitters|19.4]] · [[#19.6 Pressure sensor accessories|19.6]] · [[#19.7 Process/instrument suitability|19.7]] · [[#19.8 Review of fundamental principles|19.8]]
+> [!toc]- Contents · 8 sections
+> [[#Introduction|Introduction]] [[#19.1 Manometers|19.1]] [[#19.2 Mechanical pressure elements|19.2]] [[#19.3 Electrical pressure elements|19.3]] [[#19.4 Force-balance pressure transmitters|19.4]] [[#19.6 Pressure sensor accessories|19.6]] [[#19.7 Process/instrument suitability|19.7]] [[#19.8 Review of fundamental principles|19.8]]
 
 ## Introduction
 

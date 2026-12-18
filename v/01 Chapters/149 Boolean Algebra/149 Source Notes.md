@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 149})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#7.1 Introduction|7.1]] · [[#7.2 Boolean arithmetic|7.2]] · [[#7.3 Boolean algebraic identities|7.3]] · [[#7.4 Boolean algebraic properties|7.4]] · [[#7.5 Boolean rules for simplification|7.5]] · [[#7.6 Circuit simplification examples|7.6]] · [[#7.7 The Exclusive-OR function|7.7]] · [[#7.8 DeMorgan’s Theorems|7.8]] · [[#7.9 Converting truth tables into Boolean expressions|7.9]]
+> [!toc]- Contents · 10 sections
+> [[#Introduction|Introduction]] [[#7.1 Introduction|7.1]] [[#7.2 Boolean arithmetic|7.2]] [[#7.3 Boolean algebraic identities|7.3]] [[#7.4 Boolean algebraic properties|7.4]] [[#7.5 Boolean rules for simplification|7.5]] [[#7.6 Circuit simplification examples|7.6]] [[#7.7 The Exclusive-OR function|7.7]] [[#7.8 DeMorgan’s Theorems|7.8]] [[#7.9 Converting truth tables into Boolean expressions|7.9]]
 
 ## Introduction
 

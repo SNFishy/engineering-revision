@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 120})
 ```
 
-## Contents
-[[#1.1 What is alternating current (AC)?|1.1]] · [[#1.2 AC waveforms|1.2]] · [[#1.3 Measurements of AC magnitude|1.3]] · [[#1.4 Simple AC circuit calculations|1.4]] · [[#1.5 AC phase|1.5]] · [[#1.6 Principles of radio|1.6]] · [[#1.7 Contributors|1.7]]
+> [!toc]- Contents · 7 sections
+> [[#1.1 What is alternating current (AC)?|1.1]] [[#1.2 AC waveforms|1.2]] [[#1.3 Measurements of AC magnitude|1.3]] [[#1.4 Simple AC circuit calculations|1.4]] [[#1.5 AC phase|1.5]] [[#1.6 Principles of radio|1.6]] [[#1.7 Contributors|1.7]]
 
 ## 1.1 What is alternating current (AC)?
 

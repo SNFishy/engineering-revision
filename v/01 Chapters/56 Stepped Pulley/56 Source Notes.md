@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 56})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Set Overall Drafting Standard, Units System, and|Set Overall Drafting Standard, Units S…]] · [[#Precision|Precision]] · [[#Create the Cross-Section|Create the Cross-Section]] · [[#Revolved Cut|Revolved Cut]] · [[#Applying Material Appearance to Part|Applying Material Appearance to Part]]
+> [!toc]- Contents · 6 sections
+> [[#Introduction|Introduction]] [[#Set Overall Drafting Standard, Units System, and|Set Overall Drafting Standard, Units S…]] [[#Precision|Precision]] [[#Create the Cross-Section|Create the Cross-Section]] [[#Revolved Cut|Revolved Cut]] [[#Applying Material Appearance to Part|Applying Material Appearance to Part]]
 
 ## Introduction
 

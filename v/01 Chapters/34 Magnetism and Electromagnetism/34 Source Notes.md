@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 34})
 ```
 
-## Contents
-[[#14.1 Permanent magnets|14.1]] · [[#14.2 Electromagnetism|14.2]] · [[#14.3 Magnetic units of measurement|14.3]] · [[#14.4 Permeability and saturation|14.4]] · [[#14.5 Electromagnetic induction|14.5]] · [[#14.6 Mutual inductance|14.6]] · [[#14.7 Contributors|14.7]]
+> [!toc]- Contents · 7 sections
+> [[#14.1 Permanent magnets|14.1]] [[#14.2 Electromagnetism|14.2]] [[#14.3 Magnetic units of measurement|14.3]] [[#14.4 Permeability and saturation|14.4]] [[#14.5 Electromagnetic induction|14.5]] [[#14.6 Mutual inductance|14.6]] [[#14.7 Contributors|14.7]]
 
 ## 14.1 Permanent magnets
 

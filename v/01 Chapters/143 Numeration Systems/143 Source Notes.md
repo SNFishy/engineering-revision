@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 143})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#1.1 Numbers and symbols|1.1]] · [[#1.2 Systems of numeration|1.2]] · [[#1.3 Decimal versus binary numeration|1.3]] · [[#1.4 Octal and hexadecimal numeration|1.4]] · [[#1.5 Octal and hexadecimal to decimal conversion|1.5]] · [[#1.6 Conversion from decimal numeration|1.6]]
+> [!toc]- Contents · 7 sections
+> [[#Introduction|Introduction]] [[#1.1 Numbers and symbols|1.1]] [[#1.2 Systems of numeration|1.2]] [[#1.3 Decimal versus binary numeration|1.3]] [[#1.4 Octal and hexadecimal numeration|1.4]] [[#1.5 Octal and hexadecimal to decimal conversion|1.5]] [[#1.6 Conversion from decimal numeration|1.6]]
 
 ## Introduction
 

@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 163})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#12.1 PLC examples|12.1]] · [[#12.2 Input/Output (I/O) capabilities|12.2]] · [[#12.3 Logic programming|12.3]] · [[#12.4 Ladder Diagram (LD) programming|12.4]] · [[#12.5 Structured Text (ST) programming|12.5]] · [[#12.6 Instruction List (IL) programming|12.6]] · [[#12.7 Function Block Diagram (FBD) programming|12.7]] · [[#12.8 Sequential Function Chart (SFC) programming|12.8]] · [[#12.9 Human-Machine Interfaces|12.9]] · [[#12.10 How to teach yourself PLC programming|12.10]] · [[#12.11 Review of fundamental principles|12.11]]
+> [!toc]- Contents · 12 sections
+> [[#Introduction|Introduction]] [[#12.1 PLC examples|12.1]] [[#12.2 Input/Output (I/O) capabilities|12.2]] [[#12.3 Logic programming|12.3]] [[#12.4 Ladder Diagram (LD) programming|12.4]] [[#12.5 Structured Text (ST) programming|12.5]] [[#12.6 Instruction List (IL) programming|12.6]] [[#12.7 Function Block Diagram (FBD) programming|12.7]] [[#12.8 Sequential Function Chart (SFC) programming|12.8]] [[#12.9 Human-Machine Interfaces|12.9]] [[#12.10 How to teach yourself PLC programming|12.10]] [[#12.11 Review of fundamental principles|12.11]]
 
 ## Introduction
 

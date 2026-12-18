@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 175})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#32.1 Classified areas and electrical safety measures|32.1]] · [[#32.2 Concepts of probability|32.2]] · [[#32.3 Practical measures of reliability|32.3]] · [[#32.4 High-reliability systems|32.4]] · [[#32.5 Overpressure protection devices|32.5]] · [[#32.6 Safety Instrumented Functions and Systems|32.6]] · [[#32.7 Review of fundamental principles|32.7]]
+> [!toc]- Contents · 8 sections
+> [[#Introduction|Introduction]] [[#32.1 Classified areas and electrical safety measures|32.1]] [[#32.2 Concepts of probability|32.2]] [[#32.3 Practical measures of reliability|32.3]] [[#32.4 High-reliability systems|32.4]] [[#32.5 Overpressure protection devices|32.5]] [[#32.6 Safety Instrumented Functions and Systems|32.6]] [[#32.7 Review of fundamental principles|32.7]]
 
 ## Introduction
 

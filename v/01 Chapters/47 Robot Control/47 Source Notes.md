@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 47})
 ```
 
-## Contents
-[[#11.1–11.2 Control system overview and error dynamics|11.1–11.2 Control system overview and …]] · [[#11.3 Motion control with velocity inputs|11.3]] · [[#11.4 Motion control with torque or force inputs|11.4]] · [[#11.5–11.7 Force, hybrid and impedance control|11.5–11.7 Force, hybrid and impedance …]] · [[#11.8–11.9 Low-level torque control and other topics|11.8–11.9 Low-level torque control and…]]
+> [!toc]- Contents · 5 sections
+> [[#11.1–11.2 Control system overview and error dynamics|11.1–11.2 Control system overview and …]] [[#11.3 Motion control with velocity inputs|11.3]] [[#11.4 Motion control with torque or force inputs|11.4]] [[#11.5–11.7 Force, hybrid and impedance control|11.5–11.7 Force, hybrid and impedance …]] [[#11.8–11.9 Low-level torque control and other topics|11.8–11.9 Low-level torque control and…]]
 
 ## 11.1–11.2 Control system overview and error dynamics
 

@@ -11,7 +11,7 @@ if (typeof dv !== "undefined") {
   const rj = async (p, d) => { try { if (await ad.exists(p)) return JSON.parse(await ad.read(p)); } catch (e) {} return d; };
   const wj = async (p, x, pretty) => { if (!(await ad.exists("_Data"))) await ad.mkdir("_Data"); await ad.write(p, pretty ? JSON.stringify(x, null, 1) : JSON.stringify(x)); };
   const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const COLS = [["Source", "Source Notes", "📖"], ["Simple", "Simple Notes", "📝"], ["Trainers", "Trainers", "🎯"], ["Cards", "Flashcards", "🃏"], ["Questions", "Practice Questions", "❓"], ["Paper", "Exam Paper", "📄"]];
+  const COLS = [["Source", "Source Notes", "📖", "t-text"], ["Simple", "Simple Notes", "📝", "t-simple"], ["Trainers", "Trainers", "🎯", "t-train"], ["Cards", "Flashcards", "🃏", "t-cards"], ["Questions", "Practice Questions", "❓", "t-qs"], ["Paper", "Exam Paper", "📄", "t-paper"]];
   const chapters = await rj("_Data/chapters.json", {}), info = chapters[String(n)] || {};
   // the chapter's sections, from its Source Notes
   let secs = [];
@@ -38,6 +38,8 @@ if (typeof dv !== "undefined") {
   const ring = (v, S = 64, w = 6) => { const r = (S - w) / 2, C = 2 * Math.PI * r; return `<svg width="${S}" height="${S}" viewBox="0 0 ${S} ${S}" class="rt-ring"><circle cx="${S / 2}" cy="${S / 2}" r="${r}" class="rt-rb" stroke-width="${w}"/><circle cx="${S / 2}" cy="${S / 2}" r="${r}" class="rt-rf" stroke-width="${w}" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - v)}" transform="rotate(-90 ${S / 2} ${S / 2})"/><text x="50%" y="54%" text-anchor="middle" dominant-baseline="middle">${Math.round(v * 100)}%</text></svg>`; };
   const row = (icon, label, got, of, note) => { const p = of ? Math.min(1, got / of) : (got ? 1 : 0); return `<div class="rt-row ${of && got >= of ? "is-full" : ""}"><span class="rt-ri">${icon}</span><span class="rt-rl">${label}</span><span class="rt-bar"><i style="width:${(p * 100).toFixed(1)}%"></i></span><span class="rt-rn">${of ? `${got}<small>/${of}</small>` : got}${note ? `<em>${note}</em>` : ""}</span></div>`; };
 
+  let openMore = !!localStorage.getItem("oc-rt-open");
+  const GI = (id, e) => window.OCG ? OCG.icon(id, 16) : e;
   const draw = async () => {
     const { E, Q, A, RC, me } = await load();
     const T = (E.topics || {}).OC || {};
@@ -63,18 +65,20 @@ if (typeof dv !== "undefined") {
           ${ring(overall)}
           <div class="rt-ht"><div class="rt-k">Chapter ${n} progress</div><div class="rt-t">${esc(info.title || "")}</div>
             <div class="rt-sub">${N ? `${read}/${N} sections read` : (allRead ? "Read" : "Not read yet")} · ${ticks}/6 study ticks</div></div>
-          <button class="rt-mark ${allRead ? "is-on" : ""}">${allRead ? "✓ Chapter read" : "Mark chapter as read"}</button>
+          <button class="rt-more-b" aria-expanded="${openMore}">${openMore ? "Hide details" : "Details"}</button><button class="rt-mark ${allRead ? "is-on" : ""}">${allRead ? "✓ Chapter read" : "Mark chapter as read"}</button>
         </div>
+        <div class="rt-more"${openMore ? "" : " hidden"}>
         ${N ? `<div class="rt-secs">${secs.map(s => `<button class="rt-sec ${me.secs[s] ? "is-on" : ""}" data-s="${esc(s)}" title="${me.secs[s] ? "Read: click to untick" : "Mark " + esc(s) + " as read"}">${me.secs[s] ? "✓ " : ""}${esc(s === "Introduction" ? "Intro" : s === "Chemistry Matters" ? "Chem Matters" : s)}</button>`).join("")}</div>` : ""}
         <div class="rt-rows">
-          ${N ? row("📖", "Sections read", read, N) : ""}
-          ${row("❓", "Chapter questions tried", qTried, info.questions || 0)}
-          ${row("🃏", "Flashcard reviews", cards, info.cards || 0, info.cards ? "" : "")}
-          ${row("🧠", "Recall checks answered", rc, 0)}
-          ${row("🎯", "Other practice answers", other.length, 0, acc)}
+          ${N ? row(GI("t-text","📖"), "Sections read", read, N) : ""}
+          ${row(GI("t-qs","❓"), "Chapter questions tried", qTried, info.questions || 0)}
+          ${row(GI("t-cards","🃏"), "Flashcard reviews", cards, info.cards || 0, info.cards ? "" : "")}
+          ${row(GI("g-why","🧠"), "Recall checks answered", rc, 0)}
+          ${row(GI("t-train","🎯"), "Other practice answers", other.length, 0, acc)}
         </div>
-        <div class="rt-ticks"><span class="rt-k">Study ticks</span>${COLS.map(c => `<button class="rt-tick ${T[`${nn}|${c[0]}`] ? "is-on" : ""}" data-c="${c[0]}" title="${esc(c[1])}">${T[`${nn}|${c[0]}`] ? "✓" : c[2]} ${esc(c[1])}</button>`).join("")}</div>
-      </div>`;
+        <div class="rt-ticks"><span class="rt-k">Study ticks</span>${COLS.map(c => `<button class="rt-tick ${T[`${nn}|${c[0]}`] ? "is-on" : ""}" data-c="${c[0]}" title="${esc(c[1])}">${T[`${nn}|${c[0]}`] ? "✓" : GI(c[3], c[2])} ${esc(c[1])}</button>`).join("")}</div>
+      </div></div>`;
+    root.querySelector(".rt-more-b").onclick = () => { openMore = !openMore; try { localStorage.setItem("oc-rt-open", openMore ? "1" : ""); } catch (e) {} draw(); };
     root.querySelector(".rt-mark").onclick = async () => { const on = !allRead; if (N && page === "Source") await setSecs(secs, on); else if (N && on) await setSecs(secs, true); await setTick(page, on); await draw(); decorate(); };
     root.querySelectorAll(".rt-sec").forEach(b => b.onclick = async () => { await setSecs([b.dataset.s], !b.classList.contains("is-on")); await draw(); decorate(); });
     root.querySelectorAll(".rt-tick").forEach(b => b.onclick = async () => { await setTick(b.dataset.c, !b.classList.contains("is-on")); await draw(); });

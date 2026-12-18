@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 185})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Chapter Objectives|Chapter Objectives]] · [[#2.1 Stem-and-Leaf Graphs (Stemplots), Line Graphs, and Bar Graphs|2.1]] · [[#2.2 Histograms, Frequency Polygons, and Time Series Graphs|2.2]] · [[#2.4 Box Plots|2.4]] · [[#Box plots|Box plots]] · [[#2.5 Measures of the Center of the Data|2.5]] · [[#2.6 Skewness and the Mean, Median, and Mode|2.6]] · [[#2.7 Measures of the Spread of the Data|2.7]] · [[#Descriptive Statistics Class Time:|Descriptive Statistics Class Time:]] · [[#Key Terms|Key Terms]] · [[#Formula Review|Formula Review]] · [[#Practice|Practice]] · [[#Homework|Homework]] · [[#References|References]]
+> [!toc]- Contents · 15 sections
+> [[#Introduction|Introduction]] [[#Chapter Objectives|Chapter Objectives]] [[#2.1 Stem-and-Leaf Graphs (Stemplots), Line Graphs, and Bar Graphs|2.1]] [[#2.2 Histograms, Frequency Polygons, and Time Series Graphs|2.2]] [[#2.4 Box Plots|2.4]] [[#Box plots|Box plots]] [[#2.5 Measures of the Center of the Data|2.5]] [[#2.6 Skewness and the Mean, Median, and Mode|2.6]] [[#2.7 Measures of the Spread of the Data|2.7]] [[#Descriptive Statistics Class Time:|Descriptive Statistics Class Time:]] [[#Key Terms|Key Terms]] [[#Formula Review|Formula Review]] [[#Practice|Practice]] [[#Homework|Homework]] [[#References|References]]
 
 ## Introduction
 

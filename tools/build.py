@@ -44,6 +44,7 @@ def field_range(f):
     ns = [c["n"] for c in CHAPTERS if c["field"] == f]
     return min(ns), max(ns)
 PARTS = [[f"{FIELD[f][3]} {FIELD[f][1]} · {FIELD[f][2]}", *field_range(f)] for f, *_ in FIELDS]
+FPARTS = [[f, FIELD[f][1], FIELD[f][2], *field_range(f)] for f, *_ in FIELDS]
 
 written = {}
 def write(rel, text):
@@ -288,7 +289,7 @@ def source_page(n):
     parts.append(dvjs("readtrack", {"ch": n, "page": "Source"}))
     parts.append(dvjs("recall", {"chapter": n}))
     if secs:
-        parts.append("## Contents\n" + " · ".join(f"[[#{s['title']}|{short_title(s['title'])}]]" for s in secs))
+        parts.append(callout("toc", f"Contents · {len(secs)} sections", " ".join(f"[[#{s['title']}|{short_title(s['title'])}]]" for s in secs), fold="-"))
     for s in secs:
         parts.append(f"## {s['title']}")
         body = "\n\n".join(s["lines"])
@@ -576,8 +577,8 @@ def hubs(stats):
     # Chapters
     s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site", "oc-hub"], tags=["oc/hub"]), site("Chapters"), back([["00 Home", "⌂ Home"], [None, "Chapters"]]),
         "> [!subnav]\n> **Overview** [[All Definitions|Definitions]] [[All Equations|Equations]] [[Derivation Index|Derivations]] [[Glossary|Glossary]]",
-        "# Chapters", f"> [!lede]\n> All {len(CHAPTERS)} chapters, straight from {len(BOOKS)} free textbooks. Open one to read the book, the simple notes, its trainers, flashcards, questions and paper.",
-        dvjs("chapters", {"parts": PARTS}),
+        "# Chapters", f"> [!lede]\n> {len(CHAPTERS)} chapters from {len(BOOKS)} free textbooks. Pick a branch, then a chapter.",
+        dvjs("chapters", {"parts": PARTS, "fields": FPARTS}),
         "## Across all chapters", cards([["All Definitions", "📖", "Every definition"], ["All Equations", "🧮", "Every formula"], ["Derivation Index", "✍️", f"{stats['derivations']} derivations and methods"], ["Glossary", "🔤", f"{stats['gloss']} terms A–Z"], ["Sources", "📚", f"The {len(BOOKS)} textbooks and their licences"]]),
         pagefoot()])
     write("Chapters.md", s + "\n")

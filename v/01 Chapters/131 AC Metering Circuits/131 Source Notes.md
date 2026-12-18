@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 131})
 ```
 
-## Contents
-[[#12.1 AC voltmeters and ammeters|12.1]] · [[#12.2 Frequency and phase measurement|12.2]] · [[#12.3 Power measurement|12.3]] · [[#12.4 Power quality measurement|12.4]] · [[#12.5 AC bridge circuits|12.5]] · [[#12.6 AC instrumentation transducers|12.6]] · [[#12.7 Contributors|12.7]] · [[#Bibliography|Bibliography]]
+> [!toc]- Contents · 8 sections
+> [[#12.1 AC voltmeters and ammeters|12.1]] [[#12.2 Frequency and phase measurement|12.2]] [[#12.3 Power measurement|12.3]] [[#12.4 Power quality measurement|12.4]] [[#12.5 AC bridge circuits|12.5]] [[#12.6 AC instrumentation transducers|12.6]] [[#12.7 Contributors|12.7]] [[#Bibliography|Bibliography]]
 
 ## 12.1 AC voltmeters and ammeters
 

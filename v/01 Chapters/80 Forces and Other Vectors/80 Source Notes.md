@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 80})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#2.1 Vectors|2.1]] · [[#Vectors|Vectors]] · [[#2.2 One-Dimensional Vectors|2.2]] · [[#2.3 2D Coordinate Systems & Vectors|2.3]] · [[#2.4 3D Coordinate Systems & Vectors|2.4]] · [[#2.5 Unit Vectors|2.5]] · [[#2.6 Vector Addition|2.6]] · [[#2.7 Dot Products|2.7]] · [[#2.8 Cross Products|2.8]] · [[#2.9 Exercises (Ch. 2)|2.9]]
+> [!toc]- Contents · 11 sections
+> [[#Introduction|Introduction]] [[#2.1 Vectors|2.1]] [[#Vectors|Vectors]] [[#2.2 One-Dimensional Vectors|2.2]] [[#2.3 2D Coordinate Systems & Vectors|2.3]] [[#2.4 3D Coordinate Systems & Vectors|2.4]] [[#2.5 Unit Vectors|2.5]] [[#2.6 Vector Addition|2.6]] [[#2.7 Dot Products|2.7]] [[#2.8 Cross Products|2.8]] [[#2.9 Exercises (Ch. 2)|2.9]]
 
 ## Introduction
 

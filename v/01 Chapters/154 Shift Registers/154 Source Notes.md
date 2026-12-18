@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 154})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#12.1 Introduction|12.1]] · [[#12.2 Serial-in/serial-out shift register|12.2]] · [[#12.3 Parallel-in, serial-out shift register|12.3]] · [[#12.4 Serial-in, parallel-out shift register|12.4]] · [[#12.5 Parallel-in, parallel-out, universal shift register|12.5]] · [[#12.6 Ring counters|12.6]] · [[#12.7 references|12.7]]
+> [!toc]- Contents · 8 sections
+> [[#Introduction|Introduction]] [[#12.1 Introduction|12.1]] [[#12.2 Serial-in/serial-out shift register|12.2]] [[#12.3 Parallel-in, serial-out shift register|12.3]] [[#12.4 Serial-in, parallel-out shift register|12.4]] [[#12.5 Parallel-in, parallel-out, universal shift register|12.5]] [[#12.6 Ring counters|12.6]] [[#12.7 references|12.7]]
 
 ## Introduction
 

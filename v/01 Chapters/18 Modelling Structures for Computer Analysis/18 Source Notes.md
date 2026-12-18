@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 18})
 ```
 
-## Contents
-[[#7.1–7.2 Overview and terminology|7.1–7.2 Overview and terminology]] · [[#7.3–7.4 Building a mathematical model and steps|7.3–7.4 Building a mathematical model …]] · [[#7.5 Some basic checks|7.5]] · [[#7.6 More examples|7.6]] · [[#7.7 Advanced finite element analysis|7.7]]
+> [!toc]- Contents · 5 sections
+> [[#7.1–7.2 Overview and terminology|7.1–7.2 Overview and terminology]] [[#7.3–7.4 Building a mathematical model and steps|7.3–7.4 Building a mathematical model …]] [[#7.5 Some basic checks|7.5]] [[#7.6 More examples|7.6]] [[#7.7 Advanced finite element analysis|7.7]]
 
 ## 7.1–7.2 Overview and terminology
 

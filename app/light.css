@@ -596,6 +596,8 @@ body.theme-light .qg-top b { color: #6c5ce7; }
 body.theme-light .rt-card { box-shadow: 0 8px 26px rgba(76,60,180,0.072); }
 body.theme-light .rt-rb { stroke: rgba(29,26,58,0.08); }
 body.theme-light .rt-bar { background: rgba(108,92,231,0.077); }
+body.theme-light .rt button.rt-more-b { background: var(--z-card2, rgba(108,92,231,0.066)) !important; }
+body.theme-light .rt .rt-ri svg, body.theme-light .rt .rt-tick svg { color: var(--z-accent, #6c5ce7); }
 /* v/_Scripts/reagents/view.css */
 body.theme-light .rg-w { color: #6c5ce7; }
 /* v/_Scripts/recall/view.css */

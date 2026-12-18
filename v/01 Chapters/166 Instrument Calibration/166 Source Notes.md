@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 166})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#18.1 Calibration versus re-ranging|18.1]] · [[#18.2 Zero and span adjustments (analog instruments)|18.2]] · [[#18.3 Calibration errors and testing|18.3]] · [[#18.4 Damping adjustments|18.4]] · [[#18.5 LRV and URV settings, digital trim (digital transmitters)|18.5]] · [[#18.6 An analogy for calibration versus ranging|18.6]] · [[#18.7 Calibration procedures|18.7]] · [[#18.8 Instrument turndown|18.8]] · [[#18.9 NIST traceability|18.9]] · [[#18.10 Practical calibration standards|18.10]] · [[#18.11 Review of fundamental principles|18.11]]
+> [!toc]- Contents · 12 sections
+> [[#Introduction|Introduction]] [[#18.1 Calibration versus re-ranging|18.1]] [[#18.2 Zero and span adjustments (analog instruments)|18.2]] [[#18.3 Calibration errors and testing|18.3]] [[#18.4 Damping adjustments|18.4]] [[#18.5 LRV and URV settings, digital trim (digital transmitters)|18.5]] [[#18.6 An analogy for calibration versus ranging|18.6]] [[#18.7 Calibration procedures|18.7]] [[#18.8 Instrument turndown|18.8]] [[#18.9 NIST traceability|18.9]] [[#18.10 Practical calibration standards|18.10]] [[#18.11 Review of fundamental principles|18.11]]
 
 ## Introduction
 

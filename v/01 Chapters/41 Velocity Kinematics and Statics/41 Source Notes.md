@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 41})
 ```
 
-## Contents
-[[#5.1 Manipulator Jacobian|5.1]] · [[#5.2 Statics of open chains|5.2]] · [[#5.3 Singularity analysis|5.3]] · [[#5.4 Manipulability|5.4]]
+> [!toc]- Contents · 4 sections
+> [[#5.1 Manipulator Jacobian|5.1]] [[#5.2 Statics of open chains|5.2]] [[#5.3 Singularity analysis|5.3]] [[#5.4 Manipulability|5.4]]
 
 ## 5.1 Manipulator Jacobian
 

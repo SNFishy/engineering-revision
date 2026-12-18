@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 9})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Introduction|Introduction]] · [[#Engine Fire Extinguishing System|Engine Fire Extinguishing System]] · [[#Fire Detection System Maintenance|Fire Detection System Maintenance]] · [[#Fire Detection System Troubleshooting|Fire Detection System Troubleshooting]] · [[#Fire Extinguisher System Maintenance Practices|Fire Extinguisher System Maintenance P…]] · [[#Boeing 777 Aircraft Fire Detection & Extinguishing System|Boeing 777 Aircraft Fire Detection & E…]] · [[#APU Fire Detection & Extinguishing System|APU Fire Detection & Extinguishing Sys…]]
+> [!toc]- Contents · 8 sections
+> [[#Introduction|Introduction]] [[#Introduction|Introduction]] [[#Engine Fire Extinguishing System|Engine Fire Extinguishing System]] [[#Fire Detection System Maintenance|Fire Detection System Maintenance]] [[#Fire Detection System Troubleshooting|Fire Detection System Troubleshooting]] [[#Fire Extinguisher System Maintenance Practices|Fire Extinguisher System Maintenance P…]] [[#Boeing 777 Aircraft Fire Detection & Extinguishing System|Boeing 777 Aircraft Fire Detection & E…]] [[#APU Fire Detection & Extinguishing System|APU Fire Detection & Extinguishing Sys…]]
 
 ## Introduction
 

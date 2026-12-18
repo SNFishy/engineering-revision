@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 114})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Aircraft Hydraulic Systems|Aircraft Hydraulic Systems]] · [[#Hydraulic Fluid|Hydraulic Fluid]] · [[#Types of Hydraulic Fluids|Types of Hydraulic Fluids]] · [[#Basic Hydraulic Systems|Basic Hydraulic Systems]] · [[#Hydraulic Power Systems|Hydraulic Power Systems]] · [[#Large Aircraft Hydraulic Systems|Large Aircraft Hydraulic Systems]] · [[#Aircraft Pneumatic Systems|Aircraft Pneumatic Systems]]
+> [!toc]- Contents · 8 sections
+> [[#Introduction|Introduction]] [[#Aircraft Hydraulic Systems|Aircraft Hydraulic Systems]] [[#Hydraulic Fluid|Hydraulic Fluid]] [[#Types of Hydraulic Fluids|Types of Hydraulic Fluids]] [[#Basic Hydraulic Systems|Basic Hydraulic Systems]] [[#Hydraulic Power Systems|Hydraulic Power Systems]] [[#Large Aircraft Hydraulic Systems|Large Aircraft Hydraulic Systems]] [[#Aircraft Pneumatic Systems|Aircraft Pneumatic Systems]]
 
 ## Introduction
 

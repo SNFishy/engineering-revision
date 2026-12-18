@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 190})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Chapter Objectives|Chapter Objectives]] · [[#7.1 The Central Limit Theorem for Sample Means (Averages)|7.1]] · [[#7.2 The Central Limit Theorem for Sums|7.2]] · [[#The central limit theorem for sums|The central limit theorem for sums]] · [[#7.3 Using the Central Limit Theorem|7.3]] · [[#7.4 Central Limit Theorem (Pocket Change)|7.4]] · [[#Central Limit Theorem (Pocket Change) Class Time:|Central Limit Theorem (Pocket Change) …]] · [[#7.5 Central Limit Theorem (Cookie Recipes)|7.5]] · [[#Central Limit Theorem (Cookie Recipes) Class Time:|Central Limit Theorem (Cookie Recipes)…]] · [[#Key Terms|Key Terms]] · [[#Chapter Review|Chapter Review]] · [[#Formula Review|Formula Review]] · [[#Practice|Practice]]
+> [!toc]- Contents · 14 sections
+> [[#Introduction|Introduction]] [[#Chapter Objectives|Chapter Objectives]] [[#7.1 The Central Limit Theorem for Sample Means (Averages)|7.1]] [[#7.2 The Central Limit Theorem for Sums|7.2]] [[#The central limit theorem for sums|The central limit theorem for sums]] [[#7.3 Using the Central Limit Theorem|7.3]] [[#7.4 Central Limit Theorem (Pocket Change)|7.4]] [[#Central Limit Theorem (Pocket Change) Class Time:|Central Limit Theorem (Pocket Change) …]] [[#7.5 Central Limit Theorem (Cookie Recipes)|7.5]] [[#Central Limit Theorem (Cookie Recipes) Class Time:|Central Limit Theorem (Cookie Recipes)…]] [[#Key Terms|Key Terms]] [[#Chapter Review|Chapter Review]] [[#Formula Review|Formula Review]] [[#Practice|Practice]]
 
 ## Introduction
 

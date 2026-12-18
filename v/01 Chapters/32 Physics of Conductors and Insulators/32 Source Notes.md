@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 32})
 ```
 
-## Contents
-[[#12.1 Introduction|12.1]] · [[#12.2 Conductor size|12.2]] · [[#12.3 Conductor ampacity|12.3]] · [[#12.4 Fuses|12.4]] · [[#12.5 Specific resistance|12.5]] · [[#12.6 Temperature coefficient of resistance|12.6]] · [[#12.7 Superconductivity|12.7]] · [[#12.8 Insulator breakdown voltage|12.8]] · [[#12.9 Data|12.9]] · [[#12.10 Contributors|12.10]]
+> [!toc]- Contents · 10 sections
+> [[#12.1 Introduction|12.1]] [[#12.2 Conductor size|12.2]] [[#12.3 Conductor ampacity|12.3]] [[#12.4 Fuses|12.4]] [[#12.5 Specific resistance|12.5]] [[#12.6 Temperature coefficient of resistance|12.6]] [[#12.7 Superconductivity|12.7]] [[#12.8 Insulator breakdown voltage|12.8]] [[#12.9 Data|12.9]] [[#12.10 Contributors|12.10]]
 
 ## 12.1 Introduction
 

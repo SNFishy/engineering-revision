@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 22})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#2.1 How voltage, current, and resistance relate|2.1]] · [[#2.2 An analogy for Ohm’s Law|2.2]] · [[#2.3 Power in electric circuits|2.3]] · [[#2.4 Calculating electric power|2.4]] · [[#2.5 Resistors|2.5]] · [[#2.6 Nonlinear conduction|2.6]] · [[#2.7 Circuit wiring|2.7]] · [[#2.8 Polarity of voltage drops|2.8]] · [[#2.9 Computer simulation of electric circuits|2.9]] · [[#2.10 Contributors|2.10]]
+> [!toc]- Contents · 11 sections
+> [[#Introduction|Introduction]] [[#2.1 How voltage, current, and resistance relate|2.1]] [[#2.2 An analogy for Ohm’s Law|2.2]] [[#2.3 Power in electric circuits|2.3]] [[#2.4 Calculating electric power|2.4]] [[#2.5 Resistors|2.5]] [[#2.6 Nonlinear conduction|2.6]] [[#2.7 Circuit wiring|2.7]] [[#2.8 Polarity of voltage drops|2.8]] [[#2.9 Computer simulation of electric circuits|2.9]] [[#2.10 Contributors|2.10]]
 
 ## Introduction
 

@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 50})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Getting to Know the SolidWorks User Interface|Getting to Know the SolidWorks User In…]] · [[#Getting Started & the Anatomy of a Part File|Getting Started & the Anatomy of a Par…]] · [[#User Interface Overview|User Interface Overview]] · [[#Elements of the SolidWorks UI|Elements of the SolidWorks UI]] · [[#Chapter Summary|Chapter Summary]]
+> [!toc]- Contents · 6 sections
+> [[#Introduction|Introduction]] [[#Getting to Know the SolidWorks User Interface|Getting to Know the SolidWorks User In…]] [[#Getting Started & the Anatomy of a Part File|Getting Started & the Anatomy of a Par…]] [[#User Interface Overview|User Interface Overview]] [[#Elements of the SolidWorks UI|Elements of the SolidWorks UI]] [[#Chapter Summary|Chapter Summary]]
 
 ## Introduction
 

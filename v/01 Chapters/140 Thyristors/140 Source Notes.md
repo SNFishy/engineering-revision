@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 140})
 ```
 
-## Contents
-[[#7.1 Hysteresis|7.1]] · [[#7.2 Gas discharge tubes|7.2]] · [[#7.3 The Shockley Diode|7.3]] · [[#7.4 The DIAC|7.4]] · [[#7.5 The Silicon-Controlled Rectifier (SCR)|7.5]] · [[#7.6 The TRIAC|7.6]] · [[#7.7 Optothyristors|7.7]] · [[#7.8 The Unijunction Transistor (UJT)|7.8]] · [[#7.9 The Silicon-Controlled Switch (SCS)|7.9]] · [[#7.10 Field-effect-controlled thyristors|7.10]] · [[#Bibliography|Bibliography]]
+> [!toc]- Contents · 11 sections
+> [[#7.1 Hysteresis|7.1]] [[#7.2 Gas discharge tubes|7.2]] [[#7.3 The Shockley Diode|7.3]] [[#7.4 The DIAC|7.4]] [[#7.5 The Silicon-Controlled Rectifier (SCR)|7.5]] [[#7.6 The TRIAC|7.6]] [[#7.7 Optothyristors|7.7]] [[#7.8 The Unijunction Transistor (UJT)|7.8]] [[#7.9 The Silicon-Controlled Switch (SCS)|7.9]] [[#7.10 Field-effect-controlled thyristors|7.10]] [[#Bibliography|Bibliography]]
 
 ## 7.1 Hysteresis
 

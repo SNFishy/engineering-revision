@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 194})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Chapter Objectives|Chapter Objectives]] · [[#11.1 Facts About the Chi-Square Distribution|11.1]] · [[#11.3 Test of Independence|11.3]] · [[#11.4 Test for Homogeneity|11.4]] · [[#11.5 Comparison of the Chi-Square Tests|11.5]] · [[#11.7 Lab 1: Chi-Square Goodness-of-Fit|11.7]] · [[#Lab 1: Chi-Square Goodness-of-Fit Class Time:|Lab 1: Chi-Square Goodness-of-Fit Clas…]] · [[#11.8 Lab 2: Chi-Square Test of Independence|11.8]] · [[#Lab 2: Chi-Square Test of Independence Class Time:|Lab 2: Chi-Square Test of Independence…]] · [[#Key Terms|Key Terms]] · [[#Practice|Practice]] · [[#References|References]]
+> [!toc]- Contents · 13 sections
+> [[#Introduction|Introduction]] [[#Chapter Objectives|Chapter Objectives]] [[#11.1 Facts About the Chi-Square Distribution|11.1]] [[#11.3 Test of Independence|11.3]] [[#11.4 Test for Homogeneity|11.4]] [[#11.5 Comparison of the Chi-Square Tests|11.5]] [[#11.7 Lab 1: Chi-Square Goodness-of-Fit|11.7]] [[#Lab 1: Chi-Square Goodness-of-Fit Class Time:|Lab 1: Chi-Square Goodness-of-Fit Clas…]] [[#11.8 Lab 2: Chi-Square Test of Independence|11.8]] [[#Lab 2: Chi-Square Test of Independence Class Time:|Lab 2: Chi-Square Test of Independence…]] [[#Key Terms|Key Terms]] [[#Practice|Practice]] [[#References|References]]
 
 ## Introduction
 

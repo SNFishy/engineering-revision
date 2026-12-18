@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 33})
 ```
 
-## Contents
-[[#13.1 Electric fields and capacitance|13.1]] · [[#13.2 Capacitors and calculus|13.2]] · [[#13.3 Factors affecting capacitance|13.3]] · [[#13.4 Series and parallel capacitors|13.4]] · [[#13.5 Practical considerations|13.5]] · [[#13.6 Contributors|13.6]]
+> [!toc]- Contents · 6 sections
+> [[#13.1 Electric fields and capacitance|13.1]] [[#13.2 Capacitors and calculus|13.2]] [[#13.3 Factors affecting capacitance|13.3]] [[#13.4 Series and parallel capacitors|13.4]] [[#13.5 Practical considerations|13.5]] [[#13.6 Contributors|13.6]]
 
 ## 13.1 Electric fields and capacitance
 

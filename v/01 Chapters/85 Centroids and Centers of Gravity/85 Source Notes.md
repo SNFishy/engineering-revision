@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 85})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#7.1 Weighted Averages|7.1]] · [[#7.2 Center of Gravity|7.2]] · [[#7.3 Center of Mass|7.3]] · [[#7.4 Centroids|7.4]] · [[#7.5 Centroids using Composite Parts|7.5]] · [[#7.6 Average Value of a Function|7.6]] · [[#7.7 Centroids using Integration|7.7]] · [[#7.8 Distributed Loads|7.8]] · [[#Distributed loads|Distributed loads]] · [[#7.9 Fluid Statics|7.9]] · [[#7.10 Exercises (Ch. 7)|7.10]]
+> [!toc]- Contents · 12 sections
+> [[#Introduction|Introduction]] [[#7.1 Weighted Averages|7.1]] [[#7.2 Center of Gravity|7.2]] [[#7.3 Center of Mass|7.3]] [[#7.4 Centroids|7.4]] [[#7.5 Centroids using Composite Parts|7.5]] [[#7.6 Average Value of a Function|7.6]] [[#7.7 Centroids using Integration|7.7]] [[#7.8 Distributed Loads|7.8]] [[#Distributed loads|Distributed loads]] [[#7.9 Fluid Statics|7.9]] [[#7.10 Exercises (Ch. 7)|7.10]]
 
 ## Introduction
 

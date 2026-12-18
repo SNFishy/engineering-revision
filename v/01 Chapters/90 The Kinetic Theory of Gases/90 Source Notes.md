@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 90})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#2.1 Molecular Model of an Ideal Gas|2.1]] · [[#2.2 Pressure, Temperature, and RMS Speed|2.2]] · [[#2.3 Heat Capacity and Equipartition of Energy|2.3]] · [[#2.4 Distribution of Molecular Speeds|2.4]] · [[#Chapter Review|Chapter Review]]
+> [!toc]- Contents · 6 sections
+> [[#Introduction|Introduction]] [[#2.1 Molecular Model of an Ideal Gas|2.1]] [[#2.2 Pressure, Temperature, and RMS Speed|2.2]] [[#2.3 Heat Capacity and Equipartition of Energy|2.3]] [[#2.4 Distribution of Molecular Speeds|2.4]] [[#Chapter Review|Chapter Review]]
 
 ## Introduction
 

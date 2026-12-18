@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 182})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Chapter Outline|Chapter Outline]] · [[#7.1 Digital Trends Throughout Manufacturing|7.1]] · [[#Summary|Summary]]
+> [!toc]- Contents · 4 sections
+> [[#Introduction|Introduction]] [[#Chapter Outline|Chapter Outline]] [[#7.1 Digital Trends Throughout Manufacturing|7.1]] [[#Summary|Summary]]
 
 ## Introduction
 

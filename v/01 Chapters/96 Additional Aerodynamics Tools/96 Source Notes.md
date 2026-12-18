@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 96})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Introduction|Introduction]] · [[#3.1 Airfoils (2-D Aerodynamics)|3.1]] · [[#3.2 Weissinger’s Approximation|3.2]] · [[#3.3 Pitching Moment|3.3]] · [[#3.4 Wings (3-D Aerodynamics)|3.4]] · [[#3.5 Vortex Aerodynamics: Winglets|3.5]] · [[#3.6 Vortex Aerodynamics: Leading Edge Vortex|3.6]] · [[#Homework 3|Homework 3]] · [[#References|References]]
+> [!toc]- Contents · 10 sections
+> [[#Introduction|Introduction]] [[#Introduction|Introduction]] [[#3.1 Airfoils (2-D Aerodynamics)|3.1]] [[#3.2 Weissinger’s Approximation|3.2]] [[#3.3 Pitching Moment|3.3]] [[#3.4 Wings (3-D Aerodynamics)|3.4]] [[#3.5 Vortex Aerodynamics: Winglets|3.5]] [[#3.6 Vortex Aerodynamics: Leading Edge Vortex|3.6]] [[#Homework 3|Homework 3]] [[#References|References]]
 
 ## Introduction
 

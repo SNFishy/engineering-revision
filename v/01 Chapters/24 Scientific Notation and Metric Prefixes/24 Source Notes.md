@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 24})
 ```
 
-## Contents
-[[#4.1 Scientific notation|4.1]] · [[#4.2 Arithmetic with scientific notation|4.2]] · [[#4.3 Metric notation|4.3]] · [[#4.4 Metric prefix conversions|4.4]] · [[#4.5 Hand calculator use|4.5]] · [[#4.6 Scientific notation in SPICE|4.6]] · [[#4.7 Contributors|4.7]]
+> [!toc]- Contents · 7 sections
+> [[#4.1 Scientific notation|4.1]] [[#4.2 Arithmetic with scientific notation|4.2]] [[#4.3 Metric notation|4.3]] [[#4.4 Metric prefix conversions|4.4]] [[#4.5 Hand calculator use|4.5]] [[#4.6 Scientific notation in SPICE|4.6]] [[#4.7 Contributors|4.7]]
 
 ## 4.1 Scientific notation
 

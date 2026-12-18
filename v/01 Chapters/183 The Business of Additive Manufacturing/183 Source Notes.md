@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 183})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#Chapter Outline|Chapter Outline]] · [[#8.1 Managing AM in Your Business|8.1]] · [[#Summary|Summary]]
+> [!toc]- Contents · 4 sections
+> [[#Introduction|Introduction]] [[#Chapter Outline|Chapter Outline]] [[#8.1 Managing AM in Your Business|8.1]] [[#Summary|Summary]]
 
 ## Introduction
 

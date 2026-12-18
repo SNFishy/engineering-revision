@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 84})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#6.1 Structures|6.1]] · [[#6.2 Interactions between members|6.2]] · [[#6.3 Trusses|6.3]] · [[#6.4 Method of Joints|6.4]] · [[#6.5 Method of Sections|6.5]] · [[#6.6 Frames and Machines|6.6]] · [[#6.7 Summary|6.7]] · [[#6.8 Exercises (Ch. 6)|6.8]]
+> [!toc]- Contents · 9 sections
+> [[#Introduction|Introduction]] [[#6.1 Structures|6.1]] [[#6.2 Interactions between members|6.2]] [[#6.3 Trusses|6.3]] [[#6.4 Method of Joints|6.4]] [[#6.5 Method of Sections|6.5]] [[#6.6 Frames and Machines|6.6]] [[#6.7 Summary|6.7]] [[#6.8 Exercises (Ch. 6)|6.8]]
 
 ## Introduction
 

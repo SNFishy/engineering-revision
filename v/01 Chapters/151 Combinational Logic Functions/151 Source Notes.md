@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 151})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#9.1 Introduction|9.1]] · [[#9.2 A Half-Adder|9.2]] · [[#9.3 A Full-Adder|9.3]] · [[#9.4 Decoder|9.4]] · [[#9.5 Encoder|9.5]] · [[#9.6 Demultiplexers|9.6]] · [[#9.7 Multiplexers|9.7]] · [[#9.8 Using multiple combinational circuits|9.8]]
+> [!toc]- Contents · 9 sections
+> [[#Introduction|Introduction]] [[#9.1 Introduction|9.1]] [[#9.2 A Half-Adder|9.2]] [[#9.3 A Full-Adder|9.3]] [[#9.4 Decoder|9.4]] [[#9.5 Encoder|9.5]] [[#9.6 Demultiplexers|9.6]] [[#9.7 Multiplexers|9.7]] [[#9.8 Using multiple combinational circuits|9.8]]
 
 ## Introduction
 

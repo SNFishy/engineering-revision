@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 162})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#11.1 Control relays|11.1]] · [[#11.2 Relay circuits|11.2]] · [[#11.3 Interposing relays|11.3]] · [[#11.4 Review of fundamental principles|11.4]]
+> [!toc]- Contents · 5 sections
+> [[#Introduction|Introduction]] [[#11.1 Control relays|11.1]] [[#11.2 Relay circuits|11.2]] [[#11.3 Interposing relays|11.3]] [[#11.4 Review of fundamental principles|11.4]]
 
 ## Introduction
 

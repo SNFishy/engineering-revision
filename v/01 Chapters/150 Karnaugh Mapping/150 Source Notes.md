@@ -42,8 +42,8 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 150})
 ```
 
-## Contents
-[[#Introduction|Introduction]] · [[#8.1 Introduction|8.1]] · [[#8.2 Venn diagrams and sets|8.2]] · [[#8.3 Boolean Relationships on Venn Diagrams|8.3]] · [[#8.4 Making a Venn diagram look like a Karnaugh map|8.4]] · [[#8.5 Karnaugh maps, truth tables, and Boolean expressions|8.5]] · [[#8.6 Logic simplification with Karnaugh maps|8.6]] · [[#8.7 Larger 4-variable Karnaugh maps|8.7]] · [[#8.8 Minterm vs maxterm solution|8.8]] · [[#8.9 Σ (sum) and Π (product) notation|8.9]] · [[#8.10 Don’t care cells in the Karnaugh map|8.10]] · [[#8.11 Larger 5 & 6-variable Karnaugh maps|8.11]]
+> [!toc]- Contents · 12 sections
+> [[#Introduction|Introduction]] [[#8.1 Introduction|8.1]] [[#8.2 Venn diagrams and sets|8.2]] [[#8.3 Boolean Relationships on Venn Diagrams|8.3]] [[#8.4 Making a Venn diagram look like a Karnaugh map|8.4]] [[#8.5 Karnaugh maps, truth tables, and Boolean expressions|8.5]] [[#8.6 Logic simplification with Karnaugh maps|8.6]] [[#8.7 Larger 4-variable Karnaugh maps|8.7]] [[#8.8 Minterm vs maxterm solution|8.8]] [[#8.9 Σ (sum) and Π (product) notation|8.9]] [[#8.10 Don’t care cells in the Karnaugh map|8.10]] [[#8.11 Larger 5 & 6-variable Karnaugh maps|8.11]]
 
 ## Introduction
 
