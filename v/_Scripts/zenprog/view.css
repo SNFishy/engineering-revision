@@ -73,3 +73,19 @@ body .markdown-rendered .zg-sec h2 { font-size: 21px !important; font-weight: 70
   .zg .zg-row { grid-template-columns: 30px 1fr 60px 52px; } .zg-pool, .zg-last { display: none !important; } .zg-rh span:nth-child(4), .zg-rh span:nth-child(6) { display: none; }
   .zg-badges { grid-template-columns: repeat(3, 1fr); }
 }
+.zg-br { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 14px; scrollbar-width: none; }
+.zg-br::-webkit-scrollbar { display: none; }
+.zg-br button { flex: none; display: inline-flex !important; align-items: center; gap: 8px; height: 40px !important; padding: 0 14px 0 5px !important; border-radius: 999px !important; background: var(--z-card) !important; color: var(--z-text) !important; border: 0 !important; box-shadow: var(--z-shadow) !important; font: 600 13px var(--font-interface) !important; cursor: pointer; white-space: nowrap; }
+.zg-br button .oc-gi-s { width: 30px; height: 30px; border-radius: 10px; }
+.zg-br button.is-on { background: linear-gradient(135deg, #8b7cf6, #6c5ce7) !important; color: #fff !important; }
+/* on chapter pages (book styles underneath) */
+html body .oc-site .markdown-preview-sizer .zg .zg-seg button, html body .oc-site.oc-book .markdown-preview-sizer .zg .zg-seg button:not(#_) { padding: 10px 22px !important; height: auto !important; border: 0 !important; border-radius: 999px !important; background: none !important; box-shadow: none !important; color: var(--z-muted) !important; font-weight: 500; }
+html body .oc-site.oc-book .markdown-preview-sizer .zg .zg-seg.is-small button:not(#_) { padding: 7px 14px !important; font-size: 13px !important; }
+html body .oc-site .markdown-preview-sizer .zg .zg-seg button.is-on, html body .oc-site.oc-book .markdown-preview-sizer .zg .zg-seg button.is-on:not(#_) { background: var(--z-accent) !important; color: #fff !important; box-shadow: 0 8px 20px -8px rgba(108,92,231,.8) !important; }
+html body .oc-site .zg a.zg-row, html body .oc-site .zg a.zg-row b, html body .oc-site .zg a.zg-mc { color: var(--z-text) !important; text-decoration: none !important; }
+html body .oc-site .zg a.zg-row .zg-n { color: var(--z-text) !important; }
+html body .oc-site .zg h2 { border: 0 !important; padding-left: 0 !important; box-shadow: none !important; background: none !important; }
+html body .oc-site .zg h2::before { display: none !important; }
+.zg.is-ch .zg-tot { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 760px) { .zg.is-ch .zg-tot { grid-template-columns: repeat(2, 1fr); } .zg.is-ch .zg-top { grid-template-columns: 1fr 1fr; } }
+.zg.is-ch .zg-top { grid-template-columns: 1.6fr 1fr 1fr; }

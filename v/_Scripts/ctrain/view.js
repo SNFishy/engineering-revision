@@ -184,6 +184,7 @@ if (typeof dv !== "undefined") {
   add("think", "explgap", "🧷", "Complete the explanation", "Finish the mark-scheme reasoning", B.explgap);
   add("think", "intruder", "🕵️", "Mark-scheme intruder", "Which point doesn’t earn a mark?", B.intruder);
   add("think", "mixed", "🎲", "Mixed bag", "A bit of everything above", null, { mixed: 1 });
+  try { localStorage.setItem("ct-acts-" + KEY, JSON.stringify(A.map(a => [a.cat, a.id, a.ic, a.name]))); } catch (e) {}
 
   let res = await readJ(CT_RES, {});
   const rk = a => `${KEY}:${a.id}`;

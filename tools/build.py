@@ -449,6 +449,12 @@ def trainers_page(n, tids):
     parts.append(dvjs("ctrain", {"chapter": n, "ids": tids}))
     write(f"{c['folder']}/{nn(n)} Trainers.md", "\n\n".join(parts) + "\n")
 
+def stats_page(n):
+    c = BYN[n]
+    parts = [ch_head(n, "Stats", "stats", " · Stats", f"Everything you have done on chapter {n}: time, streak, accuracy and every one of its 40 trainers.", tags_extra=["oc/stats"])]
+    parts.append(dvjs("zenprog", {"ch": n}))
+    write(f"{c['folder']}/{nn(n)} Stats.md", "\n\n".join(parts) + "\n")
+
 def ct_data(n, defs, eqs):
     """_Data/ct/NN.json: everything the 40 chapter trainers (ctrain view) draw on."""
     cards = [[a, b, g] for g, cs in cards_for(n) for a, b in cs]
@@ -949,6 +955,7 @@ def main():
         defs = defs_page(n)
         eqs = eqns_page(n)
         trainers_page(n, trainer_map.get(str(n), []))
+        stats_page(n)
         ct_data(n, defs, eqs)
         TRC[n] = tr_chapter(n, defs, eqs)
         qb = parse_qbank(n)

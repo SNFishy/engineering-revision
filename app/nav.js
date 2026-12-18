@@ -12,7 +12,7 @@
   const GROUPS = [
     { k: "learn", label: "Learn", icon: "📖", pages: [["Simple Notes", "Simple Notes"], ["Source Notes", "Textbook"], ["Definitions", "Definitions"], ["Equations", "Equations"], ["Derivations", "Derivations"]] },
     { k: "practise", label: "Practise", icon: "🎯", pages: [["Flashcards", "Flashcards"], ["Practice Questions", "Questions"], ["Trainers", "Trainers"]] },
-    { k: "test", label: "Test", icon: "📝", pages: [["Exam Paper", "Exam Paper"], ["Mark Scheme", "Mark Scheme"]] },
+    { k: "test", label: "Test", icon: "📝", pages: [["Exam Paper", "Exam Paper"], ["Mark Scheme", "Mark Scheme"], ["Stats", "Stats"]] },
   ];
   const TABLAB = { Source: ["Source Notes", "Textbook"], Simple: ["Simple Notes", "Simple Notes"], Trainers: ["Trainers", "Trainers"], Derivs: ["Derivations", "Derivations"],
     Flashcards: ["Flashcards", "Flashcards"], Questions: ["Practice Questions", "Questions"], Paper: ["Exam Paper", "Exam Paper"], Defs: ["Definitions", "Definitions"], Eqns: ["Equations", "Equations"] };
