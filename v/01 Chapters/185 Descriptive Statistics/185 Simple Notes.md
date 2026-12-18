@@ -52,5 +52,34 @@ await dv.view("_Scripts/recall", {"chapter": 185})
 - Using the mean for strongly skewed data.
 - Dividing by n instead of n − 1 for a sample standard deviation.
 
+## Describing data
+**Descriptive statistics** summarise data with numbers and graphs. The aim is to understand the **centre**, **spread** and **shape** of the data.
+
+## Measures of centre
+- The **mean** (average) is the sum of values divided by the number of values. It uses all the data but is affected by extreme values (outliers).
+- The **median** is the middle value when the data are in order. It is resistant to outliers.
+- The **mode** is the most frequent value.
+For skewed data, the median is often a better summary than the mean; for example, a few very high incomes pull the mean up.
+
+## Measures of spread
+- The **range** is maximum minus minimum; simple but sensitive to outliers.
+- The **interquartile range (IQR)** is Q3 − Q1, the spread of the middle 50%; resistant to outliers.
+- The **variance** is the average squared deviation from the mean; for a sample, s² = Σ(x − x̄)²/(n − 1).
+- The **standard deviation** s is the square root of the variance, in the same units as the data.
+
+*Worked example.* For the data 4, 6, 8, 10, 12: mean = 8; deviations −4, −2, 0, 2, 4; squared sum = 40; s² = 40/4 = 10; s ≈ 3.16.
+
+## Graphs
+- **Histograms** show the shape of continuous data.
+- **Box plots** show the median, quartiles and outliers, good for comparing groups.
+- **Stem-and-leaf plots** show the shape while keeping the actual values.
+- **Bar charts** and **pie charts** display categorical data.
+
+## Shape and outliers
+Distributions can be **symmetric**, **skewed right** (long tail to high values, mean > median) or **skewed left** (mean < median). **Outliers** are values far from the rest, often identified as more than 1.5 × IQR beyond the quartiles. They should be investigated, since they could be errors or important real events.
+
+## Position
+**Percentiles** and **z-scores** describe where a value sits. A z-score, z = (x − x̄)/s, gives the number of standard deviations from the mean, letting you compare values from different datasets.
+
 > [!pagefoot]
 > [[185 Source Notes|← Source notes]] [[185 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

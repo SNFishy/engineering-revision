@@ -52,6 +52,31 @@ await dv.view("_Scripts/recall", {"chapter": 173})
 - Using lots of integral on an integrating process.
 - Tuning aggressively on a process with big dead time.
 
+## Process dynamics
+Different processes respond differently to changes. Understanding the process's **dynamics** is the first step to tuning a controller well.
+- **Self-regulating** processes settle at a new steady value after a change (like a heated tank with outflow).
+- **Integrating** processes keep changing as long as there is an imbalance (like a tank level with a fixed outflow pump).
+- **Runaway** processes accelerate away from their setpoint (like some exothermic reactions).
+
+## Lag and dead time
+- **Dead time** is the delay before the process starts responding at all, such as material travelling along a conveyor. Dead time is the hardest dynamic to control.
+- **Lag** (a time constant) is the gradual response once it starts, like a tank heating up.
+A **step test** (making a step change in the controller output in manual mode and recording the PV) reveals the process gain, dead time and time constant.
+
+## Tuning methods
+- **Ziegler–Nichols** methods give starting values from the step response or from the gain at which the loop oscillates steadily. They tend to give aggressive, oscillatory tuning.
+- **Lambda tuning** chooses a desired closed-loop response time and calculates gains to achieve it smoothly, popular in process industries.
+- **Trial and error** with careful observation is still common: increase proportional gain until there's a slight overshoot, add integral to remove offset, then add derivative carefully if needed.
+
+## Signs of poor tuning
+- **Too much gain**: oscillation and overshoot.
+- **Too much integral**: slow, wavy oscillation and overshoot.
+- **Too little gain or integral**: sluggish response and slow recovery from disturbances.
+- **Derivative with noisy signals**: erratic, jumpy output.
+
+## Mechanical problems disguised as tuning problems
+Many loops oscillate because of valve problems (stiction, wrong size), measurement noise or interactions with other loops, not bad tuning. Checking the valve and instruments before re-tuning saves a lot of time.
+
 > [!summary]- Key points from the book
 > - Negative feedback: when the output of a system is degeneratively fed back to the input of that same system, the result is decreased (overall) gain and greater stability. Relevant to loop controller action: in order for a control system to be stable, the feedback must be negative.
 > - Amplification: the control of a relatively large signal by a relatively small signal. Relevant to the role of loop controllers exerting influence over a process variable at the command of a measurement signal. In behaving as amplifiers, loop controllers may oscillate if certain criteria are met.

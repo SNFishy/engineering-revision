@@ -52,6 +52,29 @@ await dv.view("_Scripts/recall", {"chapter": 178})
 - Assuming a datasheet value applies regardless of build orientation.
 - Reusing powder indefinitely without testing.
 
+## Materials for AM
+AM materials include polymers, metals, ceramics and composites. Their form (filament, resin, powder, wire) depends on the process. The material's behaviour during printing (melting, solidifying, curing) strongly affects the final part's properties.
+
+## Polymers
+- **Thermoplastics** like PLA, ABS, PETG, nylon and high-performance PEEK and PEI are used in extrusion and powder bed fusion. They can be remelted.
+- **Photopolymers** are liquid resins cured by light in vat polymerisation and jetting. Properties range from rigid to flexible to castable.
+Polymer parts can be anisotropic and sensitive to moisture and UV light.
+
+## Metals
+Common AM metals include **titanium alloys** (Ti-6Al-4V, for aerospace and medical implants), **nickel superalloys** (Inconel 718 and 625, for high-temperature parts), **stainless steels** (316L, 17-4PH), **aluminium alloys** (AlSi10Mg) and **tool steels**. Powder quality matters: particle size distribution, shape (spherical flows better), chemistry and moisture all affect the build.
+
+## Microstructure
+Metal AM involves very rapid melting and cooling, producing fine, sometimes unusual microstructures. Grains can grow in the build direction (columnar grains), making properties **anisotropic**. Rapid cooling creates **residual stresses** that can distort parts or cause cracks. Heat treatment and HIP adjust microstructures and relieve stresses.
+
+## Defects
+Common defects include **porosity** (gas pores and lack-of-fusion voids), **cracking**, **surface roughness**, unmelted particles and inclusions. These reduce strength, especially **fatigue** strength, which is critical for aerospace parts. Process control and post-processing minimise them.
+
+## Powder reuse
+Unused powder in powder bed processes can be reused, but it changes over time (oxidation, particle shape changes), so it is sieved, tested and often blended with fresh powder. Tracking powder history is part of quality control.
+
+## Ceramics and composites
+Ceramics can be printed by binder jetting or vat polymerisation with ceramic-loaded resins, then sintered. Composite filaments containing chopped or continuous fibres (carbon, glass) give stronger, stiffer printed parts.
+
 > [!summary]- Key points from the book
 > - Relatively simple shapes of many ceramic applications and limitations on complexity due to the brittle nature of ceramics
 > - Existing low-cost methods to fabricate shapes

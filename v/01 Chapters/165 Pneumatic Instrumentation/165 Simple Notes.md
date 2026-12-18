@@ -52,6 +52,24 @@ await dv.view("_Scripts/recall", {"chapter": 165})
 - Forgetting the 3 psi live zero.
 - Running pneumatic instruments on wet or dirty air.
 
+## Pneumatic instruments
+Before electronics, instruments used compressed air to measure and transmit signals, typically **3–15 psi** (20–100 kPa). Pneumatic instruments are still used in some plants, especially in hazardous areas, because they can't cause electrical sparks, and almost all control valves are still moved by air pressure.
+
+## The flapper-nozzle
+The heart of many pneumatic instruments is the **flapper-nozzle** mechanism. Air flows through a small restriction into a nozzle, and a flapper sits in front of the nozzle opening. When the flapper moves closer, it blocks the airflow and the pressure behind the nozzle rises; when it moves away, the pressure falls. A tiny movement of the flapper produces a large change in pressure, making it a very sensitive detector.
+
+## Relays and amplification
+The nozzle's pressure can't supply much air flow, so a **pneumatic relay** (an air amplifier) boosts it, supplying enough air to fill tubing and operate valve actuators quickly.
+
+## Force-balance and motion-balance
+Pneumatic instruments use **feedback** to become accurate and linear. In a **force-balance** instrument, the force from the measurement is balanced by the force from a feedback bellows; the output pressure needed to balance the forces is proportional to the measurement. In a **motion-balance** instrument, the movements are balanced instead. The same feedback principles apply to electronic amplifiers.
+
+## Pneumatic controllers and positioners
+Pneumatic controllers can perform proportional, integral and derivative control using bellows, restrictions and volumes. **Valve positioners** use a feedback linkage from the valve stem to make sure the valve moves to exactly the position requested, overcoming friction and process forces.
+
+## Air supply
+Pneumatic systems need clean, dry instrument air at a steady pressure. Moisture can freeze or cause corrosion, and dirt or oil can block tiny restrictions. Air supplies have filters, dryers and pressure regulators, and losing instrument air must lead to a safe state.
+
 > [!summary]- Key points from the book
 > - Linear equations: any function represented by a straight line on a graph may be represented symbolically by the slope-intercept formula y = mx + b. Relevant to instrument input/output scaling.
 > - Pascal’s principle: changes in fluid pressure are transmitted evenly throughout an enclosed fluid volume. Relevant to pneumatic signaling, where air pressure is evenly distributed throughout a signal tube so that the pressure at one end will be equal to the pressure at the other.

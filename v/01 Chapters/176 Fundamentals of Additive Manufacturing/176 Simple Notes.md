@@ -51,6 +51,35 @@ await dv.view("_Scripts/recall", {"chapter": 176})
 - Assuming AM is always cheaper than machining.
 - Ignoring that properties differ by build direction.
 
+## What additive manufacturing is
+**Additive manufacturing (AM)**, commonly called 3D printing, builds parts layer by layer from a digital model. This contrasts with **subtractive** manufacturing (machining material away from a block) and **formative** manufacturing (moulding, casting or forging material into shape).
+
+## The process chain
+Every AM process follows similar steps:
+1. Create a 3D **CAD model**.
+2. Convert it to a format like **STL** or **3MF**, describing the surface.
+3. **Slice** it into layers and generate the machine instructions, including supports.
+4. **Build** the part layer by layer.
+5. **Remove** it from the machine and remove supports.
+6. **Post-process**: clean, cure, heat-treat, machine or finish as needed.
+7. **Inspect** and test.
+
+## Advantages
+- **Complexity is (nearly) free**: complex shapes, internal channels and lattices cost little more than simple ones.
+- **No tooling**: no moulds or dies are needed, making one-off parts and small batches economical.
+- **Customisation**: each part can be different, which suits medical implants and personalised products.
+- **Part consolidation**: assemblies of many parts can be printed as one.
+- **Lightweighting**: material can be placed only where needed.
+
+## Limitations
+AM is often slower and more expensive per part than conventional methods for large volumes. Parts can have **anisotropic** properties (weaker between layers), surface roughness, porosity and residual stresses. Build size is limited. Materials are more limited and often costlier. Quality assurance is challenging because each part's properties depend on the process.
+
+## Where AM is used
+AM is used for **prototyping** (its original use), tooling (jigs, fixtures and moulds), and increasingly for **end-use parts** in aerospace (fuel nozzles, brackets), medical (implants, surgical guides, dental aligners), automotive, energy and consumer products.
+
+## The seven process categories
+International standards define seven AM categories: material extrusion, vat photopolymerisation, powder bed fusion, material jetting, binder jetting, directed energy deposition and sheet lamination. Each has its own materials, strengths and weaknesses, covered in the next chapter.
+
 > [!summary]- Key points from the book
 > - Disruptive – AM doesn’t work like previous methods of manufacturing. It is additive by inception which requires different conceptual thinking and design rules.
 > - Diverse – AM is a family of technologies but if you learn the Simplified View of AM: Layer, Energy and Material, you can likely describe any process.

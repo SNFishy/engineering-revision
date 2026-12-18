@@ -51,6 +51,24 @@ await dv.view("_Scripts/recall", {"chapter": 162})
 - Designing so that energising causes the trip (not fail-safe).
 - Missing the overload contact in series with the coil.
 
+## Relay control
+Before PLCs, industrial control was done with **relay logic**: relays, timers, contactors and switches wired together to perform logic and sequencing. Relay control is still used in simple systems and safety circuits, and understanding it is the foundation of PLC ladder logic.
+
+## Contactors and motor starters
+Motors are started and stopped with **contactors**, heavy-duty relays. A **motor starter** combines a contactor with an **overload relay** that trips if the motor draws too much current for too long, protecting the motor from overheating. Overload relays usually have a normally closed contact wired into the control circuit, which opens to stop the motor.
+
+## The three-wire control circuit
+The standard motor control circuit uses a normally closed **stop** button in series with a normally open **start** button. A **seal-in** (auxiliary) contact from the contactor is wired in parallel with the start button. Pressing start energises the coil, the seal-in contact closes and keeps the coil energised, and pressing stop breaks the circuit. This circuit provides **low-voltage protection**: after a power failure, the motor stays off until someone presses start, which is safer than restarting unexpectedly.
+
+## Interlocks and permissives
+**Interlocks** prevent unsafe or conflicting operations, such as running a motor forward and reverse at once. **Permissives** are conditions that must be met before something can start, for example lubrication pressure being established before a large motor runs.
+
+## Time-delay relays
+**Timers** sequence operations: starting conveyors in order so material doesn't pile up, purging a furnace before ignition, or delaying an alarm to avoid nuisance trips. On-delay timers wait after energising; off-delay timers wait after de-energising.
+
+## Fail-safe design
+Good relay circuits are designed so that common failures (broken wires, loss of power, failed coils) lead to a safe state. Stop and safety circuits use normally closed contacts and energised-to-run designs, so a fault stops the machine.
+
 > [!summary]- Key points from the book
 > - Amplification: the control of a relatively large signal by a relatively small signal. Relevant to the role of relays as interposing devices.
 > - Interposing: the use of a relay as an intermediary between electrically incompatible devices.

@@ -51,5 +51,27 @@ await dv.view("_Scripts/recall", {"chapter": 180})
 - Treating a single good build as proof of a certified process.
 - Changing parameters after qualification without re-approval.
 
+## Why certification matters
+In regulated industries like aerospace and medical devices, parts must be **certified**: proven to meet safety requirements before they can be used. AM poses new challenges for certification because part properties depend so much on the process, and there is less historical data than for traditional methods.
+
+## Who certifies
+Aviation authorities (such as the FAA and EASA) certify aircraft and their parts. Medical regulators (like the FDA) approve medical devices. These bodies set the rules; manufacturers must show compliance through testing, analysis and documentation.
+
+## What must be shown
+For an AM part, manufacturers must typically demonstrate:
+- that the **material** has consistent, well-characterised properties (strength, fatigue, fracture toughness) with statistically based design allowables,
+- that the **process** is controlled and repeatable, with fixed parameters and qualified machines,
+- that **each part** meets its requirements, through inspection and testing,
+- that the **design** has adequate margins for the material's variability and defects.
+
+## Process control
+Because AM can produce different properties if anything changes (machine, powder lot, parameters, even the position on the build plate), certification often requires a "locked" process: parameters, materials and post-processing are fixed and documented. Changes require re-qualification.
+
+## Standards
+Standards from organisations like ASTM, ISO, SAE and AWS provide test methods, material specifications and process requirements for AM. They help establish common practices but are still evolving as the technology matures.
+
+## A gradual approach
+The first certified AM parts were less critical components, with more critical parts following as experience grew. A famous example is the jet engine fuel nozzle tip, which combined many parts into one printed part and has flown in large numbers. Each success builds the knowledge and data needed for further applications.
+
 > [!pagefoot]
 > [[180 Source Notes|← Source notes]] [[180 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

@@ -53,6 +53,26 @@ await dv.view("_Scripts/recall", {"chapter": 172})
 - Choosing the wrong controller action so the loop runs away.
 - Using derivative on a noisy flow signal.
 
+## Closed-loop control
+In **closed-loop** (feedback) control, the controller measures the result of its action and corrects continuously. This lets it cope with disturbances and changes that open-loop control (acting without measuring the result) cannot.
+
+## Controller action
+A controller's **action** must be chosen correctly for the process. **Direct-acting** controllers increase output when the PV increases; **reverse-acting** controllers decrease output when PV increases. For a heater with a fail-closed (air-to-open) steam valve, the controller must be reverse-acting: a rising temperature should close the valve. Getting the action wrong produces positive feedback, driving the process to an extreme.
+
+## On-off control
+The simplest control is **on-off**: the output is fully on or fully off depending on whether the PV is above or below the setpoint. A home thermostat works this way. It causes continuous cycling around the setpoint, and a deadband is used to stop rapid switching.
+
+## Proportional control
+**Proportional (P)** control makes the output proportional to the error. The **gain** (or **proportional band**, PB = 100%/gain) sets how strongly the controller reacts. Proportional control alone leaves a steady-state error, the **offset**, because some error is needed to produce the output required to hold the load.
+
+## Integral and derivative
+- **Integral (I)** action (reset) adds up the error over time and keeps changing the output until the error is zero, eliminating offset. Too much integral causes oscillation.
+- **Derivative (D)** action (rate) responds to how fast the error is changing, anticipating where the process is going and adding damping. It's sensitive to noise and is used mainly on slow processes like temperature.
+Combined, these make the **PID** controller, the standard of process control.
+
+## Manual and automatic modes
+Controllers can be in **manual** (the operator sets the output directly) or **automatic** (the controller calculates the output). **Bumpless transfer** ensures switching between modes doesn't jolt the process. **Setpoint tracking** keeps the setpoint equal to the PV in manual mode so switching to auto causes no sudden change.
+
 > [!summary]- Key points from the book
 > - Linear equations: any function represented by a straight line on a graph may be represented symbolically by the slope-intercept formula y = mx + b. Relevant to proportional control algorithms.
 > - Zero shift: any shift in the oﬀset of an instrument is fundamentally additive, being represented by the “intercept” (b) variable of the slope-intercept linear formula y = mx + b. Relevant to controller tuning: adjusting the “bias” of a loop controller always adds to or subtracts from its output signal.

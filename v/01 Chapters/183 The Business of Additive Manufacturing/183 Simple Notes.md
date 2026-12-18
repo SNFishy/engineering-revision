@@ -51,5 +51,28 @@ await dv.view("_Scripts/recall", {"chapter": 183})
 - Comparing AM only on material price.
 - Forgetting post-processing and inspection costs.
 
+## AM as a business decision
+Adopting AM isn't just a technical choice. Companies must decide whether AM improves their products, costs or supply chain enough to justify the investment in machines, materials, skills and qualification.
+
+## Cost structure
+AM costs come from machine time (often the biggest factor, since machines are expensive and builds are slow), material, labour (preparation, post-processing, inspection), and overheads. Because AM needs no tooling, the cost per part is roughly the same whether you make one or a hundred, while conventional methods have high up-front tooling costs but low costs per part at volume. So AM is usually more economical for **low volumes**, **complex** parts and **customised** products.
+
+## Where AM adds value
+Value often comes not from cheaper parts but from better products and processes:
+- **lighter** parts saving fuel in aircraft over their lifetime,
+- **consolidated** parts reducing assembly and inventory,
+- **faster development** through rapid prototyping,
+- **customised** medical devices improving patient outcomes,
+- **on-demand spare parts**, reducing warehouse stock and lead times for old equipment.
+
+## Supply chain impacts
+AM enables **distributed manufacturing**, producing parts close to where they are needed, and **digital inventories**, storing designs rather than physical parts. This can make supply chains more flexible and resilient, but requires qualified machines and processes at each location.
+
+## Barriers
+Barriers include high equipment and material costs, limited build speed and size, the need for new skills (especially DfAM), qualification and certification costs, and uncertainty about consistent quality.
+
+## Making the case
+A business case compares total costs and benefits over a part's life, not just the price of producing it. Successful adopters usually start with applications where AM's advantages are clearest, build expertise, and expand from there.
+
 > [!pagefoot]
 > [[183 Source Notes|← Source notes]] [[183 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

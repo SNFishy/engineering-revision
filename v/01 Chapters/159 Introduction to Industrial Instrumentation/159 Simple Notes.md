@@ -51,6 +51,26 @@ await dv.view("_Scripts/recall", {"chapter": 159})
 - Confusing range with span.
 - Forgetting the 4 mA live zero when converting signals.
 
+## What instrumentation is
+**Industrial instrumentation** is the measurement and control of processes: the temperatures, pressures, flows and levels in factories, power stations, refineries and water plants. Instruments measure process variables, controllers decide what to do, and final control elements (usually valves) change the process. Together they keep processes safe, efficient and consistent without constant human intervention.
+
+## The basic control loop
+A typical control loop has four parts:
+- a **sensor** and **transmitter** that measure the **process variable (PV)** and send a signal,
+- a **controller** that compares the PV with the **setpoint (SP)** (the desired value) and calculates an output,
+- a **final control element**, such as a control valve, which adjusts the **manipulated variable** (for example, steam flow),
+- the **process** itself, which responds.
+The difference between SP and PV is the **error**, and the controller acts to reduce it.
+
+## An example
+In a water heater, a temperature transmitter measures the outlet water temperature. The controller compares it with a setpoint of 60 °C. If the water is too cool, the controller opens the steam valve further; if too hot, it closes it. The loop runs continuously, keeping the temperature steady as water demand changes.
+
+## Signals
+Instruments communicate using standard signals: **4–20 mA** current loops (most common), **3–15 psi** pneumatic signals, and digital protocols such as HART, Foundation Fieldbus and Profibus. Standard signals let instruments from different makers work together.
+
+## Why it matters
+Good instrumentation improves product quality, reduces waste and energy use, and protects people and equipment. Instrument technicians install, calibrate, maintain and troubleshoot these systems, needing knowledge of electronics, physics, chemistry and control theory.
+
 > [!summary]- Key points from the book
 > - Representative signal: using a signaling medium such as compressed air, electric current, or voltage pulses to represent some range of measured variable.
 > - Common-cause failures: when multiple functions in a system depend on a single element, failure of that element will cause all dependent functions to fail. Relevant to design of process alarm switches.

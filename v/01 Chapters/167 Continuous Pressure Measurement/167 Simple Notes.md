@@ -52,6 +52,27 @@ await dv.view("_Scripts/recall", {"chapter": 167})
 - Mixing up gauge and absolute pressure.
 - Blocking or leaving gas in liquid impulse lines.
 
+## Pressure basics
+**Pressure** is force per unit area. It is measured as **gauge pressure** (relative to atmosphere), **absolute pressure** (relative to a perfect vacuum) or **differential pressure** (the difference between two points). Units include pascals, bar, psi and inches or millimetres of water column. Pressure measurement is also used to infer level and flow, so it is the most common process measurement.
+
+## Mechanical pressure elements
+- **Bourdon tubes** are curved tubes that straighten slightly under pressure, moving a pointer. They are the most common pressure gauges.
+- **Bellows** and **diaphragms** expand or flex with pressure, useful for lower pressures.
+- **Manometers** use a column of liquid; the height difference gives the pressure difference (Δp = ρgh). They're simple and accurate, often used as standards.
+
+## Electronic sensors
+Electronic pressure transmitters convert the movement of a diaphragm into an electrical signal:
+- **Strain gauge** sensors measure the strain in a diaphragm using resistance changes.
+- **Capacitive** sensors measure the change in capacitance as a diaphragm moves between plates; they are accurate and stable, and widely used in differential pressure transmitters.
+- **Piezoresistive** silicon sensors combine the diaphragm and strain gauges on a chip.
+- **Resonant** sensors measure how a vibrating element's frequency changes with pressure.
+
+## Differential pressure transmitters
+**DP transmitters** have high and low pressure ports. They are used for flow measurement (across an orifice plate), level measurement (the pressure of a liquid column), and filter monitoring. They're installed with **manifolds** (three- or five-valve) that allow them to be isolated, equalised and vented safely.
+
+## Installation
+Pressure instruments must be protected from process conditions: **seals** with capillaries keep corrosive or hot fluids away from the sensor; **siphons** (pigtails) protect gauges from steam; **snubbers** dampen pulsation. Impulse lines must slope correctly so gas drains up and liquid drains down, preventing trapped bubbles or liquid from causing errors.
+
 > [!summary]- Key points from the book
 > - Definition of pressure: P = F A (pressure is the amount of force applied over a specified area by a fluid.
 > - Pascal’s principle: changes in fluid pressure are transmitted evenly throughout an enclosed fluid volume. Relevant to pressure measurement, as fluid pressure in all parts of an enclosed system will experience the same changes in pressure.

@@ -53,6 +53,32 @@ await dv.view("_Scripts/recall", {"chapter": 179})
 - Designing horizontal overhangs with no supports.
 - Trapping unfused powder inside closed cavities.
 
+## Designing for AM
+**Design for additive manufacturing (DfAM)** means designing parts to take advantage of AM's strengths and avoid its weaknesses. Simply printing a part designed for machining often wastes AM's potential and can even create problems.
+
+## Opportunities
+- **Topology optimisation**: software removes material where it isn't needed under the given loads, producing organic, lightweight shapes.
+- **Lattice structures**: internal lattices reduce weight while keeping stiffness, and can be tuned to absorb energy or promote bone growth in implants.
+- **Part consolidation**: combining many parts into one reduces assembly, weight and failure points.
+- **Internal channels**: conformal cooling channels in moulds, or fluid passages in manifolds, that follow complex paths impossible to drill.
+- **Customisation**: patient-specific implants or personalised products.
+
+## Constraints
+- **Overhangs**: surfaces angled less than about 45° from horizontal may need supports, which add time and finishing work. Designing self-supporting angles avoids this.
+- **Minimum feature size**: walls, holes and pins below the process's resolution won't print properly.
+- **Trapped powder or resin**: enclosed cavities must have escape holes to remove unfused material.
+- **Thermal distortion**: large flat areas and sudden thickness changes cause warping and residual stress in metal parts.
+- **Build orientation** affects strength, surface finish, support needs, accuracy and cost.
+
+## Post-processing in design
+Designers must plan for post-processing: adding extra material (**machining allowance**) where surfaces need to be machined, providing access for support removal, and designing features for clamping during finishing.
+
+## Tools
+Modern CAD tools include generative design, topology optimisation, lattice generation and **build simulation**, which predicts distortion and residual stress so designs can be adjusted before printing.
+
+## Thinking differently
+The key mindset change is that complexity is cheap, but every part still has to be printable, removable, finishable and inspectable. Good DfAM balances these factors.
+
 > [!summary]- Key points from the book
 > - Direct Part Conversion – Reproducing a conventionally manufactured product using AM.
 > - MfAM – Modifying a conventionally manufactured product to be successfully fabricated with AM.

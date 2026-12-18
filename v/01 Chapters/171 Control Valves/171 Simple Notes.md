@@ -52,6 +52,30 @@ await dv.view("_Scripts/recall", {"chapter": 171})
 - Choosing fail action without thinking about process safety.
 - Oversizing the valve so it controls near its seat.
 
+## The final control element
+The **control valve** is the most common final control element. It adjusts flow by changing the size of an opening in response to the controller's signal. Choosing, sizing and maintaining control valves well has a huge effect on how well a control loop works.
+
+## Valve types
+- **Globe valves** use a plug moving into a seat; they give good throttling control and are common in process plants.
+- **Ball valves** (including characterised V-ball types) rotate a ball with a hole; they have high capacity and tight shutoff.
+- **Butterfly valves** rotate a disc; they are compact and suitable for large pipes.
+- **Diaphragm** and **pinch** valves suit slurries and corrosive fluids.
+
+## Actuators and fail-safe action
+Most valves are moved by **pneumatic actuators**: air pressure on a diaphragm or piston against a spring. The spring determines what the valve does if air is lost: **fail-open** (air-to-close) or **fail-closed** (air-to-open). The choice depends on which is safer: a fuel valve should fail closed, while a cooling water valve might fail open.
+
+## Positioners
+A **valve positioner** measures the actual stem position and adjusts the air to the actuator until the valve is exactly where the controller wants it. This overcomes friction, process forces and sticky packing. Modern digital positioners also provide diagnostics.
+
+## Valve characteristics
+The **flow characteristic** describes how flow changes with valve opening. **Linear** valves give flow proportional to opening; **equal percentage** valves give equal percentage changes in flow for equal changes in opening, which suits many processes because the effect of pressure drop changes across the system; **quick opening** valves give most of their flow at small openings, suitable for on/off service.
+
+## Sizing
+Valves are sized using the **flow coefficient C_v**, the flow of water (in US gallons per minute) at a pressure drop of 1 psi. For liquids, Q = C_v √(ΔP/SG). An oversized valve operates nearly closed, giving poor control; an undersized valve can't pass enough flow.
+
+## Problems
+**Cavitation** (vapour bubbles collapsing violently) and **flashing** in liquids damage valve trim; noise is a problem in gas service. **Stiction** (static friction) makes valves stick and jump, causing loops to cycle. Valve maintenance and diagnostics are key to good control.
+
 > [!summary]- Key points from the book
 > - Definition of pressure: P = F A (pressure is the amount of force applied over a specified area by a fluid. Relevant to fluid-powered valve actuators: the amount of force developed by an actuator is proportional to the fluid pressure applied to it and the area of its piston or diaphragm.
 > - Pascal’s principle: changes in fluid pressure are transmitted evenly throughout an enclosed fluid volume. Relevant to fluid-powered valve actuators.

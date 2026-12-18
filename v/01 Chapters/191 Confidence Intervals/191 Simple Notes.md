@@ -52,5 +52,32 @@ await dv.view("_Scripts/recall", {"chapter": 191})
 - Saying there's a 95% chance the parameter is in this particular interval.
 - Using z instead of t for small samples with unknown σ.
 
+## Estimating with confidence
+A single sample statistic (a **point estimate**) like x̄ is unlikely to equal the true population value exactly. A **confidence interval** gives a range of plausible values: point estimate ± margin of error. A 95% confidence interval means that if we repeated the sampling many times, about 95% of the intervals constructed this way would contain the true value.
+
+## Interval for a mean (σ known)
+When the population standard deviation σ is known: x̄ ± z × σ/√n, with z = 1.96 for 95% confidence.
+
+*Worked example.* A sample of 36 resistors has mean 101.2 Ω, with known σ = 3 Ω. The 95% interval is 101.2 ± 1.96 × 3/6 = 101.2 ± 0.98, so 100.22 to 102.18 Ω.
+
+## Interval for a mean (σ unknown)
+Usually σ isn't known and is estimated by the sample standard deviation s. Then the **Student's t distribution** is used: x̄ ± t × s/√n, with n − 1 **degrees of freedom**. The t distribution is wider than the normal for small samples, giving wider intervals to account for the extra uncertainty, and approaches the normal as n grows.
+
+## Interval for a proportion
+For a proportion, such as the fraction of defective items: p̂ ± z √(p̂(1 − p̂)/n), where p̂ is the sample proportion. This needs enough successes and failures in the sample (typically at least 5 to 10 of each).
+
+## What affects width
+A confidence interval is narrower (more precise) when:
+- the sample size n is **larger**,
+- the data have **less variability**,
+- the confidence level is **lower** (90% is narrower than 99%).
+There is a trade-off between confidence and precision.
+
+## Choosing sample size
+You can calculate the sample size needed for a desired margin of error E: n = (zσ/E)². For example, to estimate a mean within ±0.5 Ω with σ = 3 Ω at 95% confidence, n = (1.96 × 3/0.5)² ≈ 139.
+
+## Interpreting correctly
+A common mistake is to say "there is a 95% probability that the true mean is in this interval." Strictly, the true mean is fixed; the 95% refers to the method's long-run success rate.
+
 > [!pagefoot]
 > [[191 Source Notes|← Source notes]] [[191 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]
