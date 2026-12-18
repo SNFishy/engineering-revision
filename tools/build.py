@@ -926,6 +926,7 @@ def main():
                                  "cards": ncards, "questions": len(items), "book_answers": 0, "my_solutions": len(items), "definitions": len(defs), "equations": len(eqs),
                                  "paper": bool(p), "simple": bool(csec(n, "simple").strip()), "built": BUILT}
     write("_Data/chapters.json", chapters_json)
+    write("_Data/fields.json", [{"k": f, "name": nm, "book": bk, "icon": ic} for f, nm, bk, ic in FIELDS])
     write("_Data/qbank.json", qbank)
     write("_Data/glossary.json", glossary)
     write("_Data/papers.json", papers)
