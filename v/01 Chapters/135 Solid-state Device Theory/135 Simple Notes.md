@@ -52,6 +52,27 @@ await dv.view("_Scripts/recall", {"chapter": 135})
 - Thinking p-type is positively charged overall (it is neutral).
 - Mixing up which dopant gives which type.
 
+## What semiconductors are
+**Semiconductors** like silicon have conductivity between conductors and insulators. In a pure silicon crystal, each atom shares its four outer electrons with neighbours in covalent bonds, so few electrons are free. Heat or light can break some bonds, creating free electrons and **holes** (missing electrons that behave like positive charges). Both electrons and holes carry current.
+
+## Band theory
+In **band theory**, electrons can only have energies in certain bands. In conductors, the conduction band is partly full, so electrons move easily. In insulators, a large **band gap** separates the full valence band from the empty conduction band. In semiconductors, the gap is small (about 1.1 eV in silicon), so some electrons can jump across at room temperature, and more as temperature rises, which is why semiconductor conductivity increases with temperature.
+
+## Doping
+Adding tiny amounts of impurities (**doping**) dramatically changes conductivity:
+- **N-type**: adding atoms with five outer electrons (such as phosphorus) provides extra free electrons. Electrons are the **majority carriers**.
+- **P-type**: adding atoms with three outer electrons (such as boron) creates holes, which are the majority carriers.
+The material stays electrically neutral; doping just provides mobile carriers.
+
+## The PN junction
+When P-type and N-type materials meet, electrons diffuse from N to P and holes from P to N, recombining near the boundary. This leaves a **depletion region** with no free carriers and a built-in electric field, creating a **barrier potential** of about 0.7 V in silicon (0.3 V in germanium).
+
+- **Forward bias** (P positive, N negative) reduces the barrier; once the applied voltage exceeds it, current flows easily.
+- **Reverse bias** widens the depletion region and only a tiny leakage current flows, until **breakdown** at high reverse voltage.
+
+## From physics to devices
+The PN junction is the basis of diodes, and combining junctions gives transistors. Understanding carriers, doping and junctions explains how all these devices switch and amplify, and why they are sensitive to temperature.
+
 > [!summary]- Key points from the book
 > - Electrons in atoms exist in “clouds” of distributed probability, not as discrete chunks of matter orbiting the nucleus like tiny satellites, as common illustrations of atoms show.
 > - The Principal Quantum Number (n) describes the basic level or shell that an electron resides in. The larger this number, the greater radius the electron cloud has from the atom’s nucleus, and the greater that electron’s energy. Principal quantum numbers are whole numbers (positive integers).

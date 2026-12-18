@@ -52,6 +52,27 @@ await dv.view("_Scripts/recall", {"chapter": 121})
 - Adding polar numbers directly by adding magnitudes.
 - Getting the angle in the wrong quadrant when a is negative.
 
+## Why complex numbers
+AC circuits involve quantities with both a size and a phase angle. Adding sine waves directly with trigonometry is tedious. **Complex numbers** represent each sinusoid as a single number with a magnitude and an angle, turning AC circuit analysis into arithmetic that follows the same rules as DC (Ohm's law, Kirchhoff's laws), just with complex values.
+
+## Two forms
+A complex number can be written in:
+- **Rectangular form**: a + jb, where a is the real part, b the imaginary part, and j = √−1 (engineers use j because i means current).
+- **Polar form**: M∠θ, where M is the magnitude and θ the angle.
+Converting: M = √(a² + b²), θ = tan⁻¹(b/a) (checking the quadrant); and a = M cos θ, b = M sin θ.
+
+## Arithmetic
+- **Adding and subtracting**: easiest in rectangular form. Add the real parts and the imaginary parts separately.
+- **Multiplying and dividing**: easiest in polar form. Multiply magnitudes and add angles; divide magnitudes and subtract angles.
+
+*Worked example.* (3 + j4) + (1 − j2) = 4 + j2. In polar form, 3 + j4 = 5∠53.1°. Multiplying 5∠53.1° by 2∠−20° gives 10∠33.1°. Dividing 5∠53.1° by 2∠−20° gives 2.5∠73.1°.
+
+## Phasors
+A **phasor** represents a sinusoidal voltage or current as a complex number with its RMS (or peak) magnitude and phase angle. A voltage of 120 V RMS leading by 30° is 120∠30° V. Phasor diagrams draw these as arrows, making phase relationships easy to see. Adding phasors is like adding vectors.
+
+## Impedance as a complex number
+Resistors, inductors and capacitors all have an **impedance** Z, a complex number in ohms. Resistance is real (R∠0°), inductive reactance is +jX_L (90° leading), capacitive reactance is −jX_C (90° lagging). With complex impedance, Ohm's law V = IZ works for AC circuits, with the phase angles handled automatically.
+
 > [!summary]- Key points from the book
 > - A scalar number is the type of mathematical object that people are used to using in everyday life: a one-dimensional quantity like temperature, length, weight, etc.
 > - A complex number is a mathematical quantity representing two dimensions of magnitude and direction.

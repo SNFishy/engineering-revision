@@ -51,6 +51,23 @@ await dv.view("_Scripts/recall", {"chapter": 130})
 - Adding P and Q arithmetically for S.
 - Putting correction capacitors in series.
 
+## What power factor is
+In AC circuits with inductors or capacitors, current and voltage are out of phase. Only the part of the current in phase with the voltage delivers useful power. The **power factor** (PF) is the ratio of **true power** (P, watts) to **apparent power** (S = V × I, volt-amperes): PF = P/S = cos θ, where θ is the phase angle between voltage and current.
+
+## The power triangle
+True power P, **reactive power** Q (VAR) and apparent power S form a right-angled triangle: S² = P² + Q². Reactive power flows back and forth between the source and the inductors or capacitors, doing no useful work, but the current that carries it still flows in the wires.
+
+## Why low power factor is a problem
+Most industrial loads (motors, transformers) are inductive, so their current lags the voltage, giving a **lagging** power factor. A low power factor means more current is needed for the same useful power. This causes larger I²R losses in cables, needs bigger cables and transformers, and reduces the capacity of the supply system. Utilities often charge industrial customers extra for low power factor.
+
+## Power factor correction
+Because capacitors draw leading reactive current, adding capacitors in parallel with inductive loads cancels some of the lagging reactive power, raising the power factor towards 1. The capacitor's reactive power needed is Q_C = P(tan θ₁ − tan θ₂), where θ₁ and θ₂ are the angles before and after correction.
+
+*Worked example.* A motor takes 10 kW at a power factor of 0.7 lagging (θ₁ = 45.6°, tan = 1.02). To correct to 0.95 (θ₂ = 18.2°, tan = 0.33), you need Q_C = 10 × (1.02 − 0.33) ≈ 6.9 kVAR of capacitance. The current from the supply falls by about 26%.
+
+## Practical points
+Correction is usually done close to the loads or at the main switchboard, often with automatic capacitor banks that switch in steps as the load changes. Over-correcting gives a leading power factor, which can cause voltage rises. With non-linear loads (lots of electronics), harmonics also reduce the power factor, and capacitors alone may not fix it; filters or active correction may be needed.
+
 > [!summary]- Key points from the book
 > - In a purely resistive circuit, all circuit power is dissipated by the resistor(s). Voltage and current are in phase with each other.
 > - In a purely reactive circuit, no circuit power is dissipated by the load(s). Rather, power is alternately absorbed from and returned to the AC source. Voltage and current are 90o out of phase with each other.

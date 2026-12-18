@@ -53,6 +53,26 @@ await dv.view("_Scripts/recall", {"chapter": 128})
 - Thinking a step-up transformer increases power.
 - Forgetting that current changes the opposite way to voltage.
 
+## How a transformer works
+A **transformer** has two coils, the **primary** and **secondary**, wound on a shared iron core. AC in the primary creates a changing magnetic flux in the core, which induces a voltage in the secondary by mutual induction. Transformers only work with AC, because a steady DC flux induces no voltage.
+
+## Turns ratio
+The voltage ratio equals the **turns ratio**: V_s/V_p = N_s/N_p. A **step-up** transformer has more secondary turns, raising voltage; a **step-down** transformer has fewer. Because an ideal transformer conserves power (V_p I_p = V_s I_s), stepping voltage up steps current down by the same ratio.
+
+*Worked example.* A 230 V primary with 1,150 turns and a secondary with 60 turns gives V_s = 230 × 60/1,150 = 12 V. If the secondary supplies 5 A, the primary draws about 5 × 12/230 = 0.26 A.
+
+## Impedance transformation
+A transformer also changes how a load appears to the source: the load impedance seen at the primary is Z_p = Z_s × (N_p/N_s)². Audio and radio circuits use this to match loads, for example connecting an 8 Ω loudspeaker to an amplifier that needs a higher impedance.
+
+## Why power is transmitted at high voltage
+Power lost in cables is I²R. For a given power, raising the voltage reduces the current, and the losses fall with the square of the current. That is why power stations step up to hundreds of kilovolts for transmission, and substations step down for distribution and homes.
+
+## Losses and efficiency
+Real transformers have **copper losses** (I²R in the windings), **core losses** (hysteresis and **eddy currents**, reduced by using laminated cores of special steel), and leakage flux. Large transformers are over 98% efficient. They are rated in VA (volt-amperes), since their heating depends on current regardless of power factor.
+
+## Special transformers
+**Autotransformers** use one winding with a tap, saving copper. **Isolation transformers** (1:1 ratio) separate circuits electrically for safety. **Current transformers** measure large currents safely; their secondary must never be open-circuited while current flows, because dangerously high voltages are produced.
+
 > [!summary]- Key points from the book
 > - Mutual inductance is where the magnetic flux of two or more inductors are “linked” so that voltage is induced in one coil proportional to the rate-of-change of current in another.
 > - A transformer is a device made of two or more inductors, one of which is powered by AC, inducing an AC voltage across the second inductor. If the second inductor is connected to a load, power will be electromagnetically coupled from the first inductor’s power source to that load.

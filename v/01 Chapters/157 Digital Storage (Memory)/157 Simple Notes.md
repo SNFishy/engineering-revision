@@ -51,5 +51,30 @@ await dv.view("_Scripts/recall", {"chapter": 157})
 - Thinking DRAM keeps data without refresh.
 - Forgetting flash has limited write cycles.
 
+## Why memory
+Digital systems need to store data and programs. Memory comes in many types, trading off speed, cost, capacity and whether data survives without power.
+
+## Volatile memory
+**Volatile** memory loses its data when power is removed.
+- **SRAM** (static RAM) stores each bit in a flip-flop (several transistors). It's very fast and doesn't need refreshing, but it's expensive and takes more space. It's used for processor caches.
+- **DRAM** (dynamic RAM) stores each bit as charge on a tiny capacitor. It's dense and cheap, but the charge leaks away, so it must be **refreshed** thousands of times a second. It's used for main memory in computers.
+
+## Non-volatile memory
+**Non-volatile** memory keeps data without power.
+- **ROM** (read-only memory) is programmed during manufacture.
+- **PROM** can be programmed once by the user.
+- **EPROM** can be erased with ultraviolet light and reprogrammed.
+- **EEPROM** can be erased and rewritten electrically, byte by byte.
+- **Flash memory** is a type of EEPROM erased in blocks, which makes it dense and cheap; it's used in USB drives, SSDs and phones. Flash cells wear out after many write cycles, so controllers spread writes evenly (**wear levelling**).
+
+## Organisation
+Memory is organised as many locations, each with an **address**. With n address lines, 2ⁿ locations can be selected. A memory with 16 address lines and 8 data lines stores 65,536 bytes (64 KB). Decoders select the right location, and control lines choose between reading and writing.
+
+## The memory hierarchy
+Computers use a **hierarchy**: small, very fast registers and cache close to the processor; larger, slower main memory (DRAM); and much larger, slower storage (SSD or hard disk). Programs tend to reuse nearby data, so caches hold recently used data, making the whole system seem nearly as fast as the fastest memory.
+
+## Magnetic and optical storage
+**Hard disk drives** store data magnetically on spinning platters, and **optical discs** (CD, DVD) use pits read by a laser. These offer large, cheap capacity but are slower than solid-state memory and have moving parts.
+
 > [!pagefoot]
 > [[157 Source Notes|← Source notes]] [[157 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

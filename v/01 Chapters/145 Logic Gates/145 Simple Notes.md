@@ -52,6 +52,30 @@ await dv.view("_Scripts/recall", {"chapter": 145})
 - Confusing XOR with OR when both inputs are 1.
 - Leaving CMOS inputs floating.
 
+## What logic gates are
+**Logic gates** are circuits that make decisions with binary signals. Each gate has one or more inputs and an output that depends on the inputs according to a rule. A **truth table** lists the output for every combination of inputs. Gates are the building blocks of all digital systems, from calculators to computers.
+
+## The basic gates
+- **NOT** (inverter): output is the opposite of the input.
+- **AND**: output is 1 only if all inputs are 1.
+- **OR**: output is 1 if any input is 1.
+- **NAND**: AND followed by NOT; output is 0 only if all inputs are 1.
+- **NOR**: OR followed by NOT; output is 1 only if all inputs are 0.
+- **XOR** (exclusive OR): output is 1 if the inputs are different.
+- **XNOR**: output is 1 if the inputs are the same (an equality detector).
+
+## Universal gates
+**NAND** and **NOR** gates are called **universal** because any other gate, and so any logic circuit, can be built from just one of these types. This is useful in manufacturing, where using one gate type simplifies production.
+
+## Logic families
+Gates are built from transistors. **TTL** (transistor-transistor logic) uses bipolar transistors and a 5 V supply. **CMOS** uses MOSFETs and consumes very little power, and is used in almost all modern chips. Logic families define voltage levels: for example, in 5 V CMOS, below about 1.5 V reads as 0 and above about 3.5 V as 1. Inputs between these levels are undefined, and **floating** (unconnected) inputs can read randomly, so unused inputs must be tied high or low.
+
+## Real-world details
+Gates take time to switch (**propagation delay**), a few nanoseconds, which limits how fast circuits can run. They can only drive a limited number of other gates (**fan-out**). **Open-collector** (or open-drain) outputs can be connected together and need pull-up resistors. **Tri-state** outputs can be switched to a high-impedance state, letting many devices share a bus.
+
+## Building systems
+Combining gates gives circuits that add numbers, compare values, select data and store information, which is the subject of the following chapters.
+
 > [!summary]- Key points from the book
 > - In digital circuits, binary bit values of 0 and 1 are represented by voltage signals measured in reference to a common circuit point called ground. An absence of voltage represents a binary ”0” and the presence of full DC supply voltage represents a binary ”1.”
 > - A logic gate, or simply gate, is a special form of amplifier circuit designed to input and output logic level voltages (voltages intended to represent binary bits). Gate circuits are most commonly represented in a schematic by their own unique symbols rather than by their constituent transistors and resistors.

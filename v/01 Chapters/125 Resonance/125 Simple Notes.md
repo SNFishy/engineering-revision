@@ -51,6 +51,23 @@ await dv.view("_Scripts/recall", {"chapter": 125})
 - Saying series resonance gives maximum impedance.
 - Forgetting the square root in f₀.
 
+## What resonance is
+In an LC circuit, energy sloshes between the inductor's magnetic field and the capacitor's electric field, like a swinging pendulum trading kinetic and potential energy. This natural oscillation happens at the **resonant frequency** f₀ = 1/(2π√(LC)). At this frequency, the inductive and capacitive reactances are equal: X_L = X_C.
+
+*Worked example.* L = 10 mH and C = 1 µF give f₀ = 1/(2π√(0.01 × 10⁻⁶)) ≈ 1,592 Hz.
+
+## Series resonance
+In a series RLC circuit at resonance, the reactances cancel, so the impedance is just R, its **minimum** value. The current is at its **maximum**, limited only by resistance, and is in phase with the voltage. The voltages across L and C can be much larger than the supply voltage: they are Q times the supply, where the **quality factor** Q = X_L/R. This voltage magnification is useful but can damage components if they're not rated for it.
+
+## Parallel resonance
+In a parallel LC circuit at resonance, the inductor and capacitor currents are equal and opposite, so they cancel in the supply line. The impedance is at its **maximum**, and the line current is at its minimum, even though large currents circulate between L and C. This "tank circuit" is used in oscillators and radio tuners.
+
+## Bandwidth and selectivity
+A resonant circuit responds strongly near f₀ and weakly elsewhere. The **bandwidth** is the range of frequencies between the half-power points (where the response falls to 70.7% of its peak). Bandwidth = f₀/Q: a high Q gives a narrow, sharp response (good selectivity), while a low Q gives a broad response.
+
+## Uses and dangers
+Resonance is used in radio tuning, filters, oscillators, induction heating and wireless charging. It can also be a problem: unintended resonances in power systems can cause dangerous over-voltages, and in mechanical systems resonance can cause destructive vibrations, such as bridges oscillating in wind.
+
 > [!summary]- Key points from the book
 > - A capacitor and inductor directly connected together form something called a tank circuit, which oscillates (or resonates) at one particular frequency. At that frequency, energy is alternately shuffled between the capacitor and the inductor in the form of alternating voltage and current 90 degrees out of phase with each other.
 > - When the power supply frequency for an AC circuit exactly matches that circuit’s natural oscillation frequency as set by the L and C components, a condition of resonance will have been reached.

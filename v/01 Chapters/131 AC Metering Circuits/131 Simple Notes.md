@@ -52,6 +52,24 @@ await dv.view("_Scripts/recall", {"chapter": 131})
 - Trusting an average-responding meter on a distorted waveform.
 - Opening a CT secondary while current flows (dangerous high voltage).
 
+## Measuring AC
+AC measurement is harder than DC because the quantities vary with time and can be distorted. Meters may measure the **average**, **peak** or **RMS** value. Cheap meters often measure the average and scale it to show RMS assuming a perfect sine wave, giving wrong readings for distorted waveforms. **True-RMS** meters calculate the RMS directly and read correctly for any waveform.
+
+## Voltmeters and ammeters for AC
+Moving-coil meter movements respond to DC only, so AC meters use rectifiers to convert AC to DC first. Moving-iron and electrodynamometer movements respond to AC directly. Digital meters sample the waveform and calculate the values electronically.
+
+## Measuring power
+True power cannot be found just by multiplying voltage and current readings, because of the phase angle. A **wattmeter** combines a current coil and a voltage coil so its reading depends on V × I × cos θ, giving true power directly. In three-phase systems, the **two-wattmeter method** measures total power with two wattmeters, and the difference between their readings gives information about the power factor.
+
+## Measuring large currents and voltages
+**Current transformers (CTs)** and **voltage (potential) transformers** step large values down to safe levels for meters. **Clamp meters** measure current by clamping around a conductor, sensing its magnetic field without breaking the circuit, which is safe and convenient.
+
+## Frequency and phase
+Frequency can be measured by counters or oscilloscopes. Phase angle can be measured with an oscilloscope by comparing two waveforms, or by **Lissajous patterns**. Power quality analysers measure voltage, current, power, power factor and harmonics together.
+
+## Bridges and impedance measurement
+AC bridges (such as Maxwell and Wien bridges) measure inductance and capacitance precisely by balancing a circuit, like the DC Wheatstone bridge. Modern **LCR meters** measure inductance, capacitance and resistance at chosen frequencies automatically.
+
 > [!summary]- Key points from the book
 > - Some frequency meters work on the principle of mechanical resonance, indicating frequency by relative oscillation among a set of uniquely tuned “reeds” shaken at the measured frequency.
 > - Other frequency meters use electric resonant circuits (LC tank circuits, usually) to indicate frequency. One or both components is made to be adjustable, with an accurately calibrated adjustment knob, and a sensitive meter is read for maximum voltage or current at the point of resonance.

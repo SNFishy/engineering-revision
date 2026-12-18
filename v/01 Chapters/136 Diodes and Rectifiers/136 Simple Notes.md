@@ -53,6 +53,30 @@ await dv.view("_Scripts/recall", {"chapter": 136})
 - Forgetting the two diode drops in a bridge rectifier.
 - Connecting a Zener forward instead of reverse-biased.
 
+## How a diode behaves
+A **diode** is a PN junction that lets current flow easily in one direction (forward) and blocks it in the other (reverse). In forward bias, a silicon diode conducts once the voltage exceeds about **0.7 V**, after which the voltage across it stays nearly constant. In reverse, it blocks until its **peak inverse voltage (PIV)** rating is exceeded. The cathode is marked by a band on the diode body.
+
+## Rectifiers
+**Rectifiers** convert AC to DC.
+- A **half-wave rectifier** uses one diode to pass only one half of each cycle. It's simple but wastes half the waveform and gives a lot of ripple.
+- A **full-wave centre-tapped rectifier** uses two diodes and a centre-tapped transformer to use both halves.
+- A **bridge rectifier** uses four diodes to use both halves without a centre tap. It's the most common arrangement.
+
+## Smoothing
+Rectified DC pulses up and down. A large **filter capacitor** across the output charges at each peak and supplies current between them, leaving a small **ripple**. Ripple voltage ≈ I/(fC), where f is the ripple frequency (twice the supply frequency for full-wave). Bigger capacitors or lighter loads give less ripple.
+
+*Worked example.* A full-wave rectifier on 50 Hz mains (ripple at 100 Hz) supplying 0.5 A with a 2,200 µF capacitor has ripple about 0.5/(100 × 0.0022) ≈ 2.3 V peak-to-peak.
+
+## Special diodes
+- **Zener diodes** are designed to operate in reverse breakdown at a precise voltage and are used as simple voltage regulators and references.
+- **LEDs** emit light when forward biased; their forward voltage (1.8–3.5 V) depends on colour. A series resistor limits the current.
+- **Schottky diodes** have a lower forward voltage (about 0.3 V) and switch faster, used in power supplies.
+- **Photodiodes** conduct when light falls on them, used as sensors.
+- **Varactors** act as voltage-controlled capacitors for tuning.
+
+## Other diode circuits
+Diodes also **clip** signals (limiting voltage peaks), **clamp** them (shifting the DC level), protect circuits from reverse polarity, and suppress voltage spikes from inductive loads (**flyback diodes**). Voltage multipliers use diodes and capacitors to produce high DC voltages from AC.
+
 > [!summary]- Key points from the book
 > - A diode is an electrical component acting as a one-way valve for current.
 > - When voltage is applied across a diode in such a way that the diode allows current, the diode is said to be forward-biased.

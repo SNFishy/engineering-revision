@@ -51,6 +51,24 @@ await dv.view("_Scripts/recall", {"chapter": 146})
 - Treating "normally" as the state in the circuit drawing when actuated.
 - Ignoring bounce on counter inputs.
 
+## Switches in digital and control systems
+Switches are the simplest way to give a circuit an input. They are described by their **poles** (how many separate circuits they switch) and **throws** (how many positions each pole can connect to): SPST (single pole, single throw), SPDT, DPDT and so on.
+
+## Types of switches
+Switches come in many forms: toggle, push-button, rotary, slide, and selector switches operated by hand; and **limit switches**, **proximity switches**, **pressure switches**, **level switches** and **temperature switches** operated by machines or processes. Each senses a condition and opens or closes contacts.
+
+## Normally open and normally closed
+A switch's **normal** state is its state when not actuated (its "resting" condition, not necessarily its usual operating state). A **normally open (NO)** switch has open contacts at rest and closes when actuated; a **normally closed (NC)** switch has closed contacts at rest and opens when actuated. This distinction is critical in reading schematics and designing safe circuits; for example, stop buttons are normally closed so a broken wire stops the machine.
+
+## Contact bounce
+When mechanical contacts close, they physically bounce several times over a few milliseconds before settling. A digital circuit sees this as several rapid pulses, which can cause a counter to count several times. **Debouncing** solves this, using an RC filter and Schmitt trigger, a latch circuit, or software that waits for the signal to settle.
+
+## Contact ratings
+Switch contacts are rated for voltage and current, and for AC or DC. DC is harder to interrupt because there's no natural zero crossing to extinguish the arc, so DC ratings are usually lower. Inductive loads produce arcs that erode contacts; small currents may need gold-plated contacts to avoid oxide films.
+
+## Switch logic
+Switches combine to perform logic: switches in **series** act like AND (both must be closed), and in **parallel** act like OR (either can close the circuit). This idea leads directly to relay and ladder logic in the next chapters.
+
 > [!summary]- Key points from the book
 > - A switch is an electrical device, usually electromechanical, used to control continuity between two points.
 > - Hand switches are actuated by human touch.

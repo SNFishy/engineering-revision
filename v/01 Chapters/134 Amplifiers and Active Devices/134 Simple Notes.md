@@ -51,6 +51,23 @@ await dv.view("_Scripts/recall", {"chapter": 134})
 - Using 10 log for voltage ratios.
 - Thinking an amplifier creates energy.
 
+## What amplifiers do
+An **amplifier** takes a small input signal and produces a larger copy of it at the output, using energy from a power supply. The amplifier doesn't create energy: it uses the small signal to control a larger flow of power from the supply. Amplifiers are found in everything from audio systems and radios to sensors and computers.
+
+## Gain
+**Gain** is the ratio of output to input: voltage gain A_V = V_out/V_in, current gain A_I and power gain A_P. Gains are often expressed in **decibels**: A_V(dB) = 20 log₁₀(A_V) and A_P(dB) = 10 log₁₀(A_P). A voltage gain of 100 is 40 dB. When amplifiers are cascaded, their gains multiply, and their dB gains add.
+
+*Worked example.* Two stages with voltage gains of 10 and 50 give an overall gain of 500, which is 20 + 34 = 54 dB.
+
+## Active devices
+Amplifiers use **active devices**, components that can control a large current or voltage with a small one. Historically these were **vacuum tubes**; today they are **transistors** (bipolar and field-effect). By contrast, resistors, capacitors and inductors are **passive**: they can't add energy to a signal.
+
+## Ideal versus real amplifiers
+An ideal amplifier would have infinite gain bandwidth, no distortion, infinite input impedance (so it draws no current from the source) and zero output impedance (so it can drive any load). Real amplifiers have limited bandwidth, add some **distortion** and **noise**, and have finite input and output impedances. Designing amplifiers means balancing these properties.
+
+## Classes of operation
+Amplifiers are classified by how much of the cycle the active device conducts. **Class A** conducts all the time, giving low distortion but poor efficiency. **Class B** uses two devices, each conducting for half the cycle, more efficient but with crossover distortion. **Class AB** is a compromise used in most audio amplifiers. **Class D** switches rapidly on and off, achieving over 90% efficiency.
+
 > [!summary]- Key points from the book
 > - Gains and losses may be expressed in terms of a unitless ratio, or in the unit of bels (B) or decibels (dB). A decibel is literally a deci-bel: one-tenth of a bel.
 > - The bel is fundamentally a unit for expressing power gain or loss. To convert a power ratio to either bels or decibels, use one of these equations:

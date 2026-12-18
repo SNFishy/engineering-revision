@@ -52,5 +52,27 @@ await dv.view("_Scripts/recall", {"chapter": 139})
 - Touching MOSFET pins without static precautions.
 - Not driving the gate fully above threshold, so it runs hot.
 
+## What a MOSFET is
+An **insulated-gate field-effect transistor** (IGFET), almost always a **MOSFET** (metal-oxide-semiconductor FET), has its gate separated from the channel by a very thin insulating layer of silicon dioxide. Because the gate is insulated, it draws essentially no DC current, giving extremely high input impedance. MOSFETs are the most common transistors in the world: billions of them make up every microprocessor and memory chip.
+
+## Enhancement and depletion types
+- **Enhancement-mode** MOSFETs are **normally off**. Applying a gate voltage above the **threshold voltage** V_th attracts carriers under the gate, forming (enhancing) a channel that lets current flow. These are by far the most common.
+- **Depletion-mode** MOSFETs are **normally on**, like JFETs, and a gate voltage of one polarity reduces the current.
+Both come in N-channel and P-channel versions.
+
+## MOSFETs as switches
+Power MOSFETs are excellent switches: when fully on, they have a very low resistance (**R_DS(on)**, sometimes milliohms), so little power is wasted. They switch quickly and need almost no steady gate current, though the gate's capacitance must be charged and discharged quickly by a gate driver for fast switching. They are used in motor drives, power supplies and battery systems.
+
+*Worked example.* A MOSFET with R_DS(on) = 10 mΩ carrying 20 A dissipates P = I²R = 400 × 0.01 = 4 W, which still needs a heat sink.
+
+## CMOS logic
+**CMOS** (complementary MOS) logic pairs N-channel and P-channel MOSFETs so that in either logic state, one is off. This means almost no current flows except while switching, which is why CMOS chips use so little power and could be packed with so many transistors.
+
+## Handling precautions
+The gate oxide is so thin that **static electricity** can puncture it, destroying the device. MOSFETs are handled with anti-static precautions: wrist straps, conductive mats and anti-static packaging. Many have built-in protection diodes, but care is still needed.
+
+## IGBTs
+The **IGBT** (insulated-gate bipolar transistor) combines a MOSFET's easy gate drive with a BJT's high current capacity at high voltages. IGBTs are widely used in inverters, electric vehicles and train drives.
+
 > [!pagefoot]
 > [[139 Source Notes|← Source notes]] [[139 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

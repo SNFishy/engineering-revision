@@ -52,6 +52,24 @@ await dv.view("_Scripts/recall", {"chapter": 148})
 - Putting the Stop button as NO instead of NC.
 - Forgetting the seal-in contact, so the motor stops when Start is released.
 
+## What ladder logic is
+**Ladder logic** is a way of drawing control circuits that looks like a ladder: two vertical **rails** represent the power supply (live and neutral), and horizontal **rungs** between them each contain switch contacts and an output (such as a relay coil, lamp or motor). It started as a way to draw relay control circuits and became the most common programming language for **PLCs**.
+
+## Reading a rung
+Each rung is read from left to right: if there is a continuous path of closed contacts from the left rail to the output, the output is energised. Contacts in **series** give AND logic; contacts in **parallel** give OR logic; a **normally closed** contact gives NOT logic.
+
+## The seal-in (latching) circuit
+A classic ladder circuit is the motor **start-stop** circuit. A normally open **start** button is in parallel with a normally open contact from the motor contactor itself, and both are in series with a normally closed **stop** button. Pressing start energises the contactor, which closes its own contact, "sealing in" the circuit so the motor keeps running when the start button is released. Pressing stop breaks the circuit and the motor stops. This also gives **no-volt release**: after a power cut, the motor doesn't restart on its own.
+
+## Interlocks
+**Interlocks** prevent unsafe combinations. For example, a reversing motor starter has normally closed contacts from the forward contactor in the reverse circuit, and vice versa, so both can never be on together. Safety interlocks also stop machines when guards are opened.
+
+## Fail-safe design
+Good ladder designs are **fail-safe**: a fault such as a broken wire should cause the safe outcome. That is why stop buttons and safety switches use normally closed contacts: a broken wire acts like pressing stop. Outputs are de-energised in the safe state.
+
+## Numbering and documentation
+Ladder diagrams number each rung and label each contact with the coil it belongs to, often with cross-references showing where each relay's contacts appear. Good documentation makes fault-finding much faster.
+
 > [!summary]- Key points from the book
 > - Ladder diagrams (sometimes called ”ladder logic”) are a type of electrical notation and symbology frequently used to illustrate how electromechanical switches and relays are interconnected.
 > - The two vertical lines are called ”rails” and attach to opposite poles of a power supply, usually 120 volts AC. L1 designates the ”hot” AC wire and L2 the ”neutral” (grounded) conductor.

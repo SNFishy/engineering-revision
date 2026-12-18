@@ -52,6 +52,27 @@ await dv.view("_Scripts/recall", {"chapter": 147})
 - Omitting the flyback diode on a transistor-driven coil.
 - Confusing on-delay and off-delay timing.
 
+## What a relay is
+An **electromechanical relay** is a switch operated by an electromagnet. A small current through the **coil** creates a magnetic field that pulls an **armature**, moving contacts to open or close another circuit. Relays let a small control signal switch a larger load, and they provide **electrical isolation** between the control and load circuits.
+
+## Contacts and ratings
+Relays can have several sets of contacts, each **normally open** or **normally closed**, or changeover (form C). Contacts are rated for voltage and current. Coils are rated for a voltage (such as 12 V DC or 230 V AC) and draw a certain current. The coil needs more current to **pick up** (operate) than to **hold**, and drops out at a lower voltage.
+
+## Contactors
+**Contactors** are heavy-duty relays designed to switch high currents, such as motors. They have arc-suppressing features and are often paired with **overload relays** to protect motors from excessive current.
+
+## Time-delay relays
+**Timer relays** add a delay. **On-delay** (delay on energise) relays wait a set time after the coil is energised before switching. **Off-delay** (delay on de-energise) relays switch immediately when energised but wait a set time after the coil is de-energised before returning. These are used for sequencing, for example starting a ventilation fan before a burner ignites.
+
+## Protecting relay circuits
+Relay coils are inductors, so switching them off produces a high voltage spike. A **flyback diode** across a DC coil or an RC snubber across an AC coil suppresses this. Contacts switching inductive loads may also need suppression to reduce arcing.
+
+## Solid-state relays
+**Solid-state relays (SSRs)** switch loads with semiconductors (thyristors or MOSFETs) controlled through an optocoupler. They have no moving parts, switch silently and quickly, and last longer, but they have some leakage current and voltage drop, produce heat, and can fail shorted.
+
+## Relays in logic and control
+Before PLCs, entire factory control systems were built from relays, with their contacts wired in series and parallel to perform logic. Relay logic remains important for safety circuits and simple control, and it is the basis of ladder logic programming.
+
 > [!summary]- Key points from the book
 > - A solenoid is a device that produces mechanical motion from the energization of an electromagnet coil. The movable portion of a solenoid is called an armature.
 > - A relay is a solenoid set up to actuate switch contacts when its coil is energized.

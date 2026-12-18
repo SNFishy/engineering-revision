@@ -52,6 +52,24 @@ await dv.view("_Scripts/recall", {"chapter": 133})
 - Thinking Z₀ depends on line length.
 - Forgetting to terminate fast digital or RF lines.
 
+## When wires become transmission lines
+At low frequencies and short distances, wires simply connect circuits. But when the length of a line becomes a significant fraction of the signal's wavelength, the line itself behaves as a circuit element: signals take time to travel along it, and they can reflect from its ends. This is the case for radio-frequency cables, fast digital signals and long power lines.
+
+## Characteristic impedance
+A transmission line, such as coaxial cable or a twin-wire line, has **characteristic impedance** Z₀, determined by its geometry and insulation: Z₀ = √(L/C) per unit length. Common values are 50 Ω (radio coax) and 75 Ω (TV coax). A signal travelling along the line sees Z₀ regardless of the line's length.
+
+## Velocity and wavelength
+Signals travel along cables slower than the speed of light in a vacuum, by a **velocity factor** that depends on the insulation (often 0.66 for solid polyethylene coax). Wavelength λ = v/f. At 100 MHz in free space, λ = 3 m; in coax with v = 0.66c, it's about 2 m.
+
+## Reflections and matching
+If a line is terminated with a load equal to Z₀, all the signal power is absorbed: the line is **matched**. If the load is different, part of the signal is **reflected** back. Reflections cause **standing waves**, measured by the **standing wave ratio (SWR)**. An open or shorted end reflects everything. Mismatches waste power, can damage transmitters and distort digital signals.
+
+## Uses of transmission line effects
+Sections of line can act as circuit components: a **quarter-wave** line transforms impedances, and shorted or open stubs can act as inductors, capacitors or tuned circuits. Engineers use these tricks in antenna matching and RF design.
+
+## Practical considerations
+High-speed digital circuit boards treat traces as transmission lines and add terminating resistors to prevent reflections. Long power lines have significant inductance and capacitance, causing voltage changes along their length and phase shifts that power engineers must manage.
+
 > [!summary]- Key points from the book
 > - In an electric circuit, the effects of electron motion travel approximately at the speed of light, although electrons within the conductors do not travel anywhere near that velocity.
 > - A transmission line is a pair of parallel conductors exhibiting certain characteristics due to distributed capacitance and inductance along its length.

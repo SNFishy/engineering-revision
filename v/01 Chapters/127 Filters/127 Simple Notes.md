@@ -51,6 +51,29 @@ await dv.view("_Scripts/recall", {"chapter": 127})
 - Swapping the R and C positions for low-pass and high-pass.
 - Thinking the output is zero at the cutoff frequency.
 
+## What filters do
+A **filter** lets some frequencies through and blocks others. Filters use the frequency-dependent reactances of capacitors and inductors. They are used to remove noise, separate signals, smooth power supplies and shape audio.
+
+## Basic filter types
+- **Low-pass**: passes low frequencies, blocks high ones. A simple RC low-pass puts the resistor in series and takes the output across the capacitor: at high frequencies, the capacitor's low reactance shorts the signal to ground.
+- **High-pass**: passes high frequencies, blocks low ones. Swapping R and C gives an RC high-pass.
+- **Band-pass**: passes a band of frequencies around a centre frequency, usually using resonance.
+- **Band-stop** (notch): blocks a band, for example to remove 50 Hz mains hum.
+
+## Cutoff frequency
+The **cutoff frequency** is where the output has fallen to 70.7% of the passband value (−3 dB, the half-power point). For an RC filter, f_c = 1/(2πRC); for an RL filter, f_c = R/(2πL).
+
+*Worked example.* R = 1 kΩ and C = 0.1 µF give f_c = 1/(2π × 1,000 × 0.1 × 10⁻⁶) ≈ 1.59 kHz.
+
+## Roll-off and order
+Beyond the cutoff, a simple first-order filter's output falls by 20 dB per decade (a factor of ten in voltage for each factor of ten in frequency). Higher-order filters, with more reactive components, roll off more steeply (40 dB per decade for second order, and so on), separating wanted and unwanted frequencies more sharply.
+
+## Decibels
+Filter responses are described in **decibels**: gain in dB = 20 log₁₀(V_out/V_in) for voltage. −3 dB means half power, −20 dB means a tenth of the voltage. Decibels make it easy to combine stages (add dB values) and to plot responses on **Bode plots**.
+
+## Practical filters
+**Passive** filters use only R, L and C. **Active** filters add op-amps to provide gain and avoid using bulky inductors. Real filters must account for the source and load impedances, which change the cutoff if they are not considered.
+
 > [!summary]- Key points from the book
 > - A filter is an AC circuit that separates some frequencies from others within mixed-frequency signals.
 > - Audio equalizers and crossover networks are two well-known applications of filter circuits.

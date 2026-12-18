@@ -51,5 +51,27 @@ await dv.view("_Scripts/recall", {"chapter": 154})
 - Confusing SIPO and PISO.
 - Forgetting n clock pulses are needed to load n bits serially.
 
+## What a shift register is
+A **shift register** is a chain of flip-flops connected so that, on each clock pulse, the data moves one position along the chain. It stores data and can move it serially (one bit at a time) or in parallel (all bits at once).
+
+## Types
+Shift registers are classified by how data goes in and comes out:
+- **SISO** (serial in, serial out): delays a bit stream by a set number of clock cycles.
+- **SIPO** (serial in, parallel out): converts serial data to parallel, for example receiving data over a single wire and presenting it as a byte.
+- **PISO** (parallel in, serial out): converts parallel data to serial for transmission.
+- **PIPO** (parallel in, parallel out): stores a word of data.
+**Universal shift registers** can shift left or right and load in parallel.
+
+## Uses
+Shift registers are used for serial communication (converting between parallel data inside a computer and serial data on a cable), expanding the outputs of a microcontroller (for example driving many LEDs with three wires), delays, and simple arithmetic: shifting left multiplies by two, shifting right divides by two.
+
+*Worked example.* Loading 0011 (3) and shifting left one place gives 0110 (6); shifting left again gives 1100 (12).
+
+## Ring and Johnson counters
+Connecting a shift register's output back to its input creates a counter. A **ring counter** circulates a single 1 around the register, giving n states for n flip-flops, each with one output active, which is useful for sequencing. A **Johnson counter** feeds back the inverted output, giving 2n states with simple decoding.
+
+## Linear feedback shift registers
+An **LFSR** feeds back XOR combinations of certain bits to the input, producing long pseudo-random sequences. LFSRs are used for test pattern generation, error detection (CRC checks), and scrambling data in communications.
+
 > [!pagefoot]
 > [[154 Source Notes|← Source notes]] [[154 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

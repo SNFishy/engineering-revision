@@ -53,6 +53,33 @@ await dv.view("_Scripts/recall", {"chapter": 141})
 - Forgetting the 1 + in the non-inverting gain.
 - Applying the golden rules to a comparator with no feedback.
 
+## What an op-amp is
+An **operational amplifier (op-amp)** is an integrated circuit amplifier with two inputs (inverting − and non-inverting +) and one output. It amplifies the *difference* between its inputs with a huge **open-loop gain** (often over 100,000). On its own this is too much to be useful, but with **negative feedback**, op-amps become precise, predictable building blocks.
+
+## The golden rules
+For an op-amp with negative feedback, two rules make analysis easy:
+1. The output does whatever is needed to make the **voltage difference between the inputs zero**.
+2. The inputs draw **no current**.
+These rules come from the very high gain and input impedance.
+
+## Basic circuits
+- **Inverting amplifier**: input through R_in to the − input, feedback resistor R_f from output to − input, + input grounded. Gain = −R_f/R_in.
+- **Non-inverting amplifier**: input to the + input, resistors from output to − input to ground. Gain = 1 + R_f/R_1.
+- **Voltage follower** (buffer): output connected directly to − input. Gain = 1, but very high input impedance and low output impedance.
+- **Summing amplifier**: several inputs, each through a resistor, to the − input; the output is the weighted sum of the inputs.
+- **Differential amplifier**: amplifies the difference between two inputs, rejecting signals common to both.
+
+*Worked example.* An inverting amplifier with R_in = 10 kΩ and R_f = 47 kΩ has a gain of −4.7. An input of 0.5 V gives −2.35 V.
+
+## Comparators
+Without feedback, an op-amp acts as a **comparator**: its output swings to the positive or negative supply depending on which input is higher. Adding **positive feedback** gives hysteresis (a Schmitt trigger), which prevents chattering with noisy inputs.
+
+## Integrators and differentiators
+Replacing resistors with capacitors gives **integrators** (output proportional to the integral of the input, used in timers and control) and **differentiators** (output proportional to the rate of change).
+
+## Real limitations
+Real op-amps have limited **bandwidth** (the gain–bandwidth product is constant), limited **slew rate** (how fast the output can change), small **offset voltages** and bias currents, and outputs that can't quite reach the supply rails. These limits matter in precise or fast circuits.
+
 > [!summary]- Key points from the book
 > - A ”shorthand” symbol for an electronic amplifier is a triangle, the wide end signifying the input side and the narrow end signifying the output. Power supply lines are often omitted in the drawing for simplicity.
 > - To facilitate true AC output from an amplifier, we can use what is called a split or dual power supply, with two DC voltage sources connected in series with the middle point grounded, giving a positive voltage to ground (+V) and a negative voltage to ground (-V). Split power supplies like this are frequently used in differential amplifier circuits.

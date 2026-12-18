@@ -52,6 +52,25 @@ await dv.view("_Scripts/recall", {"chapter": 129})
 - Forgetting the √3 between line and phase values.
 - Swapping star and delta relationships.
 
+## Why three phases
+Most power is generated and distributed as **three-phase** AC: three sine waves of equal size, 120° apart. Three-phase systems deliver power more smoothly than single-phase (the total power is constant, not pulsing), use less conductor material for the same power, and produce rotating magnetic fields that make induction motors simple and self-starting.
+
+## Star (wye) and delta connections
+The three windings of a generator, motor or transformer can be connected in two ways:
+- **Star (wye)**: one end of each winding joins at a common neutral point. The **line voltage** (between two lines) is √3 times the **phase voltage** (across one winding), and line current equals phase current. A neutral wire can supply single-phase loads.
+- **Delta**: the windings form a triangle. Line voltage equals phase voltage, and line current is √3 times phase current.
+
+*Worked example.* In the UK, the phase voltage to neutral is 230 V, so the line voltage is 230 × √3 ≈ 400 V. A balanced star load drawing 10 A per line takes P = √3 × 400 × 10 × pf watts; at unity power factor, about 6.9 kW.
+
+## Power in three-phase systems
+For a balanced load, total power P = √3 × V_line × I_line × power factor. Equivalently, 3 × V_phase × I_phase × power factor. Using line values is convenient because they are what you measure.
+
+## Phase sequence
+The order in which phases reach their peaks (A-B-C or A-C-B) is the **phase sequence**. Swapping any two lines reverses it, which reverses the rotation of three-phase motors. Phase sequence is checked before connecting motors and when paralleling generators.
+
+## Balanced and unbalanced loads
+In a balanced star system, the neutral current is zero, because the three currents cancel. Unbalanced loads (for example, unequal single-phase loads on each phase) cause neutral current and unequal voltages. Harmonics, especially the third, add up in the neutral rather than cancelling, which can overheat neutral conductors in buildings with many electronic loads.
+
 > [!summary]- Key points from the book
 > - Single phase power systems are defined by having an AC source with only one voltage waveform.
 > - A split-phase power system is one with multiple (in-phase) AC voltage sources connected in series, delivering power to loads at more than one voltage, with more than two wires. They are used primarily to achieve balance between system efficiency (low conductor currents) and safety (low load voltages).

@@ -52,6 +52,23 @@ await dv.view("_Scripts/recall", {"chapter": 126})
 - Thinking a square wave contains even harmonics.
 - Confusing time-domain and frequency-domain plots.
 
+## Non-sinusoidal waves
+Not all AC signals are pure sine waves. Square waves, sawtooth waves and distorted waveforms from electronic loads are common. **Fourier's theorem** says that any repeating waveform can be built from a sum of sine waves: a **fundamental** at the waveform's frequency plus **harmonics** at whole-number multiples of it (2f, 3f, 4f...).
+
+## Harmonics of common waves
+A **square wave** contains only odd harmonics (3rd, 5th, 7th...), with amplitudes falling as 1/n. A **sawtooth** contains all harmonics. A **triangle wave** contains only odd harmonics, falling much faster (1/n²), so it looks close to a sine wave. The sharper the edges of a waveform, the stronger its high harmonics.
+
+## Spectrum analysis
+A **spectrum analyser** displays a signal's harmonic content as a series of spikes at each frequency, the frequency-domain view. An oscilloscope shows the time-domain view. Both describe the same signal; each reveals different information. Many oscilloscopes include an **FFT** function that calculates the spectrum.
+
+## Why harmonics matter
+- In power systems, non-linear loads such as rectifiers, LED drivers and variable speed drives draw distorted currents rich in harmonics. These cause extra heating in transformers and neutral conductors, interference and metering errors. **Total harmonic distortion (THD)** measures how much harmonic content there is.
+- In audio, harmonics determine the timbre of instruments; distortion in amplifiers adds unwanted harmonics.
+- In circuit design, harmonics can resonate with circuit elements and cause unexpected behaviour.
+
+## Analysing circuits with mixed frequencies
+Because circuits respond differently to each frequency, a mixed signal is analysed by superposition: work out the circuit's response to each harmonic separately (each with its own reactances) and add the results. This explains how filters can remove particular harmonics.
+
 > [!summary]- Key points from the book
 > - A sinusoidal waveform is one shaped exactly like a sine wave.
 > - A non-sinusoidal waveform can be anything from a distorted sine-wave shape to something completely different like a square wave.
