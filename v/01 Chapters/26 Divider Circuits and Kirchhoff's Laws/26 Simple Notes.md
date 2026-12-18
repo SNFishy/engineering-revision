@@ -63,5 +63,12 @@ await dv.view("_Scripts/recall", {"chapter": 26})
 > - Losing signs in KVL. Choose a direction and a sign convention and stick to it.
 > - Forgetting that a load across a divider changes its output.
 
+> [!summary]- Key points from the book
+> - Series circuits proportion, or divide, the total supply voltage among individual voltage drops, the proportions being strictly dependent upon resistances: ERn = ET otal (Rn / RT otal)
+> - A potentiometer is a variable-resistance component with three connection points, frequently used as an adjustable voltage divider.
+> - Kirchhoff’s Voltage Law (KVL): ”The algebraic sum of all voltages in a loop must equal zero”
+> - Parallel circuits proportion, or ”divide,” the total circuit current among individual branch currents, the proportions being strictly dependent upon resistances: In = IT otal (RT otal / Rn)
+> - Kirchhoff’s Current Law (KCL): ”The algebraic sum of all currents entering and exiting a node must equal zero”
+
 > [!pagefoot]
 > [[26 Source Notes|← Source notes]] [[26 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

@@ -37,8 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 105})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[105 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Fabric covering uses certified polyester (older aircraft used cotton or linen) glued to the structure, shrunk tight with a heat iron, and sealed and protected from UV with an approved coating system that must be followed exactly.
+
+## The big ideas
+- **Materials**: polyester (Ceconite, Polyfiber) is standard today; cotton and linen rot and are rare.
+- **Approved systems**: each covering system is an STC; you must use only its fabric, cements, dopes and finishes.
+- **Methods**: envelope (pre-sewn sleeve) or blanket (flat sheets cemented on).
+- **Heat shrinking** with a calibrated iron tightens polyester; overheating weakens it.
+- **Attachment**: rib lacing (rib stitching), screws, rivets or clips hold the fabric to ribs.
+- **UV protection**: an aluminium-pigmented layer blocks sunlight that degrades the fabric.
+- **Inspection**: punch testers check remaining strength; fabric must keep a set percentage of new strength.
+
+## Common mistakes
+- Mixing products from different covering systems.
+- Ironing too hot and losing fabric strength.
 
 > [!pagefoot]
 > [[105 Source Notes|← Source notes]] [[105 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Coulomb friction
+Dry friction between surfaces, proportional to the normal force at slip.
+
+### Coefficient of static friction
+The ratio of maximum friction to normal force before sliding starts.
+
+### Coefficient of kinetic friction
+The ratio of friction to normal force while sliding.
+
+### Angle of repose
+The steepest angle at which a body rests on a slope without sliding.
+
+### Impending motion
+The state where a body is just about to slip.

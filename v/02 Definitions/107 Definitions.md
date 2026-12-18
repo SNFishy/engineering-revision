@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Neutral flame
+An oxy-acetylene flame with equal oxygen and acetylene, used for most welding.
+
+### GTAW
+Gas tungsten arc welding: an arc from a non-consumable tungsten electrode under inert gas.
+
+### Brazing
+Joining with a non-ferrous filler that melts above 800 °F but below the base metal.
+
+### Porosity
+Gas holes trapped inside a weld.
+
+### Rosette weld
+A plug weld that joins an inner sleeve to a tube through drilled holes.

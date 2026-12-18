@@ -67,5 +67,16 @@ await dv.view("_Scripts/recall", {"chapter": 24})
 > - Typing 10 × EXP 3 (gives 10 000) when you meant $10^3$.
 > - Using "M" for mega in SPICE, which it reads as milli.
 
+> [!summary]- Key points from the book
+> - Significant digits are representative of the real-world accuracy of a number.
+> - Scientific notation is a ”shorthand” method to represent very large and very small numbers in easily-handled form.
+> - When multiplying two numbers in scientific notation, you can multiply the two significant digit figures and arrive at a power-of-ten by adding exponents.
+> - When dividing two numbers in scientific notation, you can divide the two significant digit figures and arrive at a power-of-ten by subtracting exponents.
+> - The metric system of notation uses alphabetical prefixes to represent certain powers-often instead of the lengthier scientific notation.
+> - Follow the metric prefix number line to know which direction you skip the decimal point for conversion purposes.
+> - A number with no decimal point shown has an implicit decimal point to the immediate right of the furthest right digit (i.e. for the number 436 the decimal point is to the right of the 6, as such: 436.)
+> - Use the [EE] key to enter powers of ten.
+> - Use ”scientific” or ”engineering” to display powers of ten, in scientific or metric notation, respectively.
+
 > [!pagefoot]
 > [[24 Source Notes|← Source notes]] [[24 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

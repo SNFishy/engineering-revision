@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Shear force
+The internal force acting parallel to a beam's cross-section.
+
+### Bending moment
+The internal moment at a section that bends the beam.
+
+### Shear force diagram
+A plot of shear force along a beam.
+
+### Bending moment diagram
+A plot of bending moment along a beam.
+
+### Sagging moment
+A positive bending moment that makes the beam concave upward.

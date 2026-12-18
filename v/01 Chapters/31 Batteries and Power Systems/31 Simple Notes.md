@@ -67,5 +67,30 @@ await dv.view("_Scripts/recall", {"chapter": 31})
 > - Assuming A·h scales perfectly at any current. High currents reduce usable capacity.
 > - Forgetting the internal resistance drop when a big load is connected.
 
+> [!summary]- Key points from the book
+> - Atoms bound together by electrons are called molecules.
+> - Ionic bonds are molecular unions formed when an electron-deficient atom (a positive ion) joins with an electron-excessive atom (a negative ion).
+> - Electrochemical reactions involve the transfer of electrons between atoms. This transfer can be harnessed to form an electric current.
+> - A cell is a device constructed to harness such chemical reactions to generate electric current.
+> - A cell is said to be discharged when its internal chemical reserves have been depleted through use.
+> - A secondary cell’s chemistry can be reversed (recharged) by forcing current backwards through it.
+> - A primary cell cannot be practically recharged.
+> - Lead-acid cell charge can be assessed with an instrument called a hydrometer, which measures the density of the electrolyte liquid. The denser the electrolyte, the stronger the acid concentration, and the greater charge state of the cell.
+> - A battery is a cluster of cells connected together for greater voltage and/or current capacity.
+> - Cells connected together in series (polarities aiding) results in greater total voltage.
+> - Physical cell size impacts cell resistance, which in turn impacts the ability for the cell to supply current to a circuit. Generally, the larger the cell, the less its internal resistance.
+> - Cells connected together in parallel results in less total resistance, and potentially greater total current.
+> - The amp-hour is a unit of battery energy capacity, equal to the amount of continuous current multiplied by the discharge time, that a battery can supply before exhausting its internal store of chemical energy.
+> - mercury standard cells are special types of batteries which were once used as voltage calibration standards before the advent of precision semiconductor reference devices.
+> - A fuel cell is a kind of battery that uses a combustible fuel and oxidizer as reactants to generate electricity. They are promising sources of electrical power in the future, ”burning” fuels with very low emissions.
+> - A solar cell uses ambient light energy to motivate electrons from one electrode to the other, producing voltage (and current, providing an external circuit).
+> - A chemical detection cell is a special type of voltaic cell which produces voltage proportional to the concentration of an applied substance (usually a specific gas in ambient air).
+> - Connecting batteries in series increases voltage, but does not increase overall amp-hour capacity.
+> - All batteries in a series bank must have the same amp-hour rating.
+> - Connecting batteries in parallel increases total current capacity by decreasing total resistance, and it also increases overall amp-hour capacity.
+> - All batteries in a parallel bank must have the same voltage rating.
+> - Batteries can be damaged by excessive cycling and overcharging.
+> - Water-based electrolyte batteries are capable of generating explosive hydrogen gas, which must not be allowed to accumulate in an area.
+
 > [!pagefoot]
 > [[31 Source Notes|← Source notes]] [[31 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

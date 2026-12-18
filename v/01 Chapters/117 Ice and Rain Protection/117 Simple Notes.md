@@ -37,8 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 117})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[117 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Ice and rain protection keeps wings, tails, engine intakes, propellers, windscreens and probes clear of ice and water, either by stopping ice forming (anti-icing) or by removing it after it forms (de-icing).
+
+## The big ideas
+- **Anti-ice vs de-ice**: anti-icing prevents formation; de-icing removes accumulated ice.
+- **Thermal**: hot bleed air in wing and intake leading edges; electric heaters in probes, windscreens and propellers.
+- **Pneumatic boots**: rubber boots on leading edges inflate in cycles to crack ice off.
+- **Fluid**: weeping wings (TKS) push glycol through porous panels.
+- **Ice detectors** use a vibrating probe whose frequency drops when ice builds up.
+- **Rain**: wipers, rain repellent and pneumatic rain removal blowing air across the screen.
+- **Ground de-icing** fluids (Type I to IV) have holdover times.
+
+## Common mistakes
+- Calling every system "de-icing" when it actually anti-ices.
+- Forgetting pitot probes need heat too.
 
 > [!pagefoot]
 > [[117 Source Notes|← Source notes]] [[117 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

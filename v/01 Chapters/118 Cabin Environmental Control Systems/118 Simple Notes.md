@@ -37,8 +37,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 118})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[118 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Environmental control systems give crew and passengers breathable, comfortable air by supplying oxygen, pressurising the cabin to a lower cabin altitude, and heating or cooling the air with air-cycle or vapour-cycle machines.
+
+## The big ideas
+- **Oxygen**: gaseous, chemical (generators) or liquid; continuous-flow, diluter-demand and pressure-demand masks.
+- **Pressurisation**: compressed air (bleed or electric) enters; the outflow valve controls cabin altitude.
+- **Differential pressure** = cabin pressure minus outside pressure; limited by structure. Safety valves relieve overpressure; negative relief valves stop outside pressure exceeding cabin.
+- **Air-cycle machine**: bleed air is cooled by heat exchangers and expanded through a turbine.
+- **Vapour-cycle**: a refrigerant loop with compressor, condenser, expansion valve and evaporator.
+- **Heating**: combustion heaters, exhaust shrouds (watch for carbon monoxide) and bleed air.
+
+## Common mistakes
+- Allowing oil or grease near oxygen fittings (fire risk).
+- Confusing cabin altitude with aircraft altitude.
 
 > [!pagefoot]
 > [[118 Source Notes|← Source notes]] [[118 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

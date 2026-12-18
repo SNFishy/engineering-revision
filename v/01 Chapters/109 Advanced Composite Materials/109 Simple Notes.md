@@ -37,8 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 109})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[109 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Composites combine strong fibres (glass, carbon, aramid) in a resin matrix, laid up in plies at chosen orientations, and repairs remove damage then rebuild the plies with a tapered scarf or stepped patch and a controlled cure.
+
+## The big ideas
+- **Fibres** carry the load; the **matrix** (epoxy, polyester) holds them together and transfers load.
+- **Fibre types**: fibreglass (cheap), carbon/graphite (stiff, strong, conductive), aramid/Kevlar (tough, impact resistant).
+- **Ply orientation** (0°, ±45°, 90°) gives strength in the directions needed. Warp is the lengthwise thread.
+- **Sandwich structures**: thin skins on a honeycomb or foam core for high stiffness at low weight.
+- **Prepreg** is fibre pre-impregnated with resin; stored frozen, cured with heat and pressure (oven or autoclave).
+- **Damage**: delamination, disbonds, impact damage and water in the core. Found by tap test, ultrasonic or thermography.
+- **Repairs**: scarf (taper 30:1–50:1) or stepped patches, cured under vacuum bag.
+- **Safety**: dust and resins are hazardous; use extraction, gloves and respirators.
+
+## Common mistakes
+- Laying plies at the wrong orientation.
+- Letting carbon contact aluminium without isolation, causing galvanic corrosion.
 
 > [!pagefoot]
 > [[109 Source Notes|← Source notes]] [[109 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

@@ -37,8 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 85})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[85 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> The centroid is the geometric centre of an area or volume, found by x̄ = ΣAx/ΣA (or by integration), and it tells you where a distributed load's resultant and a body's weight act.
+
+## Key points
+- **Centroid of an area**: x̄ = ∫x dA / ∫dA, or for composite shapes x̄ = ΣAᵢx̄ᵢ / ΣAᵢ.
+- **Holes** are counted as negative areas.
+- **Symmetry**: the centroid lies on any axis of symmetry.
+- **Standard shapes**: rectangle at its centre; triangle at h/3 from the base; semicircle at 4r/(3π) from the diameter; quarter circle at 4r/(3π) from each edge.
+- **Centre of gravity** = centroid for a uniform body in uniform gravity. **Centre of mass** uses density.
+- **Distributed loads**: the resultant equals the area under the load diagram and acts through its centroid (uniform: wL at L/2; triangular: wL/2 at L/3 from the large end).
+- **Pappus–Guldinus**: a surface or volume of revolution equals the generating line or area times the distance its centroid travels.
+
+## Common mistakes
+- Measuring a triangle's centroid from the wrong side.
+- Forgetting to subtract cut-outs.
 
 > [!pagefoot]
 > [[85 Source Notes|← Source notes]] [[85 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

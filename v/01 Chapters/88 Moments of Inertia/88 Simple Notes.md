@@ -37,8 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 88})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[88 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> The second moment of area I = ∫y² dA measures how an area is spread from an axis, sets a beam's bending stiffness and strength, and is moved between parallel axes with I = I_c + Ad².
+
+## Key points
+- **Area moment of inertia**: I_x = ∫y² dA (units m⁴ or mm⁴). Material far from the axis counts most.
+- **Rectangle** about its centroid: bh³/12. **About its base**: bh³/3.
+- **Solid circle** about a diameter: πd⁴/64. **Polar** moment about the centre: J = πd⁴/32.
+- **Parallel axis theorem**: I = I_c + Ad². You can only move from the centroidal axis.
+- **Composite shapes**: find the centroid, move each part's I to it with the parallel axis theorem, then add (subtract holes).
+- **Radius of gyration**: k = √(I/A).
+- **Mass moment of inertia** (for rotation): I = ∫r² dm. It is different from the area version.
+- **Why I-beams**: flanges far from the neutral axis give a big I for little material.
+
+## Common mistakes
+- Using b and h the wrong way round (h is the depth perpendicular to the axis, and it is the cubed term).
+- Applying the parallel axis theorem between two non-centroidal axes.
 
 > [!pagefoot]
 > [[88 Source Notes|← Source notes]] [[88 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

@@ -5,6 +5,7 @@ if (typeof dv !== "undefined") {
   const D = window.ocIconData, ico = p => { const n = D.icons[p] ? p : (D.pages[p] || "file-text"); return `<svg class="oc-ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${D.icons[n] || ""}</svg>`; };
   const items = (input && input.items) || [];
   const root = dv.container.createDiv({ cls: "sc-grid" });
-  root.innerHTML = items.map(([p, i, d]) => `<a class="sc-card" data-l="${esc(p)}"><span class="sc-i">${ico(p)}</span><span class="sc-t"><b>${esc(p)}</b><em>${esc(d)}</em></span><span class="sc-go">›</span></a>`).join("");
+  const G = window.OCG, glyph = (i, k) => G && G.EMG[String(i || "").trim()] ? G.tile(i, k, 20, "sc-gi") : `<span class="sc-i">${ico(k)}</span>`;
+  root.innerHTML = items.map(([p, i, d], k) => `<a class="sc-card" data-l="${esc(p)}" href="#/${encodeURI(p)}">${G && G.EMG[String(i || "").trim()] ? G.tile(i, k, 20, "sc-gi") : `<span class="sc-i">${ico(p)}</span>`}<span class="sc-t"><b>${esc(p)}</b><em>${esc(d)}</em></span><span class="sc-go">›</span></a>`).join("");
   root.querySelectorAll("[data-l]").forEach(a => a.onclick = e => { e.preventDefault(); app.workspace.openLinkText(a.dataset.l, "", e.ctrlKey || e.metaKey); });
 }

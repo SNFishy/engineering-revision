@@ -78,5 +78,36 @@ await dv.view("_Scripts/recall", {"chapter": 21})
 > - Measuring voltage "at a point". Voltage is always between two points.
 > - Thinking a short circuit has high resistance. It has almost none, which is why it is dangerous.
 
+> [!summary]- Key points from the book
+> - All materials are made up of tiny ”building blocks” known as atoms.
+> - All naturally occurring atoms contain particles called electrons, protons, and neutrons, with the exception of the protium isotope (1H1) of hydrogen.
+> - Electrons have a negative (-) electric charge.
+> - Protons have a positive (+) electric charge.
+> - Neutrons have no electric charge.
+> - Electrons can be dislodged from atoms much easier than protons or neutrons.
+> - The number of protons in an atom’s nucleus determines its identity as a unique element.
+> - In conductive materials, the outer electrons in each atom can easily come or go, and are called free electrons.
+> - In insulating materials, the outer electrons are not so free to move.
+> - All metals are electrically conductive.
+> - Dynamic electricity, or electric current, is the uniform motion of electrons through a conductor.
+> - Static electricity is an unmoving (if on an insulator), accumulated charge formed by either an excess or deficiency of electrons in an object. It is typically formed by charge separation by contact and separation of dissimilar materials.
+> - For electrons to flow continuously (indefinitely) through a conductor, there must be a complete, unbroken path for them to move both into and out of that conductor.
+> - A circuit is an unbroken loop of conductive material that allows electrons to flow through continuously without beginning or end.
+> - If a circuit is ”broken,” that means its conductive elements no longer form a complete path, and continuous electron flow cannot occur in it.
+> - The location of a break in a circuit is irrelevant to its inability to sustain continuous electron flow. Any break, anywhere in a circuit prevents electron flow throughout the circuit.
+> - Electrons can be motivated to flow through a conductor by the same force manifested in static electricity.
+> - Voltage is the measure of specific potential energy (potential energy per unit charge) between two locations. In layman’s terms, it is the measure of ”push” available to motivate electrons.
+> - Voltage, as an expression of potential energy, is always relative between two locations, or points. Sometimes it is called a voltage ”drop.”
+> - When a voltage source is connected to a circuit, the voltage will cause a uniform flow of electrons through that circuit called a current.
+> - In a single (one loop) circuit, the amount of current at any point is the same as the amount of current at any other point.
+> - If a circuit containing a voltage source is broken, the full voltage of that source will appear across the points of the break.
+> - The +/- orientation of a voltage drop is called the polarity. It is also relative between two points.
+> - Resistance is the measure of opposition to electric current.
+> - A short circuit is an electric circuit offering little or no resistance to the flow of electrons. Short circuits are dangerous with high voltage power sources because the high currents encountered can cause large amounts of heat energy to be released.
+> - An open circuit is one where the continuity has been broken by an interruption in the path for electrons to flow.
+> - A closed circuit is one that is complete, with good continuity throughout.
+> - A device designed to open or close a circuit under controlled conditions is called a switch.
+> - The terms ”open” and ”closed” refer to switches as well as entire circuits. An open switch is one without continuity: electrons cannot flow through it. A closed switch is one that provides a direct (low resistance) path for electrons to flow through.
+
 > [!pagefoot]
 > [[21 Source Notes|← Source notes]] [[21 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

@@ -343,7 +343,7 @@ body {
 .oc-site .internal-embed.markdown-embed { border: 1px solid var(--s-line); border-radius: var(--s-r); background: var(--s-card); padding: 4px 14px; }
 
 /* ---------- footer feel ---------- */
-.oc-site .markdown-preview-sizer::after { content: "EngRev · engineering revision from five free textbooks"; display: block; margin-top: 60px; padding-top: 18px; border-top: 1px solid var(--s-line); color: var(--text-faint); font-size: .75em; text-align: center; letter-spacing: .06em; }
+.oc-site .markdown-preview-sizer::after { content: "EngRev · engineering revision from free textbooks"; display: block; margin-top: 60px; padding-top: 18px; border-top: 1px solid var(--s-line); color: var(--text-faint); font-size: .75em; text-align: center; letter-spacing: .06em; }
 
 /* ---------- narrow panes ---------- */
 @media (max-width: 760px) {

@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Semimonocoque
+A shell structure in which skin and internal members (formers, stringers, longerons) share the loads.
+
+### Monocoque
+A structure in which the skin carries almost all the loads.
+
+### Longeron
+A heavy lengthwise fuselage member carrying bending loads.
+
+### Bulkhead
+A transverse fuselage member that keeps the shape and may seal a pressurised section.
+
+### Spar
+The main spanwise beam of a wing or tail surface.
+
+### Empennage
+The tail section of an aircraft.

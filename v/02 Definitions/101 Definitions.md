@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Load factor
+The ratio of lift to weight, n = L/W.
+
+### Bank angle
+The angle the wings are rolled from level.
+
+### V–n diagram
+The flight envelope of load factor against airspeed.
+
+### Corner speed
+The speed at which maximum load factor and C_Lmax meet.

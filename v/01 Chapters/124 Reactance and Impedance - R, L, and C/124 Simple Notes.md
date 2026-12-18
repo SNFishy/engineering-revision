@@ -37,8 +37,12 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 124})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[124 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - Impedances of any kind add in series: ZT otal = Z1 + Z2 + . . . Zn
+> - Although impedances add in series, the total impedance for a circuit containing both inductance and capacitance may be less than one or more of the individual impedances, because series inductive and capacitive impedances tend to cancel each other out. This may lead to voltage drops across components exceeding the supply voltage!
+> - All rules and laws of DC circuits apply to AC circuits, so long as values are expressed in complex form rather than scalar. The only exception to this principle is the calculation of power, which is very different for AC.
+> - Analysis of series-parallel AC circuits is much the same as series-parallel DC circuits. The only substantive difference is that all figures and calculations are in complex (not scalar) form.
+> - It is important to remember that before series-parallel reduction (simplification) can begin, you must determine the impedance (Z) of every resistor, inductor, and capacitor. That way, all component values will be expressed in common terms (Z) instead of an incompatible mix of resistance (R), inductance (L), and capacitance (C).
 
 > [!pagefoot]
 > [[124 Source Notes|← Source notes]] [[124 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

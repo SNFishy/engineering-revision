@@ -37,8 +37,11 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 176})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[176 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - Disruptive – AM doesn’t work like previous methods of manufacturing. It is additive by inception which requires different conceptual thinking and design rules.
+> - Diverse – AM is a family of technologies but if you learn the Simplified View of AM: Layer, Energy and Material, you can likely describe any process.
+> - Deployed – How an organization deploys AM is important. The TBGA AM Maturity Model provides a conceptual roadmap to build skills and grow the organizational knowledge to successfully adopt AM.
+> - Developing – Along with the how you deploy AM, the 4 Building Blocks create a successful construct to reduce risk and friction within an organization as AM is inherently interdisciplinary. Review Questions
 
 > [!pagefoot]
 > [[176 Source Notes|← Source notes]] [[176 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

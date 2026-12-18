@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Temperature
+A measure of the average kinetic energy of the particles in a substance.
+
+### Heat
+Energy transferred because of a temperature difference.
+
+### Specific heat capacity
+Energy needed to raise 1 kg of a substance by 1 K.
+
+### Latent heat
+Energy absorbed or released per kilogram during a phase change.
+
+### Thermal conductivity
+A material's ability to conduct heat, k in W/(m·K).
+
+### Emissivity
+How well a surface radiates compared with a perfect black body (0 to 1).

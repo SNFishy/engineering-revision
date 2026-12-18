@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Cabin altitude
+The pressure altitude equivalent to the cabin's air pressure.
+
+### Outflow valve
+The valve that controls cabin pressure by releasing air.
+
+### Differential pressure
+Cabin pressure minus outside pressure.
+
+### Air-cycle machine
+A cooling unit using compression, heat exchange and turbine expansion of air.
+
+### Vapour-cycle system
+A refrigeration loop using a changing-phase refrigerant.

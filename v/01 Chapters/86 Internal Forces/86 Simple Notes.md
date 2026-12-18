@@ -37,8 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 86})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[86 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Cutting a beam and balancing one side shows the internal normal force, shear force and bending moment at that section, and plotting V and M along the beam (where dV/dx = −w and dM/dx = V) gives the diagrams used for design.
+
+## Key points
+- **Internal forces** at a cut: normal force N, shear force V and bending moment M.
+- **Method**: find the reactions, cut at x, draw the free-body diagram of one side, apply equilibrium.
+- **Relationships**: dV/dx = −w(x) and dM/dx = V. Jumps in V happen at point loads; jumps in M happen at applied couples.
+- **Shapes**: no load means V is constant and M is linear. A uniform load makes V linear and M parabolic.
+- **Maximum moment** occurs where V = 0 or changes sign.
+- **Standard results**: a simply supported beam with central point load has M_max = PL/4; with a uniform load, M_max = wL²/8. A cantilever with an end load has M_max = PL at the wall.
+- **Sign convention**: positive moment sags (concave up); positive shear turns the segment clockwise.
+
+## Common mistakes
+- Forgetting the reactions before cutting.
+- Missing the jump in moment at an applied couple.
 
 > [!pagefoot]
 > [[86 Source Notes|← Source notes]] [[86 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

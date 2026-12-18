@@ -37,8 +37,17 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 101})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[101 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> In a level turn the wing must lift more than the weight, so the load factor n = 1/cos φ rises with bank, the stall speed rises by √n, and the turn radius and rate depend on speed and bank angle.
+
+## Key points
+- **Load factor**: n = L/W = 1/cos φ in a level turn (2 g at 60°).
+- **Turn radius**: r = V²/(g tan φ) = V²/(g√(n² − 1)).
+- **Turn rate**: ω = V/r = g tan φ/V.
+- **Stall in a turn**: V_s,turn = V_s√n.
+- **Limits**: structure (n_max), stall (C_Lmax) and thrust (holding speed in the turn).
+- The **V–n diagram** shows the safe envelope; the **corner speed** gives the tightest, fastest turn.
+- **Pull-ups**: n = 1 + V²/(gR) at the bottom of a loop.
 
 > [!pagefoot]
 > [[101 Source Notes|← Source notes]] [[101 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

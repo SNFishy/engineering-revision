@@ -65,5 +65,21 @@ await dv.view("_Scripts/recall", {"chapter": 27})
 > - Forgetting to carry the voltage of a parallel group back to each branch.
 > - Rounding too early and failing the KVL check.
 
+> [!summary]- Key points from the book
+> - The rules of series and parallel circuits must be applied selectively to circuits containing both types of interconnections.
+> - To analyze a series-parallel combination circuit, follow these steps:
+> - Reduce the original circuit to a single equivalent resistor, re-drawing the circuit in each step of reduction as simple series and simple parallel parts are reduced to single, equivalent resistors.
+> - Solve for total resistance.
+> - Solve for total current (I=E/R).
+> - Determine equivalent resistor voltage drops and branch currents one stage at a time, working backwards to the original circuit configuration again.
+> - Wires in diagrams and in real circuits can be lengthened, shortened, and/or moved without affecting circuit operation.
+> - To simplify a convoluted circuit schematic, follow these steps:
+> - Trace current from one side of the battery to the other, following any single path (”loop”) to the battery. Sometimes it works better to start with the loop containing the most components, but regardless of the path taken the result will be accurate. Mark polarity of voltage drops across each resistor as you trace the loop. Draw those components you encounter along this loop in a vertical schematic.
+> - Mark traced components in the original diagram and trace remaining loops of components in the circuit. Use polarity marks across traced components as guides for what connects where. Document new components in loops on the vertical re-draw schematic as well.
+> - Repeat last step as often as needed until all components in original diagram have been traced.
+> - Circuits built on terminal strips can be difficult to lay out, but when built they are robust enough to be considered permanent, yet easy to modify.
+> - It is bad practice to secure more than two wire ends and/or component leads under a single terminal screw or clip on a terminal strip. Try to arrange connecting wires so as to avoid this condition.
+> - Whenever possible, build your circuits with clarity and ease of understanding in mind. Even though component and wiring layout is usually of little consequence in DC circuit function, it matters significantly for the sake of the person who has to modify or troubleshoot it later.
+
 > [!pagefoot]
 > [[27 Source Notes|← Source notes]] [[27 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

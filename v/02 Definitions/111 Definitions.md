@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Bus
+A conductor that distributes power to several circuits.
+
+### Circuit breaker
+A resettable device that opens a circuit on overcurrent.
+
+### Bonding
+Connecting metal parts electrically for a low-resistance path.
+
+### TRU
+Transformer-rectifier unit, which turns AC into DC.
+
+### AWG
+American Wire Gauge, the system for wire sizes.

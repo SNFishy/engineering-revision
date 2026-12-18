@@ -37,8 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 111})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[111 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> The aircraft electrical system generates power with alternators or generators, stores it in a battery, regulates and distributes it through buses, wires and circuit protection, and every wire is sized for its current and voltage drop.
+
+## The big ideas
+- **Batteries**: lead-acid and nickel-cadmium (NiCd, watch for thermal runaway). Lithium-ion is now used too.
+- **DC generators and alternators**: alternators give more output at low rpm and are lighter.
+- **Voltage regulators** keep the bus voltage steady by controlling the field current.
+- **Large aircraft** use 115 V 400 Hz AC from engine-driven generators via a constant speed drive or variable frequency; transformer-rectifier units supply 28 V DC.
+- **Buses**: main, essential and battery buses; loads are split so a fault doesn't lose everything.
+- **Protection**: circuit breakers and fuses protect the wire, not the equipment.
+- **Wire sizing**: AWG numbers (bigger number, thinner wire), chosen for current, run length and allowed voltage drop.
+- **Bonding** gives a low-resistance path between parts for static and lightning.
+
+## Common mistakes
+- Sizing circuit protection for the load instead of the wire.
+- Forgetting that a higher AWG number means a smaller wire.
 
 > [!pagefoot]
 > [[111 Source Notes|← Source notes]] [[111 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

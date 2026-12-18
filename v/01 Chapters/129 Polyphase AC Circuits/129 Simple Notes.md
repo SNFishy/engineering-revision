@@ -37,8 +37,29 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 129})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[129 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - Single phase power systems are defined by having an AC source with only one voltage waveform.
+> - A split-phase power system is one with multiple (in-phase) AC voltage sources connected in series, delivering power to loads at more than one voltage, with more than two wires. They are used primarily to achieve balance between system efficiency (low conductor currents) and safety (low load voltages).
+> - Split-phase AC sources can be easily created by center-tapping the coil windings of transformers or alternators.
+> - A single-phase power system is one where there is only one AC voltage source (one source voltage waveform).
+> - A split-phase power system is one where there are two voltage sources, 180o phase-shifted from each other, powering two series-connected loads. The advantage of this is the ability to have lower conductor currents while maintaining low load voltages for safety reasons.
+> - A polyphase power system uses multiple voltage sources at different phase angles from each other (many “phases” of voltage waveforms at work). A polyphase power system can deliver more power at less voltage with smaller-gage conductors than single- or splitphase systems.
+> - The phase-shifted voltage sources necessary for a polyphase power system are created in alternators with multiple sets of wire windings. These winding sets are spaced around the circumference of the rotor’s rotation at the desired angle(s).
+> - Phase rotation, or phase sequence, is the order in which the voltage waveforms of a polyphase AC source reach their respective peaks. For a three-phase system, there are only two possible phase sequences: 1-2-3 and 3-2-1, corresponding to the two possible directions of alternator rotation.
+> - Phase rotation has no impact on resistive loads, but it will have impact on unbalanced reactive loads, as shown in the operation of a phase rotation detector circuit.
+> - Phase rotation can be reversed by swapping any two of the three “hot” leads supplying three-phase power to a three-phase load.
+> - The conductors connected to the three points of a three-phase source or load are called lines.
+> - The three components comprising a three-phase source or load are called phases.
+> - Line voltage is the voltage measured between any two lines in a three-phase circuit.
+> - Phase voltage is the voltage measured across a single component in a three-phase source or load.
+> - Line current is the current through any one line between a three-phase source and load.
+> - Phase current is the current through any one component comprising a three-phase source or load.
+> - In balanced “Y” circuits, line voltage is equal to phase voltage times the square root of 3, while line current is equal to phase current.
+> - Nonlinear components are those that draw a non-sinusoidal (non-sine-wave) current waveform when energized by a sinusoidal (sine-wave) voltage. Since any distortion of an originally pure sine-wave constitutes harmonic frequencies, we can say that nonlinear components generate harmonic currents.
+> - When the sine-wave distortion is symmetrical above and below the average centerline of the waveform, the only harmonics present will be odd-numbered, not even-numbered.
+> - The 3rd harmonic, and integer multiples of it (6th, 9th, 12th, 15th) are known as triplen harmonics. They are in phase with each other, despite the fact that their respective fundamental waveforms are 120o out of phase with each other.
+> - In a 4-wire Y-Y system, triplen harmonic currents add within the neutral conductor.
+> - Triplen harmonic currents in a ∆-connected set of components circulate within the loop formed by the ∆.
 
 > [!pagefoot]
 > [[129 Source Notes|← Source notes]] [[129 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

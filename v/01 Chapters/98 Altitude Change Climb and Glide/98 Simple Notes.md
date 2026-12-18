@@ -37,8 +37,16 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 98})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[98 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Climbing needs extra power or thrust: the rate of climb is the excess power divided by weight, the climb angle comes from excess thrust, and with no thrust an aircraft glides at a ratio equal to its L/D.
+
+## Key points
+- **Rate of climb**: RoC = (P_A − P_R)/W. Maximum RoC gives the shortest time to altitude.
+- **Climb angle**: sin γ = (T − D)/W. Maximum angle clears obstacles.
+- **Ceilings**: absolute ceiling is where max RoC = 0; service ceiling is where it falls to 100 ft/min (0.5 m/s).
+- **Gliding**: tan γ = D/L, so glide range = h × (L/D). Best range is at (L/D)max, and weight doesn't change the glide angle.
+- **Minimum sink rate** is at the minimum power condition, the best way to stay up longest.
+- A **hodograph** plots vertical against horizontal speed and shows both best-angle and best-rate points.
 
 > [!pagefoot]
 > [[98 Source Notes|← Source notes]] [[98 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

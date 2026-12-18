@@ -37,8 +37,18 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 127})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[127 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - A filter is an AC circuit that separates some frequencies from others within mixed-frequency signals.
+> - Audio equalizers and crossover networks are two well-known applications of filter circuits.
+> - A Bode plot is a graph plotting waveform amplitude or phase on one axis and frequency on the other.
+> - A low-pass filter allows for easy passage of low-frequency signals from source to load, and difficult passage of high-frequency signals.
+> - Inductive low-pass filters insert an inductor in series with the load; capacitive low-pass filters insert a resistor in series and a capacitor in parallel with the load. The former filter design tries to “block” the unwanted frequency signal while the latter tries to short it out.
+> - The cutoff frequency for a low-pass filter is that frequency at which the output (load) voltage equals 70.7% of the input (source) voltage. Above the cutoff frequency, the output voltage is lower than 70.7% of the input, and vice versa.
+> - A band-pass filter works to screen out frequencies that are too low or too high, giving easy passage only to frequencies within a certain range.
+> - Band-pass filters can be made by stacking a low-pass filter on the end of a high-pass filter, or vice versa.
+> - “Attenuate” means to reduce or diminish in amplitude. When you turn down the volume control on your stereo, you are “attenuating” the signal being sent to the speakers.
+> - A band-stop filter works to screen out frequencies that are within a certain range, giving easy passage only to frequencies outside of that range. Also known as band-elimination, band-reject, or notch filters.
+> - Resonant combinations of capacitance and inductance can be employed to create very effective band-pass and band-stop filters without the need for added resistance in a circuit that would diminish the passage of desired frequencies.
 
 > [!pagefoot]
 > [[127 Source Notes|← Source notes]] [[127 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

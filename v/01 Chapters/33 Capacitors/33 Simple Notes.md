@@ -66,5 +66,14 @@ await dv.view("_Scripts/recall", {"chapter": 33})
 > - Thinking a capacitor passes steady DC. Only changing voltage gives current.
 > - Ignoring polarity on electrolytics.
 
+> [!summary]- Key points from the book
+> - Capacitors react against changes in voltage by supplying or drawing current in the direction necessary to oppose the change.
+> - When a capacitor is faced with an increasing voltage, it acts as a load: drawing current as it absorbs energy (current going in the negative side and out the positive side, like a resistor).
+> - When a capacitor is faced with a decreasing voltage, it acts as a source: supplying current as it releases stored energy (current going out the negative side and in the positive side, like a battery).
+> - The ability of a capacitor to store energy in the form of an electric field (and consequently to oppose changes in voltage) is called capacitance. It is measured in the unit of the Farad (F).
+> - Capacitors used to be commonly known by another term: condenser (alternatively spelled ”condensor”).
+> - Capacitances diminish in series.
+> - Capacitances add in parallel.
+
 > [!pagefoot]
 > [[33 Source Notes|← Source notes]] [[33 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

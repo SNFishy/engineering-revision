@@ -37,8 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 108})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[108 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Wooden airframes use certified spruce or approved substitutes and aircraft plywood joined with approved glues, and repairs use scarf joints and splices at specified slopes so the strength of the original wood is restored.
+
+## The big ideas
+- **Spruce** is the reference wood: strong, light and straight-grained. Substitutes must meet the same strength.
+- **Grain slope** must not exceed 1 in 15.
+- **Defects**: knots, checks, shakes, splits, compression wood and decay reduce strength.
+- **Glues**: resorcinol and epoxy today; casein glue (older) deteriorates.
+- **Scarf joints** with a slope of 10–12 to 1 are used to splice spars.
+- **Moisture**: dry rot and decay come from water; keep drain holes clear.
+- **Inspection**: tap testing, probing with a sharp tool, and looking for staining and glue failure.
+
+## Common mistakes
+- Using wood with grain steeper than 1:15.
+- Gluing over old finish or contamination, giving a weak joint.
 
 > [!pagefoot]
 > [[108 Source Notes|← Source notes]] [[108 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

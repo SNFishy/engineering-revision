@@ -65,5 +65,47 @@ await dv.view("_Scripts/recall", {"chapter": 30})
 > - Adding powers by superposition. Only voltages and currents superpose; power does not.
 > - Finding $R_{Th}$ with the load still connected.
 
+> [!summary]- Key points from the book
+> - Some circuit configurations (“networks”) cannot be solved by reduction according to series/parallel circuit rules, due to multiple unknown values.
+> - Mathematical techniques to solve for multiple unknowns (called “simultaneous equations” or “systems”) can be applied to basic Laws of circuits to solve networks.
+> - Steps to follow for the “Branch Current” method of analysis:
+> - (1) Choose a node and assume directions of currents.
+> - (2) Write a KCL equation relating currents at the node.
+> - (3) Label resistor voltage drop polarities based on assumed currents.
+> - (4) Write KVL equations for each loop of the circuit, substituting the product IR for E in each resistor term of the equations.
+> - (5) Solve for unknown branch currents (simultaneous equations).
+> - (6) If any solution is negative, then the assumed direction of current for that solution is wrong!
+> - (7) Solve for voltage drops across all resistors (E=IR).
+> - Steps to follow for the “Mesh Current” method of analysis:
+> - (1) Draw mesh currents in loops of circuit, enough to account for all components.
+> - (2) Label resistor voltage drop polarities based on assumed directions of mesh currents.
+> - (3) Write KVL equations for each loop of the circuit, substituting the product IR for E in each resistor term of the equation. Where two mesh currents intersect through a component, express the current as the algebraic sum of those two mesh currents (i.e. I1 + I2) if the currents go in the same direction through that component. If not, express the current as the difference (i.e. I1 - I2).
+> - (4) Solve for unknown mesh currents (simultaneous equations).
+> - (5) If any solution is negative, then the assumed current direction is wrong!
+> - (6) Algebraically add mesh currents to find current in components sharing multiple mesh currents.
+> - Millman’s Theorem treats circuits as a parallel set of series-component branches.
+> - All voltages entered and solved for in Millman’s Theorem are polarity-referenced at the same point in the circuit (typically the bottom wire of the parallel network).
+> - The Superposition Theorem states that a circuit can be analyzed with only one source of power at a time, the corresponding component voltages and currents algebraically added to find out what they’ll do with all power sources in effect.
+> - To negate all but one power source for analysis, replace any source of voltage (batteries) with a wire; replace any current source with an open (break).
+> - Thevenin’s Theorem is a way to reduce a network to an equivalent circuit composed of a single voltage source, series resistance, and series load.
+> - Steps to follow for Thevenin’s Theorem:
+> - (1) Find the Thevenin source voltage by removing the load resistor from the original circuit and calculating voltage across the open connection points where the load resistor used to be.
+> - (2) Find the Thevenin resistance by removing all power sources in the original circuit (voltage sources shorted and current sources open) and calculating total resistance between the open connection points.
+> - (3) Draw the Thevenin equivalent circuit, with the Thevenin voltage source in series with the Thevenin resistance. The load resistor re-attaches between the two open points of the equivalent circuit.
+> - (4) Analyze voltage and current for the load resistor following the rules for series circuits.
+> - Norton’s Theorem is a way to reduce a network to an equivalent circuit composed of a single current source, parallel resistance, and parallel load.
+> - Steps to follow for Norton’s Theorem:
+> - (1) Find the Norton source current by removing the load resistor from the original circuit and calculating current through a short (wire) jumping across the open connection points where the load resistor used to be.
+> - (2) Find the Norton resistance by removing all power sources in the original circuit (voltage sources shorted and current sources open) and calculating total resistance between the open connection points.
+> - (3) Draw the Norton equivalent circuit, with the Norton current source in parallel with the Norton resistance. The load resistor re-attaches between the two open points of the equivalent circuit.
+> - Thevenin and Norton resistances are equal.
+> - Thevenin voltage is equal to Norton current times Norton resistance.
+> - Norton current is equal to Thevenin voltage divided by Thevenin resistance.
+> - The Maximum Power Transfer Theorem states that the maximum amount of power will be dissipated by a load resistance if it is equal to the Thevenin or Norton resistance of the network supplying power.
+> - The Maximum Power Transfer Theorem does not satisfy the goal of maximum efficiency.
+> - “Delta” (∆) networks are also known as “Pi” (π) networks.
+> - “Y” networks are also known as “T” networks.
+> - ∆and Y networks can be converted to their equivalent counterparts with the proper resistance equations. By “equivalent,” I mean that the two networks will be electrically identical as measured from the three terminals (A, B, and C).
+
 > [!pagefoot]
 > [[30 Source Notes|← Source notes]] [[30 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

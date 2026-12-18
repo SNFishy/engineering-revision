@@ -37,8 +37,35 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 120})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[120 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - DC stands for “Direct Current,” meaning voltage or current that maintains constant polarity or direction, respectively, over time.
+> - AC stands for “Alternating Current,” meaning voltage or current that changes polarity or direction, respectively, over time.
+> - AC electromechanical generators, known as alternators, are of simpler construction than DC electromechanical generators.
+> - AC and DC motor design follows respective generator design principles very closely.
+> - A transformer is a pair of mutually-inductive coils used to convey AC power from one coil to the other. Often, the number of turns in each coil is set to create a voltage increase or decrease from the powered (primary) coil to the unpowered (secondary) coil.
+> - Secondary voltage = Primary voltage (secondary turns / primary turns)
+> - Secondary current = Primary current (primary turns / secondary turns)
+> - AC produced by an electromechanical alternator follows the graphical shape of a sine wave.
+> - One cycle of a wave is one complete evolution of its shape until the point that it is ready to repeat itself.
+> - The period of a wave is the amount of time it takes to complete one cycle.
+> - Frequency is the number of complete cycles that a wave completes in a given amount of time. Usually measured in Hertz (Hz), 1 Hz being equal to one complete wave cycle per second.
+> - Frequency = 1/(period in seconds)
+> - The amplitude of an AC waveform is its height as depicted on a graph over time. An amplitude measurement can take the form of peak, peak-to-peak, average, or RMS quantity.
+> - Peak amplitude is the height of an AC waveform as measured from the zero mark to the highest positive or lowest negative point on a graph. Also known as the crest amplitude of a wave.
+> - Peak-to-peak amplitude is the total height of an AC waveform as measured from maximum positive to maximum negative peaks on a graph. Often abbreviated as “P-P”.
+> - The crest factor of an AC waveform is the ratio of its peak (crest) to its RMS value.
+> - The form factor of an AC waveform is the ratio of its RMS value to its average value.
+> - Analog, electromechanical meter movements respond proportionally to the average value of an AC voltage or current. When RMS indication is desired, the meter’s calibration must be “skewed” accordingly. This means that the accuracy of an electromechanical meter’s RMS indication is dependent on the purity of the waveform: whether it is the exact same waveshape as the waveform used in calibrating.
+> - All the old rules and laws of DC (Kirchhoff’s Voltage and Current Laws, Ohm’s Law) still hold true for AC. However, with more complex circuits, we may need to represent the AC quantities in more complex form. More on this later, I promise!
+> - The “table” method of organizing circuit values is still a valid analysis tool for AC circuits.
+> - Phase shift is where two or more waveforms are out of step with each other.
+> - The amount of phase shift between two waves can be expressed in terms of degrees, as defined by the degree units on the horizontal axis of the waveform graph used in plotting the trigonometric sine function.
+> - A leading waveform is defined as one waveform that is ahead of another in its evolution. A lagging waveform is one that is behind another. Example:
+> - James Maxwell discovered that changing electric fields produce perpendicular magnetic fields, and vice versa, even in empty space.
+> - A twin set of electric and magnetic fields, oscillating at right angles to each other and traveling at the speed of light, constitutes an electromagnetic wave.
+> - An antenna is a device made of wire, designed to radiate a changing electric field or changing magnetic field when powered by a high-frequency AC source, or intercept an electromagnetic field and convert it to an AC voltage or current.
+> - The dipole antenna consists of two pieces of wire (not touching), primarily generating an electric field when energized, and secondarily producing a magnetic field in space.
+> - The loop antenna consists of a loop of wire, primarily generating a magnetic field when energized, and secondarily producing an electric field in space.
 
 > [!pagefoot]
 > [[120 Source Notes|← Source notes]] [[120 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

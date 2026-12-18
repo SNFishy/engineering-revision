@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Support reaction
+The force or moment a support exerts on a body.
+
+### Pin support
+A support that resists translation in two directions but allows rotation.
+
+### Roller support
+A support that resists motion normal to its surface only.
+
+### Fixed support
+A support that resists translation and rotation.
+
+### Statically indeterminate
+Having more unknown reactions than independent equilibrium equations.
+
+### Two-force member
+A member with forces at only two points, so it carries axial force.

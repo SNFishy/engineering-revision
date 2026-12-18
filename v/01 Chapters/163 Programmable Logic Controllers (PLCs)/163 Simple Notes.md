@@ -37,8 +37,10 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 163})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[163 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - “Normal” switch status: the “normal” status of a switch contact as defined by the manufacturer is its resting condition (minimum stimulus).
+> - “Seal-in” circuit: when an electrical relay uses one of its own switch contacts to continue its own coil energization after the initial triggering event has passed. Relevant to all manner of relay control circuits.
+> - Sourcing versus sinking: whether the electronic device in question is outputting (conventional flow) current or inputting current. Relevant to the proper connection of discrete DC input and output cards.
 
 > [!pagefoot]
 > [[163 Source Notes|← Source notes]] [[163 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

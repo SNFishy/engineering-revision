@@ -37,8 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 115})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[115 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Landing gear supports the aircraft on the ground, absorbs landing loads (mostly with oleo-pneumatic struts), steers and brakes it, and on many aircraft retracts with hydraulic or electric actuation plus safety locks and indications.
+
+## The big ideas
+- **Configurations**: tailwheel (conventional) and tricycle; fixed or retractable.
+- **Shock absorption**: spring steel, bungee, and oleo-pneumatic struts (oil through an orifice plus nitrogen).
+- **Retraction**: hydraulic or electric, with uplocks, downlocks, squat switches and warning horns.
+- **Emergency extension**: free-fall, hand pump or compressed gas.
+- **Shimmy dampers** stop the nosewheel oscillating.
+- **Brakes**: single disc, multi-disc and carbon brakes; anti-skid prevents wheel lock.
+- **Tyres**: check pressure cold; inspect for cuts, bulges and tread wear. Wheels have fusible plugs that release pressure if overheated.
+
+## Common mistakes
+- Checking tyre pressure straight after landing while hot.
+- Servicing an oleo strut without following the extension/pressure chart.
 
 > [!pagefoot]
 > [[115 Source Notes|← Source notes]] [[115 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

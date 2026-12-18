@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Rigging
+Adjusting the flight control system and surfaces to the manufacturer's specifications.
+
+### Dihedral
+The upward angle of the wings from root to tip, giving lateral stability.
+
+### Angle of incidence
+The fixed angle between the wing chord line and the aircraft's longitudinal axis.
+
+### Trim tab
+A small adjustable surface on a control surface used to relieve control forces.
+
+### Tensiometer
+An instrument for measuring cable tension.

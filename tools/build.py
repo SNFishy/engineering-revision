@@ -314,6 +314,30 @@ def parse_source_md(n):
         s["lines"] = ["\n".join(s["lines"]).strip()]
     return secs
 
+def book_points(n):
+    """The book's own summary bullets for chapter n (Kuphaldt's REVIEW lists, OpenStax summaries), when the licence allows."""
+    if n not in SRC or not BOOKS[BYN[n]["book"]]["verbatim"]:
+        return []
+    out, seen = [], set()
+    for sec in SRC[n]["sections"]:
+        lines, take = sec["lines"], False
+        summ = re.search(r"summary|review", sec["title"], re.I) and not re.search(r"questions|exercises|problems", sec["title"], re.I)
+        for ln in lines:
+            t = ln.strip()
+            if re.match(r"^-?\s*REVIEW:?\s*$", t):
+                take = True; continue
+            if take and not t.startswith("- "):
+                take = False
+            if t.startswith("#### "):
+                hd = t[5:].lower()
+                summ = ("summary" in hd or "review" in hd) and not re.search(r"question|exercise|problem|key terms|key equations", hd)
+                continue
+            if (take or summ) and t.startswith("- ") and 25 < len(t) < 420 and "![[" not in t:
+                k = t[:60]
+                if k not in seen:
+                    seen.add(k); out.append(t)
+    return out[:40]
+
 def simple_page(n):
     c = BYN[n]
     body = csec(n, "simple")
@@ -321,8 +345,13 @@ def simple_page(n):
     parts.append(dvjs("e3d", {"ch": n, "strip": True}))
     parts.append(dvjs("readtrack", {"ch": n, "page": "Simple"}))
     parts.append(dvjs("recall", {"chapter": n}))
+    pts = book_points(n)
     if body:
         parts.append(body.strip())
+        if pts:
+            parts.append(callout("summary", "Key points from the book", "\n".join(pts), fold="-"))
+    elif pts:
+        parts.append(callout("summary", "Key points from the book", "\n".join(pts)))
     else:
         parts.append(callout("info", "Coming soon", f"Simple notes for this chapter are being written. Read the [[{nn(n)} Source Notes|source notes]] for now."))
     parts.append(pagefoot([f"[[{nn(n)} Source Notes|← Source notes]]", f"[[{nn(n)} Flashcards|Flashcards →]]"]))
@@ -547,20 +576,19 @@ def hubs(stats):
     # Chapters
     s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site", "oc-hub"], tags=["oc/hub"]), site("Chapters"), back([["00 Home", "⌂ Home"], [None, "Chapters"]]),
         "> [!subnav]\n> **Overview** [[All Definitions|Definitions]] [[All Equations|Equations]] [[Derivation Index|Derivations]] [[Glossary|Glossary]]",
-        "# Chapters", f"> [!lede]\n> All {len(CHAPTERS)} chapters, straight from the five textbooks. Open one to read the book, the simple notes, its trainers, flashcards, questions and paper.",
+        "# Chapters", f"> [!lede]\n> All {len(CHAPTERS)} chapters, straight from {len(BOOKS)} free textbooks. Open one to read the book, the simple notes, its trainers, flashcards, questions and paper.",
         dvjs("chapters", {"parts": PARTS}),
-        "## Across all chapters", cards([["All Definitions", "📖", "Every definition"], ["All Equations", "🧮", "Every formula"], ["Derivation Index", "✍️", f"{stats['derivations']} derivations and methods"], ["Glossary", "🔤", f"{stats['gloss']} terms A–Z"], ["Sources", "📚", "The five textbooks and their licences"]]),
+        "## Across all chapters", cards([["All Definitions", "📖", "Every definition"], ["All Equations", "🧮", "Every formula"], ["Derivation Index", "✍️", f"{stats['derivations']} derivations and methods"], ["Glossary", "🔤", f"{stats['gloss']} terms A–Z"], ["Sources", "📚", f"The {len(BOOKS)} textbooks and their licences"]]),
         pagefoot()])
     write("Chapters.md", s + "\n")
     # Trainers (AstroPhys / OrgChem layout: 40 trainers, ten for each way of revising)
     from trdata import TRAINERS, GROUPS
+    pools = dict(stats.get("tr_counts", {}), glossary=stats["gloss"], qbank=stats["qbank"], chq=stats["chq"], paper=stats["pastpapers"] + stats["papers"] + stats["unipapers"], mini=stats["minis"])
+    TR_ROWS = [[k, page, icon, d, gg, pools.get(k, 0)] for k, page, icon, d, gg, sc in TRAINERS]
     parts = [fm(cssclasses=["oc-wide", "oc-site", "oc-hub"], tags=["oc/hub"]), site("Trainers"), back([["00 Home", "⌂ Home"], [None, "Trainers"]]),
-        "> [!subnav]\n> " + TRAINERS_SUB("Overview"), "# Trainers",
-        "> [!lede]\n> Forty trainers, ten for each way of revising, plus the question banks. Written answers are typed and auto-marked: you can always change the mark or mark it yourself.",
-        dvjs("game", {"strip": True}),
+        "> [!subnav]\n> " + TRAINERS_SUB("Overview"),
+        dvjs("zenprac", {"trainers": TR_ROWS, "counts": {"cards": stats["cards"], "qbank": stats["qbank"], "papers": stats["pastpapers"] + stats["papers"] + stats["unipapers"], "minis": stats["minis"], "trainers": stats["trainers"]}}),
         "## Review", cards([["Spaced Review", "🔁", "Terms, formulas and misses, spaced"], ["Mock Exams", "⏱️", "Timed, auto-marked, grade estimate"], ["Build the Derivation", "✍️", "Put each derivation in order"], ["Redo Mistakes", "♻️", "Everything you got wrong, spaced out"]])]
-    for g, about in GROUPS:
-        parts += [f"## {g}", f"> [!lede]\n> {about}", cards([[page, icon, d] for k, page, icon, d, gg, sc in TRAINERS if gg == g])]
     parts += ["## Chapter by chapter · 40 per chapter", "> [!lede]\n> Every chapter's Trainers tab has its own 40 quick rounds built from that chapter alone.", dvjs("ctrain", {"hub": True}),
               "## Endless generators", cards([["All Trainers", "🎯", f"{stats['trainers']} generators, endless questions"]] + [[f"{FIELD[f][1]} Trainers", FIELD[f][3], f"{stats['tr_by_field'].get(f, 0)} trainers"] for f, *_ in FIELDS]),
               pagefoot()]
@@ -571,7 +599,7 @@ def hubs(stats):
         "> [!subnav]\n> " + LOOKUP_SUB("Overview"), "# Look Up", "> [!lede]\n> Reference pages for when you need a fact, a formula or a comparison quickly.",
         cards([["Spec Checklist", "✅", "Every book section, red/yellow/green"], ["Formula and Data Sheet", "📋", "Every formula on one page"], ["Data Book", "📊", "Constants, materials, electrical data, atmosphere"], ["Engineering Data Sheet", "🧾", "The sheet allowed in every paper"], ["Compare Tables", "⚖️", "Side-by-side comparisons"],
                ["Glossary", "🔤", f"{stats['gloss']} terms A–Z"], ["Units and Conversions", "📏", "SI, imperial, prefixes"], ["Command Words", "📝", "What each one asks"], ["Engine Systems", "✈️", "Powerplant systems at a glance"],
-               ["Circuit Laws", "⚡", "Ohm, Kirchhoff, Thévenin"], ["Structural Formulas", "🏗️", "Beams, trusses, columns"], ["Robot Kinematics", "🤖", "Frames, FK, IK, Jacobians"], ["SOLIDWORKS Commands", "📐", "Every tool the book uses"], ["Sources", "📚", "The five textbooks"]]),
+               ["Circuit Laws", "⚡", "Ohm, Kirchhoff, Thévenin"], ["Structural Formulas", "🏗️", "Beams, trusses, columns"], ["Robot Kinematics", "🤖", "Frames, FK, IK, Jacobians"], ["SOLIDWORKS Commands", "📐", "Every tool the book uses"], ["Sources", "📚", f"The {len(BOOKS)} textbooks"]]),
         pagefoot()])
     write("Look Up.md", s + "\n")
     # Exam Prep
@@ -584,8 +612,13 @@ def hubs(stats):
         pagefoot()])
     write("06 Exam Prep/Exam Prep.md", s + "\n")
     # Progress, Explore, 3D from templates with tweaks
-    s = tmpl("Progress.md")
-    write("Progress.md", s)
+    s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site", "oc-hub"], tags=["oc/hub"]), site("Progress"), back([["00 Home", "⌂ Home"], [None, "Progress"]]),
+        "> [!subnav]\n> **Overview** [[All-Time Stats|All Time]] [[Progress Report|This Week]] [[Quests and Records|Quests]] [[Badges|Badges]]",
+        dvjs("decks", {"silent": True}), dvjs("game", {"silent": True}),
+        dvjs("zenprog", {"trainers": TR_ROWS, "totals": {"qbank": stats["qbank"], "chq": stats["chq"], "chapters": len(CHAPTERS), "papers": stats["pastpapers"] + stats["papers"] + stats["unipapers"], "minis": stats["minis"]}}),
+        "## This week's quests", dvjs("game", {"panel": "overview"}),
+        pagefoot()])
+    write("Progress.md", s + "\n")
     s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site", "oc-hub", "oc-explore"], tags=["oc/hub"]), site("Explore"), back([["00 Home", "⌂ Home"], [None, "Explore"]]),
         "# Explore", "> [!lede]\n> Things to play with, look at and wonder about. Every page links back to the chapter where it is taught.",
         "## Labs", cards([[t, i, d.split(":")[0]] for t, m, i, sh, d, ch in __import__("astroport").LABS]),
@@ -1004,7 +1037,7 @@ def extra_pages(stats):
     # Sources
     rows = "\n".join(f"| {FIELD[b['field']][1]} | {b['cite']} | {'word for word, with figures' if b['verbatim'] else 'notes in my own words'} |" for k, b in BOOKS.items())
     s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site"], tags=["oc/sources"]), site("Look Up"), back([["00 Home", "⌂ Home"], ["Look Up", "Look Up"], [None, "Sources"]]),
-        "# Sources", "> [!lede]\n> The five textbooks behind EngRev and how each one is used.",
+        "# Sources", "> [!lede]\n> The free textbooks behind EngRev and how each one is used.",
         "| Field | Book | Source notes |\n|---|---|---|\n" + rows,
         callout("info", "Why two books are not copied", "Rajan and Modern Robotics are copyrighted and do not allow copying, so their chapters have detailed notes in my own words with page references instead of the book's text. The FAA handbook is public domain, Lessons in Electric Circuits is CC BY and the NJIT book is CC BY-NC-SA, so those are reproduced word for word with their figures (NJIT material may not be used commercially)."),
         pagefoot()])
@@ -1021,7 +1054,7 @@ def extra_pages(stats):
             dvjs("etrain", {"field": f}), pagefoot(["[[All Trainers|← All trainers]]"])])
         write(f"08 Study Tools/{name} Trainers.md", s + "\n")
     s = "\n\n".join([fm(cssclasses=["oc-wide", "oc-site", "oc-tool"], tags=["oc/trainers"]), site("Trainers"), back([["00 Home", "⌂ Home"], ["Trainers", "Trainers"], [None, "All Trainers"]]),
-        "> [!subnav]\n> " + TRAINERS_SUB("Generators"), "# All Trainers", "> [!lede]\n> Every generator across the five fields. Each round is ten fresh questions with worked answers.",
+        "> [!subnav]\n> " + TRAINERS_SUB("Generators"), "# All Trainers", f"> [!lede]\n> Every generator across all {len(FIELDS)} branches. Each round is ten fresh questions with worked answers.",
         dvjs("etrain", {}), pagefoot()])
     write("08 Study Tools/All Trainers.md", s + "\n")
     # Home
@@ -1030,10 +1063,8 @@ def extra_pages(stats):
 
 def default_home(stats):
     return "\n\n".join([fm(cssclasses=["oc-dash", "oc-site", "oc-home"], tags=["oc/home"]), site(None),
-        dvjs("zenhome"), dvjs("decks", {"silent": True}),
+        dvjs("decks", {"silent": True}), dvjs("game", {"silent": True}), dvjs("zenhome"),
         "## Exam countdown", dvjs("countdown"),
-        "## Sections", cards([["Chapters", "📚", f"{len(CHAPTERS)} topics from {len(BOOKS)} free textbooks"], ["Trainers", "🎯", "Question banks and generators"], ["Look Up", "🔎", "Formulas, data, glossary"], ["3D Models", "🧊", "Engines, beams, robots"], ["Exam Prep", "📝", "Papers, auto-marked"], ["Progress", "🏆", "Levels, badges, stats"]]),
-        "## By field", cards([[f"{FIELD[f][1]} Trainers", FIELD[f][3], FIELD[f][2]] for f, *_ in FIELDS]),
         pagefoot()]) + "\n"
 
 def manifest():

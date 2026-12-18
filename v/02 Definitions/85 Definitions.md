@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Centroid
+The geometric centre of a line, area or volume.
+
+### Centre of gravity
+The point where a body's whole weight can be taken to act.
+
+### Centre of mass
+The mass-weighted average position of a body's material.
+
+### Composite body
+A shape made from simple parts whose centroids are known.
+
+### Distributed load
+A load spread over a length or area, given as force per unit length or area.

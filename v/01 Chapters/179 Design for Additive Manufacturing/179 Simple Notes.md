@@ -37,8 +37,10 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 179})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[179 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - Direct Part Conversion – Reproducing a conventionally manufactured product using AM.
+> - MfAM – Modifying a conventionally manufactured product to be successfully fabricated with AM.
+> - DfAM – Re-architecting a product form to take advantage of AM design flexibility.
 
 > [!pagefoot]
 > [[179 Source Notes|← Source notes]] [[179 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

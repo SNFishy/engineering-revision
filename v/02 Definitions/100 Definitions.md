@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Ground roll
+The distance travelled on the runway before lift-off or after touchdown.
+
+### Lift-off speed
+The speed at which the aircraft leaves the runway.
+
+### Density altitude
+Pressure altitude corrected for non-standard temperature.
+
+### Ground effect
+The reduction in induced drag when flying close to the ground.

@@ -37,8 +37,16 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 97})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[97 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> In straight and level flight lift equals weight and thrust equals drag, so plotting drag (thrust required) and power required against speed shows the minimum drag speed, the minimum power speed, the maximum speed and the stall limit.
+
+## Key points
+- **Level flight**: L = W and T = D.
+- **Thrust required** curve: parasite drag rises with V², induced drag falls with 1/V². The minimum is at (L/D)max.
+- **Power required** P_R = DV. Its minimum is at a lower speed than minimum drag (at C_L = √(3C_D0/K), about 0.76 × V_minD).
+- **Maximum speed**: where thrust (or power) available meets the required curve at the high-speed end.
+- **Stall speed** V_s = √(2W/(ρSC_Lmax)).
+- **Altitude** effects: the curves shift to higher true airspeeds, and available thrust falls.
 
 > [!pagefoot]
 > [[97 Source Notes|← Source notes]] [[97 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

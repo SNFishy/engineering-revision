@@ -37,8 +37,14 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 150})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[150 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - Boolean algebra, Karnaugh maps, and CAD (Computer Aided Design) are methods of logic simplification. The goal of logic simplification is a minimal cost solution.
+> - A minimal cost solution is a valid logic reduction with the minimum number of gates with the minimum number of inputs.
+> - Venn diagrams allow us to visualize Boolean expressions, easing the transition to Karnaugh maps.
+> - Karnaugh map cells are organized in Gray code order so that we may visualize redundancy in Boolean expressions which results in simplification.
+> - The more common Sum-Of-Products (Sum of Minters) expressions are implemented as AND gates (products) feeding a single OR gate (sum).
+> - Sum-Of-Products expressions (AND-OR logic) are equivalent to a NAND-NAND implementation. All AND gates and OR gates are replaced by NAND gates.
+> - Less often used, Product-Of-Sums expressions are implemented as OR gates (sums) feeding into a single AND gate (product). Product-Of-Sums expressions are based on the 0s, maxterms, in a Karnaugh map.
 
 > [!pagefoot]
 > [[150 Source Notes|← Source notes]] [[150 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

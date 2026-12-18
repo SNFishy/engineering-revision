@@ -37,8 +37,10 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 178})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[178 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - Relatively simple shapes of many ceramic applications and limitations on complexity due to the brittle nature of ceramics
+> - Existing low-cost methods to fabricate shapes
+> - Typical challenges of sintering of ceramics are the same for AM, so the lead time savings is minimal
 
 > [!pagefoot]
 > [[178 Source Notes|← Source notes]] [[178 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

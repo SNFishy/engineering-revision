@@ -37,8 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 113})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[113 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Communication and navigation systems use radio waves at different frequency bands, from VHF voice radios to VOR, ILS, DME, transponders and GPS, and each needs the right antenna, installation and bonding to work.
+
+## The big ideas
+- **Bands**: HF (long-range, 3–30 MHz), VHF (118–137 MHz comms, line of sight), UHF (military, glideslope, DME).
+- **VOR** gives a bearing from a ground station (108–118 MHz).
+- **ILS**: localiser (lateral) and glideslope (vertical) guidance, plus marker beacons.
+- **DME** measures slant-range distance by timing a pulse reply.
+- **Transponder**: replies to radar with a code (Mode A), altitude (Mode C) or a unique address and data (Mode S, ADS-B).
+- **GPS** finds position from the timing of signals from at least 4 satellites; WAAS improves accuracy.
+- **ELT** transmits on 406 MHz after a crash.
+- **Antennas** must be the right length and well bonded to the airframe.
+
+## Common mistakes
+- Expecting VHF radios to work beyond line of sight.
+- Confusing DME slant range with ground distance.
 
 > [!pagefoot]
 > [[113 Source Notes|← Source notes]] [[113 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

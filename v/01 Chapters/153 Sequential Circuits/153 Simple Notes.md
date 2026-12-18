@@ -37,8 +37,15 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 153})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[153 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - Binary count sequences follow a pattern of octave frequency division: the frequency of oscillation for each bit, from LSB to MSB, follows a divide-by-two pattern. In other words, the LSB will oscillate at the highest frequency, followed by the next bit at one-half the LSB’s frequency, and the next bit at one-half the frequency of the bit before it, etc.
+> - Circuits may be built that ”count” in a binary sequence, using J-K flip-flops set up in the ”toggle” mode.
+> - An ”up” counter may be made by connecting the clock inputs of positive-edge triggered J-K flip-flops to the Q’ outputs of the preceding flip-flops. Another way is to use negativeedge triggered flip-flops, connecting the clock inputs to the Q outputs of the preceding flip-flops. In either case, the J and K inputs of all flip-flops are connected to Vcc or Vdd so as to always be ”high.”
+> - Counter circuits made from cascaded J-K flip-flops where each clock input receives its pulses from the output of the previous flip-flop invariably exhibit a ripple effect, where false output counts are generated between some steps of the count sequence. These types of counter circuits are called asynchronous counters, or ripple counters.
+> - A Sequential Logic function has a ”memory” feature and takes into account past inputs in order to decide on the output.
+> - The Finite State Machine is an abstract mathematical model of a sequential logic function. It has finite inputs, outputs and number of states.
+> - FSMs are implemented in real-life circuits through the use of Flip Flops
+> - The implementation procedure needs a specific order of steps (algorithm), in order to be carried out.
 
 > [!pagefoot]
 > [[153 Source Notes|← Source notes]] [[153 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

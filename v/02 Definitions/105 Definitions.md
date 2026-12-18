@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Rib lacing
+Cord stitched through the fabric and around a rib to hold the covering in place.
+
+### Envelope method
+Covering with a pre-sewn fabric sleeve.
+
+### Blanket method
+Covering with flat fabric sheets cemented to the structure.
+
+### Dope
+A liquid coating that tautens and seals aircraft fabric.
+
+### Punch tester
+A tool that indicates the remaining strength of fabric covering.

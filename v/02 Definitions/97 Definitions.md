@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Thrust required
+The thrust needed to balance drag at a given speed.
+
+### Power required
+The power needed for level flight, P = DV.
+
+### Minimum drag speed
+The speed at which drag is lowest and L/D is highest.
+
+### Stall speed
+The lowest speed at which the wing can support the weight.

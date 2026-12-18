@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Thrust
+The forward force produced by an engine.
+
+### Propulsive efficiency
+The fraction of jet kinetic energy turned into useful thrust work.
+
+### Power available
+The power an engine can provide at a given speed and altitude.
+
+### TSFC
+Fuel mass flow per unit thrust per hour.

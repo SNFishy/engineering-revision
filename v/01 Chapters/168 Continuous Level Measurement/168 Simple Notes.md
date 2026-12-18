@@ -37,8 +37,14 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 168})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[168 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - Definition of pressure: P = F A (pressure is the amount of force applied over a specified area by a fluid.
+> - Pascal’s principle: changes in fluid pressure are transmitted evenly throughout an enclosed fluid volume. Relevant to pressure measurement, as fluid pressure in all parts of an enclosed system will experience the same changes in pressure.
+> - Hydrostatic pressure: fluids having substantial weight generate pressure proportional to their density and to their vertical height (P = γh and P = ρgh). Relevant to pressure oﬀsets generated in vertical spans of impulse or capillary tubing, causing a pressure instrument to register more or less pressure than that at the process vessel connection.
+> - Archimedes’ principle: the buoyant force experienced by an object submerged in liquid is equal to the weight of the fluid that object displaces, which is equal to the volume displaced multiplied by the weight density of the fluid (Fbuoyant = γV ). Relevant to displacer-type instruments, which work by sensing the buoyant force exerted on an object as liquid rises around it.
+> - Time, velocity, and distance: x = vt, describing the relationship between velocity (v), time of travel (t), and distance traveled (x). Relevant to all types of “echo” level instruments, where travel time of a wave is used to measure distance.
+> - Ideal Gas Law: PV = nRT, used to calculate corrections to gas permittivity. Relevant to the “gas phase eﬀect” of radar level instruments.
+> - Capacitance: C = ǫA d , capacitance being proportional to the area of two overlapping conductors (A), the permittivity of the insulating (dielectric) substance between them (ǫ), and the distance (d) separating the conductors. Relevant to capacitive level sensing, where changes in liquid level alter the eﬀective area, permittivity, and/or distance.
 
 > [!pagefoot]
 > [[168 Source Notes|← Source notes]] [[168 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

@@ -82,5 +82,36 @@ await dv.view("_Scripts/recall", {"chapter": 22})
 > - Applying Ohm's law to a lamp at different brightnesses as if R were constant.
 > - Thinking a bigger resistor body means more ohms. It means a bigger power rating.
 
+> [!summary]- Key points from the book
+> - Voltage measured in volts, symbolized by the letters ”E” or ”V”.
+> - Current measured in amps, symbolized by the letter ”I”.
+> - Resistance measured in ohms, symbolized by the letter ”R”.
+> - Ohm’s Law: E = IR ; I = E/R ; R = E/I
+> - With resistance steady, current follows voltage (an increase in voltage means an increase in current, and vice versa).
+> - With voltage steady, changes in current and resistance are opposite (an increase in current means a decrease in resistance, and vice versa).
+> - With current steady, voltage follows resistance (an increase in resistance means an increase in voltage).
+> - Power is the measure of how much work can be done in a given amount of time.
+> - Mechanical power is commonly measured (in America) in ”horsepower.”
+> - Electrical power is almost always measured in ”watts,” and it can be calculated by the formula P = IE.
+> - Electrical power is a product of both voltage and current, not either one separately.
+> - Horsepower and watts are merely two different units for describing the same kind of physical measurement, with 1 horsepower equaling 745.7 watts.
+> - Power measured in watts, symbolized by the letter ”W”.
+> - Joule’s Law: P = I2R ; P = IE ; P = E2/R
+> - Devices called resistors are built to provide precise amounts of resistance in electric circuits. Resistors are rated both in terms of their resistance (ohms) and their ability to dissipate heat energy (watts).
+> - Resistor resistance ratings cannot be determined from the physical size of the resistor(s) in question, although approximate power ratings can. The larger the resistor is, the more power it can safely dissipate without suffering damage.
+> - Any device that performs some useful task with electric power is generally known as a load. Sometimes resistor symbols are used in schematic diagrams to designate a nonspecific load, rather than an actual resistor.
+> - The resistance of most conductive materials is stable over a wide range of conditions, but this is not true of all materials.
+> - Any function that can be plotted on a graph as a straight line is called a linear function. For circuits with stable resistances, the plot of current over voltage is linear (I=E/R).
+> - In circuits where resistance varies with changes in either voltage or current, the plot of current over voltage will be nonlinear (not a straight line).
+> - A varistor is a component that changes resistance with the amount of voltage impressed across it. With little voltage across it, its resistance is high. Then, at a certain ”breakdown” or ”firing” voltage, its resistance decreases dramatically.
+> - Negative resistance is where the current through a component actually decreases as the applied voltage across it is increased. Some electron tubes and semiconductor diodes (most notably, the tetrode tube and the Esaki, or tunnel diode, respectively) exhibit negative resistance over a certain range of voltages.
+> - Connecting wires in a circuit are assumed to have zero resistance unless otherwise stated.
+> - Wires in a circuit can be shortened or lengthened without impacting the circuit’s function – all that matters is that the components are attached to one another in the same sequence.
+> - Points directly connected together in a circuit by zero resistance (wire) are considered to be electrically common.
+> - Electrically common points, with zero resistance between them, will have zero voltage dropped between them, regardless of the magnitude of current (ideally).
+> - The voltage or resistance readings referenced between sets of electrically common points will be the same.
+> - These rules apply to ideal conditions, where connecting wires are assumed to possess absolutely zero resistance. In real life this will probably not be the case, but wire resistances should be low enough so that the general principles stated here still hold.
+> - The polarity of the voltage drop across any resistive component is determined by the direction of electron flow through it: negative entering, and positive exiting.
+
 > [!pagefoot]
 > [[22 Source Notes|← Source notes]] [[22 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

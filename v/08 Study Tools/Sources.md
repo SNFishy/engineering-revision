@@ -14,7 +14,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Look Up", 
 # Sources
 
 > [!lede]
-> The five textbooks behind EngRev and how each one is used.
+> The free textbooks behind EngRev and how each one is used.
 
 | Field | Book | Source notes |
 |---|---|---|

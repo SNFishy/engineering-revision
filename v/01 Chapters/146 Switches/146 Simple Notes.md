@@ -37,8 +37,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 146})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[146 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - A switch is an electrical device, usually electromechanical, used to control continuity between two points.
+> - Hand switches are actuated by human touch.
+> - Limit switches are actuated by machine motion.
+> - Process switches are actuated by changes in some physical process (temperature, level, flow, etc.).
+> - The parts of a switch responsible for making and breaking electrical continuity are called the ”contacts.” Usually made of corrosion-resistant metal alloy, contacts are made to touch each other by a mechanism which helps maintain proper alignment and spacing.
+> - Mercury switches use a slug of liquid mercury metal as a moving contact. Sealed in a glass tube, the mercury contact’s spark is sealed from the outside environment, making this type of switch ideally suited for atmospheres potentially harboring explosive vapors.
+> - Reed switches are another type of sealed-contact device, contact being made by two thin metal ”reeds” inside a glass tube, brought together by the influence of an external magnetic field.
+> - Switch contacts suffer greater duress switching DC than AC. This is primarily due to the self-extinguishing nature of an AC arc.
+> - A resistor-capacitor network called a ”snubber” can be connected in parallel with a switch contact to reduce contact arcing.
+> - Wetting current is the minimum amount of electric current necessary for a switch contact to carry in order for it to be self-cleaning. Normally this value is far below the switch’s maximum current rating.
+> - The normal state of a switch is that where it is unactuated. For process switches, this is the condition its in when sitting on a shelf, uninstalled.
+> - A switch that is open when unactuated is called normally-open. A switch that is closed when unactuated is called normally-closed. Sometimes the terms ”normally-open” and ”normally-closed” are abbreviated N.O. and N.C., respectively.
+> - The generic symbology for N.O. and N.C. switch contacts is as follows:
 
 > [!pagefoot]
 > [[146 Source Notes|← Source notes]] [[146 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

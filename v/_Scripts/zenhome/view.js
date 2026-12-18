@@ -1,94 +1,83 @@
-// Home dashboard in the StudyZen style: greeting, a "continue" card, stat tiles, today's plan with progress rings,
-// this week's activity, and the branches.  await dv.view("_Scripts/zenhome")
+// Home, StudyZen style: greeting, "continue where you left off", four pastel stat tiles, today's plan with rings, and the branches.
+// Needs, earlier on the page: dv.view("_Scripts/decks", {silent: true}) and dv.view("_Scripts/game", {silent: true}).  await dv.view("_Scripts/zenhome")
 if (typeof dv !== "undefined") {
   const ad = app.vault.adapter;
   const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const rj = async (p, d) => { try { if (await ad.exists(p)) return JSON.parse(await ad.read(p)); } catch (e) {} return d; };
-  const [act, CH, FIELDS] = await Promise.all([rj("_Data/activity.json", []), rj("_Data/chapters.json", {}), rj("_Data/fields.json", [])]);
-  const root = dv.container.createDiv({ cls: "zn" });
-  const now = new Date(), day0 = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
+  const [act, CH, FIELDS, focus] = await Promise.all([rj("_Data/activity.json", []), rj("_Data/chapters.json", {}), rj("_Data/fields.json", []), rj("_Data/focus.json", [])]);
+  const G = window.OCG, I = (id, s) => G ? G.icon(id, s) : "";
+  const root = dv.container.createDiv({ cls: "zh" });
+  const DAY = 864e5, now = new Date(), day0 = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
+  const wd = (now.getDay() + 6) % 7, wk0 = day0 - wd * DAY;
   const dkey = t => new Date(t).toDateString();
-  const today = act.filter(a => a.t >= day0);
-  // this week (Mon..Sun)
-  const wd = (now.getDay() + 6) % 7, wk0 = day0 - wd * 864e5;
-  const week = act.filter(a => a.t >= wk0);
-  const lastWk = act.filter(a => a.t >= wk0 - 7 * 864e5 && a.t < wk0);
-  const mins = arr => new Set(arr.map(a => Math.floor(a.t / 6e4))).size; // minutes with activity
-  const acc = arr => arr.length ? Math.round(100 * arr.reduce((s, a) => s + (Number(a.s) || 0), 0) / arr.length) : null;
-  let streak = 0; { const days = new Set(act.map(a => dkey(a.t))); let t = day0; if (!days.has(dkey(t))) t -= 864e5; while (days.has(dkey(t))) { streak++; t -= 864e5; } }
-  const fmtMin = m => m >= 60 ? `${Math.floor(m / 60)}<small>h</small> ${m % 60}<small>m</small>` : `${m}<small>m</small>`;
-  const delta = (a, b) => b ? Math.round(100 * (a - b) / b) : null;
-  const pad = n => String(n).padStart(2, "0");
-  const chPath = (n, page) => CH[n] ? `${CH[n].folder}/${pad(n)} ${page}` : "Chapters";
-  const link = (path, inner, cls = "") => `<a class="internal-link ${cls}" data-href="${esc(path)}" href="#/${encodeURI(path)}">${inner}</a>`;
-  // where you were
-  const recent = (app.workspace.getLastOpenFiles ? app.workspace.getLastOpenFiles() : []);
-  let curN = null;
-  for (const p of recent) { const m = p.match(/^01 Chapters\/(\d+) /); if (m && CH[m[1]]) { curN = Number(m[1]); break; } }
+  // study minutes: minutes with any activity, plus focus-timer minutes
+  const mins = (a, b) => new Set(act.filter(x => x.t >= a && x.t < b).map(x => Math.floor(x.t / 6e4))).size + focus.filter(f => f.t >= a && f.t < b).reduce((s, f) => s + (f.min || 0), 0);
+  const mWeek = mins(wk0, day0 + DAY), mLast = mins(wk0 - 7 * DAY, wk0);
+  const days = new Set(act.map(a => dkey(a.t)));
+  let streak = 0; { let t = day0; if (!days.has(dkey(t))) t -= DAY; while (days.has(dkey(t))) { streak++; t -= DAY; } }
+  let best = 0; { const ds = [...days].map(d => new Date(d).getTime()).sort((a, b) => a - b); let run = 0; ds.forEach((d, i) => { run = i && Math.round((d - ds[i - 1]) / DAY) === 1 ? run + 1 : 1; best = Math.max(best, run); }); }
+  // flashcards due
+  let due = 0, cardsTotal = 0;
+  if (window.ocDecks) { try { const cards = await window.ocDecks.all(); for (const c of cards) { cardsTotal += c.n || 1; if (!c.sr && c.kdue && c.kdue <= Date.now()) due++; for (const m of (c.sr || "").matchAll(/!(\d{4}-\d\d-\d\d),/g)) if (new Date(m[1] + "T00:00:00").getTime() <= day0) due++; } } catch (e) {} }
+  try { localStorage.setItem("oc-due", String(due)); } catch (e) {}
+  for (const x of document.querySelectorAll(".oc-bell")) x.classList.toggle("has-due", due > 0);
+  const Gm = window.ocGame ? await window.ocGame.compute().catch(() => null) : null;
+  // where you left off
+  let seen = {}; try { seen = JSON.parse(localStorage.getItem("oc-seen") || "{}"); } catch (e) {}
+  let curN = seen._last && CH[seen._last] ? Number(seen._last) : null;
   if (!curN) { const a = [...act].reverse().find(x => x.c && CH[x.c]); if (a) curN = Number(a.c); }
   const started = !!curN; if (!curN) curN = 1;
-  const C = CH[curN] || { title: "Chapter 1", field: "" };
-  const F = FIELDS.find(f => f.k === C.field) || { name: "", icon: "📘" };
-  // per-chapter accuracy (for the weakest chapter)
-  const byC = {}; for (const a of act) if (a.c != null && CH[a.c]) { const x = byC[a.c] = byC[a.c] || { n: 0, s: 0 }; x.n++; x.s += Number(a.s) || 0; }
-  const weak = Object.entries(byC).filter(([, x]) => x.n >= 5).sort((a, b) => a[1].s / a[1].n - b[1].s / b[1].n)[0];
-  const todayC = today.filter(a => Number(a.c) === curN).length;
-  // greeting
-  const h = now.getHours(), hello = h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening";
+  const C = CH[curN] || { title: "Chapter 1", field: "", folder: "" };
+  const fi = Math.max(0, FIELDS.findIndex(f => f.k === C.field)), F = FIELDS[fi] || { name: "", icon: "📘" };
+  const pad = n => String(n).padStart(2, "0");
+  const has = p => window.OCVault && C.folder ? window.OCVault.set.has(`${C.folder}/${pad(curN)} ${p}.md`) : true;
+  const ORDER = [["Simple Notes", "the simple notes"], ["Source Notes", "the textbook"], ["Flashcards", "the flashcards"], ["Practice Questions", "the practice questions"], ["Trainers", "the trainers"], ["Exam Paper", "the exam paper"]].filter(([p]) => has(p));
+  const got = new Set(seen[curN] || []), doneN = ORDER.filter(([p]) => got.has(p)).length, next = ORDER.find(([p]) => !got.has(p)) || ORDER[0];
+  const pct = ORDER.length ? Math.round(100 * doneN / ORDER.length) : 0;
+  const chPath = (n, page) => CH[n] ? `${CH[n].folder}/${pad(n)} ${page}` : "Chapters";
+  const link = (path, inner, cls = "", attrs = "") => `<a class="internal-link ${cls}" data-href="${esc(path)}" href="#/${encodeURI(path)}" ${attrs}>${inner}</a>`;
   const nm = (localStorage.getItem("oc-share-name") || "").trim();
-  const ring = (pct, col) => { const r = 19, c = 2 * Math.PI * r, p = Math.max(0, Math.min(1, pct)); return `<svg class="zn-ring" viewBox="0 0 48 48"><circle cx="24" cy="24" r="${r}" class="zn-ring-bg"/><circle cx="24" cy="24" r="${r}" stroke="${col}" stroke-dasharray="${(c * p).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 24 24)"/><text x="24" y="28">${Math.round(p * 100)}%</text></svg>`; };
+  const h = now.getHours(), hello = h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening";
+  const today = act.filter(a => a.t >= day0);
+  const ring = (p, col) => { const r = 19, c = 2 * Math.PI * r; p = Math.max(0, Math.min(1, p || 0)); return `<svg class="zh-ring" viewBox="0 0 48 48"><circle cx="24" cy="24" r="${r}" class="zh-ring-bg"/><circle cx="24" cy="24" r="${r}" stroke="${col}" stroke-dasharray="${(c * p).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 24 24)"/><text x="24" y="27.5">${Math.round(p * 100)}%</text></svg>`; };
+  const dailyN = today.filter(a => a.k === "daily").length, chToday = today.filter(a => Number(a.c) === curN).length;
   const plan = [
-    { icon: "⚡", col: "#8b7bff", t: "Daily 10", meta: ["10 questions", "Mixed"], path: "Daily 10", pct: Math.min(1, today.length / 10) },
-    { icon: "📖", col: "#5aa9ff", t: `Read: ${C.title}`, meta: [F.name || "Notes", "Learn"], path: chPath(curN, CH[curN] && CH[curN].simple ? "Simple Notes" : "Source Notes"), pct: started ? 0.5 : 0 },
-    { icon: "🃏", col: "#3ecf9b", t: `Flashcards: ${C.title}`, meta: ["20 cards", "Recall"], path: chPath(curN, "Flashcards"), pct: Math.min(1, todayC / 20) },
-    { icon: "🎯", col: "#ffb547", t: `Practice questions: ${C.title}`, meta: ["15 min", "Practise"], path: chPath(curN, "Practice Questions"), pct: Math.min(1, todayC / 30) },
+    { g: "g-cards", p: 0, t: "Spaced review", s: due ? `${due} cards · ${Math.max(2, Math.round(due * 0.3))} min` : "Nothing due · learn new cards", path: "Spaced Review", v: due ? Math.min(1, today.filter(a => a.k === "srs" || a.k === "cards").length / due) : 1 },
+    { g: "n-prac", p: 4, t: "Daily 10", s: "Mixed questions · 8 min", path: "Daily 10", v: Math.min(1, dailyN / 10) },
+    { g: "g-doc", p: 2, t: `Practise: ${C.title}`, s: `${F.name || "Questions"} · 15 min`, path: chPath(curN, "Practice Questions"), v: Math.min(1, chToday / 15) },
   ];
-  if (weak) plan.push({ icon: "🩹", col: "#ff6b8b", t: `Fix your weakest topic: ${CH[weak[0]].title}`, meta: [`${Math.round(100 * weak[1].s / weak[1].n)}% so far`, "Review"], path: chPath(Number(weak[0]), "Trainers"), pct: weak[1].s / weak[1].n });
-  const done = plan.filter(p => p.pct >= 1).length;
-  // week chart
-  const perDay = Array.from({ length: 7 }, (_, i) => week.filter(a => a.t >= wk0 + i * 864e5 && a.t < wk0 + (i + 1) * 864e5).length);
-  const mx = Math.max(10, ...perDay);
-  const bars = perDay.map((v, i) => `<div class="zn-bar${i === wd ? " is-today" : ""}" title="${v} answers"><i style="height:${Math.max(4, 100 * v / mx)}%"></i><span>${"MTWTFSS"[i]}</span></div>`).join("");
-  // branches
-  const touched = new Set(act.map(a => Number(a.c)));
-  const branches = FIELDS.map(f => {
-    const ns = Object.keys(CH).filter(n => CH[n].field === f.k);
+  const art = `<svg class="zh-art" viewBox="0 0 240 240" aria-hidden="true"><defs><radialGradient id="zhg" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffd27a"/><stop offset=".55" stop-color="#f59e57"/><stop offset="1" stop-color="#e0592a"/></radialGradient></defs>
+    <circle cx="120" cy="120" r="96" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2" stroke-dasharray="2 7"/>
+    <g class="zh-gear"><g fill="url(#zhg)">${Array.from({ length: 10 }, (_, i) => `<rect x="110" y="44" width="20" height="26" rx="5" transform="rotate(${i * 36} 120 120)"/>`).join("")}<circle cx="120" cy="120" r="52"/></g><circle cx="120" cy="120" r="18" fill="#6c5ce7" opacity=".85"/></g>
+    <ellipse cx="120" cy="124" rx="96" ry="22" fill="none" stroke="rgba(255,255,255,.75)" stroke-width="7" transform="rotate(-14 120 124)"/>
+    <circle cx="214" cy="150" r="11" fill="#e9e5ff"/><circle cx="46" cy="40" r="4" fill="#fff"/></svg>`;
+  const tile = (cls, ic, num, unit, sub, href) => link(href, `<span class="zh-ic">${I(ic, 20)}</span><b>${num}<small>${unit}</small></b><span>${sub}</span>`, "zh-stat " + cls);
+  const delta = mLast ? Math.round(100 * (mWeek - mLast) / mLast) : null;
+  const fcards = FIELDS.map((f, i) => {
+    const ns = Object.keys(CH).map(Number).filter(n => CH[n].field === f.k).sort((a, b) => a - b);
     if (!ns.length) return "";
-    const first = Math.min(...ns.map(Number)), p = ns.filter(n => touched.has(Number(n))).length / ns.length;
-    return link(chPath(first, CH[first].simple ? "Simple Notes" : "Source Notes"), `<span class="zn-br-i">${f.icon}</span><b>${esc(f.name)}</b><em>${ns.length} topics</em><div class="zn-br-bar"><i style="width:${Math.round(100 * p)}%"></i></div>`, "zn-br");
+    const first = ns[0];
+    return link(chPath(first, CH[first].simple ? "Simple Notes" : "Source Notes"), `${G ? G.tile(f.icon, i, 22, "zh-fi") : ""}<div><b>${esc(f.name)}</b><span>${ns.length} topics · ${esc((f.book || "").split(",")[0])}</span></div>`, "zh-fcard");
   }).join("");
-  const tile = (icon, val, lab, d, col) => `<div class="zn-tile" style="--c:${col}"><div class="zn-tile-h"><span>${icon}</span>${d == null ? "" : `<em class="${d < 0 ? "is-down" : ""}">${d > 0 ? "+" : ""}${d}%</em>`}</div><b>${val}</b><small>${lab}</small></div>`;
   root.innerHTML = `
-  <div class="zn-hello"><div class="zn-av">${esc((nm || "E")[0].toUpperCase())}</div><div><small>${hello}!</small><h2>${esc(nm || "Engineer")}</h2></div>
-    ${link("Progress", "🏆", "zn-iconbtn")}</div>
-  <div class="zn-hero">
-    <div class="zn-hero-l"><span class="zn-chip">${F.icon || "📘"} ${esc(F.name || "Start here")}</span>
+  <div class="zh-hello"><div class="zh-av">${esc((nm || "E")[0].toUpperCase())}</div><div><small>${hello}!</small><h2>${esc(nm || "Engineer")}</h2><em>${now.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" })}</em></div></div>
+  <div class="zh-top">
+    <div class="zh-hero">${art}
+      <small>${started ? "Continue where you left off" : "Start here"}</small>
       <h3>${esc(C.title)}</h3>
-      <p>${started ? "Today's focus" : "Your first topic"}: ${done} of ${plan.length} tasks done</p>
-      <div class="zn-prog"><i style="width:${Math.round(100 * done / plan.length)}%"></i></div>
-      ${link(chPath(curN, CH[curN] && CH[curN].simple ? "Simple Notes" : "Source Notes"), started ? "Continue learning" : "Start learning", "zn-btn")}
+      <p>Chapter ${curN} · ${esc(F.name)} · ${doneN} of ${ORDER.length} parts opened</p>
+      <div class="zh-foot"><div class="zh-bar"><span>${pct}% complete · next: ${esc(next ? next[1] : "the notes")}</span><div><i style="width:${pct}%"></i></div></div>
+        ${link(chPath(curN, next ? next[0] : "Simple Notes"), `${started ? "Continue" : "Start"} ${I("i-play", 16)}`, "zh-play")}</div>
     </div>
-    <div class="zn-hero-art" aria-hidden="true"><svg viewBox="0 0 160 130"><defs><linearGradient id="zg1" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#a99bff"/><stop offset="1" stop-color="#6b5cf0"/></linearGradient><linearGradient id="zg2" x1="0" x2="1"><stop offset="0" stop-color="#ff8aa0"/><stop offset="1" stop-color="#ff5d7a"/></linearGradient></defs>
-      <rect x="18" y="72" width="104" height="26" rx="6" fill="url(#zg2)"/><rect x="22" y="76" width="96" height="6" rx="3" fill="#fff" opacity=".85"/>
-      <rect x="28" y="44" width="104" height="28" rx="6" fill="url(#zg1)"/><rect x="32" y="48" width="96" height="6" rx="3" fill="#fff" opacity=".85"/>
-      <g transform="translate(120 30)"><circle r="20" fill="#ffd35c"/><g fill="#ffd35c">${Array.from({ length: 8 }, (_, i) => `<rect x="-4" y="-27" width="8" height="10" rx="2" transform="rotate(${i * 45})"/>`).join("")}</g><circle r="8" fill="#6b5cf0"/></g>
-      <rect x="40" y="100" width="80" height="8" rx="4" fill="#000" opacity=".18"/></svg></div>
+    <div class="zh-stats">
+      ${tile("is-1", "i-flame", streak, streak === 1 ? " day" : " days", `Study streak · best ${best}`, "Badges")}
+      ${tile("is-2", "i-bolt", Gm ? Gm.xp.toLocaleString("en-GB") : "0", " XP", Gm ? `Level ${Gm.lv.L} · ${esc(Gm.lv.title)}` : "Level 0", "Quests and Records")}
+      ${tile("is-3", "i-cards", due.toLocaleString("en-GB"), " due", "Flashcards to review today", "Spaced Review")}
+      ${tile("is-4", "i-star", mWeek, " min", `Studied this week${delta != null ? ` · ${delta >= 0 ? "+" : ""}${delta}%` : ""}`, "Progress Report")}
+    </div>
   </div>
-  <div class="zn-tiles">
-    ${tile("⏱️", fmtMin(mins(week)), "Study time this week", delta(mins(week), mins(lastWk)), "#8b7bff")}
-    ${tile("✅", week.length.toLocaleString("en-GB"), "Answers this week", delta(week.length, lastWk.length), "#5aa9ff")}
-    ${tile("🎯", acc(week) == null ? "–" : acc(week) + "<small>%</small>", "Accuracy", null, "#3ecf9b")}
-    ${tile("🔥", streak, "Day streak", null, "#ffb547")}
-  </div>
-  <div class="zn-grid">
-    <section class="zn-card"><div class="zn-h"><h3>Today's Plan</h3>${link("Revision Planner", "See all", "zn-more")}</div>
-      ${plan.map(p => link(p.path, `<span class="zn-pi" style="--c:${p.col}">${p.icon}</span><span class="zn-pt"><b>${esc(p.t)}</b><em>⏱ ${esc(p.meta[0])} · ${esc(p.meta[1])}</em></span>${ring(p.pct, p.col)}`, "zn-plan")).join("")}
-      <div class="zn-tip"><span>🤖</span><div><b>EngRev tip</b><p>${streak >= 2 ? `You're on a ${streak}-day streak. Keep it going with the Daily 10.` : "Short daily sessions beat long cramming. Start with the Daily 10, then one chapter."}</p></div></div>
-    </section>
-    <section class="zn-card"><div class="zn-h"><h3>This week</h3>${link("All-Time Stats", "Overview", "zn-more")}</div>
-      <div class="zn-bars">${bars}</div>
-      <div class="zn-h zn-h2"><h3>Branches</h3>${link("Chapters", "All topics", "zn-more")}</div>
-      <div class="zn-brs">${branches}</div>
-    </section>
-  </div>`;
+  <div class="zh-sec"><h2>Today's plan</h2>${link("Study Plan", "See all")}</div>
+  <div class="zh-plan">${plan.map(p => link(p.path, `<span class="oc-gi zh-ti" style="background:${G ? G.grad(p.p) : "#6c5ce7"}">${I(p.g, 24)}</span><div><b>${esc(p.t)}</b><span>${esc(p.s)}</span></div>${ring(p.v, G ? G.PAL[p.p][1] : "#6c5ce7")}`, "zh-task")).join("")}</div>
+  <div class="zh-sec"><h2>Branches of engineering</h2>${link("Chapters", "All topics")}</div>
+  <div class="zh-fields">${fcards}</div>`;
 }

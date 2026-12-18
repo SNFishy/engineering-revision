@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Vector
+A quantity with both magnitude and direction.
+
+### Resultant
+The single force with the same effect as a set of forces.
+
+### Component
+The part of a vector acting along one axis.
+
+### Unit vector
+A vector of magnitude one used to show direction.
+
+### Direction cosines
+The cosines of the angles between a vector and the x, y and z axes.
+
+### Dot product
+A·B = |A||B| cos θ, a scalar.

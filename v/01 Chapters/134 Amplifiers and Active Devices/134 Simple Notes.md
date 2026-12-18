@@ -37,8 +37,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 134})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[134 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - Gains and losses may be expressed in terms of a unitless ratio, or in the unit of bels (B) or decibels (dB). A decibel is literally a deci-bel: one-tenth of a bel.
+> - The bel is fundamentally a unit for expressing power gain or loss. To convert a power ratio to either bels or decibels, use one of these equations:
+> - When using the unit of the bel or decibel to express a voltage or current ratio, it must be cast in terms of an equivalent power ratio. Practically, this means the use of different equations, with a multiplication factor of 2 for the logarithm value corresponding to an exponent of 2 for the voltage or current gain ratio:
+> - An electrical dB scale with an absolute reference point has been made for use in telecommunications systems. Called the dBm scale, its reference point of 0 dBm is defined as 1 milliwatt of AC signal power dissipated by a 600 Ωload.
+> - A VU meter reads audio signal level according to the dBm for sine-wave signals. Because its response to signals other than steady sine waves is not the same as true dBm, its unit of measurement is volume units.
+> - dB scales with greater absolute reference points than the dBm scale have been invented for high-power signals. The dBW scale has its reference point of 0 dBW defined as 1 Watt of power. The dBk scale sets 1 kW (1000 Watts) as the zero-point reference.
 
 > [!pagefoot]
 > [[134 Source Notes|← Source notes]] [[134 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

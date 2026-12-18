@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Truss
+A structure of straight two-force members joined at pinned joints.
+
+### Method of joints
+Finding member forces from the equilibrium of each joint as a particle.
+
+### Method of sections
+Finding member forces by cutting the truss and applying rigid-body equilibrium to one part.
+
+### Zero-force member
+A truss member that carries no load under the given loading.
+
+### Frame
+A structure with at least one multi-force member, designed to stay still and carry loads.
+
+### Machine
+A structure with moving parts that changes input forces into output forces.

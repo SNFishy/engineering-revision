@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Scarf joint
+A joint where two pieces are tapered at a shallow slope and glued together.
+
+### Grain slope
+The angle of the wood grain relative to the edge of the piece.
+
+### Compression wood
+Abnormal dense wood that is weak and brittle.
+
+### Check
+A lengthwise crack across the annual rings.
+
+### Dry rot
+Decay caused by fungi that leaves wood dry and crumbly.

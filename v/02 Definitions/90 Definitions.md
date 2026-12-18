@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Ideal gas
+A gas whose molecules have negligible size and no forces between them except in collisions.
+
+### Mole
+6.022 × 10²³ particles.
+
+### Boltzmann constant
+k_B = 1.38 × 10⁻²³ J/K, the gas constant per molecule.
+
+### rms speed
+The square root of the mean of the squared molecular speeds.
+
+### Degrees of freedom
+Independent ways a molecule can store energy.

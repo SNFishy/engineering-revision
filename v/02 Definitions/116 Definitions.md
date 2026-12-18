@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Integral tank
+A fuel tank formed by sealed aircraft structure.
+
+### Boost pump
+An electric pump that supplies fuel under pressure.
+
+### Crossfeed
+A valve system allowing fuel transfer to any engine.
+
+### Vapour lock
+Fuel vapour bubbles blocking fuel flow.
+
+### Fuel jettison
+A system to dump fuel in flight.

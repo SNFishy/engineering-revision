@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Drag polar
+The relation between drag coefficient and lift coefficient for an aircraft.
+
+### Parasite drag
+Drag not caused by lift: friction, form and interference drag.
+
+### Induced drag
+Drag caused by producing lift with a finite wing.
+
+### Oswald efficiency factor
+A factor e ≤ 1 comparing a wing's induced drag with the elliptical ideal.
+
+### Critical Mach number
+The flight Mach number where local flow first reaches sonic speed.

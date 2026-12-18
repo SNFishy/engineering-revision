@@ -37,8 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 123})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[123 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - Capacitive reactance is the opposition that a capacitor offers to alternating current due to its phase-shifted storage and release of energy in its electric field. Reactance is symbolized by the capital letter “X” and is measured in ohms just like resistance (R).
+> - Capacitive reactance can be calculated using this formula: XC = 1/(2πfC)
+> - Capacitive reactance decreases with increasing frequency. In other words, the higher the frequency, the less it opposes (the more it “conducts”) the AC flow of electrons.
+> - Impedance is the total measure of opposition to electric current and is the complex (vector) sum of (“real”) resistance and (“imaginary”) reactance.
+> - Impedances (Z) are managed just like resistances (R) in series circuit analysis: series impedances add to form the total impedance. Just be sure to perform all calculations in complex (not scalar) form! ZT otal = Z1 + Z2 + . . . Zn
+> - Please note that impedances always add in series, regardless of what type of components comprise the impedances. That is, resistive impedance, inductive impedance, and capacitive impedance are to be treated the same way mathematically.
+> - A purely resistive impedance will always have a phase angle of exactly 0o (ZR = R Ω 0o).
+> - A purely capacitive impedance will always have a phase angle of exactly -90o (ZC = XC Ω -90o).
+> - Ohm’s Law for AC circuits: E = IZ ; I = E/Z ; Z = E/I
+> - When resistors and capacitors are mixed together in circuits, the total impedance will have a phase angle somewhere between 0o and -90o.
+> - Series AC circuits exhibit the same fundamental properties as series DC circuits: current is uniform throughout the circuit, voltage drops add to form the total voltage, and impedances add to form the total impedance.
+> - Impedances (Z) are managed just like resistances (R) in parallel circuit analysis: parallel impedances diminish to form the total impedance, using the reciprocal formula. Just be sure to perform all calculations in complex (not scalar) form! ZT otal = 1/(1/Z1 + 1/Z2 + . . . 1/Zn)
+> - When resistors and capacitors are mixed together in parallel circuits (just as in series circuits), the total impedance will have a phase angle somewhere between 0o and -90o. The circuit current will have a phase angle somewhere between 0o and +90o.
+> - Parallel AC circuits exhibit the same fundamental properties as parallel DC circuits: voltage is uniform throughout the circuit, branch currents add to form the total current, and impedances diminish (through the reciprocal formula) to form the total impedance.
 
 > [!pagefoot]
 > [[123 Source Notes|← Source notes]] [[123 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

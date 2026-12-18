@@ -37,8 +37,19 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 125})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[125 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - A capacitor and inductor directly connected together form something called a tank circuit, which oscillates (or resonates) at one particular frequency. At that frequency, energy is alternately shuffled between the capacitor and the inductor in the form of alternating voltage and current 90 degrees out of phase with each other.
+> - When the power supply frequency for an AC circuit exactly matches that circuit’s natural oscillation frequency as set by the L and C components, a condition of resonance will have been reached.
+> - Resonance occurs when capacitive and inductive reactances are equal to each other.
+> - For a tank circuit with no resistance (R), resonant frequency can be calculated with the following formula:
+> - The total impedance of a series LC circuit approaches zero as the power supply frequency approaches resonance.
+> - The same formula for determining resonant frequency in a simple tank circuit applies to simple series circuits as well.
+> - Extremely high voltages can be formed across the individual components of series LC circuits at resonance, due to high current flows and substantial individual component impedances.
+> - Resonance can be employed to maintain AC circuit oscillations at a constant frequency, just as a pendulum can be used to maintain constant oscillation speed in a timekeeping mechanism.
+> - Resonance can be exploited for its impedance properties: either dramatically increasing or decreasing impedance for certain frequencies. Circuits designed to screen certain frequencies out of a mix of different frequencies are called filters.
+> - Added resistance to an LC circuit can cause a condition known as antiresonance, where the peak impedance effects happen at frequencies other than that which gives equal capacitive and inductive reactances.
+> - Resistance inherent in real-world inductors can contribute greatly to conditions of antiresonance. One source of such resistance is the skin effect, caused by the exclusion of AC current from the center of conductors. Another source is that of core losses in iron-core inductors.
+> - In a simple series LC circuit containing resistance (an “RLC” circuit), resistance does not produce antiresonance. Resonance still occurs when capacitive and inductive reactances are equal.
 
 > [!pagefoot]
 > [[125 Source Notes|← Source notes]] [[125 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

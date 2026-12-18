@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Range
+The distance an aircraft can fly on its fuel.
+
+### Endurance
+The time an aircraft can stay airborne on its fuel.
+
+### Breguet range equation
+R = (V/c)(L/D) ln(W₀/W₁) for jets.
+
+### Specific fuel consumption
+Fuel used per unit of thrust or power per unit time.

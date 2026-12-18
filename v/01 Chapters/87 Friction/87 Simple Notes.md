@@ -37,8 +37,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 87})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[87 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Dry friction resists sliding with a force up to μN, so a body either sticks (F ≤ μsN), is on the point of slipping (F = μsN), or slides (F = μkN), and the same law explains wedges, screws and belts.
+
+## Key points
+- **Coulomb friction**: static friction can be anything up to μsN; once sliding, F = μkN (μk is a little smaller than μs).
+- Friction acts **along the surface**, opposite to the motion or impending motion.
+- **Angle of friction / repose**: tan φ = μs, so a block on a slope starts to slip when the slope angle reaches φ.
+- **Slip or tip?** Check both: compare the push needed to slide with the push needed to tip about an edge.
+- **Wedges** use friction on several faces. **Screws** behave like a wedge wrapped round a cylinder; a self-locking screw has friction angle greater than its lead angle.
+- **Belts and ropes**: T₂ = T₁ e^(μβ), with β the wrap angle in radians. A few turns on a post can hold huge loads.
+
+## Common mistakes
+- Assuming friction always equals μN, even when the body isn't slipping.
+- Using degrees instead of radians in the belt equation.
 
 > [!pagefoot]
 > [[87 Source Notes|← Source notes]] [[87 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

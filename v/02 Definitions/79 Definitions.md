@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Statics
+The branch of mechanics that studies bodies in equilibrium, with no acceleration.
+
+### Equilibrium
+The state of a body when the resultant force and resultant moment on it are both zero.
+
+### Rigid body
+A body assumed not to deform under load.
+
+### Free-body diagram
+A diagram of one isolated body showing all the external forces and moments acting on it.
+
+### Newton
+The SI unit of force, 1 kg·m/s².
+
+### Weight
+The gravitational force on a body, W = mg.

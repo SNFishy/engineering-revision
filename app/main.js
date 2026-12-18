@@ -75,7 +75,8 @@
   // ---------- page rendering
   const setBodyClasses = () => {
     const b = document.body;
-    b.classList.add("theme-dark", "oc-web", "is-readable-line-width", "show-inline-title");
+    let t = "light"; try { t = localStorage.getItem("oc-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); } catch (e) {}
+    b.classList.remove("theme-dark", "theme-light"); b.classList.add(t === "dark" ? "theme-dark" : "theme-light", "oc-web", "is-readable-line-width", "show-inline-title");
   };
   const pageShell = (classes) => {
     const host = $("#oc-page");

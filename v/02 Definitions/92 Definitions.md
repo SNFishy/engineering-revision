@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Heat engine
+A device that turns heat into work in a cycle.
+
+### Carnot cycle
+An ideal reversible cycle of two isothermal and two adiabatic processes.
+
+### Entropy
+A state function measuring energy dispersal or disorder; dS = dQ_rev/T.
+
+### Coefficient of performance
+Useful heat moved per unit of work for a refrigerator or heat pump.
+
+### Reversible process
+An ideal process that can be undone leaving no change anywhere.

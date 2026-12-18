@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Pitot tube
+A forward-facing tube sensing total (ram) pressure.
+
+### Static port
+An opening sensing ambient atmospheric pressure.
+
+### Aneroid
+A sealed, evacuated capsule that expands and contracts with pressure.
+
+### Precession
+The deflection of a gyro at 90° to an applied force.
+
+### AHRS
+Attitude and heading reference system.
+
+### Thermocouple
+Two dissimilar metals that produce a voltage proportional to temperature difference.

@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 82 · Moments and Static Equivalence · Flashcards
 
 > [!lede]
-> 0 flashcards for chapter 82. Rate each card and it comes back when it is due.
+> 15 flashcards for chapter 82. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -28,6 +28,27 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## Moments
+#flashcards/oc/ch82/moments
+Define the moment of a force about a point.::M = Fd, with d the perpendicular distance from the point to the force's line of action.
+SI unit of moment?::Newton-metre (N·m).
+State Varignon's theorem.::The moment of a force equals the sum of the moments of its components.
+2D moment from components about the origin?::M = xF_y − yF_x (counter-clockwise positive).
+How is a 3D moment found?::M = r × F (cross product).
+What is a couple?::Two equal, opposite, parallel forces separated by a distance.
+Why is a couple's moment "free"?::It's the same about every point.
+What must you add when you move a force sideways?::A couple equal to the force's moment about the new point.
+What can any force system be reduced to?::One resultant force and one couple at any chosen point.
+What is a wrench?::A force and a couple whose axis is parallel to the force (the simplest 3D resultant).
+
+## Definitions
+#flashcards/oc/ch82/definitions
+Define: Moment::The turning effect of a force about a point or axis, M = Fd.
+Define: Moment arm::The perpendicular distance from the point to the force's line of action.
+Define: Couple::Two equal, opposite, parallel forces; they produce a pure moment.
+Define: Varignon's theorem::The moment of a force equals the sum of the moments of its components.
+Define: Equivalent system::A simpler force system with the same resultant force and moment.
 
 > [!pagefoot]
 > [[82 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

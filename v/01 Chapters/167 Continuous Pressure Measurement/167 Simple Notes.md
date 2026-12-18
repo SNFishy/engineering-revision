@@ -37,8 +37,10 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 167})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[167 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - Definition of pressure: P = F A (pressure is the amount of force applied over a specified area by a fluid.
+> - Pascal’s principle: changes in fluid pressure are transmitted evenly throughout an enclosed fluid volume. Relevant to pressure measurement, as fluid pressure in all parts of an enclosed system will experience the same changes in pressure.
+> - Hydrostatic pressure: fluids having substantial weight generate pressure proportional to their density and to their vertical height (P = γh and P = ρgh). Relevant to pressure oﬀsets generated in vertical spans of impulse or capillary tubing, causing a pressure instrument to register more or less pressure than that at the process vessel connection.
 
 > [!pagefoot]
 > [[167 Source Notes|← Source notes]] [[167 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

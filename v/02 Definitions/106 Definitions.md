@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Alclad
+Aluminium alloy clad with a thin layer of pure aluminium for corrosion resistance.
+
+### Edge distance
+The distance from a rivet centre to the edge of the sheet.
+
+### Rivet pitch
+The distance between rivet centres in the same row.
+
+### Bend allowance
+The length of the neutral axis through a bend.
+
+### Setback
+The distance from the mold point to the bend tangent line.
+
+### Doubler
+A reinforcing plate added to restore strength at a repair.

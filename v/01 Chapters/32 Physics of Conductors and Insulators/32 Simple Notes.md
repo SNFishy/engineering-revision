@@ -70,5 +70,37 @@ await dv.view("_Scripts/recall", {"chapter": 32})
 > - Saying a fuse protects the appliance. It protects the wiring (and prevents fires).
 > - Forgetting to convert mm² to m² (×10⁻⁶) in $R = \rho L/A$.
 
+> [!summary]- Key points from the book
+> - Electrical conductivity of a material is determined by the configuration of electrons in that materials atoms and molecules (groups of bonded atoms).
+> - All normal conductors possess resistance to some degree.
+> - Electrons flowing through a conductor with (any) resistance will produce some amount of voltage drop across the length of that conductor.
+> - Electrons flow through large-diameter wires easier than small-diameter wires, due to the greater cross-sectional area they have in which to move.
+> - Rather than measure small wire sizes in inches, the unit of ”mil” (1/1000 of an inch) is often employed.
+> - The cross-sectional area of a wire can be expressed in terms of square units (square inches or square mils), circular mils, or ”gauge” scale.
+> - Calculating square-unit wire area for a circular wire involves the circle area formula:
+> - Wire resistance creates heat in operating circuits. This heat is a potential fire ignition hazard.
+> - Skinny wires have a lower allowable current (”ampacity”) than fat wires, due to their greater resistance per unit length, and consequently greater heat generation per unit current.
+> - The National Electrical Code (NEC) specifies ampacities for power wiring based on allowable insulation temperature and wire application.
+> - A fuse is a small, thin conductor designed to melt and separate into two pieces for the purpose of breaking a circuit in the event of excessive current.
+> - A circuit breaker is a specially designed switch that automatically opens to interrupt circuit current in the event of an overcurrent condition. They can be ”tripped” (opened) thermally, by magnetic fields, or by external devices called ”protective relays,” depending on the design of breaker, its size, and the application.
+> - Fuses are primarily rated in terms of maximum current, but are also rated in terms of how much voltage drop they will safely withstand after interrupting a circuit.
+> - Fuses can be designed to blow fast, slow, or anywhere in between for the same maximum level of current.
+> - The best place to install a fuse in a grounded power system is on the ungrounded conductor path to the load. That way, when the fuse blows there will only be the grounded (safe) conductor still connected to the load, making it safer for people to be around.
+> - Conductor resistance increases with increased length and decreases with increased crosssectional area, all other factors being equal.
+> - Specific Resistance (”ρ”) is a property of any conductive material, a figure used to determine the end-to-end resistance of a conductor given length and area in this formula: R = ρl/A
+> - Specific resistance for materials are given in units of Ω-cmil/ft or Ω-meters (metric). Conversion factor between these two units is 1.66243 x 10−9 Ω-meters per Ω-cmil/ft, or 1.66243 x 10−7 Ω-cm per Ω-cmil/ft.
+> - If wiring voltage drop in a circuit is critical, exact resistance calculations for the wires must be made before wire size is chosen.
+> - Most conductive materials change specific resistance with changes in temperature. This is why figures of specific resistance are always specified at a standard temperature (usually 20o or 25o Celsius).
+> - The resistance-change factor per degree Celsius of temperature change is called the temperature coefficient of resistance. This factor is represented by the Greek lower-case letter ”alpha” (α).
+> - A positive coefficient for a material means that its resistance increases with an increase in temperature. Pure metals typically have positive temperature coefficients of resistance. Coefficients approaching zero can be obtained by alloying certain metals.
+> - A negative coefficient for a material means that its resistance decreases with an increase in temperature. Semiconductor materials (carbon, silicon, germanium) typically have negative temperature coefficients of resistance.
+> - The formula used to determine the resistance of a conductor at some temperature other than what is specified in a resistance table is as follows:
+> - Superconductors are materials which have absolutely zero electrical resistance.
+> - All presently known superconductive materials need to be cooled far below ambient temperature to superconduct. The maximum temperature at which they do so is called the transition temperature.
+> - With a high enough applied voltage, electrons can be freed from the atoms of insulating materials, resulting in current through that material.
+> - The minimum voltage required to ”violate” an insulator by forcing current through it is called the breakdown voltage, or dielectric strength.
+> - The thicker a piece of insulating material, the higher the breakdown voltage, all other factors being equal.
+> - Specific dielectric strength is typically rated in one of two equivalent units: volts per mil, or kilovolts per inch.
+
 > [!pagefoot]
 > [[32 Source Notes|← Source notes]] [[32 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

@@ -37,8 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 119})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[119 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Fire protection detects fire or overheat in engines, APUs, cargo and lavatories and extinguishes it, using detectors, warning systems and agents matched to the fire class and zone.
+
+## The big ideas
+- **Fire classes**: A (solids), B (flammable liquids), C (electrical), D (metals).
+- **Detectors**: thermal switches, thermocouples (rate of rise), continuous loops (Kidde, Fenwal), pneumatic loops, smoke and flame detectors.
+- **Fire zones** in engines are classed A to E by airflow.
+- **Extinguishing agents**: Halon 1301 (being replaced), CO₂, water, dry powder.
+- **Engine fire handle** shuts off fuel, hydraulic, bleed and electrics, and arms the bottles. Squibs fire the bottles.
+- **Bottle checks**: weight or pressure against temperature charts; discharge indicators (red disc = thermal, yellow = normal).
+- **Cargo and lavatory** smoke detectors and automatic lavatory bin extinguishers.
+
+## Common mistakes
+- Using water on a Class B or C fire.
+- Reading bottle pressure without the temperature correction.
 
 > [!pagefoot]
 > [[119 Source Notes|← Source notes]] [[119 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

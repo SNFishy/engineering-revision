@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Pascal's law
+Pressure in a confined fluid is transmitted equally in all directions.
+
+### Accumulator
+A vessel storing hydraulic fluid under gas pressure.
+
+### Relief valve
+A valve that opens to limit maximum pressure.
+
+### Actuator
+A device that converts fluid pressure into motion.
+
+### Skydrol
+A fire-resistant phosphate-ester hydraulic fluid.

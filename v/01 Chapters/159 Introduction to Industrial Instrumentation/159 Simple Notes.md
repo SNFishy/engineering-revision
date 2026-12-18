@@ -37,8 +37,10 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 159})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[159 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - Representative signal: using a signaling medium such as compressed air, electric current, or voltage pulses to represent some range of measured variable.
+> - Common-cause failures: when multiple functions in a system depend on a single element, failure of that element will cause all dependent functions to fail. Relevant to design of process alarm switches.
+> - Negative feedback: when the output of a system is degeneratively fed back to the input of that same system, the result is decreased (overall) gain and greater stability. Relevant to loop controller action: in order for a control system to be stable, the feedback must be negative.
 
 > [!pagefoot]
 > [[159 Source Notes|← Source notes]] [[159 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

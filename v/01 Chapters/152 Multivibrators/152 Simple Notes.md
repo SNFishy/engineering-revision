@@ -37,8 +37,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 152})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[152 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - A bistable multivibrator is one with two stable output states.
+> - In a bistable multivibrator, the condition of Q=1 and not-Q=0 is defined as set. A condition of Q=0 and not-Q=1 is conversely defined as reset. If Q and not-Q happen to be forced to the same state (both 0 or both 1), that state is referred to as invalid.
+> - In an S-R latch, activation of the S input sets the circuit, while activation of the R input resets the circuit. If both S and R inputs are activated simultaneously, the circuit will be in an invalid condition.
+> - A race condition is a state in a sequential system where two mutually-exclusive events are simultaneously initiated by a single cause.
+> - The enable input on a multivibrator must be activated for either S or R inputs to have any effect on the output state.
+> - This enable input is sometimes labeled ”E”, and other times as ”EN”.
+> - A D latch is like an S-R latch with only one input: the ”D” input. Activating the D input sets the circuit, and de-activating the D input resets the circuit. Of course, this is only if the enable input (E) is activated as well. Otherwise, the output(s) will be latched, unresponsive to the state of the D input.
+> - D latches can be used as 1-bit memory circuits, storing either a ”high” or a ”low” state when disabled, and ”reading” new data from the D input when enabled.
+> - A flip-flop is a latch circuit with a ”pulse detector” circuit connected to the enable (E) input, so that it is enabled only for a brief moment on either the rising or falling edge of a clock pulse.
+> - Pulse detector circuits may be made from time-delay relays for ladder logic applications, or from semiconductor gates (exploiting the phenomenon of propagation delay).
+> - A J-K flip-flop is nothing more than an S-R flip-flop with an added layer of feedback. This feedback selectively enables one of the two set/reset inputs so that they cannot both carry an active signal to the multivibrator circuit, thus eliminating the invalid condition.
+> - When both J and K inputs are activated, and the clock input is pulsed, the outputs (Q and not-Q) will swap states. That is, the circuit will toggle from a set state to a reset state, or vice versa.
+> - Asynchronous inputs on a flip-flop have control over the outputs (Q and not-Q) regardless of clock input status.
+> - These inputs are called the preset (PRE) and clear (CLR). The preset input drives the flip-flop to a set state while the clear input drives it to a reset state.
+> - It is possible to drive the outputs of a J-K flip-flop to an invalid condition using the asynchronous inputs, because all feedback within the multivibrator circuit is overridden.
+> - A monostable multivibrator has only one stable output state. The other output state can only be maintained temporarily.
+> - Monostable multivibrators, sometimes called one-shots, come in two basic varieties: retriggerable and nonretriggerable.
+> - One-shot circuits with very short time settings may be used to debounce the ”dirty” signals created by mechanical switch contacts.
 
 > [!pagefoot]
 > [[152 Source Notes|← Source notes]] [[152 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

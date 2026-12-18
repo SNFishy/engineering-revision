@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Anti-icing
+Preventing ice from forming on a surface.
+
+### De-icing
+Removing ice that has formed.
+
+### De-ice boot
+An inflatable rubber leading-edge boot that cracks ice off.
+
+### Holdover time
+The time ground de-icing fluid protects the aircraft.

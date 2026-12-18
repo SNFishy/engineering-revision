@@ -37,8 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 81})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[81 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A particle is in equilibrium when the forces on it add to zero, which gives two equations in 2D and three in 3D, enough to find that many unknown forces.
+
+## Key points
+- A **particle** is any body whose forces all meet at one point (concurrent), so moments don't matter.
+- **2D**: ΣF_x = 0 and ΣF_y = 0, two unknowns at most.
+- **3D**: ΣF_x = ΣF_y = ΣF_z = 0, three unknowns at most.
+- **Cables and ropes** pull along their length. An ideal pulley keeps the tension the same on both sides.
+- **Springs**: F = kΔx, where Δx is the stretch from the unstretched length.
+- **Lami's theorem** (three forces): each force divided by the sine of the angle between the other two is the same.
+- **Force triangle**: three forces in equilibrium form a closed triangle when drawn tip-to-tail.
+
+## Common mistakes
+- Assuming a cable can push.
+- Using the spring's total length instead of its stretch.
 
 > [!pagefoot]
 > [[81 Source Notes|← Source notes]] [[81 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

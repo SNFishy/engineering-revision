@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Particle
+A body whose forces are all concurrent, so it can be treated as a point.
+
+### Concurrent forces
+Forces whose lines of action pass through one point.
+
+### Tension
+A pulling force along a cable or member.
+
+### Spring constant
+The stiffness k of a spring, force per unit stretch.
+
+### Lami's theorem
+For three forces in equilibrium, each force is proportional to the sine of the angle between the other two.

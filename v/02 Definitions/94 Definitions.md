@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Angle of attack
+The angle between the chord line and the relative wind.
+
+### Chord
+The straight line from leading edge to trailing edge.
+
+### Camber
+The curvature of an aerofoil's mean line.
+
+### Aspect ratio
+Span squared divided by wing area.
+
+### Dynamic pressure
+q = ½ρV², the kinetic energy per unit volume of the flow.
+
+### Aerodynamic centre
+The point about which the pitching moment doesn't change with angle of attack.

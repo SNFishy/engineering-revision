@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Rate of climb
+The vertical speed of a climbing aircraft.
+
+### Climb angle
+The angle of the flight path above the horizontal.
+
+### Absolute ceiling
+The highest altitude at which level flight is possible.
+
+### Service ceiling
+The altitude where the best rate of climb drops to 100 ft/min.
+
+### Glide ratio
+Horizontal distance covered per unit height lost, equal to L/D.

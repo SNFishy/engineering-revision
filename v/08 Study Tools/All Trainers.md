@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # All Trainers
 
 > [!lede]
-> Every generator across the five fields. Each round is ten fresh questions with worked answers.
+> Every generator across all 15 branches. Each round is ten fresh questions with worked answers.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }

@@ -37,8 +37,16 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 102})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[102 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Constraint analysis turns each performance requirement (stall speed, takeoff, climb, turn, cruise, ceiling) into a boundary on a plot of thrust-to-weight against wing loading, and the designer picks a point in the allowed region.
+
+## Key points
+- **Design variables**: wing loading W/S and thrust-to-weight T/W (or power loading for propeller aircraft).
+- **Stall/landing** requirements cap W/S (a vertical line).
+- **Takeoff, climb, turn, cruise speed and ceiling** each set a minimum T/W as a curve of W/S.
+- The **feasible region** lies above all the T/W curves and left of the W/S limit.
+- The usual best choice is the **lowest T/W** in that region (smallest engine), often at the corner where two constraints cross.
+- Results feed the next sizing steps: wing area S = W/(W/S) and thrust T = W × (T/W).
 
 > [!pagefoot]
 > [[102 Source Notes|← Source notes]] [[102 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

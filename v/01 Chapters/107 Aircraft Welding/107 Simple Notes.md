@@ -37,8 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 107})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[107 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Aircraft welding joins metals by melting them together using oxy-acetylene gas, shielded metal arc, or gas tungsten arc (TIG) welding, and a good weld is smooth, fully penetrated and free of porosity, cracks and oxide.
+
+## The big ideas
+- **Oxy-acetylene**: flame types are carburising (excess acetylene), neutral (most common) and oxidising (excess oxygen, for brazing).
+- **GTAW (TIG)**: a non-consumable tungsten electrode with argon or helium shielding; used for steel tube, aluminium, magnesium and titanium.
+- **GMAW (MIG)**: continuous wire electrode; fast, mainly for production work.
+- **Joint types**: butt, tee, lap, corner and edge.
+- **Steel tube repair**: fish-mouth sleeves, rosette welds, and inner or outer sleeves.
+- **Brazing and soldering** use a filler that melts below the base metal (brazing above 800 °F, soldering below).
+- **Inspection**: good welds have uniform ripples, full penetration and no undercut or porosity.
+
+## Common mistakes
+- Using an oxidising flame on steel, which burns the metal.
+- Welding heat-treated parts without restoring the heat treatment.
 
 > [!pagefoot]
 > [[107 Source Notes|← Source notes]] [[107 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

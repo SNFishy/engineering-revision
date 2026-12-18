@@ -70,5 +70,15 @@ await dv.view("_Scripts/recall", {"chapter": 36})
 > - Using the wrong R: it must be the resistance seen by the capacitor or inductor (Thévenin).
 > - Forgetting the start value when the capacitor is not initially empty.
 
+> [!summary]- Key points from the book
+> - Capacitors act somewhat like secondary-cell batteries when faced with a sudden change in applied voltage: they initially react by producing a high current which tapers off over time.
+> - A fully discharged capacitor initially acts as a short circuit (current with no voltage drop) when faced with the sudden application of voltage. After charging fully to that level of voltage, it acts as an open circuit (voltage drop with no current).
+> - In a resistor-capacitor charging circuit, capacitor voltage goes from nothing to full source voltage while current goes from maximum to zero, both variables changing most rapidly at first, approaching their final values slower and slower as time goes on.
+> - A fully ”discharged” inductor (no current through it) initially acts as an open circuit (voltage drop with no current) when faced with the sudden application of voltage. After ”charging” fully to the final level of current, it acts as a short circuit (current with no voltage drop).
+> - In a resistor-inductor ”charging” circuit, inductor current goes from nothing to full value while voltage goes from maximum to zero, both variables changing most rapidly at first, approaching their final values slower and slower as time goes on.
+> - Universal Time Constant Formula:
+> - To analyze an RC or L/R circuit more complex than simple series, convert the circuit into a Thevenin equivalent by treating the reactive component (capacitor or inductor) as the ”load” and reducing everything else to an equivalent circuit of one voltage source and one series resistor. Then, analyze what happens over time with the universal time constant formula.
+> - To determine the time it takes for an RC or L/R circuit to reach a certain value of voltage or current, you’ll have to modify the universal time constant formula to solve for time instead of change.
+
 > [!pagefoot]
 > [[36 Source Notes|← Source notes]] [[36 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

@@ -37,8 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 104})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[104 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Rigging sets every fixed and movable surface to the angles and cable tensions in the manufacturer's data, so the aircraft flies straight, is stable about all three axes, and the controls move the right way by the right amount.
+
+## The big ideas
+- **Three axes**: longitudinal (roll, ailerons), lateral (pitch, elevator) and vertical (yaw, rudder).
+- **Stability**: static stability is the initial tendency to return; dynamic stability is what happens over time.
+- **Primary controls**: ailerons, elevator, rudder. **Secondary**: flaps, slats, spoilers, trim tabs.
+- **Trim tabs** relieve control pressure; balance and servo tabs help the pilot move the surface.
+- **Cable tension** is set with a tensiometer and corrected for temperature using the chart.
+- **Control travel** is checked with a protractor or travel board against the type certificate data.
+- **Dihedral** gives lateral stability; **wash-out** makes the root stall first so the ailerons keep working.
+
+## Common mistakes
+- Setting cable tension without a temperature correction.
+- Checking travel but not the direction of movement after rigging work.
 
 > [!pagefoot]
 > [[104 Source Notes|← Source notes]] [[104 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

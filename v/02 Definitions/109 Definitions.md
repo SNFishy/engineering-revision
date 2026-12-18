@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Matrix
+The resin that surrounds and binds the fibres in a composite.
+
+### Prepreg
+Reinforcing fabric pre-impregnated with resin.
+
+### Delamination
+Separation of the layers of a composite laminate.
+
+### Honeycomb core
+A lightweight cellular core used in sandwich panels.
+
+### Warp
+The lengthwise threads of a woven fabric.
+
+### Autoclave
+A heated pressure vessel for curing composite parts.

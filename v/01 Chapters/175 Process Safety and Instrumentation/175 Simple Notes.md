@@ -37,8 +37,10 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 175})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[175 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - Activation energy: the amount of energy necessary to initiate a chemical reaction. Relevant to minimum ignition energy (MIE) for explosive mixtures of fuel and oxidizer, and also to intrinsic safety (preventing enough energy from reaching the process energy to possibly ignited a hazardous atmosphere).
+> - Common-cause failures: when multiple functions in a system depend on a single element, failure of that element will cause all dependent functions to fail. Relevant to design of safety shutdown systems and reliability calculations.
+> - Defense-in-Depth: a design philosophy relying on multiple layers of protection, the goal being to maintain some degree of protection in the event of one or more other layers failing.
 
 > [!pagefoot]
 > [[175 Source Notes|← Source notes]] [[175 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

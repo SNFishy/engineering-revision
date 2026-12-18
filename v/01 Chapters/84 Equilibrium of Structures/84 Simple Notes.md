@@ -37,8 +37,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 84})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[84 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Trusses are made of two-force members joined by pins, so each member is in pure tension or compression, found with the method of joints or the method of sections; frames and machines contain multi-force members and are taken apart piece by piece.
+
+## Key points
+- **Truss assumptions**: straight members, pinned joints, loads only at joints, so every member is a two-force member.
+- **Method of joints**: start at a joint with at most two unknowns and use ΣF_x = 0, ΣF_y = 0 at each joint in turn.
+- **Method of sections**: cut through up to three members and use the three rigid-body equations on one side. Fastest when you want one or two member forces.
+- **Zero-force members**: at an unloaded joint with two non-collinear members, both carry zero. At an unloaded joint with three members where two are collinear, the third carries zero.
+- **Sign convention**: assume tension (pulling on the joint). A negative answer means compression.
+- **Frames and machines**: contain multi-force members. Draw a free-body diagram for each member, and use Newton's third law at the shared pins.
+
+## Common mistakes
+- Treating a multi-force member as a two-force member.
+- Losing track of the tension/compression sign.
+
+> [!summary]- Key points from the book
+> - Two-force members provide one useful equilibrium equation and can determine one unknown.
+> - In two dimensions, rigid bodies result in two scalar force equations and one scalar moment equation. Up to three unknowns can be determined.
+> - In three dimensions, rigid bodies produce three scalar force equations and scalar three moment equations. Up to six unknowns can be determined.
 
 > [!pagefoot]
 > [[84 Source Notes|← Source notes]] [[84 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

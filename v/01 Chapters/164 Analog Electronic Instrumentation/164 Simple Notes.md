@@ -37,8 +37,9 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 164})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[164 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - Linear equations: any function represented by a straight line on a graph may be represented symbolically by the slope-intercept formula y = mx + b. Relevant to instrument input/output scaling.
+> - Self-balancing opamp circuits: all self-balancing operational amplifier circuits work on the principle of negative feedback maintaining a nearly zero diﬀerential input voltage to the opamp. Making the “simplifying assumption” that the opamp’s diﬀerential input voltage is exactly zero assists in circuit analysis, as does the assumption that the input terminals draw negligible current.
 
 > [!pagefoot]
 > [[164 Source Notes|← Source notes]] [[164 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

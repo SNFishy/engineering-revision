@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Pressure
+Force per unit area, in pascals.
+
+### Buoyant force
+The upward force from a fluid equal to the weight of fluid displaced.
+
+### Streamline
+The path followed by a fluid particle in steady flow.
+
+### Viscosity
+A fluid's resistance to shear or flow.
+
+### Laminar flow
+Smooth flow in parallel layers.
+
+### Turbulent flow
+Chaotic flow with eddies, at high Reynolds number.

@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Primer
+The first coat applied to improve adhesion and corrosion protection.
+
+### Conversion coating
+A chemical treatment forming a protective layer on metal.
+
+### HVLP
+A spray system using high air volume at low pressure.
+
+### Fish eye
+A round paint defect caused by surface contamination.
+
+### Blushing
+A milky haze in paint caused by trapped moisture.

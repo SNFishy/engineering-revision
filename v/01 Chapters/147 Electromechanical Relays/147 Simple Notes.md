@@ -37,8 +37,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 147})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[147 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - A solenoid is a device that produces mechanical motion from the energization of an electromagnet coil. The movable portion of a solenoid is called an armature.
+> - A relay is a solenoid set up to actuate switch contacts when its coil is energized.
+> - Pull-in current is the minimum amount of coil current needed to actuate a solenoid or relay from its ”normal” (de-energized) position.
+> - Drop-out current is the maximum coil current below which an energized relay will return to its ”normal” state.
+> - A contactor is a large relay, usually used to switch current to an electric motor or other high-power load.
+> - Large electric motors can be protected from overcurrent damage through the use of overload heaters and overload contacts. If the series-connected heaters get too hot from excessive current, the normally-closed overload contact will open, de-energizing the contactor sending power to the motor.
+> - Time delay relays are built in these four basic modes of contact operation:
+> - 1: Normally-open, timed-closed. Abbreviated ”NOTC”, these relays open immediately upon coil de-energization and close only if the coil is continuously energized for the time duration period. Also called normally-open, on-delay relays.
+> - 2: Normally-open, timed-open. Abbreviated ”NOTO”, these relays close immediately upon coil energization and open after the coil has been de-energized for the time duration period. Also called normally-open, off delay relays.
+> - 3: Normally-closed, timed-open. Abbreviated ”NCTO”, these relays close immediately upon coil de-energization and open only if the coil is continuously energized for the time duration period. Also called normally-closed, on-delay relays.
+> - 4: Normally-closed, timed-closed. Abbreviated ”NCTC”, these relays open immediately upon coil energization and close after the coil has been de-energized for the time duration period. Also called normally-closed, off delay relays.
+> - One-shot timers provide a single contact pulse of specified duration for each coil energization (transition from coil off to coil on).
+> - Recycle timers provide a repeating sequence of on-off contact pulses as long as the coil is maintained in an energized state.
+> - Watchdog timers actuate their contacts only if the coil fails to be continuously sequenced on and off (energized and de-energized) at a minimum frequency.
+> - Large electric circuit breakers do not contain within themselves the necessary mechanisms to automatically trip (open) in the event of overcurrent conditions. They must be ”told” to trip by external devices.
+> - Protective relays are devices built to automatically trigger the actuation coils of large electric circuit breakers under certain conditions.
 
 > [!pagefoot]
 > [[147 Source Notes|← Source notes]] [[147 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

@@ -71,5 +71,29 @@ await dv.view("_Scripts/recall", {"chapter": 29})
 > - Forgetting cold-junction compensation for thermocouples.
 > - Measuring a pH probe with an ordinary 10 MΩ meter.
 
+> [!summary]- Key points from the book
+> - A signal is any kind of detectable quantity used to communicate information.
+> - An analog signal is a signal that can be continuously, or infinitely, varied to represent any small amount of change.
+> - Pneumatic, or air pressure, signals used to be used predominately in industrial instrumentation signal systems. This has been largely superseded by analog electrical signals such as voltage and current.
+> - A live zero refers to an analog signal scale using a non-zero quantity to represent 0 percent of real-world measurement, so that any system malfunction resulting in a natural ”rest” state of zero signal pressure, voltage, or current can be immediately recognized.
+> - DC voltage can be used as an analog signal to relay information from one location to another.
+> - A major disadvantage of voltage signaling is the possibility that the voltage at the indicator (voltmeter) will be less than the voltage at the signal source, due to line resistance and indicator current draw. This drop in voltage along the conductor length constitutes a measurement error from transmitter to indicator.
+> - A current source is a device (usually constructed of several electronic components) that outputs a constant amount of current through a circuit, much like a voltage source (ideal battery) outputting a constant amount of voltage to a circuit.
+> - A current ”loop” instrumentation circuit relies on the series circuit principle of current being equal through all components to insure no signal error due to wiring resistance.
+> - The most common analog current signal standard in modern use is the ”4 to 20 milliamp current loop.”
+> - The Seebeck Effect is the production of a voltage between two dissimilar, joined metals that is proportional to the temperature of that junction.
+> - In any thermocouple circuit, there are two equivalent junctions formed between dissimilar metals. The junction placed at the site of intended measurement is called the measurement junction, while the other (single or equivalent) junction is called the reference junction.
+> - Two thermocouple junctions can be connected in opposition to each other to generate a voltage signal proportional to differential temperature between the two junctions. A collection of junctions so connected for the purpose of generating electricity is called a thermopile.
+> - When electrons flow through the junctions of a thermopile, heat energy is transferred from one set of junctions to the other. This is known as the Peltier Effect.
+> - Multiple thermocouple junctions can be connected in parallel with each other to generate a voltage signal representing the average temperature between the junctions. ”Swamping” resistors may be connected in series with each thermocouple to help maintain equality between the junctions, so the resultant voltage will be more representative of a true average temperature.
+> - It is imperative that current in a thermocouple circuit be kept as low as possible for good measurement accuracy. Also, all related wire connections should be clean and tight. Mere millivolts of drop at any place in the circuit will cause substantial measurement errors.
+> - pH is a representation of hydrogen ion activity in a liquid. It is the negative logarithm of the amount of hydrogen ions (in moles) per liter of liquid. Thus: 10−11 moles of hydrogen ions in 1 liter of liquid = 11 pH. 10−5.3 moles of hydrogen ions in 1 liter of liquid = 5.3 pH.
+> - The basic pH scale extends from 0 (strong acid) to 7 (neutral, pure water) to 14 (strong caustic). Chemical solutions with pH levels below zero and above 14 are possible, but rare.
+> - pH can be measured by measuring the voltage produced between two special electrodes immersed in the liquid solution.
+> - One electrode, made of a special glass, is called the measurement electrode. It’s job it to generate a small voltage proportional to pH (ideally 59.16 mV per pH unit).
+> - The extremely high resistance of the measurement electrode’s glass membrane mandates the use of a voltmeter with extremely high internal resistance, or a null-balance voltmeter, to measure the voltage.
+> - A strain gauge is a thin strip of metal designed to measure mechanical load by changing resistance when stressed (stretched or compressed within its elastic limit).
+> - Strain gauge resistance changes are typically measured in a bridge circuit, to allow for precise measurement of the small resistance changes, and to provide compensation for resistance variations due to temperature.
+
 > [!pagefoot]
 > [[29 Source Notes|← Source notes]] [[29 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

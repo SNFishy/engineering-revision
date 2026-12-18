@@ -37,8 +37,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 110})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[110 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Aircraft finishes protect against corrosion and weather and add markings, and a durable paint job depends mostly on surface preparation, the correct primer, the right spray technique and safe handling of hazardous coatings.
+
+## The big ideas
+- **Coatings**: primers (zinc chromate, wash primers, epoxy), then topcoats (polyurethane is most common; acrylic lacquer and enamel older).
+- **Preparation**: strip, clean, abrade or etch, then apply a conversion coating (e.g. Alodine) on aluminium.
+- **Spray guns**: conventional, HVLP (high volume, low pressure, less overspray) and airless.
+- **Defects**: orange peel, runs and sags, fish eyes (contamination), blushing (moisture), dry spray.
+- **Markings**: registration marks have required sizes and positions.
+- **Safety**: isocyanates in polyurethane need supplied-air respirators.
+
+## Common mistakes
+- Painting over silicone contamination, causing fish eyes.
+- Spraying in high humidity, causing blushing.
 
 > [!pagefoot]
 > [[110 Source Notes|← Source notes]] [[110 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

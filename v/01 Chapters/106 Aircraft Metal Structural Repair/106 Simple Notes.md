@@ -37,8 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 106})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[106 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Sheet-metal repairs restore the original strength, stiffness and shape of a damaged part by cleaning up the damage, then adding a doubler or patch with the right rivet type, size, spacing and edge distance.
+
+## The big ideas
+- **Alloys**: 2024-T3 for skins (strong, fatigue-resistant), 7075-T6 for high strength; Alclad has a pure-aluminium coating against corrosion.
+- **Rivets**: AN470 universal head and MS20426 countersunk (100°). Head codes: AD (2117, no mark, driven as received), D and DD need heat treating ("icebox").
+- **Rivet size**: diameter about 3 × the thickness of the thickest sheet.
+- **Edge distance**: 2–2.5D; **pitch**: 3–12D (usually 4–6D); **transverse pitch**: 75% of pitch.
+- **Bend allowance**: the length of the neutral axis around a bend; setback = (R + T) for a 90° bend.
+- **Damage types**: negligible, repairable by patching, repairable by insertion, or replace.
+- **Stop-drilling** a crack tip stops it from growing.
+
+## Common mistakes
+- Using a bend radius below the minimum for the alloy, causing cracks.
+- Too small an edge distance, which tears out the rivet.
 
 > [!pagefoot]
 > [[106 Source Notes|← Source notes]] [[106 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

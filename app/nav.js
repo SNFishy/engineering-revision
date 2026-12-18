@@ -44,16 +44,15 @@
       side.addEventListener("click", e => {
         const t = e.target.closest("[data-f]");
         if (t) { e.preventDefault(); const f = t.dataset.f; st.open[f] = !st.open[f]; keep(); paintSide(); return; }
-        if (e.target.closest("[data-hide]")) { e.preventDefault(); if (!wide()) { close(); return; } st.hidden = true; keep(); apply(); return; }
-        if (e.target.closest("a[href^='#/']") && !wide()) close();
+        if (e.target.closest("[data-hide]")) { e.preventDefault(); if (!docked()) { close(); return; } st.hidden = true; keep(); apply(); return; }
+        if (e.target.closest("a[href^='#/']") && !docked()) close();
       });
       side.addEventListener("input", e => { if (e.target.id === "oc-side-q") filter(e.target.value); });
     }
     const cur = curInfo(), curF = cur.n && CH[cur.n] ? CH[cur.n].field : null;
     const here = decodeURI((location.hash || "").slice(2));
-    let h = `<div class="oc-side-top"><a class="oc-side-logo" href="#/00 Home">⚙ EngRev</a><button class="oc-side-x" data-hide title="Hide the sidebar" aria-label="Hide the sidebar">«</button></div>`;
+    let h = `<div class="oc-side-top"><b class="oc-side-logo">Topics</b><button class="oc-side-x" data-hide title="Hide the sidebar" aria-label="Hide the sidebar">«</button></div>`;
     h += `<input id="oc-side-q" type="search" placeholder="Filter topics…" autocomplete="off">`;
-    h += `<nav class="oc-side-sec">` + SECTIONS.map(([p, l, i]) => `<a href="#/${encodeURI(p)}" class="${here === p ? "is-on" : ""}"><i>${i}</i>${esc(l)}</a>`).join("") + `</nav>`;
     h += `<div class="oc-side-h">Branches</div>`;
     for (const f of FIELDS) {
       const ns = Object.keys(CH).map(Number).filter(n => CH[n].field === f.k).sort((a, b) => a - b);
@@ -122,15 +121,18 @@
     p.closest(".callout").classList.add("oc-tabs2");
   };
 
-  const wide = () => matchMedia("(min-width: 1100px)").matches;
+  const wide = () => matchMedia("(min-width: 1180px)").matches;
   const apply = () => {
     const b = document.body;
-    b.classList.toggle("oc-side-on", wide() && !st.hidden);
-    b.classList.toggle("oc-side-off", wide() && st.hidden);
+    const ch = !!curInfo().n;
+    b.classList.toggle("oc-side-on", wide() && ch && !st.hidden);
+    b.classList.toggle("oc-side-off", !(wide() && ch && !st.hidden));
+    b.classList.add("oc-zen");
   };
-  const open = () => { if (wide()) { st.hidden = false; keep(); apply(); } else document.body.classList.add("oc-side-drawer"); };
+  const docked = () => wide() && !!curInfo().n;
+  const open = () => { if (docked()) { st.hidden = false; keep(); apply(); } else document.body.classList.add("oc-side-drawer"); };
   const close = () => document.body.classList.remove("oc-side-drawer");
-  const toggle = () => { if (wide()) { st.hidden = !st.hidden; keep(); apply(); } else document.body.classList.toggle("oc-side-drawer"); };
+  const toggle = () => { if (docked()) { st.hidden = !st.hidden; keep(); apply(); } else document.body.classList.toggle("oc-side-drawer"); };
 
   const menuBtn = () => {
     const site = document.querySelector('#oc-page .callout[data-callout="site"] .callout-content p');
@@ -142,10 +144,81 @@
     }
   };
 
+
+  // ---------- StudyZen shell: icon rail, top bar, theme, phone tab bar
+  const I = (id, w) => `<svg width="${w || 22}" height="${w || 22}" aria-hidden="true"><use href="#${id}"/></svg>`;
+  const RAIL = [["00 Home", "Home", "n-home"], ["Chapters", "Learn", "n-learn"], ["Trainers", "Practise", "n-prac"], ["Look Up", "Look Up", "n-look"], ["3D Models", "3D", "n-3d"], ["Explore", "Explore", "n-explore"], ["Exam Prep", "Exams", "n-exams"], ["Progress", "Progress", "n-prog"]];
+  const SITE2RAIL = { "⚙ EngRev": "00 Home", "Chapters": "Chapters", "Trainers": "Trainers", "Look Up": "Look Up", "3D": "3D Models", "Explore": "Explore", "Exams": "Exam Prep", "Progress": "Progress" };
+  const activeSec = () => {
+    const site = document.querySelector('#oc-page .callout[data-callout="site"] .callout-content p strong a');
+    if (site) return SITE2RAIL[site.textContent.trim()] || null;
+    if (curInfo().n) return "Chapters";
+    return null;
+  };
+  const isDark = () => document.body.classList.contains("theme-dark");
+  const setTheme = d => {
+    const b = document.body; b.classList.toggle("theme-dark", d); b.classList.toggle("theme-light", !d);
+    try { localStorage.setItem("oc-theme", d ? "dark" : "light"); } catch (e) {}
+    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = d ? "#0f0d1f" : "#ece9fb";
+    for (const u of document.querySelectorAll(".oc-theme use")) u.setAttribute("href", d ? "#i-sun" : "#i-moon");
+  };
+  const paintRail = () => {
+    let r = $("#oc-rail");
+    if (!r) {
+      r = document.createElement("aside"); r.id = "oc-rail"; r.setAttribute("aria-label", "Sections");
+      r.innerHTML = `<a class="oc-rail-logo" href="#/00 Home" title="EngRev">${I("e-gear", 30)}</a>` +
+        RAIL.map(([p, l, i]) => `<a class="oc-rail-a" data-p="${esc(p)}" href="#/${encodeURI(p)}">${I(i)}<span>${l}</span></a>`).join("") +
+        `<a class="oc-rail-a oc-rail-ch" href="#" data-topics>${I("n-chap")}<span>Chapter</span></a><div class="oc-rail-sp"></div>` +
+        `<a class="oc-rail-a" data-p="!settings" href="#!settings">${I("n-set")}<span>Settings</span></a>`;
+      r.addEventListener("click", e => { if (e.target.closest("[data-topics]")) { e.preventDefault(); toggle(); } });
+      document.body.prepend(r);
+    }
+    const sec = location.hash === "#!settings" ? "!settings" : activeSec();
+    for (const a of r.querySelectorAll(".oc-rail-a[data-p]")) a.classList.toggle("is-on", a.dataset.p === sec);
+    r.querySelector(".oc-rail-ch").classList.toggle("is-on", !!curInfo().n);
+  };
+  const name = () => { try { return (localStorage.getItem("oc-share-name") || "").trim(); } catch (e) { return ""; } };
+  const dueCount = () => { try { return (window.OCDue && OCDue()) || 0; } catch (e) { return 0; } };
+  const paintTop = () => {
+    const host = $("#oc-page .markdown-preview-sizer") || $("#oc-page");
+    if (!host || host.querySelector(":scope > #oc-top")) return;
+    const t = document.createElement("div"); t.id = "oc-top";
+    const n = name();
+    t.innerHTML = `<a class="oc-top-menu" href="#" data-topics aria-label="Topics">${I("n-more", 22)}</a>` +
+      `<a class="oc-top-search internal-link" data-href="Search" href="#/Search">${I("i-search", 18)}<span>Search chapters, equations, terms…</span><kbd>Ctrl K</kbd></a><div class="oc-top-grow"></div>` +
+      `<button class="oc-top-btn oc-theme" title="Light or dark" aria-label="Switch light or dark">${I(isDark() ? "i-sun" : "i-moon", 20)}</button>` +
+      `<a class="oc-top-btn oc-bell internal-link" data-href="Spaced Review" href="#/Spaced Review" title="Due for review" aria-label="Due for review">${I("i-bell", 20)}<i class="oc-bell-dot"></i></a>` +
+      `<a class="oc-top-av" href="#!settings" title="Settings, sync and your name" aria-label="Settings">${esc((n || "E")[0].toUpperCase())}<i class="oc-syncdot"></i></a>`;
+    t.querySelector(".oc-theme").onclick = () => setTheme(!isDark());
+    t.querySelector("[data-topics]").onclick = e => { e.preventDefault(); toggle(); };
+    host.prepend(t);
+    window.OCSync && window.OCSync.paintDot && window.OCSync.paintDot();
+  };
+
+  const paintBar = () => {
+    let b = $("#oc-zbar");
+    if (!b) {
+      b = document.createElement("nav"); b.id = "oc-zbar"; b.setAttribute("aria-label", "Sections");
+      b.innerHTML = `<a data-p="00 Home" href="#/00 Home">${I("n-home")}Home</a><a data-p="Chapters" href="#/Chapters">${I("n-learn")}Learn</a>` +
+        `<a class="oc-zbar-fab" href="#/Trainers" data-p="Trainers" aria-label="Practise">${I("n-prac", 26)}</a>` +
+        `<a data-p="Progress" href="#/Progress">${I("n-prog")}Progress</a><a data-p="!more" href="#!more">${I("n-more")}More</a>`;
+      document.body.append(b);
+    }
+    const sec = location.hash === "#!more" ? "!more" : activeSec();
+    for (const a of b.querySelectorAll("a")) a.classList.toggle("is-on", a.dataset.p === sec);
+  };
+  // remember which pages of each topic you've opened (Home's "continue" card uses it)
+  const seen = () => {
+    const c = curInfo(); if (!c.n || !c.page) return;
+    try { const m = JSON.parse(localStorage.getItem("oc-seen") || "{}"); const a = m[c.n] = m[c.n] || []; if (!a.includes(c.page)) a.push(c.page); m._last = c.n; m._lastPage = c.page; localStorage.setItem("oc-seen", JSON.stringify(m)); } catch (e) {}
+  };
+
   window.OCNav = {
-    paint: async () => { await load(); apply(); tabLinks(); paintSide(); paintTabs(); menuBtn(); },
+    paint: async () => { await load(); apply(); tabLinks(); paintSide(); paintTabs(); paintRail(); paintTop(); paintBar(); seen(); const d = Number(localStorage.getItem("oc-due") || 0); for (const x of document.querySelectorAll(".oc-bell")) x.classList.toggle("has-due", d > 0); },
+    GROUPS,
+    setTheme, isDark,
     open, close, toggle,
   };
-  addEventListener("resize", () => { apply(); if (wide()) close(); });
+  addEventListener("resize", () => { apply(); if (docked()) close(); });
   document.addEventListener("keydown", e => { if (e.key === "Escape") close(); });
 })();

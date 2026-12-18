@@ -31,3 +31,21 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Internal energy
+The total kinetic and potential energy of a system's molecules.
+
+### Isobaric process
+A process at constant pressure.
+
+### Isochoric process
+A process at constant volume.
+
+### Isothermal process
+A process at constant temperature.
+
+### Adiabatic process
+A process with no heat transfer.
+
+### State function
+A property that depends only on the current state, not on how it was reached.

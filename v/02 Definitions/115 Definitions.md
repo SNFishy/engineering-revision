@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Oleo strut
+A shock strut using oil and compressed gas.
+
+### Squat switch
+A weight-on-wheels switch on the landing gear.
+
+### Anti-skid
+A system that prevents wheel lock during braking.
+
+### Fusible plug
+A wheel plug that melts to release pressure when too hot.
+
+### Shimmy damper
+A damper that stops nosewheel oscillation.

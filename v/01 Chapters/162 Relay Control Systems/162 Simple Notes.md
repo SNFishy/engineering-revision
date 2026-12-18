@@ -37,8 +37,11 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 162})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[162 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - Amplification: the control of a relatively large signal by a relatively small signal. Relevant to the role of relays as interposing devices.
+> - Interposing: the use of a relay as an intermediary between electrically incompatible devices.
+> - “Normal” switch status: the “normal” status of a switch contact as defined by the manufacturer is its resting condition (minimum stimulus).
+> - “Seal-in” circuit: when an electrical relay uses one of its own switch contacts to continue its own coil energization after the initial triggering event has passed. Relevant to all manner of relay control circuits.
 
 > [!pagefoot]
 > [[162 Source Notes|← Source notes]] [[162 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

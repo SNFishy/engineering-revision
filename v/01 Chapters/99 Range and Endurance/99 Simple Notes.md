@@ -37,8 +37,16 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 99})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[99 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Range and endurance depend on burning fuel slowly: the Breguet equations show jets should cruise for maximum √C_L/C_D (range) or L/D (endurance), while propeller aircraft want L/D (range) or minimum power (endurance).
+
+## Key points
+- **Endurance** = time in the air; **range** = distance.
+- **Jet range (Breguet)**: R = (V/c)(L/D) ln(W₀/W₁), best at maximum √C_L/C_D (a bit faster than minimum drag speed), and better higher up.
+- **Jet endurance**: E = (1/c)(L/D) ln(W₀/W₁), best at (L/D)max.
+- **Propeller range**: R = (η/c)(L/D) ln(W₀/W₁), best at (L/D)max.
+- **Propeller endurance**: best at minimum power required, C_L^1.5/C_D maximum.
+- As fuel burns, weight falls, so the best speed for range falls too (cruise-climb or step climbs).
 
 > [!pagefoot]
 > [[99 Source Notes|← Source notes]] [[99 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

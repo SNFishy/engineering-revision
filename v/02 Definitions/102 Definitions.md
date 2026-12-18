@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Wing loading
+Aircraft weight divided by wing area, W/S.
+
+### Thrust-to-weight ratio
+Engine thrust divided by aircraft weight.
+
+### Constraint diagram
+A plot of T/W against W/S showing each performance requirement as a boundary.
+
+### Design point
+The chosen T/W and W/S satisfying all constraints.

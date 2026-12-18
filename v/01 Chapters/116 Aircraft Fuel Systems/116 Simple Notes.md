@@ -37,8 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 116})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[116 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> The fuel system stores fuel in tanks, feeds it to the engines at the right pressure and flow free of contamination, and lets the crew monitor quantity, crossfeed between tanks and jettison or vent safely.
+
+## The big ideas
+- **Fuels**: Avgas (100LL is blue) for piston engines; Jet A and Jet A-1 (kerosene) for turbines.
+- **Tanks**: rigid removable, bladder (flexible) and integral (sealed wing structure, "wet wing").
+- **Gravity feed** for high-wing light aircraft; **pump feed** with boost pumps for others.
+- **Components**: selector valves, strainers and sumps, boost pumps, fuel heaters (for jets), crossfeed valves.
+- **Quantity**: capacitance probes measure fuel mass because capacitance depends on fuel's dielectric.
+- **Contamination**: water, particles, microbial growth. Sump drains every preflight.
+- **Vents** keep tanks at atmospheric pressure; **jettison** dumps fuel to reach landing weight.
+- **Fire safety**: bonding during refuelling prevents static sparks.
+
+## Common mistakes
+- Putting Jet A into a piston aircraft (it causes detonation and engine failure).
+- Skipping fuel sump checks for water.
 
 > [!pagefoot]
 > [[116 Source Notes|← Source notes]] [[116 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

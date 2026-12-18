@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### VOR
+VHF omnidirectional range, a ground beacon giving bearing information.
+
+### ILS
+Instrument landing system giving lateral and vertical approach guidance.
+
+### DME
+Distance measuring equipment giving slant range to a station.
+
+### Transponder
+A device that replies to radar interrogation with coded data.
+
+### ELT
+Emergency locator transmitter.

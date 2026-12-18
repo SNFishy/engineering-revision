@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Moment
+The turning effect of a force about a point or axis, M = Fd.
+
+### Moment arm
+The perpendicular distance from the point to the force's line of action.
+
+### Couple
+Two equal, opposite, parallel forces; they produce a pure moment.
+
+### Varignon's theorem
+The moment of a force equals the sum of the moments of its components.
+
+### Equivalent system
+A simpler force system with the same resultant force and moment.

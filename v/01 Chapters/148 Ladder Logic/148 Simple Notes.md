@@ -37,8 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 148})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[148 Source Notes|source notes]] for now.
+> [!summary] Key points from the book
+> - Ladder diagrams (sometimes called ”ladder logic”) are a type of electrical notation and symbology frequently used to illustrate how electromechanical switches and relays are interconnected.
+> - The two vertical lines are called ”rails” and attach to opposite poles of a power supply, usually 120 volts AC. L1 designates the ”hot” AC wire and L2 the ”neutral” (grounded) conductor.
+> - Horizontal lines in a ladder diagram are called ”rungs,” each one representing a unique parallel circuit branch between the poles of the power supply.
+> - Typically, wires in control systems are marked with numbers and/or letters for identification. The rule is, all permanently connected (electrically common) points must bear the same label.
+> - Parallel contacts are logically equivalent to an OR gate.
+> - Series contacts are logically equivalent to an AND gate.
+> - Normally closed (N.C.) contacts are logically equivalent to a NOT gate.
+> - A relay must be used to invert the output of a logic gate function, while simple normallyclosed switch contacts are sufficient to represent inverted gate inputs.
+> - Switch contacts installed in a rung of ladder logic designed to interrupt a circuit if certain physical conditions are not met are called permissive contacts, because the system requires permission from these inputs to activate.
+> - Switch contacts designed to prevent a control system from taking two incompatible actions at once (such as powering an electric motor forward and backward simultaneously) are called interlocks.
+> - Motor contactor (or ”starter”) coils are typically designated by the letter ”M” in ladder logic diagrams.
+> - Continuous motor operation with a momentary ”start” switch is possible if a normallyopen ”seal-in” contact from the contactor is connected in parallel with the start switch, so that once the contactor is energized it maintains power to itself and keeps itself ”latched” on.
+> - Time delay relays are commonly used in large motor control circuits to prevent the motor from being started (or reversed) until a certain amount of time has elapsed from an event.
+> - The goal of fail-safe design is to make a control system as tolerant as possible to likely wiring or component failures.
+> - The most common type of wiring and component failure is an ”open” circuit, or broken connection. Therefore, a fail-safe system should be designed to default to its safest mode of operation in the case of an open circuit.
 
 > [!pagefoot]
 > [[148 Source Notes|← Source notes]] [[148 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

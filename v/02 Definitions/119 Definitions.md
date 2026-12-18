@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Squib
+An electrically fired explosive cartridge that opens an extinguisher bottle.
+
+### Continuous-loop detector
+A long sensing element that detects overheat anywhere along its length.
+
+### Fire zone
+A designated engine or nacelle area classed by its airflow.
+
+### Halon 1301
+A gaseous fire-extinguishing agent.
+
+### Class B fire
+A fire involving flammable liquids.

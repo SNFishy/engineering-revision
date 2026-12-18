@@ -37,8 +37,16 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 95})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[95 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Engines make thrust by accelerating air backwards (T = ṁ(V_e − V)); propeller aircraft give roughly constant power while jets give roughly constant thrust, and both lose output as air gets thinner.
+
+## Key points
+- **Momentum thrust**: T = ṁ(V_e − V_∞). A big mass flow with a small speed increase is more efficient.
+- **Propulsive efficiency** η_p = 2/(1 + V_e/V). Turbofans beat turbojets at subsonic speeds.
+- **Propeller aircraft**: power available ≈ constant with speed, so thrust falls with speed (T = ηP/V).
+- **Jets**: thrust available ≈ constant with speed, so power available rises (P = TV).
+- **Altitude**: output falls roughly with density ratio σ = ρ/ρ₀ (turbocharged engines hold power longer).
+- **Fuel use**: piston engines are rated by specific fuel consumption per unit power; jets by TSFC per unit thrust.
 
 > [!pagefoot]
 > [[95 Source Notes|← Source notes]] [[95 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

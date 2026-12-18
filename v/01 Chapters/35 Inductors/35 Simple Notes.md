@@ -65,5 +65,14 @@ await dv.view("_Scripts/recall", {"chapter": 35})
 > - Forgetting the N² in the inductance formula (doubling turns gives four times L).
 > - Breaking inductive current without a path, which causes destructive spikes.
 
+> [!summary]- Key points from the book
+> - Inductors react against changes in current by dropping voltage in the polarity necessary to oppose the change.
+> - When an inductor is faced with an increasing current, it acts as a load: dropping voltage as it absorbs energy (negative on the current entry side and positive on the current exit side, like a resistor).
+> - When an inductor is faced with a decreasing current, it acts as a source: creating voltage as it releases stored energy (positive on the current entry side and negative on the current exit side, like a battery).
+> - The ability of an inductor to store energy in the form of a magnetic field (and consequently to oppose changes in current) is called inductance. It is measured in the unit of the Henry (H).
+> - Inductors used to be commonly known by another term: choke. In large power applications, they are sometimes referred to as reactors.
+> - Inductances add in series.
+> - Inductances diminish in parallel.
+
 > [!pagefoot]
 > [[35 Source Notes|← Source notes]] [[35 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]
