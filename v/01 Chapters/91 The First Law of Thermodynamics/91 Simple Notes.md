@@ -50,6 +50,26 @@ await dv.view("_Scripts/recall", {"chapter": 91})
 - **Cycles**: ΔU = 0 over a full cycle, so the net work equals the net heat. It is the area enclosed by the loop.
 - Internal energy is a **state function**; heat and work depend on the path.
 
+## Energy is conserved
+The **first law of thermodynamics** is the law of conservation of energy applied to heat and work: ΔU = Q − W. The change in a system's **internal energy** equals the heat added to it minus the work it does on its surroundings. (Some books use +W for work done *on* the system; check the convention in use.) Engines, refrigerators and power plants are all analysed by keeping track of these energy flows.
+
+## Work done by a gas
+When a gas expands against a piston, it does work W = ∫p dV, which is the area under the process curve on a **p–V diagram**. At constant pressure this is simply W = pΔV. Compressing a gas requires work to be done on it.
+
+## Common processes
+- **Isobaric** (constant pressure): W = pΔV; heat goes into both internal energy and work.
+- **Isochoric** (constant volume): W = 0, so all the heat changes the internal energy.
+- **Isothermal** (constant temperature): for an ideal gas ΔU = 0, so Q = W = nRT ln(V₂/V₁).
+- **Adiabatic** (no heat transfer): Q = 0, so the work comes entirely from internal energy. The gas cools as it expands and heats as it is compressed, following pV^γ = constant. A diesel engine ignites fuel using the heat of rapid adiabatic compression.
+
+*Worked example.* A gas absorbs 500 J of heat and does 200 J of work on a piston. Its internal energy rises by 500 − 200 = 300 J.
+
+## Cycles
+In a **cycle**, the system returns to its starting state, so ΔU = 0 and the net heat in equals the net work out. The work per cycle is the area enclosed on the p–V diagram. Heat engines run on cycles: taking heat from a hot source, converting part of it into work, and rejecting the rest. The first law says you can't get more work out than the heat you put in.
+
+## Internal energy of an ideal gas
+For an ideal gas, internal energy depends only on temperature: ΔU = nC_vΔT, whatever the process. This is extremely useful: once you know the start and end temperatures, you know ΔU, and then the first law gives the heat or work.
+
 > [!summary]- Key points from the book
 > - A general equation of state for a closed system has the form with an ideal gas as an illustrative example.
 > - A thermodynamic system, its boundary, and its surroundings must be defined with all the roles of the components fully explained before we can analyze a situation.

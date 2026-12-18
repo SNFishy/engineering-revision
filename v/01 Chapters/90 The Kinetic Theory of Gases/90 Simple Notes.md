@@ -49,6 +49,23 @@ await dv.view("_Scripts/recall", {"chapter": 90})
 - **Equipartition**: each degree of freedom carries ½k_BT on average.
 - **Speeds are spread out** (the Maxwell–Boltzmann distribution); hotter gas has a wider, faster distribution.
 
+## Explaining gases from particles
+The **kinetic theory** explains the behaviour of gases by treating them as huge numbers of tiny particles in rapid random motion, colliding with each other and with the container walls. **Pressure** is the result of countless collisions pushing on the walls. **Temperature** is a measure of the particles' average kinetic energy. These simple ideas explain the gas laws.
+
+## The ideal gas law
+For an ideal gas, **pV = nRT**, where p is pressure, V is volume, n is the number of moles, R = 8.314 J/mol·K and T is the absolute temperature. An equivalent form per molecule is pV = NkT, with k the Boltzmann constant. Real gases behave ideally when they are at low pressure and well above their boiling point, which is true for air in most engineering situations.
+
+*Worked example.* One mole of gas at 0 °C (273 K) and 1 atm (101,325 Pa) occupies V = nRT/p = 8.314 × 273 / 101,325 ≈ 0.0224 m³, or 22.4 litres.
+
+## Pressure and molecular speed
+Kinetic theory shows that the average kinetic energy of a gas molecule is (3/2)kT. This gives the **root-mean-square speed**: v_rms = √(3RT/M), where M is the molar mass in kg/mol. For nitrogen at room temperature this is about 510 m/s. Lighter molecules move faster at the same temperature, which is why hydrogen and helium escape from the atmosphere.
+
+## Heat capacities of gases
+Heating a gas at constant volume only raises the molecules' kinetic energy, but heating at constant pressure also lets the gas expand and do work. So the molar heat capacity at constant pressure is larger: C_p = C_v + R. The ratio γ = C_p/C_v (1.67 for monatomic gases, about 1.4 for air) appears in many engineering formulas, such as for adiabatic compression and the speed of sound.
+
+## Distribution of speeds
+Not all molecules move at the same speed. The **Maxwell–Boltzmann distribution** describes the spread: at higher temperatures, the curve shifts to higher speeds and spreads out. The fastest molecules are responsible for evaporation and for starting chemical reactions, which is why both speed up so much with temperature.
+
 > [!summary]- Key points from the book
 > - In a mixture of gases, each gas exerts a pressure equal to the total pressure times the fraction of the mixture that the gas makes up.
 > - The mean free path (the average distance between collisions) and the mean free time of gas molecules are proportional to the temperature and inversely proportional to the molar density and the molecules’ cross-sectional area.

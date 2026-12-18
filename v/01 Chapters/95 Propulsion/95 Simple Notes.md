@@ -48,5 +48,23 @@ await dv.view("_Scripts/recall", {"chapter": 95})
 - **Altitude**: output falls roughly with density ratio σ = ρ/ρ₀ (turbocharged engines hold power longer).
 - **Fuel use**: piston engines are rated by specific fuel consumption per unit power; jets by TSFC per unit thrust.
 
+## Thrust and power
+Aircraft engines provide either **thrust** (jets) or **power** (propeller engines). They are linked by the speed: **power available = thrust × velocity**. A jet engine's thrust is roughly constant with speed, so its power available rises with speed. A propeller engine's power is roughly constant, so the thrust it provides falls as speed increases. This difference changes the best speeds for many performance tasks.
+
+## Propellers
+A propeller converts engine shaft power into thrust power with an efficiency η_p, typically 80–85% in cruise: P_available = η_p × P_shaft. At very low speeds, propeller efficiency falls, but the thrust is high, which is why propeller aircraft accelerate well at takeoff.
+
+## Jet engines
+A jet engine produces thrust by accelerating air: T = ṁ(V_exit − V_inlet). Turbojets accelerate a small mass of air to a very high speed; turbofans accelerate a larger mass to a lower speed, which is more efficient at subsonic speeds because less kinetic energy is wasted in the exhaust. That's why airliners use high-bypass turbofans and why the **propulsive efficiency** η = 2/(1 + V_exit/V) is higher when the exhaust speed is close to the flight speed.
+
+## Effect of altitude
+Engines breathe air, so their output falls as density drops. A simple model is that thrust or power is proportional to density ratio σ = ρ/ρ₀. Turbocharged piston engines and turbine engines can hold their sea-level output up to a certain altitude. Because the aircraft's drag also changes with altitude, the combination sets the aircraft's ceiling and best cruise altitude.
+
+## Fuel consumption
+Engines are compared by how much fuel they use for the output they give. **Specific fuel consumption** is fuel flow per unit power (for piston engines) or per unit thrust (**TSFC**, for jets). Lower is better. TSFC tends to rise with speed for jets, while piston engines' SFC is roughly constant. These numbers drive range and endurance calculations.
+
+## Matching engine and airframe
+The aircraft's performance comes from where the **power or thrust available** curve meets the **power or thrust required** curve. Choosing an engine means checking that there is enough excess power for climb, takeoff and maximum speed at the altitudes the aircraft must operate.
+
 > [!pagefoot]
 > [[95 Source Notes|← Source notes]] [[95 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

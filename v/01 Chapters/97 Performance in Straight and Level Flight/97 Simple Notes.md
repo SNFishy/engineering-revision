@@ -48,5 +48,22 @@ await dv.view("_Scripts/recall", {"chapter": 97})
 - **Stall speed** V_s = √(2W/(ρSC_Lmax)).
 - **Altitude** effects: the curves shift to higher true airspeeds, and available thrust falls.
 
+## Steady level flight
+In steady level flight, **lift equals weight** and **thrust equals drag**. From L = W = ½ρV²SC_L, the lift coefficient needed is C_L = 2W/(ρV²S). At low speed, the wing must fly at a high C_L (high angle of attack); at high speed, a low C_L. The slowest possible steady speed is the **stall speed**: V_stall = √(2W/(ρSC_Lmax)).
+
+*Worked example.* A 10,000 N aircraft with a 16 m² wing and C_Lmax = 1.6 at sea level (ρ = 1.225): V_stall = √(2 × 10,000 / (1.225 × 16 × 1.6)) ≈ 25.2 m/s, about 49 knots. At a higher altitude with lower density, the stall speed (true airspeed) rises.
+
+## The drag curve
+Drag in level flight is D = qSC_D0 + KW²/(qS). The first term, parasite drag, grows with speed squared; the second, induced drag, falls with speed squared. Adding them gives a U-shaped **thrust required** curve. Its minimum is where parasite drag equals induced drag, which is also where the **lift-to-drag ratio** L/D is greatest. That maximum L/D depends only on C_D0 and K: (L/D)_max = 1/(2√(C_D0 K)).
+
+## Power required
+**Power required** is drag times speed: P_R = DV. Its minimum occurs at a lower speed than minimum drag, where induced drag is three times parasite drag, at about 0.76 times the minimum-drag speed. This matters for propeller aircraft, whose engines are rated in power.
+
+## Maximum and minimum speeds
+The maximum level-flight speed is where the thrust (or power) available curve crosses the required curve on the high-speed side. On the low-speed side, the minimum speed is usually limited by the stall, but at high altitudes it can be set by the thrust curve. As altitude increases, these two speeds come closer until they meet at the **absolute ceiling**.
+
+## Flying on the back of the curve
+At speeds below minimum drag (or minimum power), slowing down *increases* the thrust (or power) needed. This **region of reverse command**, or "back side of the power curve", can catch pilots out on approach: pulling the nose up to stretch a glide actually increases the descent.
+
 > [!pagefoot]
 > [[97 Source Notes|← Source notes]] [[97 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]
