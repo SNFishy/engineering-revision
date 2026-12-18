@@ -830,7 +830,7 @@ def lookup_pages():
     for p in sorted(glob.glob(os.path.join(T, "lookup", "*.md"))):
         lookup_page(os.path.basename(p)[:-3], rd(p))
     # Formula and Data Sheet: every chapter's equations, grouped by field, folded per chapter
-    parts = ["# Formula and Data Sheet", "> [!lede]\n> Every formula from all 78 chapters, grouped by field. Open a chapter to see its formulae; constants and material data are in the [[Data Book Home|Data Book]].",
+    parts = ["# Formula and Data Sheet", "> [!lede]\n> Every formula from all 196 chapters, grouped by branch. Open a chapter to see its formulae; constants and material data are in the [[Data Book Home|Data Book]].",
              callout("about", "How this page works", "Each block is one chapter's formula list, taken from its Equations page. Use the search box on [[All Equations]] to find a formula by name. Values for g, E, ρ and so on are in the [[Data Book Home|Data Book]]; conversions are in [[Units and Conversions]].", fold="-")]
     for f, fname, book, icon in FIELDS:
         parts.append(f"## {icon} {fname}")
@@ -850,21 +850,36 @@ def spec_data():
     for c in CHAPTERS:
         n, body = c["n"], csec(n := c["n"], "simple")
         pts = []
+        add = lambda t: pts.append({"id": f"{nn(n)}.{len(pts) + 1}", "text": t, "chapters": [n], "links": [{"ch": n, "t": c["title"]}]})
         for m in re.finditer(r"^## (.+?)\n(.*?)(?=^## |^> \[!mistake|\Z)", body, re.S | re.M):
             head = strip_md(m.group(1))
-            first = next((strip_md(l[2:]) for l in m.group(2).splitlines() if re.match(r"^(- |\d+\. )", l)), "")
-            first = re.sub(r"^\d+\.\s*", "", first)
-            pts.append({"id": f"{nn(n)}.{len(pts) + 1}", "text": head + (": " + first if first else ""), "chapters": [n], "links": [{"ch": n, "t": c["title"]}]})
+            if re.match(r"(?i)common mistakes|mistakes", head):
+                continue
+            bullets = [re.sub(r"^\d+\.\s*", "", strip_md(re.sub(r"^(- |\d+\. )", "", l))) for l in m.group(2).splitlines() if re.match(r"^(- |\d+\. )", l)]
+            if len(bullets) >= 3 and re.match(r"(?i)(the )?(big|key|main) (ideas|points)|summary|key facts", head):
+                for b in bullets:  # a list of key ideas: one spec point each
+                    add(b)
+            else:
+                add(head + (": " + bullets[0] if bullets else ""))
+        # the fuller explained sections added to Simple Notes: one outcome each, with its opening sentence
+        for m in re.finditer(r"^### (.+?)\n(.*?)(?=^### |\Z)", csec(n, "explain"), re.S | re.M):
+            para = next((strip_md(l) for l in m.group(2).splitlines() if l.strip() and not l.lstrip().startswith(("|", ">", "$", "-", "#"))), "") or next((strip_md(l.lstrip()[2:]) for l in m.group(2).splitlines() if l.lstrip().startswith("- ")), "")
+            first = re.split(r"(?<=[.!?])\s", para, maxsplit=1)[0] if para else ""
+            add(strip_md(m.group(1)) + (": " + (first if len(first) < 220 else first[:217] + "…") if first else ""))
         if pts:
             mods.append({"id": f"{FIELD[c['field']][3]} {nn(n)}", "title": c["title"], "verified": True, "points": pts})
     write("_Data/spec.json", {"source": "EngRev course specification (learning outcomes from each chapter's notes)", "verified": True, "modules": mods})
     chs = []
     srcs = {}
-    for b in ("faa", "lec", "njit"):
-        fp = os.path.join(T, "src", f"{b}.json")
-        if os.path.exists(fp):
-            for x in json.load(open(fp)):
-                srcs[x["n"]] = x
+    for fp in sorted(glob.glob(os.path.join(T, "src", "*.json"))):
+        try:
+            data = json.load(open(fp))
+        except ValueError:
+            continue
+        if isinstance(data, list) and data and isinstance(data[0], dict) and "sections" in data[0]:
+            for x in data:
+                if x.get("sections") and all(isinstance(sec, dict) and "lines" in sec for sec in x["sections"]):
+                    srcs[x["n"]] = x
     for c in CHAPTERS:
         n, secs = c["n"], []
         if n in srcs:

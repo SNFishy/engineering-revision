@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Exam Prep"
 # Spec Checklist
 
 > [!lede]
-> Two checklists: the **Course spec** (a learning outcome for every topic in all 78 chapters) and the **Book spec** (every section of the five source books, with its key points)
+> Two checklists: the **Course spec** (a learning outcome for every topic in all 196 chapters) and the **Book spec** (every section of every free source book, with its key points)
 
 > [!about]- How this page works
 > Rate each line *Not yet*, *Shaky* or *Got it*. Open a block to see its points, use *read* to jump to that section of the book, and *practise* to open the Question Bank on that chapter. Your ratings are saved separately for each tab.

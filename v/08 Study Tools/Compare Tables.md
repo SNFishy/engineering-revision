@@ -16,7 +16,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Look Up", 
 
 # Compare Tables
 > [!lede]
-> Side-by-side tables for the pairs that get mixed up in all five fields. Each starts with the key difference, then the table, the usual mix-ups and a quick check.
+> Side-by-side tables for the pairs that get mixed up across the branches. Each starts with the key difference, then the table, the usual mix-ups and a quick check.
 
 > [!sec]- ✈️ Reciprocating engine vs gas turbine
 > **Key difference:** a piston engine works in separate strokes in one cylinder (intermittent combustion); a gas turbine does each process continuously in its own section.

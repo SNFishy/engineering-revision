@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Look Up", 
 # Formula and Data Sheet
 
 > [!lede]
-> Every formula from all 78 chapters, grouped by field. Open a chapter to see its formulae; constants and material data are in the [[Data Book Home|Data Book]].
+> Every formula from all 196 chapters, grouped by branch. Open a chapter to see its formulae; constants and material data are in the [[Data Book Home|Data Book]].
 
 > [!about]- How this page works
 > Each block is one chapter's formula list, taken from its Equations page. Use the search box on [[All Equations]] to find a formula by name. Values for g, E, ρ and so on are in the [[Data Book Home|Data Book]]; conversions are in [[Units and Conversions]].

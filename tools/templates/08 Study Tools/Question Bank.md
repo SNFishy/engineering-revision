@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Question Bank
 
 > [!lede]
-> 4,160 exam-style questions across all 78 chapters · multiple choice, written answers and calculations, auto-marked with a self-mark option
+> 6,390 exam-style questions across all 196 chapters · multiple choice, written answers and calculations, auto-marked with a self-mark option
 
 > [!about]- How this page works
 > Filter by chapter, type and level, type your answer and press Mark my answer: written answers are auto-marked against the mark scheme, and you can change the mark or mark it yourself. Your marks feed [[Weak Spots]] and the [[Progress Report]]. Questions you drop marks on come back sooner.
