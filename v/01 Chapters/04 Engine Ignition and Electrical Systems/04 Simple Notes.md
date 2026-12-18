@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 4 · Engine Ignition and Electrical Systems (simple)
 
 > [!lede]
-> Short notes for chapter 4: the key ideas in plain words, then the common mistakes.
+> Notes for chapter 4 in plain words: the key ideas, then each one explained properly with examples, then the common mistakes.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -68,6 +68,23 @@ await dv.view("_Scripts/recall", {"chapter": 4})
 - Wire is sized for current and voltage drop; bundles are laced and tied, routed away from heat and fluids, and protected with grommets, conduit and clamps.
 - [[04 Definitions#Bonding|Bonding]] connects metal parts to give a low-resistance path for current, prevent static build-up and reduce radio noise. Grounding returns circuit current to the structure.
 - Terminal lugs are crimped with the correct tool; connectors and splices follow approved practice.
+
+## Why ignition has to be so reliable
+A piston engine needs a spark at exactly the right moment in every cylinder, thousands of times a minute. If the spark comes too early the burning charge pushes against the rising piston, which can cause detonation. If it comes too late, power is lost and the exhaust runs hot. For safety, aircraft piston engines have **dual ignition**: two independent magnetos, each firing its own spark plug in every cylinder. If one system fails the engine keeps running, and two flame fronts burning in from two sides also make combustion faster and more complete.
+
+## How a magneto makes a spark without a battery
+A magneto is a small generator driven by the engine. A rotating permanent magnet makes the magnetic field through a coil reverse as the engine turns. The primary winding of the coil carries current while the field changes, and a set of **breaker points** opens at the moment of greatest current (the **E-gap** position). The sudden collapse of current and field induces a very high voltage in the secondary winding, which has many more turns. A **capacitor** across the points stops them arcing so the current collapses quickly. The high voltage goes through the distributor to the right spark plug.
+
+Because the magneto makes its own electricity, the engine keeps running even if the aircraft's battery and alternator fail. That also means a magneto is dangerous on the ground: if its **P-lead** (the wire that grounds the primary circuit to switch it off) breaks, the magneto is live and turning the propeller by hand can start the engine. Always treat a propeller as live.
+
+## Timing and checks
+Magneto timing is set so the spark occurs a fixed number of degrees before top dead centre on the compression stroke. Before flight the pilot does a **mag check**: running on each magneto alone should cause only a small drop in rpm. A large drop or rough running points to a fouled plug or a faulty magneto; no drop at all can mean a P-lead is not grounding.
+
+## Electronic and turbine ignition
+Many modern piston engines use electronic ignition, which can vary timing with engine speed and load for better economy. Turbine engines only need ignition to start: once the flame is lit in the combustion chamber it keeps burning by itself. Turbine **igniters** produce a very high-energy spark from a capacitor discharge unit. Continuous ignition can be selected in heavy rain, icing or turbulence to relight the engine instantly if the flame goes out. These high-energy units can store a lethal charge, so they must be left to discharge before they are worked on.
+
+## Engine electrical systems
+The engine also drives the aircraft's **alternator** or generator, which charges the battery and powers the electrical bus. A voltage regulator holds the output steady, and the ammeter or load meter shows whether the battery is charging. Wiring on the engine must be supported, protected from chafing and heat, and bonded so that static and fault currents have a safe path to ground.
 
 > [!mistake] Common mistakes
 > - Thinking "switch off" opens the magneto circuit. It grounds it; a disconnected P-lead leaves the magneto live.

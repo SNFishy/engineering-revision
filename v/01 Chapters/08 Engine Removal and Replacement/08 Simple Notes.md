@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 8 · Engine Removal and Replacement (simple)
 
 > [!lede]
-> Short notes for chapter 8: the key ideas in plain words, then the common mistakes.
+> Notes for chapter 8 in plain words: the key ideas, then each one explained properly with examples, then the common mistakes.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -62,6 +62,28 @@ await dv.view("_Scripts/recall", {"chapter": 8})
 ## Preservation and storage
 - Engines not used for a while must be [[08 Definitions#Preservation|preserved]]: run with or replace oil with corrosion-preventive oil, spray cylinders, fit desiccant plugs (cobalt-chloride indicating: blue = dry, pink = moist), seal openings. Inspect stored engines regularly and depreserve before return to service.
 - Engines are shipped in metal or wooden containers with desiccant and humidity indicators.
+
+## Why engines come off
+Engines are removed when they reach their overhaul time (TBO), when there is serious damage (for example a sudden stoppage after a propeller strike), when oil analysis or inspections show internal wear, or when the aircraft is being converted or rebuilt. Some faults also require removal, such as metal particles in the oil filter or chip detector, high oil consumption that cannot be traced, or repeated loss of power.
+
+## Preparing for removal
+Before starting, the aircraft is made safe: the fuel is shut off and lines drained, the battery is disconnected, the magnetos are grounded and the propeller is treated as live. The engine's records are checked so everything that comes off can be documented. Each line, cable and wire is **labelled** as it is disconnected and the openings are capped to keep dirt out. Controls are disconnected at their ends so that rigging is preserved where possible. Taking photographs before disconnection is a simple way to make reassembly easier.
+
+## Lifting the engine
+The engine is supported by a hoist attached to the manufacturer's lifting points, and the hoist's rating is checked against the engine's weight. The mounts are then undone. The aircraft's balance changes dramatically when a heavy engine is removed: a nosewheel aircraft can tip onto its tail, so the tail is supported or weight is added first. The engine is lowered onto a stand designed for it.
+
+## Installing an engine
+Installation is the reverse, but with careful checks:
+- **Engine mounts** and their rubber shock mounts are inspected for cracks and deterioration, since they carry the thrust and torque and isolate vibration.
+- Bolts are torqued to the specified value and safety-wired or secured with locknuts.
+- Every line and hose is reconnected to the correct port, hoses are checked for kinks and chafing, and wires are routed away from heat.
+- Controls such as the throttle, mixture and propeller are **rigged** so that they reach their full stops in the engine before the cockpit lever reaches its stop. This guarantees full travel and that the cockpit lever never bends the linkage.
+
+## Ground run and paperwork
+A newly installed engine is **pre-oiled** so the bearings have oil before the first start, then ground-run while temperatures, pressures, rpm, fuel flow and leaks are checked. Settings such as idle speed and mixture are adjusted. After the run everything is inspected again, then the work is recorded in the logbooks, because an aircraft is not airworthy until the maintenance is properly signed off.
+
+## Storing engines
+Engines that will not run for a while are **preserved** against corrosion: the cylinders are filled with corrosion-preventive oil, openings are sealed, and **desiccant** bags and humidity indicators are placed in the cylinders and container. The humidity indicator changes colour if moisture gets in, showing the preservation needs renewing.
 
 > [!mistake] Common mistakes
 > - Removing the engine without supporting the tail.

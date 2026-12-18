@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 173 · Process Dynamics and PID Controller Tuning (simple)
 
 > [!lede]
-> Short notes for chapter 173: the key ideas in plain words, then the common mistakes.
+> Notes for chapter 173 in plain words: the key ideas, then each one explained properly with examples, then the common mistakes.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }

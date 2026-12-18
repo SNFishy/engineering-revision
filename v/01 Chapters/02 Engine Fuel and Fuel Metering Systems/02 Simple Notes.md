@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 2 · Engine Fuel and Fuel Metering Systems (simple)
 
 > [!lede]
-> Short notes for chapter 2: the key ideas in plain words, then the common mistakes.
+> Notes for chapter 2 in plain words: the key ideas, then each one explained properly with examples, then the common mistakes.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -65,6 +65,23 @@ await dv.view("_Scripts/recall", {"chapter": 2})
 
 ## Maintenance
 - Check for leaks and stains, drain sumps for water and sediment, clean strainers, and verify idle mixture and rpm rise.
+
+## What the fuel system has to do
+The fuel system must deliver clean fuel to the engine at the right pressure and in the right amount, in every attitude and at every altitude the aircraft flies at. Too little fuel for the amount of air (a **lean** mixture) makes the engine run hot and can cause detonation; too much (a **rich** mixture) wastes fuel, fouls spark plugs and loses power. The ideal chemical balance is about 15 parts air to 1 part fuel by mass, but engines are deliberately run a little rich at high power to help cool the cylinders.
+
+## Aviation fuels
+Piston engines burn **avgas**, a petrol rated by octane or performance number, which shows how well it resists detonation. Avgas grades are dyed different colours so they cannot be mixed up. Turbine engines burn **jet fuel**, a kerosene-type fuel, which is less volatile. Putting jet fuel into a piston engine is dangerous because it detonates easily, so filler caps and nozzles are marked and shaped to prevent the wrong fuel being loaded. Fuel must also be kept free of water, which collects at the low points of tanks, and of microbial growth, which can block filters.
+
+## How a float carburettor works
+In a carburettor, air flows through a narrow throat called a **venturi**. As the air speeds up in the throat its pressure drops (Bernoulli's principle), and this low pressure draws fuel out of a discharge nozzle. A float chamber keeps the fuel at a steady level so the flow depends only on the airflow. The throttle valve controls how much air (and so how much fuel) goes in. A **mixture control** lets the pilot lean the mixture as the aircraft climbs, because the air gets thinner but the carburettor would otherwise keep metering the same volume of fuel.
+
+Carburettors have helper systems: an **accelerating pump** squirts extra fuel when the throttle is opened quickly, an **idle system** supplies fuel when the throttle is nearly closed, and an **economiser** adds fuel at high power to keep the cylinders cool. The big weakness is **carburettor icing**: the pressure drop and the evaporating fuel can chill the venturi below freezing even on a mild, damp day, and ice builds up and chokes the airflow. Carburettor heat, which feeds warm air from around the exhaust, melts it.
+
+## Fuel injection
+Fuel injection systems meter fuel by measuring airflow (or engine speed and throttle position) and spray it into each cylinder's intake port through nozzles. They give a more even mixture between cylinders, better fuel economy and they almost eliminate induction icing, because the fuel no longer evaporates in a venturi. Modern engines may use **FADEC** (full authority digital engine control), a computer that controls fuel and ignition automatically.
+
+## Turbine fuel control
+A turbine's fuel control unit must meter fuel precisely against compressor pressure, temperature and the throttle position, while protecting against overspeed, over-temperature and compressor stall. If too much fuel is added too fast the turbine overheats; if too little, the flame can go out (**flameout**). Turbine fuel also cools engine oil through a fuel–oil heat exchanger and is filtered and heated to stop ice crystals blocking the filters.
 
 > [!mistake] Common mistakes
 > - Thinking carburettor ice only forms below freezing.

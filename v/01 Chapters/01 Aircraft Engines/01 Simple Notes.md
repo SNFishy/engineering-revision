@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 1 · Aircraft Engines (simple)
 
 > [!lede]
-> Short notes for chapter 1: the key ideas in plain words, then the common mistakes.
+> Notes for chapter 1 in plain words: the key ideas, then each one explained properly with examples, then the common mistakes.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -76,6 +76,26 @@ await dv.view("_Scripts/recall", {"chapter": 1})
 - The [[01 Definitions#Brayton cycle|Brayton cycle]]: compression, constant-pressure combustion, expansion and exhaust happen continuously in separate sections.
 - Thrust from Newton's laws: $F = \dfrac{W_a}{g}(V_2 - V_1)$ (mass flow × change in velocity). Thrust falls with temperature and altitude (lower air density) and rises with ram effect.
 - Engine pressure ratio (EPR) or fan speed (N1) is used to set thrust.
+
+## Why aircraft engines are built the way they are
+An aircraft engine has a harder job than a car engine. It runs near full power for long periods during takeoff and climb, it must keep working as the air gets thinner and colder with altitude, and every kilogram it weighs is a kilogram of payload or fuel the aircraft cannot carry. That is why designers care so much about **power-to-weight ratio**, and why reliability comes first: an engine failure in a car means stopping at the roadside, but in a single-engine aircraft it means a forced landing. Durability is tracked with the **time between overhauls (TBO)**, the number of running hours the manufacturer recommends before the engine is stripped and rebuilt.
+
+## How a piston engine turns fuel into rotation
+In a reciprocating engine a mixture of fuel and air is drawn into a cylinder, squeezed by the piston, ignited by the spark plugs and then expands, pushing the piston down. The connecting rod turns this straight-line push into rotation of the crankshaft, which drives the propeller. The four strokes (intake, compression, power, exhaust) take two full turns of the crankshaft, so each cylinder only fires once every two revolutions. Engines with several cylinders fire them in a set **firing order** so the power pulses are evenly spaced and the crankshaft is not twisted unevenly.
+
+The valves do not open and close exactly at the top and bottom of each stroke. The intake valve opens a little early (**valve lead**) and the exhaust valve closes a little late (**valve lag**), so for a moment both are open together (**valve overlap**). The moving gases have momentum, and using that momentum helps the cylinder fill with fresh mixture and empty of exhaust gas.
+
+## Measuring power and efficiency
+**Indicated horsepower** is the power developed inside the cylinders by the burning gas. Not all of it reaches the propeller, because some is used to overcome friction and to drive pumps and other accessories. What is left at the shaft is **brake horsepower**. The ratio bhp/ihp is the mechanical efficiency, typically around 85–90%.
+
+*Worked example.* A four-cylinder engine has an indicated mean effective pressure of 150 psi, a stroke of 0.375 ft, a piston area of 20 in² and runs at 2,400 rpm. Each cylinder fires every second revolution, so N = 1,200 power strokes per minute per cylinder. Then ihp = (150 × 0.375 × 20 × 1,200 × 4) ÷ 33,000 ≈ 164 hp. If the brake horsepower is 140 hp, the mechanical efficiency is 140 ÷ 164 ≈ 85%.
+
+**Compression ratio** compares the cylinder volume with the piston at the bottom to the volume with it at the top. Raising it squeezes more energy out of each charge, but if the mixture gets too hot it can explode suddenly instead of burning smoothly. That **detonation** hammers the piston and can destroy the engine, which is why high-compression engines need higher-octane fuel.
+
+## How a gas turbine differs
+A gas turbine does the same four jobs (intake, compression, combustion, exhaust) but continuously and in separate sections rather than in turns inside one cylinder. The compressor squeezes air, fuel burns in the combustion chamber at roughly constant pressure, the hot gas spins the turbine (which drives the compressor) and the remaining energy leaves as a fast jet or turns a fan, propeller or shaft. This is the **Brayton cycle**.
+
+Thrust comes from Newton's second and third laws: the engine speeds up a mass of air, and the force needed to do that pushes the engine forward. A turbofan speeds up a large mass of air by a small amount, which is quieter and more fuel-efficient than a turbojet speeding up a small mass by a lot. That is why airliners use high-bypass turbofans. Hot days and high altitudes reduce thrust because the air is less dense, so less mass passes through the engine each second.
 
 > [!mistake] Common mistakes
 > - Counting power strokes per minute as rpm for a four-stroke: it is rpm ÷ 2 per cylinder.

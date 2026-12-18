@@ -342,11 +342,16 @@ def book_points(n):
 def simple_page(n):
     c = BYN[n]
     body = csec(n, "simple")
-    parts = [ch_head(n, "Simple", "simple", " (simple)", f"Short notes for chapter {n}: the key ideas in plain words, then the common mistakes.", tags_extra=["oc/simple"])]
+    parts = [ch_head(n, "Simple", "simple", " (simple)", f"Notes for chapter {n} in plain words: the key ideas, then each one explained properly with examples, then the common mistakes.", tags_extra=["oc/simple"])]
     parts.append(dvjs("e3d", {"ch": n, "strip": True}))
     parts.append(dvjs("readtrack", {"ch": n, "page": "Simple"}))
     parts.append(dvjs("recall", {"chapter": n}))
     pts = book_points(n)
+    more = csec(n, "explain")
+    if body and more:
+        more = re.sub(r"^### ", "## ", more.strip(), flags=re.M)
+        i = body.find("> [!mistake]")
+        body = (body[:i].rstrip() + "\n\n" + more + "\n\n" + body[i:]) if i >= 0 else (body.rstrip() + "\n\n" + more)
     if body:
         parts.append(body.strip())
         if pts:

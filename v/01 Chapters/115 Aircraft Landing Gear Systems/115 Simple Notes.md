@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 115 · Aircraft Landing Gear Systems (simple)
 
 > [!lede]
-> Short notes for chapter 115: the key ideas in plain words, then the common mistakes.
+> Notes for chapter 115 in plain words: the key ideas, then each one explained properly with examples, then the common mistakes.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }

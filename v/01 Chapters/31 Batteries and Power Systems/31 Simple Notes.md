@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 31 · Batteries and Power Systems (simple)
 
 > [!lede]
-> Short notes for chapter 31: the key ideas in plain words, then the common mistakes.
+> Notes for chapter 31 in plain words: the key ideas, then each one explained properly with examples, then the common mistakes.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }

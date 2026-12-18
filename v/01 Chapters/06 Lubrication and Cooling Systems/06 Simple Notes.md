@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 6 · Lubrication and Cooling Systems (simple)
 
 > [!lede]
-> Short notes for chapter 6: the key ideas in plain words, then the common mistakes.
+> Notes for chapter 6 in plain words: the key ideas, then each one explained properly with examples, then the common mistakes.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -65,6 +65,23 @@ await dv.view("_Scripts/recall", {"chapter": 6})
 ## Engine cooling
 - Air-cooled piston engines use fins, baffles and cowl flaps; the pilot opens cowl flaps for ground running and climb and closes them in cruise and descent. Cylinder head temperature (CHT) is monitored.
 - Turbine cooling: most compressor air (often ~75%) is used to cool the combustor liner and turbine; blades may have internal cooling passages and film cooling.
+
+## What engine oil does
+Oil in an aircraft engine does far more than reduce friction. It keeps metal parts apart with a thin film, carries heat away from hot parts like pistons and bearings, seals the gap between piston rings and cylinder walls, cushions shock loads in bearings, cleans by carrying dirt and combustion products to the filter, and protects against corrosion. If oil pressure is lost, bearings fail within minutes.
+
+## Choosing the right oil
+Oil is described by its **viscosity** (how thick it is) and how much the viscosity changes with temperature, measured by the **viscosity index**. Oil that is too thick at a cold start doesn't flow to the bearings fast enough; oil that is too thin when hot can't keep parts apart. Piston engines generally use mineral or **ashless dispersant** oil, which holds dirt in suspension until it is removed at an oil change. Turbine engines use synthetic oils that cope with much higher temperatures. Different oil types should not be mixed.
+
+## Wet sump and dry sump
+In a **wet-sump** system the oil is stored in a sump at the bottom of the engine. A pump draws it up, pushes it through a filter and to the bearings, and it drains back into the sump. In a **dry-sump** system, used on radial and many turbine engines, the oil is stored in a separate tank. A pressure pump feeds the engine, and a **scavenge pump**, with more capacity than the pressure pump, returns the oil to the tank. A pressure relief valve keeps pressure within limits, and an **oil cooler** with a thermostatic valve keeps the oil at the right temperature: bypassing the cooler when the oil is cold, and sending oil through it when hot.
+
+## Reading the oil gauges
+Oil pressure and oil temperature together tell you a lot. Low pressure with high temperature suggests low oil quantity or a failing pump. High temperature on its own can mean a blocked cooler or a lean, hot-running engine. Regular **oil analysis** measures tiny metal particles in samples: a rising level of a particular metal points to wear in the part made of it, often long before a failure.
+
+## Cooling the engine
+Burning fuel produces far more heat than becomes useful work. Air-cooled piston engines use fins on the cylinders and **baffles** that force cooling air through the fins and around the cylinders. The air enters at the front of the cowling and leaves at the bottom; **cowl flaps** at the exit can be opened to increase airflow during climb at high power and low speed, and closed in cruise to reduce drag. Cylinder head temperature (CHT) gauges warn the pilot when the engine is running too hot. A missing or cracked baffle can let one cylinder overheat while the others are fine, so baffles are an important inspection item.
+
+Turbine engines are cooled mostly by air: a large part of the compressor air never takes part in combustion and is used to cool the combustion liners and turbine blades, some of which have internal passages and tiny holes to bleed a cooling film over their surfaces.
 
 > [!mistake] Common mistakes
 > - Mixing synthetic turbine oils of different brands/specifications.

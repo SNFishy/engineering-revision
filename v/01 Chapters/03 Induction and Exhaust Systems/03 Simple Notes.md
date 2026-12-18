@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 3 · Induction and Exhaust Systems (simple)
 
 > [!lede]
-> Short notes for chapter 3: the key ideas in plain words, then the common mistakes.
+> Notes for chapter 3 in plain words: the key ideas, then each one explained properly with examples, then the common mistakes.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -62,6 +62,22 @@ await dv.view("_Scripts/recall", {"chapter": 3})
 ## Noise and emissions
 - Jet noise rises steeply with exhaust velocity; high-bypass fans, chevron nozzles, mixers and acoustic linings reduce it.
 - Turbine emissions include CO₂, water vapour, NOx (high combustion temperature), CO and unburnt hydrocarbons (low power) and smoke.
+
+## The job of the induction system
+The induction system brings air from outside to the cylinders (or to the compressor of a turbine) with as little loss of pressure as possible. Any restriction lowers the amount of air in each cylinder, and so the power. A typical piston-engine induction system has a filtered intake, a carburettor or fuel-injection throttle body, and intake pipes to each cylinder. An **alternate air** door opens if the filter becomes blocked, for example by ice, so the engine is never starved of air.
+
+## Why engines are supercharged or turbocharged
+Air density falls with altitude. At about 18,000 ft the air is roughly half as dense as at sea level, so a normally aspirated engine produces only about half its power there. A **supercharger** is a compressor driven by the crankshaft that pushes extra air into the cylinders. It works, but it takes engine power to drive it.
+
+A **turbocharger** uses the energy left in the hot exhaust gas instead. The exhaust spins a turbine wheel, which is on the same shaft as a compressor wheel that pressurises the intake air. A **wastegate** controls how much exhaust goes through the turbine: closing it sends more gas through the turbine and raises the boost. Many systems control the wastegate automatically so that the engine keeps sea-level manifold pressure up to its **critical altitude**, the highest altitude at which it can still do so.
+
+Compressing air heats it up, and hot air is less dense and more likely to cause detonation, so an **intercooler** (a heat exchanger) cools the air between the compressor and the cylinders. Pilots must open and close the throttle smoothly in turbocharged engines to avoid **overboost**, where manifold pressure overshoots its limit.
+
+## The exhaust system
+The exhaust system takes hot, poisonous gases away from the engine and the cabin safely. Exhaust stacks or collectors and a muffler carry the gas overboard. Exhaust systems run very hot and vibrate, so they crack. A crack is dangerous for two reasons: it can let **carbon monoxide** into the cabin heater (which takes its heat from a shroud around the muffler), and it can let flame reach engine parts. That is why exhaust systems are inspected carefully, often with pressure tests, and why a CO detector in the cabin is a good idea.
+
+## Turbine inlets and exhausts
+A turbine engine's inlet must deliver smooth, even air to the compressor face at the right speed. Subsonic aircraft use a **divergent** inlet duct that slows the air and raises its pressure. Supersonic aircraft need inlets that slow the air below the speed of sound before it reaches the compressor. The exhaust nozzle of a jet is shaped to turn the remaining pressure into velocity, and therefore into thrust. Turbofans may use **thrust reversers**, which redirect the fan or core air forwards after landing to help slow the aircraft.
 
 > [!mistake] Common mistakes
 > - Mixing up supercharger (engine-driven) and turbocharger (exhaust-driven).

@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 7 · Propellers (simple)
 
 > [!lede]
-> Short notes for chapter 7: the key ideas in plain words, then the common mistakes.
+> Notes for chapter 7 in plain words: the key ideas, then each one explained properly with examples, then the common mistakes.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -64,6 +64,25 @@ await dv.view("_Scripts/recall", {"chapter": 7})
 
 ## Turboprop propeller control
 - E.g. PT6 with Hartzell propeller: a primary governor in the propeller range, an overspeed governor as backup, and beta valve control in beta/reverse.
+
+## How a propeller makes thrust
+A propeller blade is a rotating wing. Its cross-section is an aerofoil, and as it spins it meets the air at an **angle of attack**, producing lift that points mostly forward. That forward force is thrust. Because the blade tip travels much faster than the root, the blade is twisted so that every section meets the air at a suitable angle: steep near the hub and flat near the tip. This twist is why the **blade angle** is quoted at a reference station rather than for the whole blade.
+
+## Blade angle, angle of attack and pitch
+Two angles are easy to confuse. The **blade angle** is fixed by how the blade is set in the hub, measured from the plane of rotation. The **angle of attack** is the angle between the blade's chord line and the air it actually meets, which depends on both the rotational speed and the aircraft's forward speed. At takeoff, when the aircraft is moving slowly, a given blade angle gives a large angle of attack. In fast cruise the same blade angle gives a smaller one.
+
+**Geometric pitch** is the distance the propeller would move forward in one revolution if it moved like a screw in a solid; **effective pitch** is the distance it actually moves. The difference is called **slip**.
+
+## Fixed-pitch and constant-speed propellers
+A **fixed-pitch** propeller has one blade angle, chosen as a compromise. A low angle ("climb prop") gives good takeoff performance but lets the engine over-speed in cruise; a high angle ("cruise prop") gives better cruise but poor takeoff.
+
+A **constant-speed** propeller solves this by changing its blade angle in flight. The pilot selects an rpm, and a **governor** with spinning flyweights senses engine speed. If the engine speeds up (for example in a dive), the flyweights move out and the governor sends oil to increase the blade angle, which loads the engine and brings rpm back down. If it slows, the blade angle reduces. This keeps the engine at its most efficient speed while throttle controls the power, measured on the manifold pressure gauge.
+
+## Feathering and reverse
+On multi-engine aircraft, if an engine fails its windmilling propeller causes a lot of drag. **Feathering** turns the blades edge-on to the airflow (about 90°), which stops the rotation and cuts drag. Many turboprops can also go into **reverse pitch** on landing to give braking thrust.
+
+## Forces and care
+A propeller carries large **centrifugal** forces trying to pull the blades out of the hub, **twisting** forces, and **bending** forces from thrust. Small nicks on the leading edge concentrate stress and can start fatigue cracks, which can lead to a blade throwing off. That is why nicks are carefully dressed out within limits and why propellers must be kept in **balance** (both static and dynamic) to avoid vibration that damages the engine and airframe.
 
 > [!mistake] Common mistakes
 > - Confusing blade angle with angle of attack.

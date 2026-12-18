@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 5 · Engine Starting Systems (simple)
 
 > [!lede]
-> Short notes for chapter 5: the key ideas in plain words, then the common mistakes.
+> Notes for chapter 5 in plain words: the key ideas, then each one explained properly with examples, then the common mistakes.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -56,6 +56,25 @@ await dv.view("_Scripts/recall", {"chapter": 5})
 ## Air turbine starters
 - Large turbines use an [[05 Definitions#Air turbine starter|air turbine starter]] (ATS): compressed air from the APU, a ground cart or another engine spins a small turbine geared to the engine's accessory gearbox. A clutch disengages it after start.
 - Faults to recognise: [[05 Definitions#Hot start|hot start]] (EGT too high), [[05 Definitions#Hung start|hung start]] (engine stabilises below idle), no start (no light-up). Each needs the start aborted following the checklist.
+
+## Getting an engine turning
+An engine cannot start itself: it has to be turned fast enough to draw in air and fuel and to make good sparks (or, for a turbine, to push enough air through the compressor to support combustion). The starting system provides that first rotation and then disconnects once the engine runs on its own.
+
+## Electric starters for piston engines
+Most piston engines use a **direct-cranking electric starter**: a powerful DC motor that engages a gear on the engine through a pinion and clutch. The starter draws a very large current, so it is switched through a heavy-duty **starter solenoid** (a relay) rather than directly through the cockpit switch. If the starter stays engaged after the engine starts it can be driven too fast and damaged, which is why there is often a "starter engaged" warning light. Starters also have a duty cycle: they overheat if cranked for too long, so the usual practice is short attempts with cooling pauses between them.
+
+## Starting a turbine engine
+A turbine needs to be spun to a self-sustaining speed. The starter accelerates the engine, the igniters fire, fuel is introduced at the right speed, and the starter keeps assisting until the engine can accelerate on its own, at which point the starter cuts out. Larger engines use **air turbine starters**, which spin a small turbine with compressed air from an auxiliary power unit (APU), a ground cart or another engine. Smaller turbines often use **starter-generators**, a single machine that acts as a motor for starting and then as a generator once the engine is running, which saves weight.
+
+## Things that go wrong in a turbine start
+The crew or technician watches the exhaust gas temperature (EGT) and engine speed throughout the start.
+- A **hot start** is when the EGT rises past its limit, often because too much fuel was added or the engine was turning too slowly. It can damage turbine blades.
+- A **hung start** is when the engine lights but stops accelerating below idle speed, usually because the starter is weak or the air supply is low.
+- A **no-light** (or false start) is when the engine turns but does not ignite.
+In each case the start is aborted by shutting off fuel and following the manufacturer's procedure, which often includes motoring the engine to blow out unburned fuel.
+
+## Safety around starting
+Before any start the area must be clear of people and loose objects, chocks must be in place and someone must be watching for fire. Turbine intakes can suck in a person or tools, and exhaust can be hot enough to burn and fast enough to blow people over well behind the aircraft. Fire extinguishers are kept ready, because an over-rich start can end in a tailpipe fire.
 
 > [!mistake] Common mistakes
 > - Exceeding starter duty-cycle limits.

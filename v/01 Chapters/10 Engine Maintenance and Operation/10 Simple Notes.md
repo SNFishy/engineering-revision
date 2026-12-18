@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 10 · Engine Maintenance and Operation (simple)
 
 > [!lede]
-> Short notes for chapter 10: the key ideas in plain words, then the common mistakes.
+> Notes for chapter 10 in plain words: the key ideas, then each one explained properly with examples, then the common mistakes.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -62,6 +62,28 @@ await dv.view("_Scripts/recall", {"chapter": 10})
 - Compressor washing, inspection of inlet and blades for FOD, [[10 Definitions#Borescope|borescope]] inspection of hot sections (cracks, burning, coating loss), combustion section inspection for hot spots and distortion.
 - Engine ratings (take-off, maximum continuous, climb, cruise) and instruments: EPR, N1/N2, EGT/ITT, fuel flow, oil pressure and temperature, vibration.
 - Operation: starting faults (hot/hung), shutdown with cool-down; troubleshooting EGT and tachometer systems; trim runs and calibration in test cells.
+
+## Why inspections are scheduled
+Engines wear gradually, and most failures give warning signs long before they happen. Regular inspections, such as the **100-hour** and **annual** inspections on light aircraft, are designed to find these signs early. An inspection follows a checklist so nothing is missed, and anything found is recorded and either fixed or deferred according to the rules.
+
+## Compression testing
+The **differential compression test** is the standard way to check the condition of each cylinder. Compressed air at a set pressure (usually 80 psi) is fed into a cylinder with the piston at top dead centre on the compression stroke, and a second gauge shows how much pressure the cylinder holds. A reading of, say, 74/80 means a small leak. If the cylinder holds much less, listening tells you where the air is escaping:
+- hissing at the **exhaust** points to a leaking exhaust valve,
+- hissing at the **air intake** points to the intake valve,
+- air at the **crankcase breather** points to worn rings or a scored cylinder.
+Readings are compared with a master orifice calibrated for the tester, and the trend over time is as important as the number.
+
+## Other checks
+- **Spark plugs** are removed, inspected and rotated: their colour and deposits tell you about mixture and oil consumption in each cylinder.
+- **Borescope** inspection lets you look inside cylinders and turbines without taking them apart, to spot burned valves or blade damage.
+- **Oil filters** are cut open and examined for metal; **oil analysis** tracks wear metals over time.
+- Magneto timing, ignition leads, hoses, baffles, mounts and exhaust are all checked.
+
+## Running and troubleshooting
+Before flight the engine is run up and checked: the mag check, carb heat check, propeller cycling and idle check. When something is wrong, troubleshooting works logically from the symptom. Rough running that disappears on one magneto points to that magneto's plugs or leads; rough running at idle that smooths at higher power can point to an intake leak; a high EGT on one cylinder can show a blocked injector nozzle. Changing one thing at a time and confirming the fix prevents replacing good parts.
+
+## Turbine engine maintenance
+Turbines are monitored through **engine trend monitoring**: small changes in EGT, fuel flow or rotor speed at a given power reveal deterioration. Compressor blades get dirty and lose efficiency, so they are periodically **washed**. Turbine blades suffer from heat and creep, so hot-section inspections check them for cracks and erosion. **Foreign object damage (FOD)** from stones and debris drawn into the intake is a constant risk, which is why ramps are kept clear and intakes are covered on the ground.
 
 > [!mistake] Common mistakes
 > - Mixing up a top overhaul and a major overhaul.
