@@ -58,6 +58,23 @@ await dv.view("_Scripts/recall", {"chapter": 26})
 - [[26 Definitions#Kirchhoff's Current Law (KCL)|KCL]]: the algebraic sum of currents entering and leaving a node is zero; what goes in must come out.
 - Charge cannot pile up at a junction.
 
+## Voltage dividers
+A **voltage divider** is two or more resistors in series used to produce a smaller voltage from a bigger one. The voltage across any one resistor is the source voltage times that resistor's share of the total resistance: V_x = V_total × R_x / R_total.
+
+*Worked example.* A 10 kΩ and a 5 kΩ resistor in series across 15 V: the 5 kΩ resistor gets 15 × 5/15 = 5 V and the 10 kΩ resistor gets 10 V. Dividers are used to set reference voltages and to scale signals down to suit a meter or microcontroller. A **potentiometer** is an adjustable divider. The big caution: connecting a load across the output draws current and changes the voltage, unless the load's resistance is much larger than the divider resistors.
+
+## Current dividers
+In parallel branches, current splits so that more flows through the smaller resistance. For two branches, the current in one branch is the total current times the *other* branch's resistance divided by the sum: I₁ = I_total × R₂/(R₁ + R₂). It is the "opposite" of the voltage divider rule, which catches many students out.
+
+## Kirchhoff's voltage law (KVL)
+KVL says that going round any closed loop in a circuit, the voltage rises and drops add up to zero. It is really conservation of energy: a charge that goes round a loop and comes back to where it started has the same energy it started with. To use it, pick a direction round the loop and add each voltage with a sign: + if you go from - to + (a rise), − if you go from + to − (a drop).
+
+## Kirchhoff's current law (KCL)
+KCL says that the total current flowing into any junction (node) equals the total current flowing out. It is conservation of charge: charge can't pile up at a junction. If 5 A comes into a node and 2 A leaves along one wire, then 3 A must leave along the others.
+
+## Using them together
+Ohm's law alone can't solve circuits with more than one source or with complicated connections, but KVL and KCL always work. Write KCL at the junctions and KVL round enough loops, substitute V = IR for each resistor, and solve the simultaneous equations. If a current comes out negative, it just means it flows the opposite way to the direction you guessed, which is perfectly fine.
+
 > [!mistake] Common mistakes
 > - Putting the same resistor on top in the two-branch current divider (it is the opposite one).
 > - Losing signs in KVL. Choose a direction and a sign convention and stick to it.

@@ -72,6 +72,26 @@ await dv.view("_Scripts/recall", {"chapter": 23})
 - Set the meter to the right function and range before connecting. Never put an ammeter across a voltage source (it is a short circuit).
 - Use leads and meters rated for the category (CAT rating) of the circuit.
 
+## Why current, not voltage, is what hurts
+Electric shock is caused by current passing through the body. Currents of just a few milliamperes can be felt, around 10–20 mA can make muscles contract so you cannot let go, and around 50–100 mA across the chest can disturb the heart's rhythm and kill. Voltage matters because it drives current through the body's resistance: by Ohm's law, a higher voltage pushes more current through the same body. Dry skin has a high resistance, but wet or broken skin can lower it dramatically, which is why water and electricity are such a dangerous combination.
+
+## The path matters
+The most dangerous path for current is through the chest, for example hand to hand or hand to foot, because it crosses the heart. That is why some technicians keep one hand in a pocket when probing live circuits: it stops current finding a path across the chest.
+
+## Safe working practice
+The safest circuit is a dead one. Before working on equipment:
+1. Switch off and **isolate** the supply.
+2. **Lock out and tag out**: fit your own lock to the isolator so nobody can switch it back on, with a tag saying who is working on it.
+3. **Test** that the circuit is dead with a voltage tester, and check the tester on a known live source before and after, so a faulty tester doesn't fool you.
+4. Discharge stored energy, such as capacitors.
+Only then is it safe to touch conductors.
+
+## Protective devices
+**Fuses** and **circuit breakers** protect wiring by cutting the supply when the current is too high, preventing fires. They do not protect people, because a dangerous body current is far smaller than the current needed to blow a fuse. People are protected by **earthing (grounding)**, which gives fault current a safe path and trips the protection, and by **RCDs/GFCIs**, which compare the current going out on the live conductor with the current coming back on neutral. If a few milliamperes go missing (perhaps through a person), they trip within a fraction of a second.
+
+## First aid
+If someone is being shocked, do not touch them. Switch off the supply first, or move them away from the conductor with something non-conductive such as dry wood. Then call for help, and give CPR if they are not breathing normally. Even a shock that seems minor can affect the heart, so medical advice should be sought.
+
 > [!mistake] Common mistakes
 > - Saying "it's the volts that kill". Current kills; voltage drives it.
 > - Thinking switched-off means safe. Always test for absence of voltage, and remember stored energy.

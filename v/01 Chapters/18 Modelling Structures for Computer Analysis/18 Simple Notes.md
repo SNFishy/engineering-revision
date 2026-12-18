@@ -53,6 +53,29 @@ await dv.view("_Scripts/recall", {"chapter": 18})
 ## Advanced (7.7)
 - [[18 Definitions#Modal analysis|Modal]]: $\omega = \sqrt{k/m}$, $f = \omega/2\pi$. [[18 Definitions#Buckling analysis|Buckling]]: lowest load factor λ.
 
+## A model is a simplification
+Structural software solves the model it is given, not the real building. The engineer's job is to build a model that captures what matters: geometry, member properties, connections, supports and loads. Most mistakes in computer analysis come from the model, not the solver, so good modelling is a core skill.
+
+## Members and connections
+Beams and columns are usually modelled as **line elements** along their centrelines, with properties such as area, second moment of area and material. Connections are modelled as **rigid** or **pinned** (with "releases" that let a member end rotate freely). The choice changes the results a lot: a beam modelled as fixed at both ends has a midspan moment a third of a simply supported one. Real connections are somewhere in between (semi-rigid), so engineers choose the assumption that is safe for the check being made, sometimes checking both.
+
+## Supports and foundations
+Supports may be modelled as pinned, fixed or as **springs** representing the stiffness of the soil or the structure beneath. Assuming a fully fixed base when the foundation can rotate underestimates sway and column moments, so it is not always the safe choice.
+
+## Slabs, walls and diaphragms
+Floors are often modelled as **rigid diaphragms**, which tie all the columns at a floor level together so they move as a unit sideways. This is a good assumption for concrete slabs but less so for light timber floors. Walls and slabs may be modelled with **shell elements** when their in-plane or bending behaviour matters, which requires meshing them into finite elements.
+
+## Loads and load cases
+Loads are applied as point loads, line loads on members or pressures on surfaces. Separate **load cases** (dead, live, wind from each direction, snow) are analysed and then combined using code **load combinations** with the appropriate factors. Live load is often **patterned** (placed on some spans and not others) because that can produce larger moments than loading every span.
+
+## Checking the output
+Before trusting any results, check them:
+- the sum of reactions equals the total applied load,
+- the deflected shape looks physically sensible,
+- moments and forces in a few key members agree roughly with hand calculations,
+- there are no unexpected mechanisms or huge displacements, which usually point to missing supports or wrong releases.
+A simple hand check that matches to within about 10–20% gives confidence that the model is set up correctly.
+
 > [!mistake] Common mistakes
 > - Trusting software output without equilibrium and hand checks.
 > - Modelling all connections as rigid (or all pinned) without thinking.

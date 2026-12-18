@@ -72,6 +72,28 @@ await dv.view("_Scripts/recall", {"chapter": 25})
 ## Building circuits (5.8)
 - On a breadboard, series means a chain of components; parallel means both ends share the same rows.
 
+## Series circuits
+In a **series** circuit the components are connected end to end, so there is only one path for current. That means:
+- the **current is the same** everywhere in the loop,
+- the **total resistance** is the sum: R_total = R₁ + R₂ + R₃ ...,
+- the source voltage is **shared** among the components in proportion to their resistance, and the individual voltages add up to the source voltage.
+Because there is only one path, if one component fails open (like an old string of fairy lights), the whole circuit stops.
+
+## Parallel circuits
+In a **parallel** circuit each component is connected directly across the same two points, so:
+- the **voltage is the same** across every branch,
+- the **total current** is the sum of the branch currents,
+- the total resistance is *less* than the smallest branch resistance: 1/R_total = 1/R₁ + 1/R₂ + ...
+For exactly two resistors there is a shortcut: R_total = (R₁ × R₂)/(R₁ + R₂). Household wiring is parallel, so every appliance gets full mains voltage and switching one off doesn't affect the others.
+
+*Worked example.* A 6 Ω and a 3 Ω resistor in parallel across 12 V: each branch has 12 V, so the currents are 2 A and 4 A, giving 6 A total. The combined resistance is 12/6 = 2 Ω, and the shortcut gives (6 × 3)/(6 + 3) = 2 Ω too. In series instead, the total would be 9 Ω and the current 12/9 ≈ 1.33 A.
+
+## Why the rules make sense
+Adding resistors in series is like making a pipe longer: more opposition. Adding them in parallel is like adding extra pipes side by side: more ways for current to flow, so less total opposition. **Conductance** (G = 1/R, in siemens) makes parallel circuits look simple: conductances in parallel just add.
+
+## Power in series and parallel
+Total power is always the sum of the power in each component, whichever way they are connected. In series, the largest resistor gets the most voltage and so the most power (P = I²R with the same I). In parallel, the *smallest* resistor draws the most current and so the most power (P = V²/R with the same V). This is a common exam trap.
+
 > [!mistake] Common mistakes
 > - Adding parallel resistances directly.
 > - Forgetting that the parallel total must be smaller than the smallest branch.

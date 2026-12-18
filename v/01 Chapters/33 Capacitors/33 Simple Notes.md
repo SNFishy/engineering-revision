@@ -61,6 +61,21 @@ await dv.view("_Scripts/recall", {"chapter": 33})
 - [[33 Definitions#Electrolytic capacitor|Electrolytic]] capacitors give large C in a small case but are **polarised**: reversed connection can make them fail violently.
 - Real capacitors have leakage, equivalent series resistance and tolerance. Types: ceramic, film, mica, electrolytic, variable.
 
+## What a capacitor is
+A capacitor is two conducting plates separated by an insulator called the **dielectric**. When a voltage is applied, electrons pile up on one plate and leave the other, so the plates hold equal and opposite charges, and energy is stored in the electric field between them. The amount of charge stored per volt is the **capacitance**: C = Q/V, measured in farads. Practical capacitors range from picofarads to farads.
+
+## What decides capacitance
+Capacitance increases with larger plate area, smaller plate spacing and a dielectric with a higher **permittivity**: C = εA/d. That is why high-value capacitors roll up long, thin plates with a very thin dielectric. **Electrolytic** capacitors use an extremely thin oxide layer to get large capacitance in a small size, but they are **polarised** and can fail violently if connected backwards.
+
+## How capacitors behave in circuits
+A capacitor opposes *changes* in voltage. The current through it depends on how fast the voltage changes: i = C dV/dt. A capacitor connected to DC charges up and then stops current flowing, so in steady DC it looks like an open circuit. With rapidly changing signals, current flows readily. This is why capacitors are used to block DC while passing AC signals, to smooth power supplies by filling in the dips, and in timing circuits.
+
+## Series and parallel capacitors
+Capacitors combine the opposite way to resistors. In **parallel**, capacitances add, because the plate area effectively increases. In **series**, 1/C_total = 1/C₁ + 1/C₂ + ..., because the spacing effectively increases. Capacitors in series also share the voltage, which is sometimes done to reach a higher voltage rating.
+
+## Energy stored and safety
+The energy stored in a capacitor is E = ½CV². Large capacitors in power supplies, camera flashes and motor drives can hold a dangerous charge long after the equipment is switched off. Always discharge them through a suitable resistor and check with a meter before touching. Capacitors also have a maximum **working voltage**; exceeding it can break down the dielectric.
+
 > [!mistake] Common mistakes
 > - Combining capacitors with the resistor rules the right way round. Parallel adds; series uses reciprocals.
 > - Thinking a capacitor passes steady DC. Only changing voltage gives current.

@@ -76,6 +76,25 @@ await dv.view("_Scripts/recall", {"chapter": 22})
 ## Computer simulation (2.9)
 - SPICE describes a circuit as a [[22 Definitions#Netlist|netlist]] of components between numbered nodes (node 0 is ground) and calculates the voltages and currents.
 
+## The relationship
+Ohm's law says that the current through a resistor is proportional to the voltage across it: **V = IR**. Rearranged, I = V/R and R = V/I. If you know any two of voltage, current and resistance you can find the third. A handy memory aid is the triangle with V on top and I and R below: cover the one you want, and the other two show you how to calculate it.
+
+*Worked example.* A 12 V battery is connected across a 4 Ω resistor. The current is I = 12/4 = 3 A. If the resistor were doubled to 8 Ω, the current would halve to 1.5 A. If the voltage were doubled instead, the current would double to 6 A.
+
+## Power
+Electrical **power** is the rate at which energy is converted, for example into heat in a resistor or into motion in a motor. P = VI, and by substituting Ohm's law this also becomes P = I²R and P = V²/R. These three forms are equally correct; pick the one that uses the values you know.
+
+In the example above, the resistor dissipates P = 12 × 3 = 36 W. The I²R form shows something important: power rises with the *square* of the current, so doubling the current through a wire quadruples the heat produced. That is why thin wires get hot and why power is transmitted at high voltage and low current.
+
+## Resistors and their ratings
+A resistor has two important ratings: its resistance value and its **power rating**. If you put more power into a resistor than its rating, it overheats and can burn out. Real resistors also have a **tolerance**, such as ±5%, so a "100 Ω" resistor might actually be 95–105 Ω.
+
+## Non-linear components
+Ohm's law describes resistors well, but many components are **non-linear**: their current is not proportional to voltage. A filament lamp's resistance rises as it heats up, so it draws a large current at the moment it is switched on. Diodes conduct almost nothing until a threshold voltage, then conduct strongly. Ohm's law can still be used at a particular operating point (R = V/I at that instant), but the resistance is not constant.
+
+## Open and short faults
+Ohm's law explains common faults. An **open** circuit has effectively infinite resistance, so no current flows and the full source voltage appears across the gap. A **short** circuit has nearly zero resistance, so the current is limited only by the source and wiring, and can be enormous. Measuring voltages at different points with a meter and thinking through V = IR is the basis of electrical fault-finding.
+
 > [!mistake] Common mistakes
 > - Mixing units: 12 V across 4.7 kΩ gives 2.55 **mA**, not 2.55 A.
 > - Using $P = IE$ with a voltage that is not across the same component as the current.

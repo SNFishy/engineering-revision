@@ -55,6 +55,21 @@ await dv.view("_Scripts/recall", {"chapter": 19})
 - [[19 Definitions#Sizing optimisation|Sizing]] (sections), [[19 Definitions#Shape optimisation|shape]] (geometry), [[19 Definitions#Topology optimisation|topology]] (where material goes).
 - Fully stressed design: resize $A_{new} = A_{old}\,\sigma/\sigma_{allow}$.
 
+## What design means
+Analysis tells you the forces for a given structure; design decides what the structure should be. A good design is safe, serviceable (does not deflect, vibrate or crack too much), durable, economical, buildable and fit for its purpose. These goals compete: a deeper beam deflects less but costs more headroom; a lighter section saves steel but may need more labour for stiffeners.
+
+## Choosing a structural system
+Early decisions have the biggest effect. Engineers choose the **load path** (how loads travel from where they are applied down to the foundations), the materials, the grid of columns and the way the structure resists sideways loads (braced frames, moment frames, shear walls or cores). A clear, direct load path is usually the most efficient. Long spans favour trusses, arches, cables or deep beams; heavy loads over short spans favour solid sections.
+
+## Sizing members
+Members are first sized with rules of thumb, for example a steel floor beam depth of about span/20, then checked properly against strength and serviceability. Design is iterative: changing a member's size changes its stiffness, which changes how load is shared in an indeterminate structure, so the analysis is run again until the sizes settle.
+
+## Optimisation
+**Structural optimisation** treats design as a mathematical problem: minimise an objective (usually weight or cost) subject to **constraints** (stresses, deflections and buckling within limits). The variables can be member sizes (**sizing optimisation**), the positions of joints (**shape optimisation**), or the arrangement of material itself (**topology optimisation**), which removes material from where it is not needed and often produces organic, tree-like shapes. Optimisation is powerful, but the result still has to be checked for practicality: a design with fifty different section sizes may be lighter but more expensive to build than one with five.
+
+## Safety and redundancy
+Good designs avoid **progressive collapse**, where the failure of one member brings down a large part of the structure. Ties, alternative load paths and robust connections give a structure the ability to bridge over local damage. Designers also think about how a structure will be built, because temporary stages during construction are often more critical than the finished state.
+
 > [!mistake] Common mistakes
 > - Confusing objective and constraint (weight is the objective; stress is a constraint).
 > - Assuming GA results are the global optimum — they are good, not guaranteed.

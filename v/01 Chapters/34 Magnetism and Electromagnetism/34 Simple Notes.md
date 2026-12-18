@@ -64,6 +64,21 @@ await dv.view("_Scripts/recall", {"chapter": 34})
 ## Mutual inductance (14.6)
 - Two coils sharing flux: changing current in one induces voltage in the other. This is the basis of the [[34 Definitions#Transformer|transformer]].
 
+## Magnetic fields
+A magnetic field surrounds magnets and any wire carrying current. It is drawn as lines from a magnet's north pole to its south pole; the closer the lines, the stronger the field. Like poles repel and unlike poles attract. Materials such as iron, nickel and cobalt are **ferromagnetic**: they become strongly magnetised in a field because their tiny magnetic regions (domains) line up.
+
+## Electromagnetism
+In 1820 it was discovered that a current in a wire produces a magnetic field around it in circles. The **right-hand grip rule** gives its direction: grip the wire with your thumb along the conventional current and your fingers curl the way the field goes. Coiling the wire into a **solenoid** adds up the fields from each turn into a strong field along the coil's axis, and putting an iron core inside multiplies it further. This **electromagnet** can be switched on and off, which is the basis of relays, solenoid valves, loudspeakers and motors.
+
+## Magnetic circuits
+Magnetic quantities have their own version of Ohm's law. **Magnetomotive force** (MMF, ampere-turns, the "push") drives **magnetic flux** (Φ, webers) through a path with **reluctance** (the "resistance"). Iron has a low reluctance and air has a high one, so even a small air gap in a magnetic core greatly reduces the flux. **Permeability** describes how easily a material carries flux.
+
+## Saturation and hysteresis
+Iron cannot be magnetised forever: as the magnetising force increases, the flux eventually levels off because nearly all domains are aligned. This is **saturation**. When the magnetising force is reduced again, the iron keeps some magnetism (**retentivity**), and the plot of flux against magnetising force traces a loop called the **hysteresis loop**. The area of the loop is energy lost as heat each cycle, which is why transformer cores use "soft" magnetic materials with narrow loops, while permanent magnets use "hard" materials with wide loops.
+
+## Electromagnetic induction
+Faraday discovered that a *changing* magnetic field through a coil induces a voltage in it. The faster the flux changes and the more turns there are, the bigger the voltage: e = N dΦ/dt. **Lenz's law** says the induced current flows in the direction that opposes the change that caused it. Induction is how generators, transformers, inductors and many sensors work.
+
 > [!mistake] Common mistakes
 > - Expecting induction from a steady field. Only a **changing** flux induces voltage.
 > - Confusing flux (Φ, Wb) with flux density (B, T).

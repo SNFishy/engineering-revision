@@ -65,6 +65,26 @@ await dv.view("_Scripts/recall", {"chapter": 36})
 ## Solving for unknown time (16.8)
 - Rearrange: $t = -\tau\ln\left(1 - \dfrac{\text{Change}}{\text{Final} - \text{Start}}\right)$, or $t = \tau \ln\dfrac{\text{Final}-\text{Start}}{\text{Final}-\text{value}}$.
 
+## Why there is a time constant
+Capacitors and inductors cannot change their state instantly. A capacitor's voltage and an inductor's current take time to change, because energy has to flow in or out. In an **RC** or **L/R** circuit, this change follows an exponential curve: fast at first, then slowing as it approaches its final value.
+
+## The time constant
+The speed of the change is set by the **time constant**, τ (tau):
+- for an RC circuit, τ = R × C,
+- for an RL circuit, τ = L / R.
+After one time constant the quantity has completed about **63%** of its change; after two, about 86%; after three, 95%; after five, more than 99%. In practice, a circuit is considered fully charged or discharged after **5τ**.
+
+*Worked example.* A 10 kΩ resistor charges a 100 µF capacitor from a 12 V supply. τ = 10,000 × 0.0001 = 1 s. After 1 s the capacitor is at about 0.63 × 12 = 7.6 V; after 5 s it is essentially at 12 V.
+
+## The universal formula
+Any of these transient quantities can be found from one formula: change = (final − start) × (1 − e^(−t/τ)). Equivalently, the value at time t is final + (start − final) × e^(−t/τ). You only need three things: the starting value, the final value, and τ.
+
+## Which quantity jumps and which doesn't
+A capacitor's **voltage** cannot jump, but its current can: at the instant of switching, a discharged capacitor behaves like a short circuit, so the full current flows, then decays to zero. An inductor's **current** cannot jump, but its voltage can: at the instant of switching on, an inductor behaves like an open circuit, so the current starts at zero and rises, while its voltage starts at the full supply value and decays.
+
+## Uses
+RC time constants set delays and timing (the 555 timer uses one), smooth signals, and filter noise. L/R time constants limit how fast current rises in relay coils and motors, which affects how quickly they respond. Choosing R, C or L lets designers set how fast a circuit responds.
+
 > [!mistake] Common mistakes
 > - Using $\tau = LR$. It is $L/R$.
 > - Using the wrong R: it must be the resistance seen by the capacitor or inductor (Thévenin).

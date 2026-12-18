@@ -62,6 +62,26 @@ await dv.view("_Scripts/recall", {"chapter": 24})
 - Use the EXP/EE key, not "× 10 ^", to enter exponents.
 - SPICE uses letters: f, p, n, u, m, k, meg, g, t. Careful: in SPICE **m = milli** and **meg = mega** (M is read as milli too).
 
+## Why scientific notation is used
+Electronics deals with very large and very small numbers: currents of 0.000002 A, resistances of 4,700,000 Ω, frequencies of 2,400,000,000 Hz. Writing all those zeros is slow and error-prone. **Scientific notation** writes a number as a value between 1 and 10 multiplied by a power of ten, for example 4,700,000 = 4.7 × 10⁶ and 0.000002 = 2 × 10⁻⁶.
+
+## Multiplying and dividing
+Powers of ten make arithmetic easy. When multiplying, multiply the front numbers and **add** the exponents: (3 × 10⁴) × (2 × 10⁻²) = 6 × 10². When dividing, divide the front numbers and **subtract** the exponents: (8 × 10⁶) ÷ (2 × 10³) = 4 × 10³. To add or subtract, first rewrite the numbers with the same exponent.
+
+## Metric prefixes
+Engineers usually use **metric prefixes** that stand for powers of ten in steps of a thousand:
+- kilo (k) = 10³, mega (M) = 10⁶, giga (G) = 10⁹
+- milli (m) = 10⁻³, micro (µ) = 10⁻⁶, nano (n) = 10⁻⁹, pico (p) = 10⁻¹²
+So 4,700,000 Ω is 4.7 MΩ, 0.002 A is 2 mA, and 0.000000047 F is 47 nF. Notice that capital M (mega) and small m (milli) differ by a factor of a billion, so the case of the letter matters.
+
+## Engineering notation
+**Engineering notation** is scientific notation where the exponent is always a multiple of three, so it matches the prefixes directly. 47,000 is 47 × 10³ = 47 k in engineering notation, rather than 4.7 × 10⁴.
+
+*Worked example.* A 2.2 kΩ resistor carries 5 mA. Using Ohm's law, V = IR = (5 × 10⁻³) × (2.2 × 10³) = 11 V. The milli and kilo cancel out neatly, so mA × kΩ always gives volts. Spotting combinations like this speeds up calculations and helps catch mistakes.
+
+## Converting between prefixes
+To convert, think about how many steps of a thousand separate the prefixes. Going from mA to µA is one step smaller, so multiply by 1,000: 2.5 mA = 2,500 µA. Going from kΩ to MΩ is one step bigger, so divide by 1,000: 470 kΩ = 0.47 MΩ. Always check that your answer has a sensible size, for example a resistor in the mega-ohms will only pass microamperes from a battery.
+
 > [!mistake] Common mistakes
 > - Writing 4.7 kΩ as 4700 kΩ when converting.
 > - Typing 10 × EXP 3 (gives 10 000) when you meant $10^3$.

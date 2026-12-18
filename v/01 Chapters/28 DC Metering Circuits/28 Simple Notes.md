@@ -70,6 +70,21 @@ await dv.view("_Scripts/recall", {"chapter": 28})
 - A wattmeter combines a current coil (in series) and a voltage coil (in parallel) so deflection ∝ $EI$.
 - Odd calibration resistances can be made from series/parallel combinations of standard values.
 
+## How analogue meters work
+Traditional meters use a **moving-coil** (d'Arsonval) movement: a coil of wire on a pivot sits in a permanent magnet's field. Current through the coil makes it twist against a spring, and the pointer deflection is proportional to the current. The movement itself is very sensitive, perhaps reaching **full-scale deflection** at 1 mA, and has a small internal resistance. Everything else a meter does is built by adding resistors to this basic movement.
+
+## Making a voltmeter
+A voltmeter must measure voltage across something without disturbing it, so it needs a **high resistance**. A large **multiplier resistor** is placed in series with the movement so that the chosen full-scale voltage drives exactly the full-scale current. To build a 10 V meter from a 1 mA, 100 Ω movement, the total resistance must be 10/0.001 = 10 kΩ, so the multiplier is 10,000 − 100 = 9,900 Ω. Voltmeter sensitivity is quoted in ohms per volt; a higher number means less loading.
+
+## Making an ammeter
+An ammeter goes *in series* with the circuit and must have a **low resistance** so it barely affects the current. A **shunt resistor** is placed in parallel with the movement to carry most of the current. For a 1 A range with a 1 mA, 100 Ω movement, the movement takes 1 mA at 0.1 V, so the shunt must carry 0.999 A at 0.1 V, which needs about 0.1 Ω.
+
+## Ohmmeters and bridges
+An **ohmmeter** contains its own battery and measures the current it can push through the unknown resistance. Its scale is non-linear and reads backwards (zero on the right). It must only be used on unpowered circuits. For precise resistance measurement, a **Wheatstone bridge** compares the unknown against known resistors: when the bridge is balanced, no current flows through the central meter, and the unknown resistance follows from the ratio of the others, independent of the source voltage.
+
+## Meter loading
+Every meter changes the circuit a little. A voltmeter across a high-resistance part of a circuit draws current and makes the reading low; an ammeter adds resistance and reduces the current. Good practice is to use a meter whose resistance is very high (for voltmeters) or very low (for ammeters) compared with the circuit. Modern digital multimeters have input resistances around 10 MΩ, so loading is rarely a problem except in very high-resistance circuits.
+
 > [!mistake] Common mistakes
 > - Connecting an ammeter in parallel (short circuit) or a voltmeter in series (almost no current flows).
 > - Ignoring loading when measuring across megohm resistors with a 20 kΩ/V meter.

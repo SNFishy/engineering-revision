@@ -65,6 +65,23 @@ await dv.view("_Scripts/recall", {"chapter": 32})
 ## Insulator breakdown (12.8)
 - Every insulator has a [[32 Definitions#Dielectric strength|dielectric strength]] (kV per mm). Above it, the insulator ionises and conducts (arcs). Air breaks down at about 3 kV/mm.
 
+## Why some materials conduct
+Whether a material conducts depends on how freely its electrons can move. In metals, the outer electrons form a "sea" that can drift through the whole material, so metals conduct well. In insulators, electrons are tightly bound to their atoms and only a tiny current can flow. Semiconductors such as silicon sit in between, and their conductivity can be controlled precisely, which is the basis of all modern electronics.
+
+## Resistance of a wire
+The resistance of a conductor depends on its material, its length and its cross-sectional area: **R = ρL/A**. Here ρ is the **resistivity**, a property of the material (about 1.7 × 10⁻⁸ Ω·m for copper). Doubling the length doubles the resistance; doubling the area halves it.
+
+*Worked example.* A 100 m copper cable with a cross-section of 2.5 mm² (2.5 × 10⁻⁶ m²) has R = 1.7 × 10⁻⁸ × 100 / 2.5 × 10⁻⁶ ≈ 0.68 Ω. Carrying 20 A, it drops about 13.6 V and turns 272 W into heat, which is why long cable runs need larger cables.
+
+## Wire sizes and ampacity
+Wire is sold in standard sizes, given as cross-sectional area in mm² or as American Wire Gauge (where a *smaller* gauge number means a *thicker* wire). Each size has an **ampacity**, the current it can carry continuously without overheating its insulation. Ampacity depends on the insulation's temperature rating and how well the cable can lose heat: bundled cables in a hot conduit must be derated.
+
+## Temperature and resistance
+The resistance of metals rises with temperature, roughly in proportion: R = R₀(1 + αΔT), where α is the **temperature coefficient**. This is why a lamp filament has a much lower resistance when cold and why platinum resistance thermometers can measure temperature. Some materials (like carbon and many semiconductors) have a negative coefficient, so their resistance falls as they warm.
+
+## Superconductors and insulator breakdown
+At very low temperatures some materials become **superconductors** with zero resistance, used in MRI magnets. At the other extreme, every insulator has a **dielectric strength**: if the voltage across it is high enough, it breaks down and conducts, often permanently damaging it. Insulation ratings tell you the maximum voltage a cable or component can safely withstand.
+
 > [!mistake] Common mistakes
 > - Thinking a higher AWG number is a thicker wire. It is thinner.
 > - Saying a fuse protects the appliance. It protects the wiring (and prevents fires).

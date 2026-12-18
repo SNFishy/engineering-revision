@@ -66,6 +66,23 @@ await dv.view("_Scripts/recall", {"chapter": 29})
 - A fine foil grid whose resistance changes slightly when stretched. [[29 Definitions#Gauge factor|Gauge factor]] $GF = (\Delta R/R)/\varepsilon$, about 2 for metal foil.
 - Changes are tiny, so gauges are used in a [[29 Definitions#Wheatstone bridge|Wheatstone bridge]] (quarter, half or full bridge), which also allows temperature compensation.
 
+## Why instrument signals exist
+In factories and plants, sensors measure temperature, pressure, flow and level, and these readings must travel to controllers and displays, often over long distances. A standard way of representing a measurement as an electrical (or pneumatic) signal lets equipment from different manufacturers work together.
+
+## Voltage signals and their weakness
+Representing a measurement as a voltage, such as 0–10 V, seems natural, but voltage signals suffer over long cables. The wire's resistance and any current drawn by the receiver cause voltage drops, so the receiver sees less than the transmitter sent. Electrical noise can also be picked up along the way.
+
+## The 4–20 mA current loop
+The most common industrial signal is the **4–20 mA current loop**. The transmitter controls the *current* in a series loop, and because the current is the same everywhere in a series circuit, the reading at the receiver is unaffected by wire resistance (as long as the supply has enough voltage to push the current round). The receiver usually measures the current as a voltage across a precision resistor, for example 250 Ω turns 4–20 mA into 1–5 V.
+
+The range starts at 4 mA, not 0, for two good reasons. First, a reading of 0 mA can only mean a fault such as a broken wire, so failures can be detected. Second, the 4 mA "live zero" can power a **two-wire transmitter**, letting the instrument run from the same pair of wires that carries its signal.
+
+## Scaling the signal
+Converting between the signal and the measured value is a straight-line calculation. The percentage of span is (signal − 4) / 16 × 100%. For a pressure transmitter ranged 0–200 kPa, 12 mA is (12 − 4)/16 = 50%, which is 100 kPa. Going the other way, 150 kPa is 75% of span, so the current should be 4 + 0.75 × 16 = 16 mA.
+
+## Pneumatic and digital signals
+Before electronics, plants used **pneumatic signals** of 3–15 psi in tubing, which are still found in hazardous areas because they cannot cause sparks. Modern systems often use digital communication such as **HART**, which superimposes a digital signal on the 4–20 mA loop, or fully digital fieldbuses that carry many values and diagnostics over one cable.
+
 > [!mistake] Common mistakes
 > - Treating 4 mA as zero signal current flowing: it is 0% of range but real current.
 > - Forgetting cold-junction compensation for thermocouples.

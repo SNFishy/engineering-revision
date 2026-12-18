@@ -60,6 +60,24 @@ await dv.view("_Scripts/recall", {"chapter": 35})
 - Real inductors have winding resistance, capacitance between turns, saturation current ratings and losses in the core.
 - Inductors are often called chokes when used to block AC or smooth current.
 
+## What an inductor is
+An inductor is a coil of wire, often wound on an iron or ferrite core. When current through it changes, the changing magnetic field induces a voltage in the coil itself that opposes the change. This property is **inductance**, measured in henries: v = L di/dt. A large inductance means a large opposing voltage for a given rate of change of current.
+
+## How inductors behave
+An inductor opposes *changes* in current, in the same way a capacitor opposes changes in voltage. It stores energy in its magnetic field: E = ½LI². In steady DC, once the current has settled, an ideal inductor behaves like a plain wire with zero resistance. But if you try to change the current quickly, it fights back with a voltage.
+
+## The danger of switching inductors off
+If the current through an inductor is suddenly interrupted, for example by opening a switch, di/dt becomes huge, and the inductor generates a very large voltage spike trying to keep the current flowing. This can arc across switch contacts and destroy transistors. The fix is to give the current a safe path, for example a **flyback diode** across a relay coil, which lets the stored energy die away gradually.
+
+## What decides inductance
+Inductance increases with more turns (it goes up with the *square* of the number of turns), larger coil area, shorter coil length and a core with higher permeability. Iron-cored inductors have large inductance but can saturate at high currents, losing most of their inductance.
+
+## Series and parallel inductors
+Inductors combine like resistors (assuming their magnetic fields don't interact): in **series** their inductances add, and in **parallel** 1/L_total = 1/L₁ + 1/L₂ + ... If two coils share magnetic flux, there is **mutual inductance**, which is the principle behind transformers.
+
+## Where inductors are used
+Inductors are used in filters to block high-frequency noise, in switch-mode power supplies to store and release energy efficiently, in ignition coils to produce high voltages, and in tuned circuits together with capacitors to select radio frequencies.
+
 > [!mistake] Common mistakes
 > - Expecting a voltage across an inductor with steady current.
 > - Forgetting the N² in the inductance formula (doubling turns gives four times L).

@@ -58,6 +58,23 @@ await dv.view("_Scripts/recall", {"chapter": 14})
 ## Design checks (3.7)
 - Strength, buckling ($P_{cr} = \pi^2EI/(KL)^2$), deflection. Iterate.
 
+## Stress and strain
+When a member carries a load, the material inside it is stressed. **Normal stress** is force divided by the area it acts on (σ = F/A) and is either tensile or compressive. **Shear stress** is force acting parallel to a surface. **Strain** is the change in length divided by the original length, a ratio with no units. For most structural materials at working loads, stress is proportional to strain (**Hooke's law**), and the constant is **Young's modulus** E: about 200 GPa for steel, 70 GPa for aluminium and around 30 GPa for concrete.
+
+## How materials behave
+A tensile test plots stress against strain. Steel is **ductile**: it behaves elastically up to its **yield stress**, then stretches a lot (yields) before it finally breaks at its ultimate strength. That ductility is valuable because a steel structure gives visible warning before it collapses. Concrete is strong in compression but very weak in tension, so it cracks easily; steel reinforcing bars are placed where tension occurs, giving **reinforced concrete**. Timber is strong along the grain, weaker across it, and its strength depends on moisture, defects and load duration.
+
+## Bending stress
+A beam in bending has compression on one side and tension on the other, with a **neutral axis** in between where the stress is zero. The bending stress at a distance y from the neutral axis is σ = My/I, where M is the bending moment and I is the **second moment of area** of the cross-section. Material far from the neutral axis does the most work, which is why I-beams put most of their material in the flanges.
+
+*Worked example.* A rectangular timber beam 100 mm wide and 200 mm deep carries a maximum moment of 6 kN·m. I = bh³/12 = 100 × 200³ / 12 = 6.67 × 10⁷ mm⁴. The extreme fibre is 100 mm from the neutral axis, so σ = 6 × 10⁶ × 100 / 6.67 × 10⁷ = 9 MPa, which would be compared with the allowable stress for that grade of timber.
+
+## Designing for strength
+A member is safe if the stress (or force) caused by the loads is less than what it can resist. Older **allowable stress design** divides the material strength by a single factor of safety. Modern **limit state design** (or LRFD) multiplies loads by load factors and divides strengths by material factors, so the uncertainty in each is treated separately. Members must be checked for every way they can fail: yielding, buckling, shear, bearing, fatigue under repeated loading, and the connections between them.
+
+## Buckling
+Slender members in compression can fail by **buckling** sideways at loads well below the crushing strength of the material. Euler's formula gives the critical load P = π²EI/L², where L is the effective length. Doubling the length cuts the buckling load to a quarter, which is why long columns need bracing, and why the end conditions (pinned, fixed or free) matter so much.
+
 > [!mistake] Common mistakes
 > - Using the elastic section modulus S where the plastic Z is required (or vice versa).
 > - Forgetting to factor loads in LRFD.

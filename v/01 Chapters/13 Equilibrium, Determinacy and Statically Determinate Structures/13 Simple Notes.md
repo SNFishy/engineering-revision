@@ -61,6 +61,25 @@ await dv.view("_Scripts/recall", {"chapter": 13})
 - Shear jumps at point loads; slope of shear = −load; slope of moment = shear; M is maximum where V = 0.
 - Simply supported UDL: $M_{max} = wL^2/8$. Central point load: $M_{max} = PL/4$. Cantilever tip load: $M_{max} = PL$ at the wall.
 
+## Equilibrium: the starting point
+A structure that is not moving must be in **equilibrium**: all the forces on it, and on every part of it, balance. In two dimensions this gives three equations: the sum of horizontal forces is zero, the sum of vertical forces is zero, and the sum of moments about any point is zero. These three equations are the main tool for finding support reactions and internal forces in a statically determinate structure.
+
+*Worked example.* A simply supported beam 6 m long carries a 12 kN point load 2 m from the left support A. Taking moments about A: R_B × 6 = 12 × 2, so R_B = 4 kN. Vertical equilibrium then gives R_A = 12 − 4 = 8 kN. The support nearer the load takes more of it, as you would expect.
+
+## Free-body diagrams
+Every analysis should start with a **free-body diagram**: draw the structure (or the part of it you are studying) on its own, replace each support with the reactions it can provide, and show all the loads. Cutting a structure at a section and drawing a free-body diagram of one side is how internal forces are found, and it is also how the **method of sections** works for trusses.
+
+## Determinacy and stability
+A structure is **statically determinate** if the equilibrium equations alone are enough to find all reactions and internal forces. If there are more unknowns than equations, it is **statically indeterminate**, and extra information about deformation is needed. For a plane truss, a quick check compares the number of members m plus reactions r with twice the number of joints j: if m + r = 2j it may be determinate, if m + r > 2j it is indeterminate, and if m + r < 2j it is unstable.
+
+Counting is not enough on its own, because a structure can have enough supports but still be **geometrically unstable**. For example, if all the reactions are parallel, or all pass through one point, the structure can still move. Always check the arrangement as well as the numbers.
+
+## Analysing trusses
+In a pin-jointed truss loaded only at its joints, every member carries a pure axial force. The **method of joints** applies horizontal and vertical equilibrium at each joint in turn, starting where there are only two unknowns. The **method of sections** cuts through the truss (through no more than three unknown members) and uses moment equilibrium to find a member force directly, which is quicker when you only need a few members. Spotting **zero-force members** first, for example two non-parallel members meeting at an unloaded joint, saves time.
+
+## Shear and moment diagrams
+For beams, the internal **shear force** and **bending moment** vary along the length. Shear force diagrams jump at point loads and slope under distributed loads; bending moment diagrams are the running integral of the shear. The maximum bending moment occurs where the shear force passes through zero, which is usually where a beam is most likely to fail in bending.
+
 > [!mistake] Common mistakes
 > - Forgetting reaction moment at a fixed support.
 > - Placing a UDL resultant at the wrong point.

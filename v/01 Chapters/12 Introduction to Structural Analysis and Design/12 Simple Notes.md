@@ -54,6 +54,25 @@ await dv.view("_Scripts/recall", {"chapter": 12})
 - Design is iterative: guess sizes, analyse, check against code limits for strength and serviceability, then revise.
 - [[12 Definitions#Limit state design|Limit state / LRFD]] multiplies loads up and resistances down by factors to cover uncertainty.
 
+## What structural analysis is for
+A structure is anything built to carry loads safely to the ground: a bridge, a building frame, a roof truss or a crane. **Structural analysis** works out how the structure responds to its loads, meaning the reactions at its supports, the internal forces in each member, and how much it deflects. **Structural design** then chooses members and materials so that those forces and deflections stay within safe limits at a sensible cost. The two go round in a loop: you guess sizes, analyse, check, adjust and analyse again.
+
+## Loads a structure must carry
+Loads come in a few families.
+- **Dead loads** are permanent: the self-weight of the structure and fixed finishes such as floors and cladding. They are known fairly accurately.
+- **Live loads** come and go: people, furniture, vehicles, stored goods. Codes give typical values per square metre for offices, homes, car parks and so on.
+- **Environmental loads** include wind, snow, earthquakes, temperature changes and water pressure. They vary with location and are usually found from maps and formulas in design codes.
+Because loads are uncertain, designers combine them with **load factors** (for example, multiply dead load by 1.2 and live load by 1.6) to make sure the structure is safe even if loads are larger than expected.
+
+## Types of structural members
+Members are classified by how they carry load. **Ties** carry tension and **struts** or columns carry compression along their length. **Beams** carry loads across their length by bending. **Trusses** are frameworks of straight members joined at their ends so each member carries mainly tension or compression, which uses material very efficiently. **Frames** have rigid joints, so members carry bending as well as axial force. **Cables** and **arches** carry load by changing shape: cables in pure tension, arches mostly in compression.
+
+## Idealising a real structure
+Real structures are complicated, so analysis starts with an **idealised model**: members become lines, connections become pins or rigid joints, and supports become rollers (one reaction), pins (two reactions) or fixed supports (two reactions plus a moment). Choosing the right model is a skill. A welded steel connection is usually modelled as rigid, while a bolted connection through a web cleat is often treated as a pin. The model must be simple enough to analyse but true enough that the answers are reliable.
+
+## The design process
+Design usually moves through stages: understanding the client's needs, choosing a structural system (for example steel frame or concrete), estimating loads, preliminary sizing using rules of thumb, detailed analysis, member design to a code, and finally drawings and specifications. Throughout, engineers consider safety, serviceability (deflections, vibration, cracking), durability, cost, buildability and the environment.
+
 > [!mistake] Common mistakes
 > - Thinking analysis and design are separate one-off steps; they loop.
 > - Forgetting serviceability (deflection, vibration) when only checking strength.

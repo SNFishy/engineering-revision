@@ -73,6 +73,28 @@ await dv.view("_Scripts/recall", {"chapter": 21})
 - Electrons flow from − to +. [[21 Definitions#Conventional flow|Conventional flow]] (used on most diagrams and by engineers) shows current going from + to −.
 - Both give the same answers. Diode and transistor symbols point in the conventional direction.
 
+## What electricity actually is
+All matter is made of atoms, and atoms contain negatively charged **electrons** around a positively charged nucleus. In metals, some outer electrons are only loosely held and can drift from atom to atom. These **free electrons** are what carry electric current. Materials with many free electrons, like copper and aluminium, are **conductors**; materials with very few, like rubber, glass and plastic, are **insulators**.
+
+**Static electricity** happens when charge builds up in one place without flowing, for example when rubbing a balloon on hair moves electrons from one to the other. Like charges repel and unlike charges attract. When charge flows continuously around a path, we have **current electricity**, which is what does useful work in circuits.
+
+## Voltage, current and resistance
+Three quantities describe every circuit:
+- **Voltage** (V, measured in volts) is the electrical "push", the energy given to each unit of charge. It is always measured *between* two points, which is why it is also called potential difference.
+- **Current** (I, in amperes) is the rate at which charge flows past a point. One ampere is one coulomb of charge per second.
+- **Resistance** (R, in ohms, Ω) is how strongly something opposes the flow of current.
+
+A useful picture is water in pipes: voltage is like pressure, current is like the flow rate, and resistance is like a narrow section of pipe. The analogy breaks down eventually, but it helps at first.
+
+## Why a circuit has to be complete
+Current only flows if there is a complete loop, a **circuit**, from the source, through the load and back again. Break the loop anywhere (open a switch, cut a wire) and the current stops everywhere in that loop at once. A **short circuit** is a path with almost no resistance, which lets a dangerously large current flow; this is what fuses and circuit breakers protect against.
+
+## Conventional current and electron flow
+Historically, current was defined as flowing from positive to negative (**conventional flow**) before anyone knew electrons existed. Electrons actually move the other way, from negative to positive (**electron flow**). Both descriptions give the same answers as long as you use one consistently; most engineering diagrams use conventional flow, and the arrows on diode and transistor symbols point that way.
+
+## Polarity
+Every voltage has a polarity: one point is positive relative to the other. A battery keeps the same polarity (**DC**, direct current), while mains electricity reverses many times a second (**AC**, alternating current). When reading a voltmeter, the sign of the reading tells you which point is more positive.
+
 > [!mistake] Common mistakes
 > - Saying current is "used up" in a lamp. Current is the same going in and coming out; energy is what is converted.
 > - Measuring voltage "at a point". Voltage is always between two points.

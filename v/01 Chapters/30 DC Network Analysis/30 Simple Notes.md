@@ -60,6 +60,26 @@ await dv.view("_Scripts/recall", {"chapter": 30})
 - [[30 Definitions#Maximum power transfer|Maximum power transfer]]: a load gets the most power when $R_L = R_{Th}$ (efficiency is then only 50%).
 - Δ–Y conversions: turn a triangle of resistors into a star (and back) to unlock bridge circuits: $R_a = \dfrac{R_{ab}R_{ac}}{R_{ab}+R_{bc}+R_{ac}}$.
 
+## When simple rules are not enough
+Series and parallel reduction fails once a circuit has more than one source, or resistors connected in "bridge" patterns that are neither series nor parallel. **Network analysis** methods solve any linear circuit systematically.
+
+## Branch current and mesh current methods
+In the **branch current method**, you give every branch its own unknown current, write KCL at the nodes and KVL round the loops, and solve the simultaneous equations. It always works but can need many equations.
+
+The **mesh current method** is usually quicker. Imagine a current circulating round each "window" (mesh) of the circuit. A component shared by two meshes carries the difference of the two mesh currents. Writing KVL round each mesh gives one equation per mesh. Solving them gives the mesh currents, and from those, every branch current.
+
+## Node voltage method
+The **node voltage method** picks one node as the reference (ground, 0 V) and makes the voltages at the other nodes the unknowns. Writing KCL at each node, with each branch current expressed as (voltage difference)/(resistance), gives one equation per node. It is often the fastest method when the circuit has few nodes but many loops, and it is the method used inside circuit simulators.
+
+## Superposition
+In a circuit with several sources, the **superposition theorem** says the current in any component is the sum of the currents caused by each source acting alone. To find the effect of one source, replace each other voltage source with a short circuit and each current source with an open circuit, solve the simple circuit that remains, and then add up the results. Superposition only works for linear circuits and cannot be used directly for power, which depends on current squared.
+
+## Thévenin and Norton equivalents
+**Thévenin's theorem** says that any linear network, seen from two terminals, behaves exactly like a single voltage source in series with a single resistance. To find them, the Thévenin voltage is the open-circuit voltage at the terminals, and the Thévenin resistance is the resistance seen looking back in with all sources switched off. **Norton's theorem** gives the equivalent current source in parallel with the same resistance. These make it easy to see what happens as a load changes, without re-solving the whole network.
+
+## Maximum power transfer
+A source delivers the most power to a load when the load's resistance equals the source's Thévenin resistance. At that point the efficiency is only 50%, since half the power is lost inside the source, so power systems avoid matching, but it is important in signal and radio circuits.
+
 > [!mistake] Common mistakes
 > - In superposition, removing a voltage source by opening it (it must be shorted) or a current source by shorting it (it must be opened).
 > - Adding powers by superposition. Only voltages and currents superpose; power does not.

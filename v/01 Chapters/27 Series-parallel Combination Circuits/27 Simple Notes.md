@@ -60,6 +60,23 @@ await dv.view("_Scripts/recall", {"chapter": 27})
 ## Building (7.5)
 - Terminal strips and breadboards: follow the schematic node by node.
 
+## What series-parallel circuits are
+Most real circuits are neither purely series nor purely parallel but a mixture. The trick is to **reduce** the circuit step by step: find groups of resistors that are clearly in series (same current, nothing branching off between them) or clearly in parallel (connected across the same two nodes), replace each group with its equivalent resistance, and redraw. Repeat until only one resistance is left.
+
+## The four-step method
+1. **Reduce** the circuit to a single equivalent resistance.
+2. Use Ohm's law to find the **total current** from the source.
+3. **Work backwards**, expanding the circuit again step by step, and use Ohm's law and the series and parallel rules to find the voltage and current for each part.
+4. **Check** that voltages round each loop and currents at each junction obey Kirchhoff's laws.
+
+*Worked example.* A 4 Ω resistor is in series with a parallel pair of 6 Ω and 12 Ω, all across 24 V. The parallel pair is (6 × 12)/(6 + 12) = 4 Ω, so the total is 8 Ω and the current is 24/8 = 3 A. The 4 Ω series resistor drops 3 × 4 = 12 V, leaving 12 V across the pair. The 6 Ω branch then carries 2 A and the 12 Ω branch 1 A, which add back to 3 A. Everything checks.
+
+## A table helps
+Keeping a table with a column for each resistor and rows for V, I, R and P keeps the work organised. Each time you find two values for a resistor, Ohm's law gives the third, and the series and parallel rules let you copy values between columns (same current for series parts, same voltage for parallel parts).
+
+## Fault-finding in mixed circuits
+Thinking about how a fault changes the circuit is a good test of understanding. If a resistor in a parallel branch fails open, the total resistance *rises*, the total current falls, the series resistor drops less voltage, and the voltage across the remaining parallel branch *rises*. If a resistor fails short, the opposite happens. Predicting these changes, then comparing with meter readings, is how technicians pinpoint faults without removing parts.
+
 > [!mistake] Common mistakes
 > - Combining resistors that look adjacent but are not truly in series (a branch leaves the node between them).
 > - Forgetting to carry the voltage of a parallel group back to each branch.

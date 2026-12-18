@@ -62,6 +62,21 @@ await dv.view("_Scripts/recall", {"chapter": 31})
 - Connecting cells in parallel needs matched voltages, or circulating currents flow between them.
 - Lead-acid batteries give off hydrogen when charging: ventilate and avoid sparks. Short circuits can deliver enormous currents.
 
+## How a battery makes electricity
+A battery converts chemical energy into electrical energy. Each **cell** has two different electrodes in an **electrolyte**. Chemical reactions at the electrodes release electrons at one (the negative terminal) and absorb them at the other (the positive terminal), so connecting a circuit lets current flow. The voltage of a cell depends on its chemistry, not its size: about 1.5 V for alkaline, 2 V for lead-acid and about 3.6 V for lithium-ion. A bigger cell of the same chemistry stores more energy but gives the same voltage.
+
+## Primary and secondary cells
+**Primary cells** (such as alkaline batteries) are used once and thrown away, because their reaction cannot easily be reversed. **Secondary cells** (lead-acid, nickel-metal-hydride, lithium-ion) are rechargeable: driving current back into them reverses the reaction. Each type has its strengths. Lead-acid is cheap and robust and can deliver huge currents for starting engines; lithium-ion stores much more energy per kilogram, which is why phones, laptops and electric vehicles use it.
+
+## Capacity and internal resistance
+A battery's **capacity** is measured in ampere-hours (Ah): a 50 Ah battery could in theory supply 5 A for 10 hours. In practice, the available capacity drops at high discharge rates and low temperatures. Every battery also has an **internal resistance**. When it supplies current, some voltage is lost inside it, so its terminal voltage falls under load: V_terminal = EMF − I × r. A battery that reads 12.6 V with no load but drops a lot when cranking has a high internal resistance and is probably worn out.
+
+## Cells in series and parallel
+Cells are joined to build bigger batteries. In **series**, the voltages add but the capacity stays that of one cell: six 2 V lead-acid cells make a 12 V battery. In **parallel**, the voltage stays the same but the capacities (and current ability) add. Cells connected in parallel should be identical and at the same charge, or one will discharge into the other.
+
+## Power systems and safety
+Batteries can deliver enormous fault currents, enough to melt tools or start fires, so their terminals are protected and circuits are fused close to the battery. Lead-acid batteries release hydrogen when charging, which is explosive, so they need ventilation and no sparks nearby. Lithium cells can overheat dangerously (thermal runaway) if damaged, overcharged or short-circuited, which is why they use battery management systems to monitor each cell.
+
 > [!mistake] Common mistakes
 > - Thinking a bigger cell has a higher voltage. Size changes capacity and internal resistance, not voltage.
 > - Assuming A·h scales perfectly at any current. High currents reduce usable capacity.

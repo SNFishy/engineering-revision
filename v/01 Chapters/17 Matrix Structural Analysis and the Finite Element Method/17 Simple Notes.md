@@ -54,6 +54,27 @@ await dv.view("_Scripts/recall", {"chapter": 17})
 ## Extras (6.5)
 - Hinges (release θ), skew supports (rotate DOFs), settlements (prescribe d), thermal (±AEαΔT).
 
+## From hand methods to matrices
+Real structures have hundreds or thousands of members, far too many for hand calculations. **Matrix structural analysis** organises the stiffness method so a computer can do it. Each member is described by a **stiffness matrix** that relates the forces at its ends to the displacements at its ends. These member matrices are assembled into one large **global stiffness matrix** K for the whole structure, and the problem becomes the equation K·d = F, where d is the list of unknown joint displacements and F is the list of applied joint loads.
+
+## The steps of the direct stiffness method
+1. Number the joints and the **degrees of freedom** (the ways each joint can move: two translations for a plane truss joint, two translations and a rotation for a plane frame joint).
+2. Write each member's stiffness matrix in its own **local** axes. For an axial bar it is simply (AE/L) times a small pattern of ones and minus ones.
+3. **Transform** each matrix to the global axes using the member's angle.
+4. **Assemble**: add each member's terms into the global matrix at the rows and columns of its degrees of freedom.
+5. Apply the **boundary conditions** by removing rows and columns for degrees of freedom that are fixed by supports.
+6. Solve K·d = F for the displacements.
+7. Go back to each member and use its stiffness matrix to find the member end forces, then find the reactions.
+
+## Properties of the stiffness matrix
+The global stiffness matrix is **symmetric** and, once supports are applied, it can be inverted. If it is **singular** (cannot be solved), the structure is unstable: a mechanism, or a support is missing. Most entries are zero because each joint connects to only a few others, so software stores and solves it efficiently.
+
+## The finite element method
+The **finite element method (FEM)** extends the same idea to continuous bodies such as plates, shells and solid parts. The body is divided into small **elements** (triangles, quadrilaterals, bricks) connected at **nodes**. Within each element the displacement is assumed to vary in a simple way described by **shape functions**. From these, each element's stiffness matrix is built, assembled and solved exactly as in matrix analysis, giving displacements at the nodes and then strains and stresses inside each element.
+
+## Using FEM sensibly
+FEM answers are only as good as the model. A finer **mesh** gives more accurate stresses, especially near holes and corners where stress concentrates, but takes longer to solve. Engineers check results by refining the mesh until the answer stops changing (a **convergence study**), comparing with simple hand calculations, and checking that reactions balance the applied loads. A colourful stress plot is not proof of a correct model.
+
 > [!mistake] Common mistakes
 > - Wrong DOF numbering during assembly.
 > - Forgetting to transform to global coordinates.
