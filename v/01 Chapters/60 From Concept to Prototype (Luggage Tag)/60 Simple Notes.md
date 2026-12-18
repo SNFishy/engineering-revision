@@ -54,6 +54,24 @@ await dv.view("_Scripts/recall", {"chapter": 60})
 ## Export
 - Save As → STL; Options → resolution (Coarse/Fine/Custom) controls triangle count.
 
+## CAD is one step in design
+This project follows a product from a problem to a printed prototype. It shows that CAD is not the start of design: first you understand the user's needs, turn them into requirements, explore concepts, and only then model the chosen concept. After CAD comes prototyping and testing, which often sends you back to change the design.
+
+## From needs to requirements
+Clients say things like "it should be easy to attach" or "it must be durable". A designer turns these into **measurable requirements**: "attaches to a 25 mm strap without tools", "survives 100 drops from 1 m", "fits in a 60 × 40 × 5 mm envelope". Measurable requirements let you judge concepts objectively and know when the design is finished. Constraints such as the manufacturing method and budget also become requirements.
+
+## Concepts
+Quick hand sketches let you explore many ideas cheaply. Concepts are compared using a **decision matrix**, which scores each against weighted criteria. It's important to generate several concepts before choosing; the first idea is rarely the best.
+
+## Modelling for 3D printing
+Designing for 3D printing has its own rules. Walls must be thick enough to print (often at least 1–2 mm), overhangs steeper than about 45° may need supports, small holes print undersized, and moving parts need clearance. Text and logos can be embossed or engraved but must be large enough to resolve. Orientation on the print bed affects strength, because printed parts are weakest between layers.
+
+## Exporting
+When the model is ready, it is exported as an **STL** (or 3MF) file, which describes the surface as many small triangles. Export settings control how fine the triangles are: too coarse and curves look faceted, too fine and the file becomes huge. The STL is then opened in a **slicer**, which converts it into printer instructions.
+
+## Iterate
+The first print almost always reveals problems: a clip too tight, text too small, a corner too fragile. Because the model is parametric, fixing these is usually a quick change to a few dimensions and a reprint. This **iteration** loop is the heart of prototyping.
+
 > [!mistake] Common mistakes
 > - Text too thin to print; slot too small for the strap; sharp corners (stress concentration); unsupported overhangs.
 

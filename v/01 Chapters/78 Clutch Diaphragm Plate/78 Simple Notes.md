@@ -51,6 +51,24 @@ await dv.view("_Scripts/recall", {"chapter": 78})
 ## Context
 - A [[78 Definitions#Diaphragm spring|diaphragm spring]] in a car clutch clamps the pressure plate; its radial fingers act as release levers.
 
+## What a diaphragm plate does
+In a car clutch, a **diaphragm spring** (or diaphragm plate) is a dished steel disc with radial fingers. It clamps the friction disc between the flywheel and pressure plate. Pressing the clutch pedal pushes the centre of the fingers, which flexes the dish and releases the clamping force. Its shape is what makes it work, so modelling it accurately is important.
+
+## Revolving a surface
+The dished shape is revolution-symmetric, so its cross-section is drawn as a profile and turned into a **revolved surface**, which is then **thickened** to a solid of uniform thickness. Working with a surface first makes it easy to keep the thickness exactly the same everywhere, which matters for the spring's stiffness.
+
+## Construction geometry
+**Construction lines** (dashed) help position features without becoming part of the profile. Converting sketch entities to construction lets you use them as references for dimensions and symmetry, which is how the precise geometry of the fingers is built up.
+
+## Cutting the fingers
+The fingers are formed by cutting radial slots. One slot is modelled with symmetric relations about a centreline and cut through the dish, often with a **bidirectional cut** so it goes cleanly through the curved surface in both directions. A **circular pattern** then repeats the slot evenly around the centre, creating all the fingers at once.
+
+## Why patterns and symmetry matter
+The diaphragm must be perfectly balanced and must flex evenly. Building one finger and patterning it guarantees every finger is identical. If the number of fingers changes, only the pattern count needs editing.
+
+## Connecting to engineering
+The diaphragm spring has a special non-linear force–deflection curve: as it flexes, the force first rises, then levels off or even falls, so the pedal force stays comfortable while the clamping force remains high as the friction disc wears. Its geometry (dish height, thickness, finger shape) controls this curve, which is why these parts are carefully designed and simulated.
+
 > [!mistake] Common mistakes
 > - Pattern referencing a non-circular edge (wrong axis).
 > - Cut only one direction through a dished plate (uneven slots).

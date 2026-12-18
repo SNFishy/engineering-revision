@@ -51,6 +51,26 @@ await dv.view("_Scripts/recall", {"chapter": 61})
 ## Output
 - Export [[61 Definitions#G-code|G-code]]; save project as .3mf.
 
+## What a slicer does
+A 3D printer can't read a CAD model directly. A **slicer** such as PrusaSlicer cuts the model into thin horizontal **layers** and works out the path the nozzle must follow for each layer, producing a **G-code** file of movement and extrusion commands. Slicer settings have as much effect on print quality as the model itself.
+
+## Key settings
+- **Layer height**: thinner layers (0.1 mm) give smoother surfaces but take longer; thicker layers (0.3 mm) are faster but show visible steps.
+- **Perimeters** (walls): the number of outer loops. More perimeters give stronger parts.
+- **Infill**: the internal pattern and density (for example 15% gyroid). More infill is stronger and heavier but slower.
+- **Supports**: temporary structures under overhangs. They add time and leave marks, so orienting the part to avoid them is better.
+- **Brim** or **raft**: extra material around or under the part to help it stick to the bed.
+- **Temperatures** and **speeds**: set for the filament material.
+
+## Orientation
+How the part sits on the bed affects strength, surface finish and support needs. Layers bond less strongly to each other than along a layer, so a part that will be bent should be oriented so the bending stresses run along the layers, not across them. Flat faces on the bed print best.
+
+## Materials
+**PLA** is easy to print and rigid but softens at fairly low temperatures. **PETG** is tougher and more heat-resistant. **ABS** and **ASA** are stronger and more heat-resistant still but need enclosures because they warp. **TPU** is flexible. Each has its own temperature and speed settings, usually provided as presets.
+
+## Previewing and troubleshooting
+The slicer's **preview** shows every layer, so you can check for gaps, missing supports or thin walls before printing. Common print problems such as poor bed adhesion, stringing, warping and layer shifts have known causes (bed level and temperature, retraction settings, drafts, loose belts), and fixing them is part of the skill.
+
 > [!mistake] Common mistakes
 > - Printing a part on its smallest face (falls over, needs supports).
 > - 100% infill when 15–20% would do.

@@ -52,6 +52,21 @@ await dv.view("_Scripts/recall", {"chapter": 69})
 ## Status
 - Component prefixes: (f) fixed, (−) under defined, (+) over defined; no prefix = fully defined.
 
+## Building a sub-assembly
+A drone arm sub-assembly combines an arm, a motor mount, a motor, screws and spacers. It starts with the main structural part, fixed at the assembly origin with its planes aligned, so the rest of the parts are positioned relative to it. Organising downloaded files properly before starting (extracting zip files into a project folder) avoids broken file references later.
+
+## Concentric and coincident: the workhorse pair
+Most hardware is positioned with two mates: **concentric** to put a screw or pin on a hole's axis, and **coincident** to seat its head against a face. Together they leave only rotation about the axis, which is harmless for a screw. Using these consistently makes assemblies predictable.
+
+## Copy with Mates
+Assemblies often have many identical screws or spacers. **Copy with Mates** duplicates a component together with its mates, asking you to pick new references (a different hole and face) for each copy. It is much faster than inserting and mating each one by hand. **Component patterns** can also repeat hardware by following a pattern already in a part.
+
+## Reading component status
+The FeatureManager tree shows each component's status with a prefix: **(f)** fixed, **(-)** under-defined (still free to move), **(+)** over-defined (conflicting mates), and no prefix for fully defined. Mate errors and warnings appear in the Mates folder. Resolving over-defined mates quickly matters, because they can make the assembly behave unpredictably.
+
+## Why sub-assemblies help
+Building the arm as its own sub-assembly lets it be reused four times in the main drone assembly, edited in one place, and shown in its own drawing. It also keeps the main assembly's tree short and fast to rebuild. Subassemblies can be **rigid** (moving as one block) or **flexible** (keeping their internal motion) in the parent assembly.
+
 > [!mistake] Common mistakes
 > - Working inside a zip (SOLIDWORKS cannot open references).
 > - Over-constraining hardware.

@@ -51,6 +51,21 @@ await dv.view("_Scripts/recall", {"chapter": 72})
 ## Pros and cons
 - Better fit and alignment; parts update automatically. Risk: [[72 Definitions#External reference|external references]] can break or rebuild slowly.
 
+## Bottom-up and top-down
+In **bottom-up** modelling, each part is designed separately and then assembled. In **top-down** modelling, parts are designed in the context of the assembly, so their sizes and positions can be taken directly from other parts. Top-down is useful when parts must fit each other exactly, such as a cover that must match a housing or a bracket that must line up with existing holes.
+
+## In-context editing
+In an assembly, you can **edit a part in context**: the other components remain visible, and you can sketch on their faces and use their edges with Convert Entities or Offset Entities. Features created this way are linked to the other parts, shown by **external references** (an arrow "->" in the tree). If the referenced part changes, the in-context part updates to match.
+
+## Layout sketches
+A powerful top-down approach is to start with a **layout sketch** in the assembly that captures key dimensions, such as shaft centres, overall envelope and mounting points, and build parts that reference it. Changing the layout then drives the whole design. This keeps the important design decisions in one place.
+
+## Risks of external references
+External references are powerful but can become tangled. If a part references another part that references it back (circular references), or if files are renamed or moved, rebuild errors appear. Good practice is to reference the layout sketch or a few stable parts rather than everything, and to **lock** or **break** references once a part's design is final, so it doesn't change unexpectedly.
+
+## When to use which
+Most real projects mix both approaches: standard and independent parts are modelled bottom-up, while parts that must fit closely to others are made top-down. The key is to plan which parts drive which, so the model remains understandable to other engineers.
+
 > [!mistake] Common mistakes
 > - Forgetting to save in-context (virtual) parts to files.
 > - Circular references between parts.

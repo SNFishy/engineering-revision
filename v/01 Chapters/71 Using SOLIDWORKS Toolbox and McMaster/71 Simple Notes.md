@@ -50,6 +50,24 @@ await dv.view("_Scripts/recall", {"chapter": 71})
 ## Why
 - Speed, standard compliance, accurate BOM.
 
+## Don't model what you can download
+Engineers rarely model standard parts like bolts, nuts, washers, bearings and pins themselves. **SOLIDWORKS Toolbox** provides a library of standard fasteners and components that can be dragged into an assembly at the correct size. Supplier catalogues such as McMaster-Carr offer downloadable CAD models of thousands of parts. Using these saves time and ensures accuracy.
+
+## Using Toolbox
+Toolbox parts are chosen by standard (ANSI inch or ISO metric), type and size. When dropped onto a hole, a Toolbox bolt can automatically size itself to the hole and mate in place. The part's properties include a description and part number, which flow into the bill of materials.
+
+## Supplier models
+Downloaded models come in formats such as STEP or native SOLIDWORKS files. STEP files import as solid geometry without a feature history, so they can't be edited parametrically, but that is fine for bought-in parts. Checking the part number and dimensions against the catalogue before ordering is important.
+
+## Keeping files organised
+Downloaded and Toolbox parts should be stored in a consistent library location, not scattered in project folders, so that every assembly finds them. If the files move, assemblies show missing references. **Pack and Go** gathers every file an assembly needs into one folder for sharing.
+
+## Choosing standard parts
+Choosing a fastener involves its size, length, head type, material and strength grade, as well as whether washers or locking features are needed. Bearings are chosen by bore, outside diameter, load rating and speed. Designing around standard parts reduces cost and lead time compared with custom parts.
+
+## Bills of materials
+Because standard parts carry part numbers and descriptions, they appear correctly in the **BOM** on assembly drawings. That BOM becomes the purchasing list, so getting the properties right saves mistakes later.
+
 > [!mistake] Common mistakes
 > - Choosing a screw length that bottoms out in a tapped hole.
 > - Downloading in a format without mates/geometry needed.

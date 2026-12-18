@@ -54,6 +54,23 @@ await dv.view("_Scripts/recall", {"chapter": 49})
 ## Mobile manipulation (13.5)
 - Base + arm Jacobian → redundancy.
 
+## Types of wheeled robots
+Wheeled mobile robots fall into two main groups. **Omnidirectional** robots use special wheels (omniwheels or mecanum wheels, with small rollers around their rims) that can roll freely sideways, so the robot can move in any direction and rotate at the same time. **Nonholonomic** robots use conventional wheels that cannot slide sideways, such as **differential-drive** robots (two driven wheels on one axle plus a caster, like many vacuum robots) and **car-like** robots that steer their front wheels.
+
+## Kinematic models
+For a differential-drive robot with wheel radius r and wheels a distance 2d apart, the forward speed is v = r(ω_R + ω_L)/2 and the turning rate is ω = r(ω_R − ω_L)/(2d). Equal wheel speeds drive straight; opposite wheel speeds spin the robot on the spot. The robot can never move sideways directly, which is the **nonholonomic constraint**.
+
+*Worked example.* Wheels of radius 0.05 m spinning at 10 rad/s (right) and 6 rad/s (left), with 2d = 0.4 m: v = 0.05 × 16/2 = 0.4 m/s and ω = 0.05 × 4/0.4 = 0.5 rad/s, so the robot drives forward while turning left on a circle of radius v/ω = 0.8 m.
+
+## Controllability and motion planning
+Even though a car-like robot can't slide sideways, it can still reach any position and heading by manoeuvring back and forth, like parallel parking. This is called being **controllable**. Planning for nonholonomic robots must respect the constraint, for example using shortest paths made of arcs and straight lines (Reeds–Shepp curves) rather than straight lines in C-space.
+
+## Odometry and localisation
+**Odometry** estimates the robot's position by integrating wheel rotations measured by encoders. It is simple but errors accumulate: wheel slip and small differences in wheel size make the estimate drift. Real robots correct the drift by combining odometry with other sensors, such as cameras, laser scanners, GPS or beacons, using estimation methods like the Kalman filter.
+
+## Mobile manipulation
+A **mobile manipulator** puts an arm on a mobile base, extending its reach enormously. The combined system has the base's motion plus the arm's joints, and its Jacobian can combine both, so the robot can coordinate driving and arm motion to follow a tool path smoothly.
+
 > [!mistake] Common mistakes
 > - Using wheel separation 2d where the formula needs d (or vice versa).
 > - Believing nonholonomic robots cannot reach sideways positions.

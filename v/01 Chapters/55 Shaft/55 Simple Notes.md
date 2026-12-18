@@ -53,6 +53,24 @@ await dv.view("_Scripts/recall", {"chapter": 55})
 ## Manufacturability
 - Shoulders locate bearings; fillets at shoulders reduce stress concentration; chamfers ease assembly.
 
+## Modelling a shaft
+Shafts carry torque and support rotating parts such as pulleys, gears and bearings. They are usually stepped: different diameters along the length locate bearings and give shoulders for parts to press against. Like the pulley, a shaft is a natural **revolved** part: a single half-profile sketch with all the diameters and lengths, revolved about the centreline.
+
+## Shoulders, chamfers and fillets
+Each step in diameter forms a **shoulder** that locates a component axially. Sharp internal corners at shoulders concentrate stress and are where shafts crack under fatigue, so they get **fillets** with a radius that still lets the mating part sit flat. The ends get **chamfers** so bearings and pulleys can slide on easily without damaging their bores.
+
+## Keyseats and features on round surfaces
+To cut a keyseat into a round shaft, you need a flat surface to sketch on. You can create a **reference plane** tangent to the shaft surface, or offset from a standard plane, and sketch the keyseat outline there. Reference geometry (planes, axes, points) is an important tool whenever features need to be placed where no flat face exists.
+
+## Threads
+Many shafts have threaded ends for nuts. Modelling real helical threads makes files large and slow, so CAD usually uses a **cosmetic thread**: a feature that marks the thread's size and length, shows a simplified texture in the model, and appears correctly on drawings, without changing the solid geometry. Real threads are modelled only when needed, for example for 3D printing.
+
+## Grooves for retaining rings
+Shafts often have small grooves for **circlips** (retaining rings) that stop parts sliding off. These are easiest to model as narrow **revolved cuts**. Their dimensions come from the circlip manufacturer's tables.
+
+## Design intent for shafts
+Dimension the shaft the way it will be machined and inspected: diameters as diameters, and lengths from a single datum end where possible. That way the model, the drawing and the manufacturing process all agree, and changing one length doesn't move everything else unexpectedly.
+
 > [!mistake] Common mistakes
 > - Sharp internal shoulders (stress raisers).
 > - Keyway not symmetric about the shaft axis.

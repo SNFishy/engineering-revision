@@ -50,6 +50,24 @@ await dv.view("_Scripts/recall", {"chapter": 57})
 ## Context
 - Bolts are specified by nominal diameter, thread pitch, length; head size across flats.
 
+## Standard fasteners
+A hexagon-head bolt is one of the most common engineering parts. Bolts are specified by **nominal diameter**, **thread pitch** and **length** (for example M10 × 1.5 × 40), with the head size measured **across flats**, the distance between opposite flat sides, which matches the spanner size. Modelling one teaches the Polygon tool and revolved cuts, and shows how real fasteners are dimensioned.
+
+## Polygon and the hex head
+The **Polygon** sketch tool draws a regular polygon from its centre. For a hexagon head, set six sides and choose whether the construction circle is **inscribed** (touching the flats) or **circumscribed** (through the corners). Dimensioning across flats is the natural choice for a bolt head. The hexagon is extruded to the head height.
+
+## Chamfering the head
+Real bolt heads have their corners chamfered at about 30°, giving the familiar rounded look on top. This can be made with a **revolved cut**: sketch a small triangle on a plane through the bolt's axis and revolve it around the axis, trimming the corners of the hexagon evenly all round. It is a neat example of using a revolve to modify a non-round shape.
+
+## The shank and threads
+The shank is a cylinder extruded from the underside of the head. Threads are usually shown with a **cosmetic thread** rather than modelled fully, to keep the model light. For realistic renders or 3D printing, a helical thread can be modelled with a sweep along a helix.
+
+## Using libraries instead
+For everyday design, engineers rarely model standard bolts themselves. **SOLIDWORKS Toolbox** and supplier websites provide accurate fastener models in standard sizes. Modelling one by hand is still valuable, though, because it teaches how fasteners are specified and how to model similar custom parts.
+
+## Choosing a bolt
+In practice a bolt is chosen by the load it must carry, the materials it joins and the space available. Its **property class** (such as 8.8 or 10.9) gives its strength, and its length is chosen so that enough thread engages in the nut or tapped hole: for a nut, a couple of threads should protrude beyond it.
+
 > [!mistake] Common mistakes
 > - Dimensioning across corners when the standard specifies across flats.
 > - Polygon not fully defined (needs a horizontal/vertical relation on one side).

@@ -51,6 +51,23 @@ await dv.view("_Scripts/recall", {"chapter": 40})
 ## URDF (4.2)
 - [[40 Definitions#URDF|URDF]] XML: links (inertia, geometry) + joints (type, parent, child, axis, limits). Trees only.
 
+## The forward kinematics problem
+**Forward kinematics** answers the question: given the joint angles (and slider positions), where is the end-effector and how is it oriented? The answer is a homogeneous transformation T(θ) from the base frame to the end-effector frame. Forward kinematics is always straightforward to compute: there is exactly one answer for each set of joint values.
+
+## A simple planar example
+For a two-link planar arm with link lengths L₁ and L₂ and joint angles θ₁ and θ₂, the tip is at x = L₁cos θ₁ + L₂cos(θ₁ + θ₂) and y = L₁sin θ₁ + L₂sin(θ₁ + θ₂). Notice that the second link's angle adds to the first, because the second joint rides on the first link.
+
+*Worked example.* With L₁ = L₂ = 1 m, θ₁ = 90° and θ₂ = −90°, the first link points straight up and the second points right: x = 0 + 1 = 1, y = 1 + 0 = 1. The tip is at (1, 1).
+
+## Denavit–Hartenberg parameters
+A traditional way to describe a robot is the **Denavit–Hartenberg (D-H)** convention. Frames are attached to each link according to fixed rules, and each joint is described by four numbers: link length, link twist, link offset and joint angle. Multiplying the transforms built from these parameters gives the forward kinematics. D-H is compact but the frame rules are fiddly and there are several variants, which leads to mistakes.
+
+## The product of exponentials formula
+The **product of exponentials (PoE)** formula is a cleaner alternative. You only need two things: the end-effector's pose M when all joints are at zero, and the **screw axis** Sᵢ of each joint, described in the base frame when the robot is at its zero position. Then T(θ) = e^[S₁]θ₁ e^[S₂]θ₂ ... e^[Sₙ]θₙ M. Each exponential describes how the robot beyond that joint moves when the joint turns. No intermediate link frames are needed. The same formula can be written with screw axes in the end-effector frame, with M placed first.
+
+## Why it matters
+Forward kinematics is used constantly: to display where the robot is, to check for collisions, as the basis of the Jacobian and inverse kinematics, and in simulation. Getting the zero position and screw axes right, and checking them with a couple of easy configurations like the example above, prevents errors that would otherwise propagate into everything else.
+
 > [!mistake] Common mistakes
 > - Using the axis location after motion instead of at home.
 > - Sign of v: it is −ω × q, not ω × q.

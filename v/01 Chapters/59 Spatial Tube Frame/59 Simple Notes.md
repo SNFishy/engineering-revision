@@ -51,6 +51,21 @@ await dv.view("_Scripts/recall", {"chapter": 59})
 ## Context
 - Roll cages, piping, frames, curved beams.
 
+## Frames from paths
+A spatial tube frame, such as a bike frame, roll cage or furniture frame, is made of tubes following lines in 3D space. Instead of modelling each tube separately, you draw the **paths** first, as a **3D sketch** or several 2D sketches, and then sweep a profile along them or use the Structure System or Weldments tools.
+
+## 3D sketching
+A **3D sketch** lets you draw lines in any direction, not just on one plane. Pressing Tab switches the drawing plane between XY, YZ and ZX as you sketch, and relations such as **Along X**, **Along Y** and **Along Z** lock lines to the axes. Dimensioning in 3D needs care: it's easy to leave a point floating, so check that the sketch is fully defined.
+
+## Sweeps
+A **Sweep** moves a profile (for example a circle for a round tube, or an annulus for a hollow one) along a path. For frames with several connected paths, the **Weldments** tools are better: they use standard structural profiles (tube, box, angle, channel), place them along sketch segments, and handle the **trimming** and mitring where members meet.
+
+## Weldments and cut lists
+In a weldment part, each member is a separate body, and SOLIDWORKS builds a **cut list** that groups identical members with their lengths. That cut list goes straight onto the drawing, telling the fabricator how many pieces of each length to cut. End treatments (mitred, butt joints) and gaps for welds can be set at each corner.
+
+## Design considerations
+Frames are designed so loads travel along members as tension and compression, which tubes handle efficiently, and triangulation is used to stop the frame from racking. Joints are the weak points, so their design (welds, gussets, brackets) matters. In CAD, keeping the layout sketch as the master means you can change the frame's shape and every member updates.
+
 > [!mistake] Common mistakes
 > - Bend radius smaller than the tube radius (self-intersecting sweep).
 > - Profile plane not normal to the path.

@@ -51,6 +51,25 @@ await dv.view("_Scripts/recall", {"chapter": 43})
 - [[43 Definitions#Actuator singularity|Actuator]], C-space, end-effector singularities.
 - Parallel: stiff, accurate, fast; small workspace.
 
+## What closed chains are
+In a **closed-chain** mechanism, the links form one or more loops. A **parallel robot** has several legs connecting a fixed base to a moving platform, like the Stewart–Gough platform used in flight simulators, which has six extendable legs, or the delta robot used for fast pick-and-place in packaging. Because the load is shared by several legs, these robots are stiff, accurate and fast.
+
+## Kinematics is reversed
+For serial robots, forward kinematics is easy and inverse kinematics is hard. For parallel robots it is the other way round. Given the platform pose, each leg's length (or joint angle) can be found independently with simple geometry, so **inverse kinematics is easy**. But given the leg lengths, finding the platform pose means solving the loop equations together, so **forward kinematics is hard** and can have many solutions (a Stewart platform can have up to 40).
+
+## Actuated and passive joints
+Not every joint in a closed chain is motorised. Typically one joint per leg is **actuated** and the rest are **passive**, moving as needed to keep the loops closed. The loop-closure equations link the passive joints to the actuated ones. The number of actuators usually equals the mechanism's degrees of freedom.
+
+## Singularities in closed chains
+Closed chains have more kinds of singularity than serial robots.
+- At an **actuator singularity**, the actuators can no longer control the platform in some direction: the platform can move or wobble even with the actuators locked. This is dangerous because the robot loses stiffness and control.
+- At a **configuration-space singularity**, the mechanism reaches a point where the configuration space itself has a fold or branch.
+- At an **end-effector singularity**, the platform loses the ability to move in some direction, as in serial robots.
+Designers keep the working range well away from actuator singularities.
+
+## Velocities and forces
+The relationship between actuator speeds and platform velocity can again be written with a Jacobian, found by differentiating the loop-closure equations. The transpose relationship between Jacobians and forces still holds, which is how the leg forces needed to support a load on the platform are calculated.
+
 > [!mistake] Common mistakes
 > - Assuming FK of a parallel robot is as easy as for a serial arm.
 > - Ignoring passive joints when counting dof.

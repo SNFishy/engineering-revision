@@ -51,6 +51,27 @@ await dv.view("_Scripts/recall", {"chapter": 74})
 ## Sheet format
 - Edit title block, notes, fonts (ALL CAPS); export PDF.
 
+## The purpose of a part drawing
+A detail drawing communicates everything needed to make and inspect one part: its shape, every dimension, tolerances, material and finish. Even with 3D models, drawings remain the legal and contractual description of a part in many industries. A good drawing is complete, unambiguous and uncluttered.
+
+## Choosing views
+Start with the view that shows the part's most characteristic shape as the front view, then add only the views needed to show every feature clearly: usually top and right side. **Section views** cut through the part to show internal features clearly, **detail views** enlarge small areas, and **auxiliary views** show true shapes of angled faces.
+
+## Dimensioning well
+Good dimensioning follows rules:
+- dimension each feature once, in the view where it is clearest,
+- avoid dimensioning to hidden lines,
+- place dimensions outside the part where possible, with smaller dimensions closer to the part,
+- dimension from functional **datums** (the faces that locate the part in use), so the critical relationships are controlled directly,
+- don't over-dimension: a chain of dimensions plus an overall dimension over-defines the part and confuses the machinist.
+**Model Items** can import dimensions from the part's sketches, but they usually need rearranging to follow these rules.
+
+## Tolerances
+No part can be made exactly to size. **Tolerances** state how much variation is acceptable, either as general tolerances in the title block or specific tolerances on critical dimensions (for example a bearing bore of 22.000 +0.021/−0). **Geometric dimensioning and tolerancing (GD&T)** controls form and position, such as flatness, perpendicularity and true position of holes, relative to datums.
+
+## Finishing touches
+Add centre marks and centrelines on holes, hole callouts (which Hole Wizard holes create automatically), surface finish symbols where needed, material and finish in the title block, and a revision block. Then check the drawing as if you were the machinist: could you make the part from this alone?
+
 > [!mistake] Common mistakes
 > - Duplicate dimensions in two views.
 > - Dimensioning to hidden lines.

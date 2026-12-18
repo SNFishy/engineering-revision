@@ -53,6 +53,21 @@ await dv.view("_Scripts/recall", {"chapter": 67})
 ## Fillets
 - Different radii for different edge groups; sequence fillets for stability.
 
+## Angled features
+Not all features line up with the standard planes. A diagonal support mount has faces and holes at an angle, which means you need **reference planes** at that angle to sketch on. Learning to create and use reference geometry is essential for any part that is not a simple box.
+
+## Creating reference planes
+The **Plane** tool makes new planes defined by references: offset from a face, at an angle to a face through an edge, through three points, normal to a curve, and so on. For a diagonal support, a plane at the support's angle through a known edge provides a sketch surface for the angled features. Reference **axes** and **points** help in the same way, for example an axis through the centre of a hole to pattern around it.
+
+## Sketching on angled planes
+Once the plane exists, sketch on it as usual. Use **Normal To** view to look straight at the sketch. Dimensions on angled planes can still be related to existing edges using **Convert Entities**, which projects existing edges into the sketch, keeping the new feature linked to the old geometry.
+
+## Hole Wizard on angled faces
+Holes on angled faces should be perpendicular to the face, not vertical, which the **Hole Wizard** handles automatically when you place the hole on the face. Hole Wizard also creates standard fastener holes with the right clearances, counterbores and threads.
+
+## Robust models
+When features depend on angled planes, it matters what those planes are referenced to. If a plane is defined by an angle to a face of the part, it will move correctly when the part changes. If it is defined by an arbitrary offset from the origin, it may end up in the wrong place after an edit. Building references from meaningful geometry keeps the model robust.
+
 > [!mistake] Common mistakes
 > - Choosing Blind when the cut must stop exactly at a face.
 > - Filleting in an order that breaks later fillets.

@@ -52,6 +52,28 @@ await dv.view("_Scripts/recall", {"chapter": 64})
 ## Spring parameters
 - Mean coil diameter D, wire diameter d, pitch p, free length, number of active coils n. Spring index C = D/d. Stiffness $k = \frac{Gd^4}{8D^3n}$.
 
+## How springs are modelled
+A helical compression spring is a wire wound into a helix. In CAD it is modelled by drawing a **helix** curve and then **sweeping** a circle (the wire's cross-section) along it. Getting the helix right, including the ends, is the key to a realistic spring.
+
+## The helix
+The **Helix/Spiral** tool creates a helix from a sketched circle, which sets the coil diameter. You define the helix by two of: **height**, **pitch** (the distance between coils) and number of **revolutions**, and the start angle and direction (clockwise or anticlockwise). A **variable pitch** helix lets the pitch change along the length, which is how the closed ends of a real spring are modelled, with the end coils touching.
+
+## The sweep
+The wire profile is a circle sketched on a plane at the start of the helix. A **Pierce** relation snaps the circle's centre to the helix where it passes through the sketch plane, which ensures the sweep starts correctly. **Swept Boss/Base** then follows the path to make the solid wire.
+
+## Spring parameters
+A spring's behaviour is described by:
+- **Wire diameter** d and **mean coil diameter** D (spring index C = D/d, usually 4–12),
+- **number of active coils**, which actually flex,
+- **free length** and **solid length** (fully compressed),
+- **spring rate** k = Gd⁴/(8D³N), where G is the shear modulus of the wire material and N the number of active coils.
+The formula shows that the rate is very sensitive to the wire diameter and coil diameter.
+
+*Worked example.* Steel wire (G ≈ 79 GPa) of d = 2 mm in coils of D = 16 mm with N = 8 active coils gives k = 79,000 × 2⁴ / (8 × 16³ × 8) ≈ 4.8 N/mm.
+
+## Ends
+Spring ends can be plain, closed, or closed and ground flat so the spring stands square. Modelling closed ends means varying the pitch to zero at each end, and ground ends can be made by cutting the solid with planes. These details matter for drawings and for how the spring sits in an assembly.
+
 > [!mistake] Common mistakes
 > - Pitch smaller than wire diameter (coils intersect).
 > - Profile not pierced to the helix start.

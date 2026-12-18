@@ -54,6 +54,24 @@ await dv.view("_Scripts/recall", {"chapter": 52})
 ## Finishing
 - Fillets to smooth intersections; secondary features referencing existing geometry.
 
+## Thinking in features
+A shaft support bracket introduces the habit of breaking a part into simple features: a base plate, an upright, a boss for the shaft, and holes. Before touching the software, look at the part and decide which features to make and in which order. Usually you start with the largest, simplest solid, add the main secondary shapes, then cut holes, and finish with fillets and chamfers.
+
+## Sketching on faces
+Features don't have to start on the three standard planes. You can sketch directly on any flat face of the model. This keeps new features attached to existing geometry, so if the base gets thicker, a feature sketched on its top face moves up with it. That is an example of **design intent**: the model behaves the way the real design should.
+
+## End conditions
+Extrudes and cuts have **end conditions** that say how far they go: Blind (a fixed distance), Through All, Up To Next, Up To Surface, Up To Vertex, Mid Plane (equally both sides of the sketch plane) and others. Choosing the right one captures intent: a bolt hole should usually be **Through All** so it stays through even if the plate thickens, while a pocket might be Blind to a fixed depth.
+
+## Mirroring and symmetry
+Many brackets are symmetrical. Instead of modelling both sides, model one and use the **Mirror** feature about a plane, or sketch with **centrelines** and symmetric relations. Then a change on one side updates the other automatically, and the part cannot accidentally become lopsided.
+
+## Fillets and edge treatment
+Real parts rarely have perfectly sharp edges. **Fillets** (rounded edges) reduce stress concentrations and make parts safer to handle; **chamfers** (angled edges) help with assembly and remove burrs. Fillets are usually added near the end of the feature tree, because they depend on edges that other features create, and adding them early makes the model harder to edit.
+
+## Material and mass
+Assigning a material (for example plain carbon steel or 6061 aluminium) lets SOLIDWORKS calculate mass, centre of gravity and moments of inertia, and gives the part a realistic appearance. These properties are needed later for assemblies, motion studies and analysis.
+
 > [!mistake] Common mistakes
 > - Choosing the Top plane by habit when the profile belongs on Front.
 > - Overlapping duplicate lines that break the extrude.

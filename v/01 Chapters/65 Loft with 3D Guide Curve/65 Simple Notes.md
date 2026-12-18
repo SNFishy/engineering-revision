@@ -49,6 +49,24 @@ await dv.view("_Scripts/recall", {"chapter": 65})
 ## Loft
 - [[65 Definitions#Lofted Boss/Base|Lofted Boss/Base]]: select profiles in order, add guide curves or a centerline; watch connectors to avoid twisting.
 
+## What a loft does
+A **Loft** creates a shape that blends between two or more cross-section profiles sketched on different planes. It is used for shapes that change smoothly along their length, such as ducts, handles, bottle necks, fan blades and aircraft fuselages, where extrudes and revolves can't capture the form.
+
+## Guide curves
+Left to itself, a loft decides how to connect the profiles, and the result may not be what you intended. **Guide curves** control the shape between the profiles: the loft's surface is made to follow them. A **3D guide curve** can follow a path in space, letting a loft bend as well as change shape. Guide curves must touch each profile, usually with **Pierce** relations at the profile's corners or key points.
+
+## Connectors and twisting
+When profiles have different numbers of points or are rotated relative to each other, the loft can twist. SOLIDWORKS shows **connectors** between matching points on each profile, and you can drag them to the right points to stop twisting. Profiles with the same number of segments loft most cleanly.
+
+## Start and end constraints
+You can set how the loft leaves the first profile and arrives at the last: **normal to profile**, **direction vector**, or **tangent** to an adjacent face. Tangent constraints make a loft blend smoothly into existing geometry, which is important for appearance and airflow.
+
+## Common problems
+Lofts fail or look strange when profiles are badly ordered, when guide curves don't actually touch every profile, or when the shape is asked to change too sharply. Building lofts from simple profiles and adding complexity gradually helps. **Zebra stripes** and curvature display help check smoothness.
+
+## Lofts versus sweeps
+A sweep moves *one* profile along a path; a loft blends *several* different profiles. If the cross-section stays the same, use a sweep. If it changes, use a loft, with a guide curve or centreline to control the path.
+
 > [!mistake] Common mistakes
 > - Selecting profiles out of order (twisted loft).
 > - Profiles with unintended relations to each other.

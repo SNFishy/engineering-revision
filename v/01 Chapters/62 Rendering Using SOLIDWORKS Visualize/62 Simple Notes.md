@@ -51,6 +51,24 @@ await dv.view("_Scripts/recall", {"chapter": 62})
 ## Render
 - [[62 Definitions#Render profile|Render profiles]] (Fast/Accurate/Preview) trade quality for time; GPU accelerated; output image.
 
+## Why render
+A **render** is a photo-realistic image of a CAD model. Renders are used to show clients a product before it is made, for marketing, for design reviews, and to check how colours and materials look together. SOLIDWORKS Visualize is a separate program that takes CAD models and produces high-quality images and animations.
+
+## Appearances
+Every part (or face) is given an **appearance** that describes how its surface looks: colour, glossiness, roughness, transparency and any texture or pattern. Visualize includes libraries of realistic materials (brushed aluminium, rubber, glass, painted plastic). Getting appearances right, including subtle details like slight roughness on plastic, makes a huge difference to realism.
+
+## Lighting and environments
+Realistic images depend on lighting. Visualize uses **HDR environment images** that surround the model with real-world light and reflections, such as a studio or an outdoor scene. Extra lights can be added to highlight details. Reflective materials look only as good as what they reflect, so choosing the environment is part of the art.
+
+## Cameras
+A **camera** sets the viewpoint, the field of view (like a lens's focal length) and **depth of field**, which blurs the background to draw attention to the product. Using a slightly elevated three-quarter view, as product photographers do, usually shows a product best.
+
+## Render modes
+Visualize can render quickly in a preview mode or more accurately with **ray tracing**, which simulates how light bounces between surfaces. More passes give a cleaner image but take longer. **Denoising** reduces graininess so images finish faster.
+
+## From render to decision
+Renders help people make decisions before money is spent on tooling. But they can also mislead: a render shows an idealised product, so they should be used alongside physical prototypes for judging things like size, feel and real-world finish.
+
 > [!mistake] Common mistakes
 > - Expecting a render to change part material properties.
 > - Choosing the highest quality for quick previews (very slow).

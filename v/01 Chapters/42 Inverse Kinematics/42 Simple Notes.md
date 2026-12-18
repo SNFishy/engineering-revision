@@ -49,6 +49,20 @@ await dv.view("_Scripts/recall", {"chapter": 42})
 - [[42 Definitions#Newton–Raphson IK|Newton–Raphson]]: $\theta \leftarrow \theta + J^\dagger\mathcal V_b$.
 - [[42 Definitions#Pseudoinverse|Pseudoinverse]] $J^\dagger = J^T(JJ^T)^{-1}$ for redundant arms.
 
+## The inverse problem
+**Inverse kinematics (IK)** asks the opposite of forward kinematics: given where we want the end-effector to be, what joint angles achieve it? This is what a robot needs to do most of the time, because tasks are described in terms of the tool, not the joints. Unlike forward kinematics, IK can have **no solution** (the target is out of reach), **one**, **several** or even **infinitely many** (for redundant robots).
+
+## Analytic solutions
+For simple or specially designed robots, IK can be solved with geometry and trigonometry. For the two-link planar arm, the cosine rule gives the elbow angle: cos θ₂ = (x² + y² − L₁² − L₂²)/(2L₁L₂). Two values of θ₂ (positive and negative) correspond to **elbow-up** and **elbow-down** solutions, each with its own θ₁. Many six-axis industrial robots have a **spherical wrist** (the last three joint axes meet at a point), which splits the problem into positioning the wrist centre with the first three joints and orienting the tool with the last three, each solvable in closed form. These robots can have up to eight solutions for one tool pose.
+
+*Worked example.* With L₁ = L₂ = 1 and target (1, 1): cos θ₂ = (1 + 1 − 1 − 1)/2 = 0, so θ₂ = ±90°. Taking θ₂ = −90° gives θ₁ = 90°, matching the forward kinematics example in the previous chapter.
+
+## Numerical solutions
+For general robots, IK is solved numerically using the **Newton–Raphson** method. Start with a guess for the joint angles, compute where that puts the tool with forward kinematics, find the error to the target, and use the Jacobian to work out a joint change that reduces the error: Δθ = J⁻¹ × error (or the **pseudoinverse** J† when J is not square). Repeat until the error is tiny. The method converges quickly when the guess is close, but can fail or jump to a different solution if the guess is poor or the path passes near a singularity.
+
+## Choosing among solutions
+When there are several solutions, the robot must choose one: usually the one closest to its current configuration, so it does not swing violently, or one that avoids joint limits and obstacles. Robot programmers often specify the desired "configuration" (elbow up, wrist flipped and so on) to remove ambiguity.
+
 > [!mistake] Common mistakes
 > - Using atan instead of atan2 (wrong quadrant).
 > - Forgetting that |cos θ₂| > 1 means the target is unreachable.

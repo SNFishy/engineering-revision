@@ -54,6 +54,26 @@ await dv.view("_Scripts/recall", {"chapter": 50})
 ## Navigating
 - Middle mouse drag = rotate; scroll = zoom; Ctrl + middle drag = pan. Spacebar opens the View Selector / orientation. Standard views: Front, Top, Right, Isometric.
 
+## What parametric CAD means
+SOLIDWORKS is a **parametric, feature-based** solid modeller. You don't draw a 3D shape directly. You build it as a history of **features** (extrudes, cuts, fillets, holes), each controlled by dimensions and relations. Change a dimension and every feature that depends on it updates. This is powerful, but it means the order and logic of the features matter as much as the final shape.
+
+## Finding your way around the interface
+- The **CommandManager** across the top groups tools into tabs (Features, Sketch, Evaluate and so on).
+- The **FeatureManager design tree** on the left lists every feature in the order it was made. It is the "recipe" of the part: you can roll back, edit or reorder features here.
+- The **PropertyManager** replaces the tree while you are using a command and shows that command's options.
+- The **graphics area** shows the model, with the **heads-up view toolbar** for view orientation and display style.
+- The **task pane** on the right holds design libraries, file explorer and appearances.
+Learning the mouse controls (middle button to rotate, Ctrl + middle to pan, scroll to zoom) and the **view orientation** shortcuts (spacebar menu, Ctrl+1 to 8) saves a lot of time.
+
+## The three file types
+SOLIDWORKS uses three linked file types: **parts** (.sldprt) are single solid components, **assemblies** (.sldasm) combine parts with mates, and **drawings** (.slddrw) are 2D engineering drawings made from parts or assemblies. Because they are linked, changing a part updates every assembly and drawing that uses it. That is also why files must be kept together and renamed carefully inside SOLIDWORKS, or the links break.
+
+## Units and standards
+Before modelling, set the **document properties**: units (for example MMGS, millimetre-gram-second, or IPS, inch-pound-second), decimal places and the drafting standard (ANSI or ISO). Getting these right at the start avoids having to fix dimensions and drawings later. Templates can store these settings so every new part starts correctly.
+
+## Good habits from day one
+Save often with clear names, keep each project in its own folder, and name important features in the design tree so others (and you, later) can understand the model. A model that is easy to read and edit is far more useful than one that only looks right.
+
 > [!mistake] Common mistakes
 > - Working without pinning the menu bar and losing File/Tools menus.
 > - Confusing the PropertyManager (command options) with the FeatureManager (history).

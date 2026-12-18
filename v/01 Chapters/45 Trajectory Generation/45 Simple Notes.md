@@ -54,6 +54,26 @@ await dv.view("_Scripts/recall", {"chapter": 45})
 ## Time-optimal (9.4)
 - [[45 Definitions#Bang-bang|Bang-bang]] in the (s, ṡ) phase plane.
 
+## Paths and trajectories
+A **path** is a geometric route from start to goal, a curve in configuration space with no timing. A **trajectory** adds timing: it says where the robot should be at each instant. Separating the two is convenient: first choose the shape of the path, then choose a **time scaling** that says how fast to move along it.
+
+## Straight-line paths
+A path can be a straight line in joint space (each joint moves from its start to end value) or in task space (the tool moves in a straight line). Joint-space lines are simple and always valid within joint limits, but the tool follows a curve. Task-space lines are what welding or painting need, but the joints may pass near singularities on the way.
+
+## Time scaling
+A time scaling s(t) goes from 0 at the start to 1 at the end. Simple choices are:
+- **Cubic polynomials**, which start and finish at rest (zero velocity) but have jumps in acceleration.
+- **Quintic polynomials**, which also start and finish with zero acceleration, giving smoother motion and less vibration.
+- **Trapezoidal velocity profiles**, which accelerate at a constant rate, cruise at constant speed, then decelerate. They are simple and widely used in industrial machines. **S-curve** profiles smooth the corners of the trapezoid to limit jerk.
+
+*Worked example.* With a trapezoidal profile, a joint must move 90° with a maximum speed of 45°/s and acceleration of 90°/s². It takes 0.5 s to reach full speed, covering 11.25°; the same applies to decelerating. The remaining 67.5° at 45°/s takes 1.5 s, so the total move takes 2.5 s.
+
+## Via points
+For more complex motions, the trajectory must pass through **via points**. Polynomials or splines are fitted between them so position and velocity (and sometimes acceleration) are continuous where segments meet, so the robot does not jerk at each point.
+
+## Time-optimal trajectories
+For high-speed robots, the goal may be to follow a given path in the shortest possible time without exceeding the motors' torque limits. Using the robot's dynamics, the allowed acceleration at each point on the path can be calculated, and the fastest time scaling follows the limits exactly: accelerate as hard as possible, then switch to braking as hard as possible at the right moment.
+
 > [!mistake] Common mistakes
 > - Confusing path (geometry) with trajectory (geometry + timing).
 > - A joint-space straight line is not a task-space straight line.

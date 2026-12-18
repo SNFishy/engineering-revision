@@ -50,6 +50,26 @@ await dv.view("_Scripts/recall", {"chapter": 77})
 4. [[77 Definitions#Knit Surface|Knit Surface]] (merge entities, check gaps/open edges).
 5. [[77 Definitions#Thicken|Thicken]] to a solid with chosen thickness and direction.
 
+## Solids versus surfaces
+Most of SOLIDWORKS works with **solids**, closed volumes. **Surfaces** are zero-thickness sheets. Surface modelling lets you build complex, flowing shapes, such as product covers, car body panels and ergonomic handles, by creating and joining individual faces and then turning the result into a solid. It gives much finer control over shape than solid features alone.
+
+## Main surface tools
+- **Extruded, revolved, swept and lofted surfaces** work like their solid equivalents but create sheets.
+- **Boundary Surface** creates a surface bounded by curves in two directions, giving excellent control over smoothness at the edges.
+- **Filled Surface** patches a hole bounded by edges.
+- **Trim** and **Extend** cut back or lengthen surfaces.
+- **Knit** joins surfaces into one; if they enclose a volume, knitting can create a solid.
+- **Thicken** gives a surface a thickness, turning a cover shape into a solid shell.
+
+## Continuity
+How smoothly surfaces meet matters for appearance. **Contact (G0)** means they touch, **tangent (G1)** means no visible edge but reflections bend, and **curvature-continuous (G2)** means reflections flow smoothly across, which is what high-quality products need. Many surface tools let you set the continuity at each edge.
+
+## Checking quality
+**Zebra stripes** reflect stripes onto the surface; smooth, continuous stripes across an edge show good continuity, while kinks or breaks show problems. Curvature combs and the deviation analysis tool give more detail.
+
+## A typical workflow
+A cover is often built by creating its main surfaces from carefully drawn curves, trimming them to shape, knitting them together, thickening to the wall thickness and then adding solid features such as bosses and ribs. Surface modelling takes practice, but it is how most consumer products get their shape.
+
 > [!mistake] Common mistakes
 > - Gaps between surfaces so Knit cannot form a closed body.
 > - Thickening in the wrong direction.

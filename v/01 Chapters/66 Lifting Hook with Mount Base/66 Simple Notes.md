@@ -54,6 +54,24 @@ await dv.view("_Scripts/recall", {"chapter": 66})
 ## Strength
 - Large-radius fillets at transitions; mounting holes positioned from references.
 
+## A hook as a design problem
+A lifting hook must carry a heavy load safely, so its shape is driven by strength. Its cross-section is deepest where the bending moment is largest (at the bottom of the curve, opposite the load) and tapers towards the tip. Modelling it brings together sweeps, lofts and careful shape control.
+
+## Building the shape
+The hook's centreline is drawn as a 2D sketch of arcs and lines that form the curve. Cross-section profiles, often trapezoidal or rounded for strength, are placed at key points along it. A **loft** through the sections using the centreline as a guide (or a **sweep** with a profile that changes) creates the curved body. The tip is closed off with a **dome** or fillet.
+
+## The mount base
+The hook is attached to a mounting base, often with a shank, a threaded end, or a swivel. These parts are modelled with extrudes, revolves and holes, and joined to the hook body. Using **Combine** or multibody features lets you build the hook and base separately in one part and then merge them.
+
+## Why the cross-section is shaped that way
+In a curved beam, the bending stress is higher on the inside of the curve than on the outside. That is why hook cross-sections are often wider on the inside (a trapezoid or T shape). Putting more material where stress is highest uses material efficiently.
+
+## Safety factors
+Lifting equipment is designed with large **safety factors** (often 4 or 5 or more), because failure can kill. The rated load is marked on the hook, and hooks are designed to deform visibly before they break, giving warning. A safety **latch** stops the sling slipping off the tip.
+
+## Checking the design
+A finite element study in SOLIDWORKS Simulation can show stress concentrations, especially at the inside of the curve and where the hook meets its shank. Results should be compared with curved-beam hand calculations to make sure the model is behaving sensibly.
+
 > [!mistake] Common mistakes
 > - Arcs meeting at corners (not tangent) → stress concentration.
 > - Text too small to emboss cleanly.

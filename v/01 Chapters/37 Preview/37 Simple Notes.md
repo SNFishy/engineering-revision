@@ -50,6 +50,25 @@ await dv.view("_Scripts/recall", {"chapter": 37})
 ## Road map
 - C-space → rigid motions → FK → Jacobians → IK → closed chains → dynamics → trajectories → planning → control → grasping → mobile robots.
 
+## What a robot is, mechanically
+A robot arm is a chain of rigid **links** joined by **joints**, driven by motors, with a tool or gripper (the **end-effector**) at the end. Most industrial joints are either **revolute** (rotating, like an elbow) or **prismatic** (sliding, like a telescope). Sensors measure the joint positions, and a controller decides what torques or forces the motors should apply. Mobile robots add wheels or legs so the whole base can move.
+
+## The big questions of robotics
+The subject can be organised around a few questions that this course answers in turn:
+- **Configuration**: how do we describe exactly where every part of the robot is?
+- **Kinematics**: given the joint angles, where is the end-effector (forward kinematics), and what joint angles put the end-effector where we want it (inverse kinematics)?
+- **Velocity kinematics**: how do joint speeds relate to how fast the end-effector moves?
+- **Dynamics**: what motor torques are needed to produce a motion, given the masses and inertias of the links?
+- **Planning**: how should the robot move from here to there without hitting anything?
+- **Control**: how do we make the real robot follow the plan despite errors and disturbances?
+- **Manipulation**: how does the robot grasp and move objects through contact?
+
+## Open and closed chains
+In a **serial** (open-chain) robot, each link connects to the next in a single line from the base to the tool, like a human arm. In a **parallel** (closed-chain) robot, the tool is supported by several legs at once, like a flight simulator platform. Serial robots reach further and are easier to analyse; parallel robots are stiffer, faster and more precise but have smaller workspaces.
+
+## Why the mathematics matters
+Robots move in three dimensions, where positions and orientations combine in ways that are easy to get wrong. The course uses tools such as rotation matrices, homogeneous transformations, twists and screws to describe motion cleanly. These are not just abstract: they are what robot software uses internally to plan, check reach and control motion. Learning them makes it possible to reason about any robot, not just one particular design.
+
 > [!mistake] Common mistakes
 > - Calling a universal joint 1 DOF (it is 2).
 > - Thinking all robots are serial arms — parallel and mobile robots matter too.
