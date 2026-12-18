@@ -67,25 +67,31 @@ if (typeof dv !== "undefined") {
     const cnt = k => act.filter(a => a.k === k).length, qset = k => new Set(act.filter(a => a.k === k && a.q != null).map(a => a.q)).size;
     const chs = new Set(act.filter(a => a.c != null).map(a => Number(a.c))).size;
     const bestP = papers.filter(p => p.v != null).sort((a, b) => b.v - a.v)[0];
+    // reading + chapter trainers, for whatever is in scope (all chapters, one branch, or one chapter)
+    const ns = S ? [...S] : Object.keys(CHS).map(Number), ct = ns.flatMap(n => Object.entries(CTR).filter(([k]) => k.startsWith(nn(n) + ":")).map(([, r]) => r));
+    const ctN = ct.reduce((s, r) => s + (r.n || 0), 0), ctOk = ct.reduce((s, r) => s + (r.ok || 0), 0), ctBest = ct.reduce((m, r) => Math.max(m, r.best || 0), 0);
+    const readN = ns.reduce((s, n) => s + Object.keys(((RD[nn(n)] || {}).secs) || {}).length, 0);
+    const simN = ns.reduce((s, n) => s + Object.keys(((RD[nn(n)] || {}).simple) || {}).length, 0);
+    const TK = (ep.topics || {}).OC || {}, ticks = ns.reduce((s, n) => s + ["Source", "Simple", "Trainers", "Cards", "Questions", "Paper"].filter(c => TK[`${nn(n)}|${c}`]).length, 0);
     let tiles;
     if (!S) tiles = [[hm(mins), "studied"], [days, "days studied"], [fmt(ev.length), "things done"], [acc == null ? "–" : acc + "%", "accuracy"],
       [`${best} day${best === 1 ? "" : "s"}`, `best streak · now ${cur}`], [Gm ? `Level ${Gm.lv.L}` : "Level 0", Gm ? `${esc(Gm.lv.title)} · ${fmt(Gm.xp)} XP` : "0 XP"],
       [`${fmt(cs.learned)} / ${fmt(cs.total)}`, `flashcards learned · ${cs.mature} mature · ${cs.due} due`], [`${fmt(qset("qbank") || cnt("qbank"))} / ${fmt(TOT.qbank)}`, "Question Bank answered"],
       [`${fmt(cnt("chq"))} / ${fmt(TOT.chq)}`, "chapter questions tried"], [`${papers.length} / ${fmt(TOT.papers)}`, `papers sat${bestP ? ` · best ${Math.round(100 * bestP.v)}%` : ""}`],
-      [`${cnt("mini")} / ${fmt(TOT.minis)}`, "mini papers marked"], [cnt("mock"), "mock exams sat"], [`${chs} / ${fmt(TOT.chapters)}`, "chapters practised"],
-      [Gm ? Gm.B.filter(b => b.tier > 0).length : 0, "badges started"], [Gm ? Gm.A.filter(a => a.ok).length : 0, "achievements"], [cnt("redo"), "mistakes redone"]];
+      [`${cnt("mini")} / ${fmt(TOT.minis)}`, `mini papers marked · ${cnt("mock")} mock${cnt("mock") === 1 ? "" : "s"}`], [`${chs} / ${fmt(TOT.chapters)}`, "chapters practised"],
+      [`${fmt(readN)} / ${fmt(sumCh("srcsecs"))}`, "textbook sections read"], [`${fmt(simN)} / ${fmt(sumCh("simsecs"))}`, "Simple Notes sections read"],
+      [`${fmt(ct.length)} / ${fmt(ns.length * 40)}`, "chapter trainers used"], [fmt(ctN), `trainer answers${ctN ? ` · ${Math.round(100 * ctOk / ctN)}% right` : ""}`],
+      [`${ticks} / ${fmt(ns.length * 6)}`, "study ticks"], [ctBest ? ctBest + "%" : "–", "best trainer round"], [ago(act.length ? act[act.length - 1].t : null), "last studied"],
+      [`${ns.filter(n => TK[`${nn(n)}|Simple`] || ((CHS[n] || {}).simsecs && Object.keys(((RD[nn(n)] || {}).simple) || {}).length >= CHS[n].simsecs)).length} / ${fmt(ns.length)}`, "Simple Notes finished"],
+      [`${new Set(act.filter(a => a.c != null && CHS[a.c]).map(a => CHS[a.c].field)).size} / ${FLD.length}`, "branches started"], [Gm ? Gm.B.filter(b => b.tier > 0).length : 0, "badges started"], [Gm ? Gm.A.filter(a => a.ok).length : 0, "achievements"], [cnt("redo"), "mistakes redone"]];
     else {
-      const ns = [...S], ct = ns.flatMap(n => Object.entries(CTR).filter(([k]) => k.startsWith(nn(n) + ":")).map(([, r]) => r));
-      const ctN = ct.reduce((s, r) => s + (r.n || 0), 0), ctOk = ct.reduce((s, r) => s + (r.ok || 0), 0), ctBest = ct.reduce((m, r) => Math.max(m, r.best || 0), 0);
-      const readN = ns.reduce((s, n) => s + Object.keys(((RD[nn(n)] || {}).secs) || {}).length, 0);
       const chqT = Object.values(CHQ).filter(r => r && S.has(Number(r.ch))).length;
-      const TK = (ep.topics || {}).OC || {}, ticks = ns.reduce((s, n) => s + ["Source", "Simple", "Trainers", "Cards", "Questions", "Paper"].filter(c => TK[`${nn(n)}|${c}`]).length, 0);
       const last = act.length ? act[act.length - 1].t : null;
       tiles = [[hm(mins), "studied"], [days, "days studied"], [fmt(ev.length), "things done"], [acc == null ? "–" : acc + "%", "accuracy"],
         [`${best} day${best === 1 ? "" : "s"}`, `best streak · now ${cur}`], [ago(last), "last studied"],
         [`${fmt(cnt("cards"))} / ${fmt(sumCh("cards"))}`, "flashcard reviews · cards"], [`${fmt(chqT)} / ${fmt(sumCh("questions"))}`, "chapter questions tried"],
-        [`${ct.length} / ${ns.length * 40}`, "chapter trainers used"], [fmt(ctN), `trainer answers${ctN ? ` · ${Math.round(100 * ctOk / ctN)}% right` : ""}`], [ctBest ? ctBest + "%" : "–", "best trainer round"],
-        [fmt(readN), "textbook sections read"], [`${ticks} / ${ns.length * 6}`, "study ticks"], [fmt(qset("qbank") || cnt("qbank")), "Question Bank answers"],
+        [`${ct.length} / ${ns.length * 40}`, "chapter trainers used"], [fmt(ctN), `trainer answers${ctN ? ` · ${Math.round(100 * ctOk / ctN)}% right` : ""}${ctBest ? ` · best ${ctBest}%` : ""}`],
+        [`${fmt(readN)} / ${fmt(sumCh("srcsecs"))}`, "textbook sections read"], [`${fmt(simN)} / ${fmt(sumCh("simsecs"))}`, "Simple Notes sections read"], [`${ticks} / ${ns.length * 6}`, "study ticks"], [fmt(qset("qbank") || cnt("qbank")), "Question Bank answers"],
         CHN ? [cnt("redo"), "mistakes redone"] : [`${chs} / ${ns.length}`, "chapters practised"], [cnt("mini") + cnt("mock"), "mini papers and mocks"]];
     }
     // every trainer

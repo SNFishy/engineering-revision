@@ -58,3 +58,7 @@ body .rt button.rt-more-b { flex: none; height: auto !important; padding: 9px 16
 body .rt .rt-head .rt-mark { margin-left: 8px; }
 body .rt .rt-more[hidden] { display: none !important; }
 body .rt .rt-ri svg, body .rt .rt-tick svg { vertical-align: -3px; color: var(--z-accent, #8b7cf6); }
+/* Simple Notes: a read tick on every section heading */
+body .markdown-rendered h2 > button.rt-h2btn { float: right; margin: 4px 0 0 10px; padding: 2px 11px !important; height: auto !important; border-radius: 99px !important; font-size: 12.5px; font-weight: 700; letter-spacing: 0; cursor: pointer; color: var(--text-muted) !important; background: var(--background-primary) !important; border: 1px solid var(--background-modifier-border) !important; box-shadow: none !important; }
+body .markdown-rendered h2 > button.rt-h2btn:hover { color: #10b981 !important; border-color: rgba(16, 185, 129, .5) !important; }
+body .markdown-rendered h2 > button.rt-h2btn.is-on { color: #10b981 !important; background: rgba(16, 185, 129, .12) !important; border-color: rgba(16, 185, 129, .5) !important; }

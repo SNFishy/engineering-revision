@@ -16,17 +16,20 @@ if (typeof dv !== "undefined") {
   // the chapter's sections, from its Source Notes
   let secs = [];
   try { const f = app.vault.getAbstractFileByPath(`${info.folder}/${nn} Source Notes.md`); if (f) secs = [...(await app.vault.cachedRead(f)).matchAll(/^> \[!sec\]-? Read (.+)$/gm)].map(m => m[1].trim()).map(s => s === "the introduction" ? "Introduction" : s); } catch (e) {}
+  // Simple Notes: every "## " section of the page is trackable too (kept apart from the textbook sections)
+  const ST = page === "Simple" ? "simple" : "secs", EV = page === "Simple" ? "sever" : "ever";
+  if (page === "Simple") { secs = []; try { const f = app.vault.getAbstractFileByPath(`${info.folder}/${nn} Simple Notes.md`); if (f) secs = [...(await app.vault.cachedRead(f)).matchAll(/^## (.+)$/gm)].map(m => m[1].replace(/[*_`]/g, "").trim()); } catch (e) {} }
   const secName = s => s === "the introduction" ? "Introduction" : s;
   const root = dv.container.createDiv({ cls: "rt" });
 
   const load = async () => {
     const [R, E, Q, A, RC] = await Promise.all([rj(RD, {}), rj(EP, {}), rj("_Data/chq-results.json", {}), rj("_Data/activity.json", []), rj("_Data/recall.json", {})]);
-    return { R, E, Q, A, RC, me: Object.assign({ secs: {}, ever: {} }, R[nn] || {}) };
+    return { R, E, Q, A, RC, me: Object.assign({ secs: {}, ever: {}, simple: {}, sever: {} }, R[nn] || {}) };
   };
-  const logRead = async ids => { if (!ids.length) return; const A = await rj("_Data/activity.json", []); const t = Date.now(); for (const id of ids) A.push({ t, k: "read", s: null, c: n, sec: id }); await wj("_Data/activity.json", A.slice(-20000)); };
+  const logRead = async ids => { if (!ids.length) return; const A = await rj("_Data/activity.json", []); const t = Date.now(); for (const id of ids) A.push({ t, k: "read", s: null, c: n, sec: page === "Simple" ? "S:" + id : id }); await wj("_Data/activity.json", A.slice(-20000)); };
   const setSecs = async (ids, on) => {
-    const R = await rj(RD, {}), me = R[nn] = Object.assign({ secs: {}, ever: {} }, R[nn] || {}), fresh = [];
-    for (const id of ids) { if (on) { if (!me.secs[id]) me.secs[id] = Date.now(); if (!me.ever[id]) { me.ever[id] = Date.now(); fresh.push(id); } } else delete me.secs[id]; }
+    const R = await rj(RD, {}), me = R[nn] = Object.assign({ secs: {}, ever: {}, simple: {}, sever: {} }, R[nn] || {}), fresh = [];
+    for (const id of ids) { if (on) { if (!me[ST][id]) me[ST][id] = Date.now(); if (!me[EV][id]) { me[EV][id] = Date.now(); fresh.push(id); } } else delete me[ST][id]; }
     await wj(RD, R); await logRead(fresh); window.dispatchEvent(new CustomEvent("rt-change"));
   };
   const setTick = async (col, on) => {
@@ -43,7 +46,7 @@ if (typeof dv !== "undefined") {
   const draw = async () => {
     const { E, Q, A, RC, me } = await load();
     const T = (E.topics || {}).OC || {};
-    const read = secs.filter(s => me.secs[s]).length, N = secs.length;
+    const read = secs.filter(s => me[ST][s]).length, N = secs.length;
     const allRead = N ? read === N : !!T[`${nn}|${page}`];
     const qTried = Object.values(Q).filter(r => r && r.ch === n).length;
     const mine = A.filter(e => e && e.c === n);
@@ -68,7 +71,7 @@ if (typeof dv !== "undefined") {
           <button class="rt-more-b" aria-expanded="${openMore}">${openMore ? "Hide details" : "Details"}</button><button class="rt-mark ${allRead ? "is-on" : ""}">${allRead ? "✓ Chapter read" : "Mark chapter as read"}</button>
         </div>
         <div class="rt-more"${openMore ? "" : " hidden"}>
-        ${N ? `<div class="rt-secs">${secs.map(s => `<button class="rt-sec ${me.secs[s] ? "is-on" : ""}" data-s="${esc(s)}" title="${me.secs[s] ? "Read: click to untick" : "Mark " + esc(s) + " as read"}">${me.secs[s] ? "✓ " : ""}${esc(s === "Introduction" ? "Intro" : s === "Chemistry Matters" ? "Chem Matters" : s)}</button>`).join("")}</div>` : ""}
+        ${N ? `<div class="rt-secs">${secs.map(s => `<button class="rt-sec ${me[ST][s] ? "is-on" : ""}" data-s="${esc(s)}" title="${me[ST][s] ? "Read: click to untick" : "Mark " + esc(s) + " as read"}">${me[ST][s] ? "✓ " : ""}${esc(s === "Introduction" ? "Intro" : s === "Chemistry Matters" ? "Chem Matters" : s)}</button>`).join("")}</div>` : ""}
         <div class="rt-rows">
           ${N ? row(GI("t-text","📖"), "Sections read", read, N) : ""}
           ${row(GI("t-qs","❓"), "Chapter questions tried", qTried, info.questions || 0)}
@@ -79,14 +82,14 @@ if (typeof dv !== "undefined") {
         <div class="rt-ticks"><span class="rt-k">Study ticks</span>${COLS.map(c => `<button class="rt-tick ${T[`${nn}|${c[0]}`] ? "is-on" : ""}" data-c="${c[0]}" title="${esc(c[1])}">${T[`${nn}|${c[0]}`] ? "✓" : GI(c[3], c[2])} ${esc(c[1])}</button>`).join("")}</div>
       </div></div>`;
     root.querySelector(".rt-more-b").onclick = () => { openMore = !openMore; try { localStorage.setItem("oc-rt-open", openMore ? "1" : ""); } catch (e) {} draw(); };
-    root.querySelector(".rt-mark").onclick = async () => { const on = !allRead; if (N && page === "Source") await setSecs(secs, on); else if (N && on) await setSecs(secs, true); await setTick(page, on); await draw(); decorate(); };
+    root.querySelector(".rt-mark").onclick = async () => { const on = !allRead; if (N && (page === "Source" || page === "Simple")) await setSecs(secs, on); else if (N && on) await setSecs(secs, true); await setTick(page, on); await draw(); decorate(); };
     root.querySelectorAll(".rt-sec").forEach(b => b.onclick = async () => { await setSecs([b.dataset.s], !b.classList.contains("is-on")); await draw(); decorate(); });
     root.querySelectorAll(".rt-tick").forEach(b => b.onclick = async () => { await setTick(b.dataset.c, !b.classList.contains("is-on")); await draw(); });
   };
 
   // ✓ buttons on each "Read 1.x" section of Source Notes
   let cache = {};
-  const decorate = async () => { const R = await rj(RD, {}); cache = (R[nn] || {}).secs || {}; paint(); };
+  const decorate = async () => { const R = await rj(RD, {}); cache = (R[nn] || {})[ST] || {}; paint(); };
   const host = () => dv.container.closest(".markdown-preview-view, .markdown-reading-view, .markdown-rendered") || document;
   const paint = () => {
     host().querySelectorAll('.callout[data-callout="sec"] > .callout-title').forEach(t => {
@@ -97,11 +100,19 @@ if (typeof dv !== "undefined") {
       if (!b) { b = document.createElement("button"); b.className = "rt-secbtn"; t.appendChild(b); b.onclick = async e => { e.preventDefault(); e.stopPropagation(); await setSecs([id], !cache[id]); await decorate(); await draw(); }; }
       const on = !!cache[id]; b.classList.toggle("is-on", on); b.textContent = on ? "✓ Read" : "Mark read"; t.parentElement.classList.toggle("rt-done", on);
     });
+    if (page === "Simple") host().querySelectorAll("h2").forEach(h => {
+      if (h.closest(".rt, .callout")) return;
+      const id = (h.getAttribute("data-heading") || h.textContent || "").replace(/(✓ Read|Mark read)$/, "").trim();
+      if (!secs.includes(id)) return;
+      let b = h.querySelector(".rt-secbtn");
+      if (!b) { b = document.createElement("button"); b.className = "rt-secbtn rt-h2btn"; h.appendChild(b); b.onclick = async e => { e.preventDefault(); e.stopPropagation(); await setSecs([id], !cache[id]); await decorate(); await draw(); }; }
+      const on = !!cache[id]; b.classList.toggle("is-on", on); b.textContent = on ? "✓ Read" : "Mark read"; h.classList.toggle("rt-done", on);
+    });
   };
   await draw();
-  const onCh = () => { if (!document.body.contains(root)) { window.removeEventListener("rt-change", onCh); return; } draw(); if (page === "Source" && !o.compact) decorate(); };
+  const onCh = () => { if (!document.body.contains(root)) { window.removeEventListener("rt-change", onCh); return; } draw(); if ((page === "Source" || page === "Simple") && !o.compact) decorate(); };
   window.addEventListener("rt-change", onCh);
-  if (page === "Source" && secs.length && !o.compact) {
+  if ((page === "Source" || page === "Simple") && secs.length && !o.compact) {
     await decorate();
     const h = host(); let pend = 0;
     const mo = new MutationObserver(() => { if (pend) return; pend = 1; requestAnimationFrame(() => { pend = 0; paint(); }); });

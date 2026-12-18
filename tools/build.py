@@ -47,6 +47,13 @@ PARTS = [[f"{FIELD[f][3]} {FIELD[f][1]} · {FIELD[f][2]}", *field_range(f)] for 
 FPARTS = [[f, FIELD[f][1], FIELD[f][2], *field_range(f)] for f, *_ in FIELDS]
 
 written = {}
+def _count(folder, name, pat):
+    try:
+        return len(re.findall(pat, open(os.path.join(V, folder, name), encoding="utf-8").read(), re.M))
+    except OSError:
+        return 0
+
+
 def write(rel, text):
     p = os.path.join(V, rel)
     os.makedirs(os.path.dirname(p), exist_ok=True)
@@ -980,7 +987,8 @@ def main():
         tot_chq += len(items)
         chapters_json[str(n)] = {"title": c["title"], "folder": c["folder"], "field": c["field"], "book": c["book"], "mechanisms": 40, "trainers": 40, "generators": len(trainer_map.get(str(n), [])),
                                  "cards": ncards, "questions": len(items), "book_answers": 0, "my_solutions": len(items), "definitions": len(defs), "equations": len(eqs),
-                                 "paper": bool(p), "simple": bool(csec(n, "simple").strip()), "built": BUILT}
+                                 "paper": bool(p), "simple": bool(csec(n, "simple").strip()), "built": BUILT,
+                                 "srcsecs": _count(c["folder"], f"{nn(n)} Source Notes.md", r"^> \[!sec\]-? Read "), "simsecs": _count(c["folder"], f"{nn(n)} Simple Notes.md", r"^## ")}
     write("_Data/chapters.json", chapters_json)
     write("_Data/fields.json", [{"k": f, "name": nm, "book": bk, "icon": ic} for f, nm, bk, ic in FIELDS])
     write("_Data/qbank.json", qbank)
