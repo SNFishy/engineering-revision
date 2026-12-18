@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### SCR
+Silicon-controlled rectifier, a latching unidirectional thyristor.
+
+### TRIAC
+A bidirectional thyristor for AC control.
+
+### Holding current
+The minimum current needed to keep a thyristor on.
+
+### Firing angle
+The point in the AC cycle at which a thyristor is triggered.

@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Ti-6Al-4V
+A titanium alloy widely used in aerospace and medical AM.
+
+### Residual stress
+Stress locked into a part after processing.
+
+### Porosity
+Small voids inside a material.

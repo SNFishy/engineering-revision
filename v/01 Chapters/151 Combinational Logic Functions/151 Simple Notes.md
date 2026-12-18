@@ -37,8 +37,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 151})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[151 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Combinational circuits have outputs that depend only on present inputs, and standard blocks include adders, multiplexers, demultiplexers, encoders, decoders and comparators.
+
+## The big ideas
+- **Half adder**: sum = A ⊕ B, carry = AB. **Full adder** adds a carry-in too.
+- **Ripple-carry adder** chains full adders; **carry look-ahead** is faster.
+- **Multiplexer**: selects one of many inputs onto one output using select lines (2ⁿ inputs for n select lines).
+- **Demultiplexer/decoder**: routes one input to one of many outputs.
+- **Encoder**: turns one active input into a binary code; **priority encoder** chooses the highest.
+- **7-segment decoder** drives displays.
+
+## Common mistakes
+- Thinking combinational circuits have memory.
+- Getting the number of select lines wrong (n lines → 2ⁿ inputs).
 
 > [!pagefoot]
 > [[151 Source Notes|← Source notes]] [[151 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

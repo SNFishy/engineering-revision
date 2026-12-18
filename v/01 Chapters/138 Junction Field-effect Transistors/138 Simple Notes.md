@@ -37,7 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 138})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> A JFET is a voltage-controlled device: the gate-source voltage widens a depletion region that pinches the channel, so the gate draws almost no current and the transistor has very high input impedance.
+
+## The big ideas
+- **Terminals**: gate, drain, source. N-channel and P-channel types.
+- **Normally on**: maximum current I_DSS flows at V_GS = 0.
+- **Reverse-biased gate** narrows the channel; at the pinch-off/cut-off voltage the current stops.
+- **Very high input impedance** because the gate junction is reverse-biased.
+- **Uses**: low-noise preamplifiers, analogue switches, constant-current sources.
+
+## Common mistakes
+- Forward-biasing the gate junction.
+- Treating a JFET like a current-controlled BJT.
+
+> [!summary]- Key points from the book
 > - Field-effect transistors control the current between source and drain connections by a voltage applied between the gate and source. In a junction field-effect transistor (JFET), there is a PN junction between the gate and source which is normally reverse-biased for control of source-drain current.
 > - JFETs are normally-on (normally-saturated) devices. The application of a reverse-biasing voltage between gate and source causes the depletion region of that junction to expand, thereby ”pinching off” the channel between source and drain through which the controlled current travels.
 > - It may be necessary to attach a ”bleed-off” resistor between gate and source to discharge the stored charge built up across the junction’s natural capacitance when the controlling voltage is removed. Otherwise, a charge may remain to keep the JFET in cutoff mode even after the voltage source has been disconnected.

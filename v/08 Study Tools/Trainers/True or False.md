@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # True or False
 
 > [!lede]
-> Quick-fire statements · 624 in the pool · Recall
+> Quick-fire statements · 784 in the pool · Recall
 
 > [!about]- How this page works
 > Quick-fire statements from every chapter, each with the reason.

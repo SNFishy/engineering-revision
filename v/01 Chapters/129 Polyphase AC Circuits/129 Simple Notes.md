@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 129})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Three-phase power uses three AC voltages 120° apart, which delivers constant power, needs less conductor material and drives motors smoothly, connected either in star (Y) or delta (Δ).
+
+## The big ideas
+- **Three phases** 120° apart; the sum of balanced phase voltages is zero.
+- **Star (Y)**: V_line = √3 × V_phase, I_line = I_phase; has a neutral.
+- **Delta (Δ)**: V_line = V_phase, I_line = √3 × I_phase.
+- **Power**: P = √3 V_L I_L cos φ.
+- **Advantages**: constant total power (smooth motors), less copper than single-phase for the same power, rotating fields for motors.
+- **Phase sequence** (ABC vs ACB) sets motor rotation direction.
+
+## Common mistakes
+- Forgetting the √3 between line and phase values.
+- Swapping star and delta relationships.
+
+> [!summary]- Key points from the book
 > - Single phase power systems are defined by having an AC source with only one voltage waveform.
 > - A split-phase power system is one with multiple (in-phase) AC voltage sources connected in series, delivering power to loads at more than one voltage, with more than two wires. They are used primarily to achieve balance between system efficiency (low conductor currents) and safety (low load voltages).
 > - Split-phase AC sources can be easily created by center-tapping the coil windings of transformers or alternators.

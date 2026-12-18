@@ -37,8 +37,19 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 193})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[193 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Two-sample tests compare two groups, using independent-samples t-tests, paired t-tests for before/after data, and two-proportion z-tests.
+
+## The big ideas
+- **Independent samples**: t = (x̄₁ − x̄₂)/√(s₁²/n₁ + s₂²/n₂).
+- **Paired samples**: take differences, then do a one-sample t-test on them.
+- **Two proportions**: pooled p̂ for the standard error under H₀.
+- **Choosing**: same units measured twice → paired; separate groups → independent.
+- **Pairing** removes variation between units, giving more power.
+
+## Common mistakes
+- Using an independent test on paired data.
+- Forgetting to pool proportions under H₀.
 
 > [!pagefoot]
 > [[193 Source Notes|← Source notes]] [[193 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

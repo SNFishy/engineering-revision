@@ -37,8 +37,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 142})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[142 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Practical analogue circuits combine diodes, transistors and op-amps into power supplies, regulators, amplifiers, oscillators and current sources, and good design means managing heat, noise and stability.
+
+## The big ideas
+- **Power supply chain**: transformer → rectifier → smoothing capacitor → regulator.
+- **Linear regulators** (78xx) are simple but waste the dropout voltage as heat; **switching regulators** are efficient.
+- **Oscillators** need positive feedback with loop gain ≥ 1 at one frequency (Barkhausen).
+- **Heatsinks**: P = (V_in − V_out) × I must be removed; thermal resistance in °C/W.
+- **Decoupling capacitors** near chips stop supply noise.
+- **Current mirrors and sources** set steady bias currents.
+
+## Common mistakes
+- Undersizing heatsinks on linear regulators.
+- Leaving out decoupling capacitors.
 
 > [!pagefoot]
 > [[142 Source Notes|← Source notes]] [[142 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Orifice plate
+A plate with a hole that creates a pressure drop for flow measurement.
+
+### Magnetic flowmeter
+A meter inducing a voltage in a conductive fluid moving through a magnetic field.
+
+### Coriolis flowmeter
+A meter measuring mass flow from tube twisting.

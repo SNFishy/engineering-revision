@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### MOSFET
+A field-effect transistor with an insulated gate.
+
+### Threshold voltage
+The gate-source voltage at which a MOSFET starts to conduct.
+
+### CMOS
+Complementary MOS logic using paired N and P MOSFETs.

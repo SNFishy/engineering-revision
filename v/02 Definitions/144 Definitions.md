@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Two's complement
+A way of representing negative binary numbers by inverting and adding one.
+
+### Overflow
+A result too large for the available bits.
+
+### Sign bit
+The most significant bit, showing whether a number is negative.

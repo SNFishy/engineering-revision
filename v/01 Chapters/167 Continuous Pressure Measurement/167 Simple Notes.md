@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 167})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Continuous pressure measurement uses elastic elements (Bourdon tubes, diaphragms, bellows) or electronic sensors (strain gauge, capacitive, piezoresistive) referenced to gauge, absolute or differential pressure.
+
+## The big ideas
+- **Gauge** pressure is relative to atmosphere; **absolute** is relative to vacuum; **differential** is between two points.
+- **Bourdon tube**: curved tube straightens under pressure; common dial gauges.
+- **Diaphragms and bellows** for lower pressures.
+- **DP cells** (differential pressure transmitters) also measure level and flow.
+- **Manometers** use liquid column height: P = ρgh.
+- **Accessories**: manifolds, impulse lines, snubbers, diaphragm seals.
+
+## Common mistakes
+- Mixing up gauge and absolute pressure.
+- Blocking or leaving gas in liquid impulse lines.
+
+> [!summary]- Key points from the book
 > - Definition of pressure: P = F A (pressure is the amount of force applied over a specified area by a fluid.
 > - Pascal’s principle: changes in fluid pressure are transmitted evenly throughout an enclosed fluid volume. Relevant to pressure measurement, as fluid pressure in all parts of an enclosed system will experience the same changes in pressure.
 > - Hydrostatic pressure: fluids having substantial weight generate pressure proportional to their density and to their vertical height (P = γh and P = ρgh). Relevant to pressure oﬀsets generated in vertical spans of impulse or capillary tubing, causing a pressure instrument to register more or less pressure than that at the process vessel connection.

@@ -37,7 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 122})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> An inductor opposes changes in current, so in AC it has a reactance X_L = 2πfL that rises with frequency and makes current lag voltage by 90°.
+
+## The big ideas
+- **Inductive reactance**: X_L = 2πfL ohms. Doubles if frequency doubles.
+- **Phase**: in a pure inductor, current lags voltage by 90° ("ELI": voltage E leads current I in L).
+- **Impedance** of R and L in series: Z = R + jX_L, |Z| = √(R² + X_L²).
+- **Pure inductors use no real power**: energy is stored in the magnetic field and returned each cycle.
+- **Real inductors** have winding resistance, so Q = X_L/R describes quality.
+
+## Common mistakes
+- Adding R and X_L arithmetically instead of as phasors.
+- Forgetting that X_L is zero at DC.
+
+> [!summary]- Key points from the book
 > - Inductive reactance is the opposition that an inductor offers to alternating current due to its phase-shifted storage and release of energy in its magnetic field. Reactance is symbolized by the capital letter “X” and is measured in ohms just like resistance (R).
 > - Inductive reactance can be calculated using this formula: XL = 2πfL
 > - The angular velocity of an AC circuit is another way of expressing its frequency, in units of electrical radians per second instead of cycles per second. It is symbolized by the lowercase Greek letter “omega,” or ω.

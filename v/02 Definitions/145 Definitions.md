@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Logic gate
+A circuit that performs a Boolean function on binary inputs.
+
+### Truth table
+A table listing the output for every input combination.
+
+### Universal gate
+A gate type from which any logic function can be built.
+
+### Fan-out
+The number of loads an output can drive.

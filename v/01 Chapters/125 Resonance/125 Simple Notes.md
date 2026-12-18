@@ -37,7 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 125})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Resonance happens at the frequency where inductive and capacitive reactances are equal, f₀ = 1/(2π√LC), giving minimum impedance in a series circuit and maximum impedance in a parallel (tank) circuit.
+
+## The big ideas
+- **Resonant frequency**: f₀ = 1/(2π√(LC)).
+- **Series resonance**: X_L = X_C cancel, Z = R (minimum), current is maximum, and the L and C voltages can be much larger than the supply.
+- **Parallel (tank) resonance**: impedance is maximum, line current is minimum, energy swings between L and C.
+- **Q factor** sets the sharpness: bandwidth = f₀/Q.
+- **Uses**: radio tuning, filters, oscillators. **Problems**: unwanted resonance can cause dangerous voltages.
+
+## Common mistakes
+- Saying series resonance gives maximum impedance.
+- Forgetting the square root in f₀.
+
+> [!summary]- Key points from the book
 > - A capacitor and inductor directly connected together form something called a tank circuit, which oscillates (or resonates) at one particular frequency. At that frequency, energy is alternately shuffled between the capacitor and the inductor in the form of alternating voltage and current 90 degrees out of phase with each other.
 > - When the power supply frequency for an AC circuit exactly matches that circuit’s natural oscillation frequency as set by the L and C components, a condition of resonance will have been reached.
 > - Resonance occurs when capacitive and inductive reactances are equal to each other.

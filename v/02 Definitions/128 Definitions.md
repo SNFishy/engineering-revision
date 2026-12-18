@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Turns ratio
+The ratio of secondary to primary turns.
+
+### Eddy currents
+Circulating currents induced in the core that waste energy.
+
+### Hysteresis loss
+Energy lost magnetising the core back and forth each cycle.
+
+### Autotransformer
+A transformer with a single tapped winding.

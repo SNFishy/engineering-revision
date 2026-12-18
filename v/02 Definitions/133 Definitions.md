@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Characteristic impedance
+The ratio of voltage to current of a wave travelling along a line.
+
+### VSWR
+The ratio of maximum to minimum voltage of a standing wave.
+
+### Velocity factor
+Signal speed in a cable as a fraction of the speed of light.

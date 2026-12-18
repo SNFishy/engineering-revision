@@ -37,8 +37,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 144})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[144 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Binary arithmetic follows the same rules as decimal with carries at 2, and negative numbers are handled with two's complement so that subtraction becomes addition.
+
+## The big ideas
+- **Addition**: 0+0=0, 0+1=1, 1+1=10 (carry), 1+1+1=11.
+- **Two's complement**: invert all bits and add 1 to negate.
+- **Range** of n-bit two's complement: −2ⁿ⁻¹ to 2ⁿ⁻¹ − 1 (−128 to 127 for 8 bits).
+- **MSB** is the sign bit (1 = negative).
+- **Overflow**: adding two numbers of the same sign gives the wrong sign.
+- **Subtraction**: A − B = A + (two's complement of B).
+
+## Common mistakes
+- Forgetting to add 1 after inverting.
+- Ignoring overflow when results exceed the range.
 
 > [!pagefoot]
 > [[144 Source Notes|← Source notes]] [[144 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

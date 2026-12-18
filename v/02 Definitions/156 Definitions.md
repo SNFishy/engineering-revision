@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Baud rate
+The number of signal symbols per second.
+
+### Parity bit
+An extra bit making the count of 1s odd or even for error detection.
+
+### Differential signalling
+Sending a signal as the difference between two wires.

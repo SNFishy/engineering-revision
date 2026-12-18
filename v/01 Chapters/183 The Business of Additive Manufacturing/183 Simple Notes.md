@@ -37,8 +37,19 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 183})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[183 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> The business case for AM depends on volume, complexity and lead time: it wins for low volumes, complex or customised parts, spares and tooling, but conventional methods usually win for large volumes of simple parts.
+
+## The big ideas
+- **Cost per part** is roughly flat with volume for AM; it falls steeply for moulding and casting.
+- **Breakeven volume** where tooling cost is paid off.
+- **Value drivers**: lighter parts, consolidation, shorter lead time, on-demand spares, customisation.
+- **Applications**: aerospace brackets and fuel nozzles, medical implants, dental aligners, tooling, prototypes.
+- **Costs**: machine time, material, labour, post-processing, inspection.
+
+## Common mistakes
+- Comparing AM only on material price.
+- Forgetting post-processing and inspection costs.
 
 > [!pagefoot]
 > [[183 Source Notes|← Source notes]] [[183 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

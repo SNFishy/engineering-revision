@@ -37,7 +37,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 136})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> A diode lets current flow one way only, which makes rectifiers that turn AC into DC, plus voltage regulators (Zener), clippers, clampers and LEDs.
+
+## The big ideas
+- **Forward drop** ~0.7 V (silicon), ~0.3 V (germanium/Schottky).
+- **Half-wave rectifier**: one diode, output pulses every other half-cycle.
+- **Full-wave**: centre-tapped (2 diodes) or bridge (4 diodes); ripple at twice the supply frequency.
+- **Smoothing capacitor** fills the gaps; ripple falls with bigger C and lighter loads.
+- **Zener diode** breaks down at a set reverse voltage, used as a regulator.
+- **LEDs** emit light; photodiodes detect it.
+- **Peak inverse voltage** must not exceed the rating.
+
+## Common mistakes
+- Forgetting the two diode drops in a bridge rectifier.
+- Connecting a Zener forward instead of reverse-biased.
+
+> [!summary]- Key points from the book
 > - A diode is an electrical component acting as a one-way valve for current.
 > - When voltage is applied across a diode in such a way that the diode allows current, the diode is said to be forward-biased.
 > - The voltage dropped across a conducting, forward-biased diode is called the forward voltage. Forward voltage for a diode varies only slightly for changes in forward current and temperature, and is fixed by the chemical composition of the P-N junction.

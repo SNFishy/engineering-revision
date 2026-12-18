@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Low-pass filter
+A filter that passes frequencies below its cutoff.
+
+### High-pass filter
+A filter that passes frequencies above its cutoff.
+
+### Cutoff frequency
+The frequency where the output falls to 70.7% (−3 dB).
+
+### Notch filter
+A band-stop filter that rejects a narrow band.

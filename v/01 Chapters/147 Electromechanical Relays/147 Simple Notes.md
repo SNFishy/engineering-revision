@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 147})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> An electromechanical relay uses a small coil current to move contacts that switch a separate, often much larger circuit, giving isolation, and contactors, time-delay relays and protective relays build on the same idea.
+
+## The big ideas
+- **Coil and contacts**: energising the coil pulls an armature that changes the contacts.
+- **Isolation** between control and load circuits.
+- **Contactors** are heavy-duty relays for motors.
+- **Time-delay relays**: on-delay (TON) and off-delay (TOF).
+- **Flyback diode** across a DC coil suppresses the voltage spike when switched off.
+- **Latching relays** keep their position without coil power.
+
+## Common mistakes
+- Omitting the flyback diode on a transistor-driven coil.
+- Confusing on-delay and off-delay timing.
+
+> [!summary]- Key points from the book
 > - A solenoid is a device that produces mechanical motion from the energization of an electromagnet coil. The movable portion of a solenoid is called an armature.
 > - A relay is a solenoid set up to actuate switch contacts when its coil is energized.
 > - Pull-in current is the minimum amount of coil current needed to actuate a solenoid or relay from its ”normal” (de-energized) position.

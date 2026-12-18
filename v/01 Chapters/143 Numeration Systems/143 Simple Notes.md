@@ -37,8 +37,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 143})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[143 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Digital systems count in binary (base 2), and octal and hexadecimal are shorthand for binary because each octal digit is 3 bits and each hex digit is 4 bits.
+
+## The big ideas
+- **Place value**: each position is a power of the base. Binary 1011 = 8 + 0 + 2 + 1 = 11.
+- **Decimal to binary**: repeatedly divide by 2 and read the remainders upwards.
+- **Hex**: digits 0–9, A–F; 1 hex digit = 4 bits (a nibble). 0xFF = 255.
+- **Octal**: digits 0–7; 1 octal digit = 3 bits.
+- **Bit, nibble, byte**: 1, 4 and 8 bits.
+- **BCD** codes each decimal digit in 4 bits.
+
+## Common mistakes
+- Reading division remainders in the wrong order.
+- Treating BCD as plain binary.
 
 > [!pagefoot]
 > [[143 Source Notes|← Source notes]] [[143 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

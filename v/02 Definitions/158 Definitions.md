@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### CPU
+The central processing unit that executes instructions.
+
+### ALU
+Arithmetic logic unit.
+
+### Program counter
+The register holding the address of the next instruction.
+
+### Bus
+A shared set of lines carrying addresses, data or control signals.

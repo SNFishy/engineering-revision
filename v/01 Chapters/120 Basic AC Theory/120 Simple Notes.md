@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 120})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Alternating current reverses direction periodically, usually as a sine wave described by its peak, RMS value, frequency and phase, and AC is used because transformers can step its voltage up and down easily.
+
+## The big ideas
+- **Sine wave**: v = Vₚ sin(2πft + φ). Frequency f = 1/T, in hertz.
+- **Measures**: peak, peak-to-peak (2Vₚ), average, and RMS. For a sine wave V_rms = Vₚ/√2 ≈ 0.707 Vₚ.
+- **RMS** is the DC value that gives the same heating power in a resistor.
+- **Phase** compares the timing of two waves of the same frequency, in degrees.
+- **Why AC**: transformers make long-distance high-voltage transmission efficient; AC generators (alternators) are simple.
+- **Mains**: 230 V 50 Hz in the UK and Europe, 120 V 60 Hz in North America (RMS values).
+
+## Common mistakes
+- Using peak values in power calculations instead of RMS.
+- Confusing frequency (Hz) with angular frequency ω = 2πf (rad/s).
+
+> [!summary]- Key points from the book
 > - DC stands for “Direct Current,” meaning voltage or current that maintains constant polarity or direction, respectively, over time.
 > - AC stands for “Alternating Current,” meaning voltage or current that changes polarity or direction, respectively, over time.
 > - AC electromechanical generators, known as alternators, are of simpler construction than DC electromechanical generators.

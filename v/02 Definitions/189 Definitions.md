@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Normal distribution
+A symmetric bell-shaped continuous distribution.
+
+### Standard normal
+A normal distribution with mean 0 and standard deviation 1.
+
+### Empirical rule
+The 68–95–99.7 rule for normal distributions.

@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### BJT
+A bipolar junction transistor, controlled by base current.
+
+### Current gain β
+The ratio of collector current to base current.
+
+### Saturation
+The fully-on state of a transistor.
+
+### Cut-off
+The fully-off state of a transistor.

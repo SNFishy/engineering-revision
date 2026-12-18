@@ -37,7 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 176})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Additive manufacturing builds parts layer by layer from a digital model, which allows complex shapes, little waste and no tooling, but brings limits in speed, surface finish and certification.
+
+## The big ideas
+- **Workflow**: CAD model → STL/3MF → slicing → build → post-processing → inspection.
+- **Additive vs subtractive**: adds material instead of cutting it away.
+- **Advantages**: complex geometry, lattices, part consolidation, customisation, low tooling cost.
+- **Limits**: build speed, size, anisotropy, surface roughness, cost per part at volume.
+- **Seven ISO/ASTM 52900 process categories**.
+
+## Common mistakes
+- Assuming AM is always cheaper than machining.
+- Ignoring that properties differ by build direction.
+
+> [!summary]- Key points from the book
 > - Disruptive – AM doesn’t work like previous methods of manufacturing. It is additive by inception which requires different conceptual thinking and design rules.
 > - Diverse – AM is a family of technologies but if you learn the Simplified View of AM: Layer, Energy and Material, you can likely describe any process.
 > - Deployed – How an organization deploys AM is important. The TBGA AM Maturity Model provides a conceptual roadmap to build skills and grow the organizational knowledge to successfully adopt AM.

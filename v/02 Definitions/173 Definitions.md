@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Dead time
+The delay between a change and the first response of the process.
+
+### Lag
+A first-order delay characterised by a time constant.
+
+### Integrating process
+A process whose PV ramps after a step change.
+
+### Ziegler–Nichols
+A classic set of PID tuning rules.

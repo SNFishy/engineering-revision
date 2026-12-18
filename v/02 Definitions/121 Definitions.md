@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Phasor
+A complex number that represents the amplitude and phase of a sinusoidal quantity.
+
+### Rectangular form
+A complex number written as a + jb.
+
+### Polar form
+A complex number written as a magnitude and an angle, M∠θ.
+
+### Imaginary operator j
+√−1, a 90° rotation on the complex plane.

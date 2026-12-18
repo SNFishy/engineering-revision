@@ -37,8 +37,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 195})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[195 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Linear regression fits the least-squares line ŷ = a + bx through paired data, and the correlation coefficient r measures how strong and in which direction the linear relationship is.
+
+## The big ideas
+- **Correlation** r from −1 to +1; r² is the fraction of variation explained.
+- **Least squares** minimises the sum of squared residuals.
+- **Slope** b = r·(s_y/s_x); the line passes through (x̄, ȳ).
+- **Residual** = observed − predicted; residual plots check the fit.
+- **Extrapolation** beyond the data range is risky.
+- **Correlation is not causation**.
+
+## Common mistakes
+- Extrapolating far outside the data.
+- Inferring cause from a strong correlation.
 
 > [!pagefoot]
 > [[195 Source Notes|← Source notes]] [[195 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

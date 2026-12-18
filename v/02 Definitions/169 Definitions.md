@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Thermocouple
+Two dissimilar metals producing a voltage related to temperature difference.
+
+### RTD
+Resistance temperature detector.
+
+### Thermistor
+A semiconductor resistor with strong temperature dependence.
+
+### Pyrometer
+A non-contact temperature sensor using infrared radiation.

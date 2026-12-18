@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 137})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> A bipolar junction transistor (NPN or PNP) uses a small base current to control a much larger collector current, I_C = βI_B, so it can work as a switch or an amplifier.
+
+## The big ideas
+- **Three terminals**: base, collector, emitter. NPN arrow points out of the emitter.
+- **Current gain** β = I_C/I_B, typically 50–300. I_E = I_B + I_C.
+- **Regions**: cut-off (off), active (amplifier), saturation (fully on switch).
+- **Base-emitter** junction drops about 0.7 V when on.
+- **Configurations**: common-emitter (voltage and current gain, inverts), common-collector/emitter follower (buffer, gain ≈ 1), common-base.
+- **Biasing** sets the quiescent point so the signal swings without clipping.
+
+## Common mistakes
+- Forgetting the 0.7 V base-emitter drop.
+- Driving a switch without enough base current to saturate it.
+
+> [!summary]- Key points from the book
 > - Bipolar transistors are so named because the controlled current must go through two types of semiconductor material: P and N. The current consists of both electron and hole flow, in different parts of the transistor.
 > - Bipolar transistors consist of either a P-N-P or an N-P-N semiconductor “sandwich” structure.
 > - The three leads of a bipolar transistor are called the Emitter, Base, and Collector.

@@ -37,8 +37,19 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 187})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[187 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A discrete random variable takes countable values with a probability distribution, and the binomial, geometric, hypergeometric and Poisson models cover common engineering counting situations.
+
+## The big ideas
+- **Expected value** μ = Σx·P(x); **standard deviation** σ = √(Σ(x − μ)²P(x)).
+- **Binomial**: n fixed trials, two outcomes, constant p, independent. Mean np, variance np(1 − p).
+- **Geometric**: number of trials to the first success. Mean 1/p.
+- **Hypergeometric**: sampling without replacement from a finite batch.
+- **Poisson**: count of events in an interval, mean λ = variance. P(x) = λˣe^(−λ)/x!.
+
+## Common mistakes
+- Using binomial when sampling without replacement from a small batch.
+- Forgetting Poisson's mean equals its variance.
 
 > [!pagefoot]
 > [[187 Source Notes|← Source notes]] [[187 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

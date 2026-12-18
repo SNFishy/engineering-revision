@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Boolean algebra
+Algebra of logic values 0 and 1 with AND, OR and NOT.
+
+### De Morgan's theorems
+Rules for converting between NAND/OR and NOR/AND forms.
+
+### Sum of products
+A logic expression written as ORed AND terms.

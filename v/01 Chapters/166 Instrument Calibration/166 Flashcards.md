@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 166 · Instrument Calibration · Flashcards
 
 > [!lede]
-> 0 flashcards for chapter 166. Rate each card and it comes back when it is due.
+> 11 flashcards for chapter 166. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -28,6 +28,23 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## Calibration
+#flashcards/oc/ch166/calibration
+What is a zero error?::An offset that shifts the whole output line.
+What is a span error?::An error in the slope (gain) of the response.
+What is hysteresis?::Different readings for rising and falling inputs.
+What are the five standard test points?::0, 25, 50, 75 and 100% of span.
+Why test up and down?::To reveal hysteresis.
+What does "as-found" mean?::The instrument's readings before any adjustment.
+What is traceability?::An unbroken chain of comparisons back to national standards.
+
+## Definitions
+#flashcards/oc/ch166/definitions
+Define: Calibration::Comparing an instrument with a standard and adjusting it.
+Define: Zero error::A constant offset in the output.
+Define: Span error::An incorrect slope of output against input.
+Define: Hysteresis::A difference between rising and falling readings.
 
 > [!pagefoot]
 > [[166 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

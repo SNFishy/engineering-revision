@@ -37,8 +37,19 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 190})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[190 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> The central limit theorem says the mean of a large enough sample is approximately normally distributed whatever the population's shape, with standard error σ/√n.
+
+## The big ideas
+- **Sampling distribution** of x̄ has mean μ and standard deviation σ/√n (the standard error).
+- **n ≥ 30** is the usual rule of thumb for "large enough".
+- **Sums** are also approximately normal: mean nμ, SD σ√n.
+- **Bigger samples** give narrower sampling distributions.
+- **Why it matters**: it justifies confidence intervals and hypothesis tests on means.
+
+## Common mistakes
+- Thinking the CLT makes the data themselves normal.
+- Using σ instead of σ/√n for the spread of sample means.
 
 > [!pagefoot]
 > [[190 Source Notes|← Source notes]] [[190 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

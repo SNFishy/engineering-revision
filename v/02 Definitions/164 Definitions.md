@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Current loop
+A 4–20 mA series circuit carrying an analogue signal.
+
+### Loop-powered transmitter
+A transmitter powered by the signal loop.
+
+### HART
+Highway Addressable Remote Transducer protocol.

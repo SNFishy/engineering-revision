@@ -37,8 +37,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 194})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[194 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Chi-square tests compare observed counts with expected counts, to test goodness of fit to a distribution, independence of two categorical variables, or a single variance.
+
+## The big ideas
+- **Statistic**: χ² = Σ(O − E)²/E.
+- **Goodness of fit**: df = categories − 1.
+- **Independence** (contingency table): E = row total × column total / grand total; df = (r − 1)(c − 1).
+- **Test of a single variance**: χ² = (n − 1)s²/σ₀².
+- **Conditions**: expected counts at least 5 in each cell.
+- **Always right-tailed** for goodness of fit and independence.
+
+## Common mistakes
+- Using percentages instead of counts.
+- Wrong degrees of freedom for a contingency table.
 
 > [!pagefoot]
 > [[194 Source Notes|← Source notes]] [[194 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

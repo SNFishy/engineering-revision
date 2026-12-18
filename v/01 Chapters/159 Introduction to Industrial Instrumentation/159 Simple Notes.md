@@ -37,7 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 159})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Industrial instrumentation measures process variables such as pressure, level, temperature and flow, and control systems use those measurements to hold each variable at its setpoint automatically.
+
+## The big ideas
+- **Process variable (PV)**: the quantity measured. **Setpoint (SP)**: the target. **Manipulated variable (MV)**: what the controller adjusts.
+- **Loop**: sensor → transmitter → controller → final control element (usually a valve) → process.
+- **Signals**: 4–20 mA (live zero detects broken wires), 3–15 psi pneumatic, digital fieldbus.
+- **Range and span**: span = upper range value − lower range value.
+- **Percent of span**: % = (PV − LRV)/span × 100.
+
+## Common mistakes
+- Confusing range with span.
+- Forgetting the 4 mA live zero when converting signals.
+
+> [!summary]- Key points from the book
 > - Representative signal: using a signaling medium such as compressed air, electric current, or voltage pulses to represent some range of measured variable.
 > - Common-cause failures: when multiple functions in a system depend on a single element, failure of that element will cause all dependent functions to fail. Relevant to design of process alarm switches.
 > - Negative feedback: when the output of a system is degeneratively fed back to the input of that same system, the result is decreased (overall) gain and greater stability. Relevant to loop controller action: in order for a control system to be stable, the feedback must be negative.

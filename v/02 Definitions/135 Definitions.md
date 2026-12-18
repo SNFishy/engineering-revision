@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Doping
+Adding impurities to a semiconductor to change its conductivity.
+
+### Hole
+The absence of an electron, behaving as a positive carrier.
+
+### Depletion region
+The carrier-free zone around a PN junction.
+
+### PN junction
+The boundary between p-type and n-type material.

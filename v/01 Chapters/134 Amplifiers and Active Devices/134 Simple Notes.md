@@ -37,7 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 134})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> An amplifier uses a small input signal to control a larger flow of power from a supply, and its gain is the ratio of output to input, often given in decibels.
+
+## The big ideas
+- **Active devices** (transistors, tubes) control power; **passive** ones (R, L, C) can't add energy.
+- **Gain**: A_V = V_out/V_in, A_I, A_P. Gains multiply through stages.
+- **Decibels**: dB = 20 log(V ratio) = 10 log(P ratio). Gains in dB add.
+- **Amplifiers need a power supply**: the extra output energy comes from it, not the signal.
+- **Ideal amplifier**: infinite input impedance, zero output impedance, constant gain.
+
+## Common mistakes
+- Using 10 log for voltage ratios.
+- Thinking an amplifier creates energy.
+
+> [!summary]- Key points from the book
 > - Gains and losses may be expressed in terms of a unitless ratio, or in the unit of bels (B) or decibels (dB). A decibel is literally a deci-bel: one-tenth of a bel.
 > - The bel is fundamentally a unit for expressing power gain or loss. To convert a power ratio to either bels or decibels, use one of these equations:
 > - When using the unit of the bel or decibel to express a voltage or current ratio, it must be cast in terms of an equivalent power ratio. Practically, this means the use of different equations, with a multiplication factor of 2 for the logarithm value corresponding to an exponent of 2 for the voltage or current gain ratio:

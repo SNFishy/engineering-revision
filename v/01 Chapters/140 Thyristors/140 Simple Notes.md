@@ -37,7 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 140})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Thyristors such as the SCR, TRIAC and DIAC are latching switches: once triggered they stay on until current falls below the holding level, making them ideal for controlling AC power.
+
+## The big ideas
+- **SCR**: a gate pulse turns it on; it conducts one way and latches until current drops below the holding current.
+- **TRIAC**: conducts both ways; controls AC loads like lamps and motors.
+- **DIAC**: triggers when its breakover voltage is reached; used to fire TRIACs.
+- **Phase control**: delaying the trigger angle in each half-cycle controls average power (light dimmers).
+- **Turning off**: natural current zero in AC, or forced commutation in DC.
+
+## Common mistakes
+- Expecting a gate signal to turn an SCR off.
+- Forgetting a TRIAC dimmer makes harmonics and interference.
+
+> [!summary]- Key points from the book
 > - Electrical hysteresis, the tendency for a component to remain ”on” (conducting) after it begins to conduct and to remain ”off” (nonconducting) after it ceases to conduct, helps to explain why lightning bolts exist as momentary surges of current rather than continuous discharges through the air.
 > - Simple gas-discharge tubes such as neon lamps exhibit electrical hysteresis.
 > - More advanced gas-discharge tubes have been made with control elements so that their ”turn-on” voltage could be adjusted by an external signal. The most common of these tubes was called the thyratron.

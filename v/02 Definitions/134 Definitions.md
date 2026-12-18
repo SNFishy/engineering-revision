@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Gain
+The ratio of an amplifier's output to its input.
+
+### Decibel
+A logarithmic unit for ratios: 10 log for power, 20 log for voltage.
+
+### Active device
+A component that can amplify, controlling power from a supply.

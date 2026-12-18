@@ -31,3 +31,9 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Net reactance
+The difference between inductive and capacitive reactance in series, X_L − X_C.
+
+### Phase angle
+The angle between circuit voltage and current.

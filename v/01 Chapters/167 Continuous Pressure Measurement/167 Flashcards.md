@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 167 · Continuous Pressure Measurement · Flashcards
 
 > [!lede]
-> 0 flashcards for chapter 167. Rate each card and it comes back when it is due.
+> 10 flashcards for chapter 167. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -28,6 +28,22 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## Pressure
+#flashcards/oc/ch167/pressure
+What is gauge pressure?::Pressure above atmospheric.
+How is absolute pressure related to gauge?::Absolute = gauge + atmospheric.
+How does a Bourdon tube work?::A curved tube straightens as pressure rises, moving a pointer.
+What does a DP cell measure?::The difference between two pressures.
+Manometer equation?::P = ρgh.
+What is a 3-valve manifold for?::Isolating, equalising and venting a DP transmitter safely.
+
+## Definitions
+#flashcards/oc/ch167/definitions
+Define: Gauge pressure::Pressure measured relative to atmosphere.
+Define: Absolute pressure::Pressure measured relative to a perfect vacuum.
+Define: Bourdon tube::A curved elastic tube that deflects under pressure.
+Define: DP cell::A differential pressure transmitter.
 
 > [!pagefoot]
 > [[167 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

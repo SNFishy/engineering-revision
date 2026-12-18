@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 178 · AM Materials · Flashcards
 
 > [!lede]
-> 0 flashcards for chapter 178. Rate each card and it comes back when it is due.
+> 9 flashcards for chapter 178. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -28,6 +28,21 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## Materials
+#flashcards/oc/ch178/materials
+Name two common AM polymers.::PLA and nylon (also ABS, PETG, PEEK).
+Name a common AM titanium alloy.::Ti-6Al-4V.
+Why does powder shape matter?::Spherical powder flows and packs better.
+What causes residual stress in metal AM?::Rapid heating and cooling of each layer.
+What is lack-of-fusion porosity?::Voids where layers or tracks didn't fully melt together.
+How can porosity be reduced after building?::Hot isostatic pressing (HIP).
+
+## Definitions
+#flashcards/oc/ch178/definitions
+Define: Ti-6Al-4V::A titanium alloy widely used in aerospace and medical AM.
+Define: Residual stress::Stress locked into a part after processing.
+Define: Porosity::Small voids inside a material.
 
 > [!pagefoot]
 > [[178 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

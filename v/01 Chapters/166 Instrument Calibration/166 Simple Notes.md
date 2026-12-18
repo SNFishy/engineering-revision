@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 166})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Calibration checks an instrument against a more accurate standard and adjusts zero and span so its output is correct across the range, with an as-found/as-left record and a five-point up-down test.
+
+## The big ideas
+- **Zero error** shifts the whole line; **span error** changes the slope; **linearity error** curves it; **hysteresis** differs up and down.
+- **Five-point check**: 0, 25, 50, 75, 100% going up and down.
+- **Adjust zero first**, then span (they interact on some instruments).
+- **Standards** must be traceable and more accurate (typically 4× or better).
+- **As-found / as-left** records show drift and the result.
+- **Damping**, **turndown**, **LRV and URV** settings on smart transmitters.
+
+## Common mistakes
+- Only testing in one direction, missing hysteresis.
+- Using a reference no more accurate than the instrument.
+
+> [!summary]- Key points from the book
 > - Linear equations: any function represented by a straight line on a graph may be represented symbolically by the slope-intercept formula y = mx + b. Relevant to instrument input/output scaling.
 > - Zero shift: any shift in the oﬀset of an instrument is fundamentally additive, being represented by the “intercept” (b) variable of the slope-intercept linear formula y = mx + b. Relevant to instrument calibration: adjusting the “zero” of an instrument always adds to or subtracts from its response.
 > - Span shift: any shift in the gain of an instrument is fundamentally multiplicative, being represented by the “slope” (m) variable of the slope-intercept linear formula y = mx + b. Relevant to instrument calibration: adjusting the “span” of an instrument always multiplies or divides its response.

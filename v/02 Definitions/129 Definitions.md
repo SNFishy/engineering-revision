@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Star connection
+Three windings joined at a common neutral point.
+
+### Delta connection
+Three windings connected end-to-end in a triangle.
+
+### Line voltage
+The voltage between two line conductors.
+
+### Phase sequence
+The order in which the phases reach their peaks.

@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### JFET
+A junction field-effect transistor controlled by gate voltage.
+
+### Pinch-off
+The gate voltage at which the channel is fully closed.
+
+### I_DSS
+The drain current with gate shorted to source.

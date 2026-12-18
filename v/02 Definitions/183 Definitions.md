@@ -31,3 +31,9 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Breakeven volume
+The production quantity where two methods cost the same per part.
+
+### Spare parts on demand
+Printing replacement parts when needed instead of stocking them.

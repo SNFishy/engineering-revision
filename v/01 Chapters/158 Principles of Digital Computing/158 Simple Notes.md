@@ -37,8 +37,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 158})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[158 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A computer fetches, decodes and executes instructions stored in memory, using a CPU with an ALU, registers and a control unit connected by address, data and control buses.
+
+## The big ideas
+- **Stored program** (von Neumann): instructions and data share memory.
+- **CPU parts**: ALU (arithmetic and logic), registers, control unit, program counter.
+- **Fetch–decode–execute cycle** repeats for each instruction.
+- **Buses**: address (where), data (what), control (read/write, clock).
+- **Look-up tables** in memory can replace logic.
+- **Microcontrollers** put CPU, memory and I/O on one chip.
+
+## Common mistakes
+- Confusing the address bus with the data bus.
+- Thinking the program counter holds data rather than the next instruction's address.
 
 > [!pagefoot]
 > [[158 Source Notes|← Source notes]] [[158 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

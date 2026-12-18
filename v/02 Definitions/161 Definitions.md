@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Process switch
+A switch that operates when a process variable crosses a set value.
+
+### Deadband
+The gap between a switch's trip and reset points.
+
+### Proximity switch
+A non-contact sensor detecting nearby objects.

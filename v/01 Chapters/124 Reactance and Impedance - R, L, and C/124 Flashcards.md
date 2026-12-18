@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 124 · Reactance and Impedance - R, L, and C · Flashcards
 
 > [!lede]
-> 0 flashcards for chapter 124. Rate each card and it comes back when it is due.
+> 8 flashcards for chapter 124. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -28,6 +28,20 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## Series and parallel
+#flashcards/oc/ch124/series-and-parallel
+In a series RLC circuit, what is the net reactance?::X = X_L − X_C.
+If X_L > X_C, is the circuit inductive or capacitive?::Inductive (current lags).
+How do you combine parallel impedances?::Add admittances, or use Z₁Z₂/(Z₁ + Z₂).
+What is the circuit phase angle?::θ = tan⁻¹(X/R).
+Do Kirchhoff's laws apply to AC?::Yes, using phasor sums.
+Why can the voltage across L exceed the supply in RLC?::L and C voltages are 180° apart and partly cancel.
+
+## Definitions
+#flashcards/oc/ch124/definitions
+Define: Net reactance::The difference between inductive and capacitive reactance in series, X_L − X_C.
+Define: Phase angle::The angle between circuit voltage and current.
 
 > [!pagefoot]
 > [[124 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

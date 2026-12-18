@@ -37,8 +37,19 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 157})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[157 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Digital memory stores bits either volatilely (RAM, lost when power goes) or non-volatilely (ROM, EEPROM, flash), and is organised by address lines and data lines.
+
+## The big ideas
+- **Capacity**: 2ⁿ addresses for n address lines × word size.
+- **SRAM**: flip-flop cells, fast, no refresh, used for cache. **DRAM**: capacitor cells, dense, needs refresh.
+- **ROM family**: mask ROM, PROM, EPROM (UV erase), EEPROM (electrical, byte-wise), flash (block erase).
+- **Volatile** memory loses data without power; **non-volatile** keeps it.
+- **Access time** and endurance (write cycles) matter.
+
+## Common mistakes
+- Thinking DRAM keeps data without refresh.
+- Forgetting flash has limited write cycles.
 
 > [!pagefoot]
 > [[157 Source Notes|← Source notes]] [[157 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

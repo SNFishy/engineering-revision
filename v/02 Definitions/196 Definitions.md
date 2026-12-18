@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### ANOVA
+Analysis of variance, testing equality of several means.
+
+### F distribution
+A right-skewed distribution of a ratio of variances.
+
+### Mean square
+A sum of squares divided by its degrees of freedom.

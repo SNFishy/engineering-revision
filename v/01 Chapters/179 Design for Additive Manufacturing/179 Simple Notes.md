@@ -37,7 +37,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 179})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Design for additive manufacturing (DfAM) exploits what AM does well, such as lattices, topology optimisation and part consolidation, while respecting its limits like overhangs, supports, minimum features and orientation.
+
+## The big ideas
+- **Overhangs** beyond about 45° usually need supports.
+- **Orientation** affects strength, supports, surface finish and build time.
+- **Minimum features**: wall thickness, hole size, gaps.
+- **Topology optimisation** removes material where it isn't needed.
+- **Lattices** give light, stiff or energy-absorbing parts.
+- **Part consolidation** merges many parts into one.
+- **Allow for post-processing**: machining stock, support access, powder removal holes.
+
+## Common mistakes
+- Designing horizontal overhangs with no supports.
+- Trapping unfused powder inside closed cavities.
+
+> [!summary]- Key points from the book
 > - Direct Part Conversion – Reproducing a conventionally manufactured product using AM.
 > - MfAM – Modifying a conventionally manufactured product to be successfully fabricated with AM.
 > - DfAM – Re-architecting a product form to take advantage of AM design flexibility.

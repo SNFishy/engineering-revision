@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Shift register
+A cascade of flip-flops that shifts data on each clock.
+
+### SIPO
+Serial-in, parallel-out register.
+
+### PISO
+Parallel-in, serial-out register.

@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 121})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Complex numbers let us treat AC voltages and currents as phasors with both size and phase, so AC circuit maths becomes ordinary algebra in rectangular (a + jb) or polar (M∠θ) form.
+
+## The big ideas
+- **j** = √−1 (engineers use j because i means current).
+- **Rectangular form**: a + jb; real part on the horizontal axis, imaginary on the vertical.
+- **Polar form**: M∠θ, where M = √(a² + b²) and θ = tan⁻¹(b/a).
+- **Add and subtract** in rectangular form.
+- **Multiply and divide** in polar form: multiply magnitudes and add angles; divide magnitudes and subtract angles.
+- **Phasors** represent sinusoids of the same frequency as rotating vectors frozen at t = 0.
+
+## Common mistakes
+- Adding polar numbers directly by adding magnitudes.
+- Getting the angle in the wrong quadrant when a is negative.
+
+> [!summary]- Key points from the book
 > - A scalar number is the type of mathematical object that people are used to using in everyday life: a one-dimensional quantity like temperature, length, weight, etc.
 > - A complex number is a mathematical quantity representing two dimensions of magnitude and direction.
 > - A vector is a graphical representation of a complex number. It looks like an arrow, with a starting point, a tip, a definite length, and a definite direction. Sometimes the word phasor is used in electrical applications where the angle of the vector represents phase shift between waveforms.

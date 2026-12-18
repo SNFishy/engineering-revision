@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Rectifier
+A circuit that converts AC to DC.
+
+### Zener diode
+A diode designed to operate in reverse breakdown at a set voltage.
+
+### Ripple
+The remaining AC variation on a rectified DC output.
+
+### LED
+A light-emitting diode.

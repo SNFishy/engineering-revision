@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Central limit theorem
+Sample means tend to a normal distribution as n grows.
+
+### Standard error
+The standard deviation of a sampling distribution, σ/√n for means.
+
+### Sampling distribution
+The distribution of a statistic over many samples.

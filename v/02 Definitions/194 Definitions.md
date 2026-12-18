@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Chi-square test
+A test comparing observed and expected counts.
+
+### Goodness of fit
+Testing whether data follow a stated distribution.
+
+### Contingency table
+A table of counts for two categorical variables.

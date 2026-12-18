@@ -37,7 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 162})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Relay control systems implement logic with coils and contacts drawn as ladder diagrams, using seal-in circuits, interlocks and fail-safe design so a fault stops the process safely.
+
+## The big ideas
+- **Control relays** switch low-power control circuits; contactors and motor starters switch loads.
+- **Motor starter**: contactor plus overload relay; Start NO, Stop NC, seal-in contact.
+- **Fail-safe**: de-energise to trip, so loss of power or a broken wire makes the safe state.
+- **Interlocks** prevent conflicting outputs (forward/reverse).
+- **Overload relays** protect motors from sustained over-current.
+
+## Common mistakes
+- Designing so that energising causes the trip (not fail-safe).
+- Missing the overload contact in series with the coil.
+
+> [!summary]- Key points from the book
 > - Amplification: the control of a relatively large signal by a relatively small signal. Relevant to the role of relays as interposing devices.
 > - Interposing: the use of a relay as an intermediary between electrically incompatible devices.
 > - “Normal” switch status: the “normal” status of a switch contact as defined by the manufacturer is its resting condition (minimum stimulus).

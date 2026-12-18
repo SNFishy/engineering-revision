@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Qualification
+Demonstrating that a process consistently makes acceptable parts.
+
+### Witness coupon
+A test specimen built alongside production parts.
+
+### NDT
+Non-destructive testing.

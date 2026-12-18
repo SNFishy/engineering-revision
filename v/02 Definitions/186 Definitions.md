@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Probability
+A number from 0 to 1 measuring how likely an event is.
+
+### Conditional probability
+The probability of A given that B has happened.
+
+### Independent events
+Events where one doesn't change the probability of the other.
+
+### Mutually exclusive
+Events that cannot occur together.

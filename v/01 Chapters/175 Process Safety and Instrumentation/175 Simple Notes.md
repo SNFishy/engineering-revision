@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 175})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Process safety uses layers of protection, including alarms, safety instrumented systems with SIL ratings, relief valves and intrinsically safe equipment in hazardous areas, so that one failure never causes a disaster.
+
+## The big ideas
+- **Layers of protection**: basic control, alarms, operator response, safety instrumented system (SIS), relief devices, containment, emergency response.
+- **SIS**: independent sensors, logic and final elements that trip the process; rated by SIL 1–4.
+- **Redundancy and voting**: 1oo2, 2oo3 trade safety against spurious trips.
+- **Hazardous areas**: zones (gas) by likelihood of explosive atmosphere; equipment must be certified (Ex).
+- **Intrinsic safety** limits energy so sparks can't ignite gas; uses barriers.
+- **Alarm management** avoids floods of nuisance alarms.
+
+## Common mistakes
+- Using the basic control system as the safety system.
+- Ignoring proof testing of safety functions.
+
+> [!summary]- Key points from the book
 > - Activation energy: the amount of energy necessary to initiate a chemical reaction. Relevant to minimum ignition energy (MIE) for explosive mixtures of fuel and oxidizer, and also to intrinsic safety (preventing enough energy from reaching the process energy to possibly ignited a hazardous atmosphere).
 > - Common-cause failures: when multiple functions in a system depend on a single element, failure of that element will cause all dependent functions to fail. Relevant to design of safety shutdown systems and reliability calculations.
 > - Defense-in-Depth: a design philosophy relying on multiple layers of protection, the goal being to maintain some degree of protection in the event of one or more other layers failing.

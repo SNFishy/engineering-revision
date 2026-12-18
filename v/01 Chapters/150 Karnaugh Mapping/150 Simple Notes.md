@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 150})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> A Karnaugh map lays a truth table out in Gray-code order so adjacent 1s can be circled in groups of 1, 2, 4 or 8, giving the simplest sum-of-products expression by eye.
+
+## The big ideas
+- **Gray code order** (00, 01, 11, 10): only one variable changes between neighbours.
+- **Group 1s** in rectangles of powers of two; groups can wrap around edges.
+- **Bigger groups** remove more variables: a group of 4 removes 2.
+- **Each group** gives one product term; variables that change inside the group drop out.
+- **Don't-cares (X)** can be used as 1s if they make bigger groups.
+- **Works well** up to 4 (maybe 5–6) variables.
+
+## Common mistakes
+- Using binary order instead of Gray code on the axes.
+- Making groups of 3 or 6.
+
+> [!summary]- Key points from the book
 > - Boolean algebra, Karnaugh maps, and CAD (Computer Aided Design) are methods of logic simplification. The goal of logic simplification is a minimal cost solution.
 > - A minimal cost solution is a valid logic reduction with the minimum number of gates with the minimum number of inputs.
 > - Venn diagrams allow us to visualize Boolean expressions, easing the transition to Karnaugh maps.

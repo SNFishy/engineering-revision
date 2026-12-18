@@ -37,8 +37,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 156})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[156 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Digital communication sends bits between devices, serially or in parallel, using agreed baud rates, framing, error checking and physical standards such as RS-232, RS-485, Ethernet and fibre.
+
+## The big ideas
+- **Serial** (one wire pair, cheaper, longer) vs **parallel** (many wires, short distances).
+- **Asynchronous serial**: start bit, data bits, optional parity, stop bit(s); both ends agree the baud rate.
+- **Synchronous** links share a clock.
+- **Error detection**: parity bits, checksums, CRC.
+- **Physical layers**: RS-232 (single-ended, short), RS-485 (differential, long, multidrop), Ethernet, fibre optics (immune to EMI).
+- **Network topologies**: bus, star, ring.
+
+## Common mistakes
+- Mismatched baud rate or framing settings.
+- Thinking parity can correct errors (it only detects odd numbers of bit errors).
 
 > [!pagefoot]
 > [[156 Source Notes|← Source notes]] [[156 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Process variable
+The measured quantity in a control loop.
+
+### Setpoint
+The target value for the process variable.
+
+### Span
+The difference between the upper and lower range values.
+
+### Transmitter
+A device that converts a measurement into a standard signal.

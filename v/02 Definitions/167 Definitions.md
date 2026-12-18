@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Gauge pressure
+Pressure measured relative to atmosphere.
+
+### Absolute pressure
+Pressure measured relative to a perfect vacuum.
+
+### Bourdon tube
+A curved elastic tube that deflects under pressure.
+
+### DP cell
+A differential pressure transmitter.

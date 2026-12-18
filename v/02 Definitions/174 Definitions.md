@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Cascade control
+Two nested loops where the outer sets the inner's setpoint.
+
+### Feedforward control
+Control based on a measured disturbance.
+
+### Ratio control
+Control that keeps two flows in a set ratio.
+
+### Split-range control
+One output shared between two final elements.

@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### P&ID
+Piping and instrumentation diagram.
+
+### Loop diagram
+A drawing of every connection in one control loop.
+
+### ISA tag
+An instrument identifier using standard letters and a loop number.

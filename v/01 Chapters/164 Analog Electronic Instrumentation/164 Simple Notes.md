@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 164})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Analogue electronic instruments carry measurements as 4–20 mA current loops, which ignore wire resistance, power two-wire transmitters, and can be scaled linearly to engineering units.
+
+## The big ideas
+- **Current loops** are immune to voltage drop along the wires.
+- **Two-wire (loop-powered) transmitters** take power from the loop; **four-wire** have a separate supply.
+- **Scaling**: PV = LRV + (I − 4)/16 × span.
+- **Converting to voltage**: a 250 Ω resistor gives 1–5 V.
+- **HART** superimposes digital data on the 4–20 mA signal.
+- **Below 4 mA or above 20 mA** indicates faults.
+
+## Common mistakes
+- Forgetting to subtract the 4 mA offset when scaling.
+- Thinking two-wire transmitters need a separate power supply.
+
+> [!summary]- Key points from the book
 > - Linear equations: any function represented by a straight line on a graph may be represented symbolically by the slope-intercept formula y = mx + b. Relevant to instrument input/output scaling.
 > - Self-balancing opamp circuits: all self-balancing operational amplifier circuits work on the principle of negative feedback maintaining a nearly zero diﬀerential input voltage to the opamp. Making the “simplifying assumption” that the opamp’s diﬀerential input voltage is exactly zero assists in circuit analysis, as does the assumption that the input terminals draw negligible current.
 

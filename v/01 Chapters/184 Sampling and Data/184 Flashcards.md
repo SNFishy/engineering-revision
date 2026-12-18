@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 184 · Sampling and Data · Flashcards
 
 > [!lede]
-> 0 flashcards for chapter 184. Rate each card and it comes back when it is due.
+> 13 flashcards for chapter 184. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -28,6 +28,25 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## Sampling
+#flashcards/oc/ch184/sampling
+What is a population?::The whole group you want to know about.
+What is a statistic?::A number describing a sample.
+What is a parameter?::A number describing a population.
+What is stratified sampling?::Dividing into groups and sampling randomly from each.
+What is cluster sampling?::Randomly picking whole groups and measuring everyone in them.
+Why is a convenience sample risky?::It is likely to be biased.
+Can an observational study prove causation?::No, only a controlled experiment can.
+Is "number of defects" discrete or continuous?::Discrete.
+
+## Definitions
+#flashcards/oc/ch184/definitions
+Define: Population::The entire group of interest.
+Define: Sample::A subset of the population that is measured.
+Define: Parameter::A numerical summary of a population.
+Define: Statistic::A numerical summary of a sample.
+Define: Bias::A systematic error that makes results unrepresentative.
 
 > [!pagefoot]
 > [[184 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

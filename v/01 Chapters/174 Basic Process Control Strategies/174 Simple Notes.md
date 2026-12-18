@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 174})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Beyond simple feedback loops, strategies like cascade, ratio, feedforward, split-range and override control handle disturbances and constraints much better.
+
+## The big ideas
+- **Cascade**: an outer (primary) controller sets the setpoint of a faster inner (secondary) loop.
+- **Ratio**: keeps one flow in proportion to another (fuel/air).
+- **Feedforward**: measures a disturbance and corrects before it affects the PV; usually added to feedback.
+- **Split-range**: one controller drives two valves over different parts of its range.
+- **Override/selector**: high or low select switches control to a constraint.
+- **Tuning order for cascade**: inner loop first.
+
+## Common mistakes
+- Tuning the outer loop of a cascade before the inner loop.
+- Using feedforward alone without feedback trim.
+
+> [!summary]- Key points from the book
 > - Negative feedback: when the output of a system is degeneratively fed back to the input of that same system, the result is decreased (overall) gain and greater stability. Relevant to loop controller action: in order for a control system to be stable, the feedback must be negative.
 > - Time constant: (τ), defined as the amount of time it takes a system to change 63.2% of the way from where it began to where it will eventually stabilize. The system will be within 1% of its final value after 5 time constants’ worth of time has passed (5τ). Relevant to process control loops, where natural lags contribute to time constants, usually of multiple order.
 

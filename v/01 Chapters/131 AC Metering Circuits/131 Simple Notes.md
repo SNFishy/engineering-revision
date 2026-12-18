@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 131})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> AC meters measure RMS voltage, current, power, frequency and phase, using oscilloscopes, true-RMS multimeters, wattmeters, bridges and instrument transformers, each with its own limits.
+
+## The big ideas
+- **Oscilloscope** shows the waveform: read amplitude from volts/div and period from time/div.
+- **Average-responding meters** are calibrated for sine waves; **true-RMS** meters read any waveform correctly.
+- **Wattmeter**: a current coil in series and a voltage coil in parallel; reads real power.
+- **Instrument transformers**: CTs and PTs scale large currents and voltages; never open-circuit a loaded CT secondary.
+- **AC bridges** (Maxwell, Wien) measure inductance and capacitance by balancing.
+- **Frequency**: counters, or older vibrating-reed meters.
+
+## Common mistakes
+- Trusting an average-responding meter on a distorted waveform.
+- Opening a CT secondary while current flows (dangerous high voltage).
+
+> [!summary]- Key points from the book
 > - Some frequency meters work on the principle of mechanical resonance, indicating frequency by relative oscillation among a set of uniquely tuned “reeds” shaken at the measured frequency.
 > - Other frequency meters use electric resonant circuits (LC tank circuits, usually) to indicate frequency. One or both components is made to be adjustable, with an accurately calibrated adjustment knob, and a sensitive meter is read for maximum voltage or current at the point of resonance.
 > - Frequency can be measured in a comparative fashion, as is the case when using a CRT to generate Lissajous figures. Reference frequency signals can be made with a high degree of accuracy by oscillator circuits using quartz crystals as resonant devices. For ultra precision, atomic clock signal standards (based on the resonant frequencies of individual atoms) can be used.

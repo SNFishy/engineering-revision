@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Baffle-nozzle
+A pneumatic detector whose back-pressure changes with baffle position.
+
+### I/P converter
+A current-to-pressure transducer.
+
+### Force balance
+A design where an output force balances the measured force.

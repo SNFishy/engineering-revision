@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 131 · AC Metering Circuits · Flashcards
 
 > [!lede]
-> 0 flashcards for chapter 131. Rate each card and it comes back when it is due.
+> 9 flashcards for chapter 131. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -28,6 +28,21 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## Meters
+#flashcards/oc/ch131/meters
+How do you find frequency on an oscilloscope?::Measure the period from time/div, then f = 1/T.
+When does an average-responding meter read wrongly?::On non-sinusoidal waveforms.
+What does a true-RMS meter do?::Reads the correct RMS of any waveform.
+How is a wattmeter connected?::Current coil in series, voltage coil in parallel.
+Why must a CT secondary never be open-circuited under load?::It can develop dangerously high voltage.
+What does an AC bridge measure?::Unknown inductance or capacitance by balancing.
+
+## Definitions
+#flashcards/oc/ch131/definitions
+Define: True-RMS meter::A meter that measures the real RMS value of any waveform.
+Define: Current transformer::A transformer that scales a large current to a small measurable one.
+Define: Wattmeter::An instrument measuring real power.
 
 > [!pagefoot]
 > [[131 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

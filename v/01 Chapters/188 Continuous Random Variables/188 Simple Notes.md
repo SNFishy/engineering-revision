@@ -37,8 +37,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 188})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[188 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A continuous random variable is described by a probability density function, where probabilities are areas under the curve, with the uniform and exponential distributions as key examples.
+
+## The big ideas
+- **P(X = exact value) = 0**; probabilities are areas between values.
+- **Total area** under a pdf is 1.
+- **Uniform** on [a, b]: f(x) = 1/(b − a); mean (a + b)/2.
+- **Exponential**: time between Poisson events; f(x) = λe^(−λx), mean 1/λ; P(X > x) = e^(−λx).
+- **Memoryless**: the exponential's future doesn't depend on time already waited.
+- **Percentiles** from the cumulative distribution function.
+
+## Common mistakes
+- Giving a non-zero probability to an exact value.
+- Mixing up rate λ and mean 1/λ.
 
 > [!pagefoot]
 > [[188 Source Notes|← Source notes]] [[188 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

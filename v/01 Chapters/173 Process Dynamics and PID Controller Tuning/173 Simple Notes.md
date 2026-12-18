@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 173})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Process dynamics describe how a process responds to change, as self-regulating, integrating or runaway, with dead time and lag, and PID tuning matches the controller settings to those dynamics.
+
+## The big ideas
+- **Self-regulating**: settles at a new value after a step (most flows, temperatures).
+- **Integrating**: keeps ramping after a step (tank level with fixed outflow).
+- **Runaway**: accelerates (exothermic reactors).
+- **Dead time** (pure delay) is hardest to control; **lag** (time constant) slows response.
+- **Open-loop (bump) test** reveals gain, dead time and lag.
+- **Tuning methods**: Ziegler–Nichols (ultimate gain and period), lambda tuning, trial and error. Quarter-amplitude decay is the classic target.
+
+## Common mistakes
+- Using lots of integral on an integrating process.
+- Tuning aggressively on a process with big dead time.
+
+> [!summary]- Key points from the book
 > - Negative feedback: when the output of a system is degeneratively fed back to the input of that same system, the result is decreased (overall) gain and greater stability. Relevant to loop controller action: in order for a control system to be stable, the feedback must be negative.
 > - Amplification: the control of a relatively large signal by a relatively small signal. Relevant to the role of loop controllers exerting influence over a process variable at the command of a measurement signal. In behaving as amplifiers, loop controllers may oscillate if certain criteria are met.
 > - Barkhausen criterion: is overall loop gain is unity (1) or greater, and phase shift is 360o, the loop will sustain oscillations. Relevant to control system stability, explaining why the loop will “cycle” (oscillate) if gain is too high.

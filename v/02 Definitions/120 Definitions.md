@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Alternating current
+Current that periodically reverses direction.
+
+### RMS value
+The equivalent DC value producing the same power in a resistor.
+
+### Frequency
+The number of cycles per second, in hertz.
+
+### Phase
+The angular position or offset of a waveform in its cycle.

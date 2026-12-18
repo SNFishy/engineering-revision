@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 176 · Fundamentals of Additive Manufacturing · Flashcards
 
 > [!lede]
-> 0 flashcards for chapter 176. Rate each card and it comes back when it is due.
+> 10 flashcards for chapter 176. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -28,6 +28,22 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## Basics
+#flashcards/oc/ch176/basics
+What is additive manufacturing?::Making parts by adding material layer by layer from a digital model.
+List the AM workflow.::CAD, export (STL/3MF), slice, build, post-process, inspect.
+What does slicing do?::Cuts the 3D model into layers and generates the tool paths.
+Name two advantages of AM.::Complex shapes and no tooling (also part consolidation and customisation).
+Name two limitations of AM.::Slow builds and rough surfaces (also anisotropy and size).
+What standard defines AM process categories?::ISO/ASTM 52900.
+
+## Definitions
+#flashcards/oc/ch176/definitions
+Define: Additive manufacturing::Building parts by joining material layer upon layer.
+Define: Slicing::Converting a 3D model into layers and machine instructions.
+Define: STL::A triangle-mesh file format commonly used for AM.
+Define: Anisotropy::Properties that differ with direction.
 
 > [!pagefoot]
 > [[176 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

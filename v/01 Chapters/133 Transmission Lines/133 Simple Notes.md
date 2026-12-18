@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 133})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> When a line is long compared with the signal's wavelength it behaves as a transmission line with a characteristic impedance, and it must be terminated in that impedance or signals reflect and form standing waves.
+
+## The big ideas
+- **Characteristic impedance** Z₀ = √(L/C) per length; coax is usually 50 Ω or 75 Ω.
+- **Matched line** (load = Z₀): no reflection, all power delivered.
+- **Mismatch**: some signal reflects; open or short ends reflect it all.
+- **Standing waves** form from forward plus reflected waves; measured by VSWR.
+- **Velocity factor**: signals travel slower than light in cables (e.g. 0.66c).
+- **Quarter-wave sections** transform impedances.
+
+## Common mistakes
+- Thinking Z₀ depends on line length.
+- Forgetting to terminate fast digital or RF lines.
+
+> [!summary]- Key points from the book
 > - In an electric circuit, the effects of electron motion travel approximately at the speed of light, although electrons within the conductors do not travel anywhere near that velocity.
 > - A transmission line is a pair of parallel conductors exhibiting certain characteristics due to distributed capacitance and inductance along its length.
 > - When a voltage is suddenly applied to one end of a transmission line, both a voltage “wave” and a current “wave” propagate along the line at nearly light speed.

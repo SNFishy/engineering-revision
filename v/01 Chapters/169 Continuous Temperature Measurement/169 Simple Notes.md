@@ -37,7 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 169})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Temperature is measured continuously with thermocouples (two metals making a voltage), RTDs (resistance rising with temperature), thermistors and non-contact pyrometers, each with its own range and accuracy.
+
+## The big ideas
+- **Thermocouples** (Seebeck effect): types J, K, T, etc.; need cold-junction compensation; rugged and wide range.
+- **RTDs**: Pt100 is 100 Ω at 0 °C, about 0.385 Ω/°C; accurate and stable; 3- or 4-wire connections cancel lead resistance.
+- **Thermistors**: large, non-linear resistance change; NTC falls with temperature.
+- **Pyrometers** measure infrared radiation without contact; need correct emissivity.
+- **Thermowells** protect sensors but slow response.
+
+## Common mistakes
+- Using ordinary copper wire to extend a thermocouple.
+- Connecting an RTD with two wires over a long distance.
+
+> [!summary]- Key points from the book
 > - Kirchhoﬀ’s Voltage Law: the algebraic sum of all voltages in a loop is equal to zero. Relevant to thermocouple circuit calculations, where the reference junction voltage always opposes the measurement junction voltage. Also relevant to RTD circuits when determining the amount of voltage sensed by the instrument compared to the amount of voltage dropped by the RTD resistance element.
 > - Ideal Gas Law: PV = nRT, describing the relationship between gas pressure, chamber volume, gas quantity (in moles), and gas temperature. Relevant to Class III filled-bulb temperature sensors, where the increased pressure of an enclosed gas corresponds to the temperature of that gas.
 > - Self-balancing opamp circuits: all self-balancing operational amplifier circuits work on the principle of negative feedback maintaining a nearly zero diﬀerential input voltage to the opamp. Making the “simplifying assumption” that the opamp’s diﬀerential input voltage is exactly zero assists in circuit analysis, as does the assumption that the input terminals draw negligible current.

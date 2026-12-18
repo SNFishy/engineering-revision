@@ -37,7 +37,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 128})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> A transformer uses mutual induction between two coils on an iron core to change AC voltage in the ratio of the turns, V_s/V_p = N_s/N_p, while (ideally) keeping power the same.
+
+## The big ideas
+- **Turns ratio**: V_s/V_p = N_s/N_p; I_s/I_p = N_p/N_s.
+- **Step-up** has more secondary turns; **step-down** has fewer.
+- **Power**: ideally V_pI_p = V_sI_s. Real transformers are 95–99% efficient.
+- **Losses**: copper (I²R), core (hysteresis and eddy currents). Laminated cores cut eddy currents.
+- **Impedance matching**: Z_p = Z_s × (N_p/N_s)².
+- **Transformers don't work on steady DC**: no changing flux.
+- **Types**: isolation, autotransformer, current and potential (instrument) transformers.
+
+## Common mistakes
+- Thinking a step-up transformer increases power.
+- Forgetting that current changes the opposite way to voltage.
+
+> [!summary]- Key points from the book
 > - Mutual inductance is where the magnetic flux of two or more inductors are “linked” so that voltage is induced in one coil proportional to the rate-of-change of current in another.
 > - A transformer is a device made of two or more inductors, one of which is powered by AC, inducing an AC voltage across the second inductor. If the second inductor is connected to a load, power will be electromagnetically coupled from the first inductor’s power source to that load.
 > - The powered inductor in a transformer is called the primary winding. The unpowered inductor in a transformer is called the secondary winding.

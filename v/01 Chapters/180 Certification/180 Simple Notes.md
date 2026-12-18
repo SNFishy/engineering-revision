@@ -37,8 +37,19 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 180})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[180 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Certification is the formal approval that AM parts and processes meet regulatory standards, especially in aerospace and medical, which requires controlled, documented and repeatable processes.
+
+## The big ideas
+- **Regulators**: FAA and EASA for aircraft, FDA for medical devices.
+- **Standards bodies**: ASTM, ISO, SAE (AMS), ASME, AWS.
+- **Certification vs qualification**: certification is regulatory approval; qualification proves the process and part meet requirements.
+- **Part classification** by criticality determines the effort.
+- **Documentation and traceability** of material, machine, parameters and operators.
+
+## Common mistakes
+- Treating a single good build as proof of a certified process.
+- Changing parameters after qualification without re-approval.
 
 > [!pagefoot]
 > [[180 Source Notes|← Source notes]] [[180 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

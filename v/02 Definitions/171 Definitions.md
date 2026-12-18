@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Control valve
+A valve that varies flow to control a process.
+
+### Actuator
+The device that moves the valve stem.
+
+### Positioner
+A device that accurately positions the valve to the control signal.
+
+### Cavitation
+Formation and collapse of vapour bubbles in a liquid.

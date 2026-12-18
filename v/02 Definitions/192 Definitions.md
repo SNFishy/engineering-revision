@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Null hypothesis
+The default statement of no effect.
+
+### p-value
+The probability, assuming H₀, of a result at least as extreme as observed.
+
+### Significance level
+The threshold α for rejecting H₀.
+
+### Type I error
+Rejecting a true null hypothesis.

@@ -37,8 +37,19 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 189})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[189 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> The normal distribution is the bell-shaped curve defined by its mean and standard deviation, and z-scores convert any normal problem into the standard normal table.
+
+## The big ideas
+- **Symmetric**, bell-shaped, mean = median = mode.
+- **Empirical rule**: about 68%, 95% and 99.7% within 1, 2 and 3 standard deviations.
+- **Standardise**: z = (x − μ)/σ, then use tables or software.
+- **Inverse problems**: x = μ + zσ for a given percentile.
+- **Engineering use**: tolerances, measurement error, process capability.
+
+## Common mistakes
+- Forgetting to standardise before using the z-table.
+- Confusing "area to the left" with "area to the right".
 
 > [!pagefoot]
 > [[189 Source Notes|← Source notes]] [[189 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

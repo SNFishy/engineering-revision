@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 126})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Any repeating non-sinusoidal waveform is a sum of sine waves at the fundamental frequency and its harmonics (Fourier), which is why square waves, distortion and non-linear loads create extra frequencies.
+
+## The big ideas
+- **Fourier**: a periodic wave = DC + fundamental + harmonics (integer multiples of the fundamental).
+- **Square wave**: odd harmonics only, amplitude 1/n.
+- **Triangle wave**: odd harmonics falling as 1/n², so it looks close to a sine.
+- **Spectrum analyser** shows amplitude against frequency.
+- **Harmonics in power systems** come from non-linear loads (rectifiers, switch-mode supplies) and cause heating and interference.
+- **Odd harmonics** come from symmetrical distortion; even ones from asymmetry.
+
+## Common mistakes
+- Thinking a square wave contains even harmonics.
+- Confusing time-domain and frequency-domain plots.
+
+> [!summary]- Key points from the book
 > - A sinusoidal waveform is one shaped exactly like a sine wave.
 > - A non-sinusoidal waveform can be anything from a distorted sine-wave shape to something completely different like a square wave.
 > - Mixed-frequency waveforms can be accidently created, purposely created, or simply exist out of necessity. Most musical tones, for instance, are not composed of a single frequency sine-wave, but are rich blends of different frequencies.

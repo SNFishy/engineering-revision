@@ -37,7 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 146})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Switches are described by poles (separate circuits) and throws (positions) and by whether they are normally open or normally closed, and their mechanical contacts bounce, which digital circuits must debounce.
+
+## The big ideas
+- **Poles and throws**: SPST, SPDT, DPDT and so on.
+- **Normally open (NO)** closes when actuated; **normally closed (NC)** opens.
+- **Types**: toggle, push-button, selector, limit, proximity, pressure, level, temperature switches.
+- **Contact bounce**: contacts chatter for milliseconds; fix with RC and Schmitt trigger, an SR latch, or software delay.
+- **Contact ratings**: AC and DC current limits; DC arcs are harder to break.
+
+## Common mistakes
+- Treating "normally" as the state in the circuit drawing when actuated.
+- Ignoring bounce on counter inputs.
+
+> [!summary]- Key points from the book
 > - A switch is an electrical device, usually electromechanical, used to control continuity between two points.
 > - Hand switches are actuated by human touch.
 > - Limit switches are actuated by machine motion.

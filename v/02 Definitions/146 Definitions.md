@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Pole
+A separate circuit controlled by a switch.
+
+### Throw
+A position a switch's pole can connect to.
+
+### Contact bounce
+Mechanical chatter of contacts when they close or open.

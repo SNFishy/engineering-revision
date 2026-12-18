@@ -37,7 +37,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 170})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Flow is measured by differential pressure across a restriction (orifice, venturi), or by magnetic, vortex, turbine, ultrasonic, Coriolis and thermal meters, and DP flow is proportional to the square root of the pressure drop.
+
+## The big ideas
+- **DP flowmeters**: Q ∝ √ΔP; orifice plates are cheap but lose pressure; venturis recover more.
+- **Square-root characteristic**: half flow gives a quarter of the DP.
+- **Magnetic flowmeters**: Faraday's law, need conductive liquid, no obstruction.
+- **Vortex**: shedding frequency ∝ velocity. **Turbine**: rotor speed ∝ velocity.
+- **Coriolis**: measures mass flow and density directly.
+- **Ultrasonic**: transit-time or Doppler.
+- **Reynolds number** affects many meters; straight pipe runs are needed upstream.
+
+## Common mistakes
+- Treating DP as linear with flow.
+- Using a magmeter on non-conductive fluids like oil.
+
+> [!summary]- Key points from the book
 > - Basic geometrical quantities: distance and velocity are both one-dimensional measurements. Area is a two-dimensional measurement. Volume is a three-dimensional measurement. Relevant to unit conversions for flow measurements. For example, fluid velocity in ft/s, fluid pressure in pounds per ft2, volumetric flow in ft3/s.
 > - Density: the ratio of mass to volume for a particular substance. Relevant to the kinetic energy of a moving fluid, as well as true-mass flow measurement.
 > - Viscosity: the resistance of a fluid to shear, which may be thought of as the “internal friction” of that fluid. Relevant to whether a fluid moves in laminar or turbulent fashion.

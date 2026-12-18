@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Fundamental
+The lowest frequency component of a periodic waveform.
+
+### Harmonic
+A component at an integer multiple of the fundamental frequency.
+
+### Fourier analysis
+Breaking a waveform into a sum of sine waves.

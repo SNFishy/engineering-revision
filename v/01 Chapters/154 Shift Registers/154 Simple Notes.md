@@ -37,8 +37,19 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 154})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[154 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A shift register is a chain of flip-flops that moves data one place per clock, converting between serial and parallel and forming delays, ring counters and serial links.
+
+## The big ideas
+- **SISO, SIPO, PISO, PIPO**: serial or parallel in, serial or parallel out.
+- **Serial-to-parallel** (SIPO) receives serial data; **parallel-to-serial** (PISO) sends it.
+- **Shift left** multiplies a binary number by 2; **shift right** divides by 2.
+- **Ring counter**: output fed back to input, one bit circulates.
+- **Uses**: UARTs, LED drivers (74HC595), delay lines.
+
+## Common mistakes
+- Confusing SIPO and PISO.
+- Forgetting n clock pulses are needed to load n bits serially.
 
 > [!pagefoot]
 > [[154 Source Notes|← Source notes]] [[154 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

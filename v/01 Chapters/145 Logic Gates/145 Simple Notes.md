@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 145})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Logic gates are the building blocks of digital circuits: each gives a 0 or 1 output from its inputs according to a truth table, and NAND or NOR alone can build any logic function.
+
+## The big ideas
+- **NOT**: inverts. **AND**: 1 only if all inputs are 1. **OR**: 1 if any input is 1.
+- **NAND, NOR**: AND and OR followed by NOT; each is **universal**.
+- **XOR**: 1 if inputs differ; **XNOR**: 1 if they match (equality).
+- **Logic families**: TTL (5 V) and CMOS (wide supply, very low static power).
+- **Logic levels**: defined voltage bands for 0 and 1 with noise margins.
+- **Fan-out**: how many inputs one output can drive.
+
+## Common mistakes
+- Confusing XOR with OR when both inputs are 1.
+- Leaving CMOS inputs floating.
+
+> [!summary]- Key points from the book
 > - In digital circuits, binary bit values of 0 and 1 are represented by voltage signals measured in reference to a common circuit point called ground. An absence of voltage represents a binary ”0” and the presence of full DC supply voltage represents a binary ”1.”
 > - A logic gate, or simply gate, is a special form of amplifier circuit designed to input and output logic level voltages (voltages intended to represent binary bits). Gate circuits are most commonly represented in a schematic by their own unique symbols rather than by their constituent transistors and resistors.
 > - Just as with operational amplifiers, the power supply connections to gates are often omitted in schematic diagrams for the sake of simplicity.

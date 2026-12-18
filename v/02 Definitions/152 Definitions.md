@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Flip-flop
+An edge-triggered bistable storing one bit.
+
+### Latch
+A level-sensitive bistable.
+
+### Monostable
+A one-shot pulse generator.
+
+### Astable
+A free-running oscillator.

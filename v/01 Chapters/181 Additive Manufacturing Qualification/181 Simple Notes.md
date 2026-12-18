@@ -37,8 +37,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 181})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[181 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Qualification shows that an AM machine, material and process reliably produce parts that meet requirements, through installation, operational and performance qualification plus testing and inspection.
+
+## The big ideas
+- **IQ / OQ / PQ**: installation, operational and performance qualification.
+- **Locked parameters** after qualification.
+- **Witness coupons** built alongside parts for testing.
+- **Testing**: tensile, fatigue, density, chemistry, metallography.
+- **NDT**: CT scanning, ultrasonic, dye penetrant.
+- **In-situ monitoring**: melt-pool and layer cameras.
+
+## Common mistakes
+- Skipping fatigue testing for dynamic parts.
+- Relying only on surface inspection for internal defects.
 
 > [!pagefoot]
 > [[181 Source Notes|← Source notes]] [[181 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Capacitive reactance
+The opposition of a capacitor to AC, X_C = 1/(2πfC).
+
+### Admittance
+The reciprocal of impedance, Y = 1/Z.
+
+### Susceptance
+The imaginary part of admittance.

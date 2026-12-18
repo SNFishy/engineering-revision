@@ -37,8 +37,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 160})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[160 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Instrumentation documents, especially P&IDs, loop diagrams and ISA tag letters, describe every instrument, signal and connection so a plant can be built, maintained and understood.
+
+## The big ideas
+- **Process flow diagram (PFD)**: main equipment and flows.
+- **P&ID**: piping and instrumentation diagram showing every instrument and control loop.
+- **ISA tags**: first letter is the measured variable (P, T, L, F), following letters are functions (I indicator, T transmitter, C controller, V valve). E.g. FIC = flow indicating controller.
+- **Bubbles**: a circle in the field, a line through it means control-room panel, a square around it means DCS/shared display.
+- **Loop diagrams** show wiring terminal by terminal.
+- **Line types**: solid for process, dashed for electrical, crossed for pneumatic.
+
+## Common mistakes
+- Reading the first tag letter as a function.
+- Mixing up signal line types.
 
 > [!pagefoot]
 > [[160 Source Notes|← Source notes]] [[160 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

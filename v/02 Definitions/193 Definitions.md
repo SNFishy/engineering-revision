@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Paired samples
+Two sets of measurements on the same or matched units.
+
+### Independent samples
+Samples from separate, unrelated groups.
+
+### Pooled proportion
+The combined proportion of successes from both samples.

@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Combinational logic
+Logic whose output depends only on current inputs.
+
+### Multiplexer
+A data selector choosing one of many inputs.
+
+### Decoder
+A circuit that activates one output per input code.
+
+### Full adder
+A circuit adding two bits and a carry-in.

@@ -37,8 +37,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 185})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[185 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Descriptive statistics summarise data with measures of centre (mean, median, mode), spread (range, IQR, standard deviation) and shape, shown in histograms, box plots and stem plots.
+
+## The big ideas
+- **Mean** x̄ = Σx/n; **median** is the middle value; **mode** is the most common.
+- **Skew**: in right-skewed data the mean is above the median.
+- **Spread**: range, interquartile range (Q3 − Q1), standard deviation s.
+- **Outliers**: below Q1 − 1.5·IQR or above Q3 + 1.5·IQR.
+- **z-score** = (x − mean)/s: how many standard deviations from the mean.
+- **Graphs**: histogram, box plot, dot plot, stem-and-leaf.
+
+## Common mistakes
+- Using the mean for strongly skewed data.
+- Dividing by n instead of n − 1 for a sample standard deviation.
 
 > [!pagefoot]
 > [[185 Source Notes|← Source notes]] [[185 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

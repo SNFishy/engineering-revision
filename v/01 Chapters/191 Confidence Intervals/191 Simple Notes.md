@@ -37,8 +37,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 191})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[191 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A confidence interval gives a range of plausible values for a population parameter, point estimate ± margin of error, using z or t critical values and widening as confidence rises.
+
+## The big ideas
+- **Mean, σ known**: x̄ ± z*·σ/√n. **σ unknown**: x̄ ± t*·s/√n with n − 1 degrees of freedom.
+- **Proportion**: p̂ ± z*√(p̂(1 − p̂)/n).
+- **Common z***: 1.645 (90%), 1.96 (95%), 2.576 (99%).
+- **Higher confidence** or **smaller n** gives a wider interval.
+- **Sample size**: n = (z*σ/E)² for margin E.
+- **Interpretation**: 95% of intervals made this way contain the true parameter.
+
+## Common mistakes
+- Saying there's a 95% chance the parameter is in this particular interval.
+- Using z instead of t for small samples with unknown σ.
 
 > [!pagefoot]
 > [[191 Source Notes|← Source notes]] [[191 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

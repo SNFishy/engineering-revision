@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 148})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Ladder logic draws control circuits as rungs between two power rails, with contacts on the left and coils on the right, and it is the origin of PLC programming.
+
+## The big ideas
+- **Rails**: left (L1) and right (L2); each rung is one circuit.
+- **Contacts in series** give AND; **in parallel** give OR.
+- **NO and NC contacts** test whether a coil or input is on or off.
+- **Seal-in (latching) circuit**: a contact of the motor starter in parallel with the Start button keeps it running.
+- **Interlocks** stop dangerous combinations (e.g. forward and reverse together).
+- **Permissives** are conditions that must be true before starting.
+
+## Common mistakes
+- Putting the Stop button as NO instead of NC.
+- Forgetting the seal-in contact, so the motor stops when Start is released.
+
+> [!summary]- Key points from the book
 > - Ladder diagrams (sometimes called ”ladder logic”) are a type of electrical notation and symbology frequently used to illustrate how electromechanical switches and relays are interconnected.
 > - The two vertical lines are called ”rails” and attach to opposite poles of a power supply, usually 120 volts AC. L1 designates the ”hot” AC wire and L2 the ”neutral” (grounded) conductor.
 > - Horizontal lines in a ladder diagram are called ”rungs,” each one representing a unique parallel circuit branch between the poles of the power supply.

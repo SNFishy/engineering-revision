@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 183 · The Business of Additive Manufacturing · Flashcards
 
 > [!lede]
-> 0 flashcards for chapter 183. Rate each card and it comes back when it is due.
+> 7 flashcards for chapter 183. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -28,6 +28,19 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## Business
+#flashcards/oc/ch183/business
+Why does AM suit low volumes?::No tooling cost, so cost per part stays flat.
+What is breakeven volume?::The quantity where conventional tooling becomes cheaper per part.
+Give two value drivers for AM.::Lighter parts and part consolidation (also lead time and customisation).
+Give an aerospace AM application.::Fuel nozzles or lightweight brackets.
+What costs are often underestimated in AM?::Post-processing and inspection.
+
+## Definitions
+#flashcards/oc/ch183/definitions
+Define: Breakeven volume::The production quantity where two methods cost the same per part.
+Define: Spare parts on demand::Printing replacement parts when needed instead of stocking them.
 
 > [!pagefoot]
 > [[183 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

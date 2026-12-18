@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### RAM
+Random-access read/write memory.
+
+### DRAM
+Dynamic RAM storing bits as charge on capacitors.
+
+### SRAM
+Static RAM storing bits in flip-flops.
+
+### Flash memory
+Non-volatile memory erased in blocks.

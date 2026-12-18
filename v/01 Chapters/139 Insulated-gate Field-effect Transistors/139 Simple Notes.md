@@ -37,8 +37,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 139})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[139 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A MOSFET (IGFET) controls current with gate voltage through a thin oxide insulator, so the gate draws essentially no current, which makes MOSFETs the basis of digital chips and efficient power switches.
+
+## The big ideas
+- **Enhancement mode** (normally off): a gate voltage above threshold V_th creates a channel.
+- **Depletion mode** (normally on): gate voltage can reduce or enhance the channel.
+- **N-channel and P-channel**; CMOS pairs them for low-power logic.
+- **Insulated gate**: very high input impedance, but static can puncture the oxide (handle carefully).
+- **Power MOSFETs**: low on-resistance R_DS(on), fast switching; used in motor drives and power supplies.
+- **IGBT** combines MOSFET gate with BJT output for high power.
+
+## Common mistakes
+- Touching MOSFET pins without static precautions.
+- Not driving the gate fully above threshold, so it runs hot.
 
 > [!pagefoot]
 > [[139 Source Notes|← Source notes]] [[139 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

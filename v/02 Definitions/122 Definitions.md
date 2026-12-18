@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Inductive reactance
+The opposition of an inductor to AC, X_L = 2πfL.
+
+### Impedance
+The total opposition to AC, combining resistance and reactance, Z = R + jX.
+
+### Quality factor
+The ratio of reactance to resistance, Q = X/R.

@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Confidence interval
+A range of plausible values for a parameter.
+
+### Margin of error
+The half-width of a confidence interval.
+
+### t-distribution
+A bell-shaped distribution with heavier tails, used when σ is unknown.

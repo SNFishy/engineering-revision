@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Ladder diagram
+A control drawing with rungs between two power rails.
+
+### Seal-in contact
+A contact that latches a coil on after a momentary start.
+
+### Interlock
+A control that prevents unsafe combinations of actions.

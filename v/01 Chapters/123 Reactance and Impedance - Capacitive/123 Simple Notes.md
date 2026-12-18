@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 123})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> A capacitor opposes changes in voltage, so in AC its reactance X_C = 1/(2πfC) falls with frequency and current leads voltage by 90°.
+
+## The big ideas
+- **Capacitive reactance**: X_C = 1/(2πfC). Halves if frequency doubles.
+- **Phase**: current leads voltage by 90° ("ICE": current I leads voltage E in C).
+- **At DC** a capacitor blocks current (infinite reactance) once charged.
+- **Series RC**: Z = R − jX_C, |Z| = √(R² + X_C²).
+- **Parallel RC**: add admittances (Y = 1/Z) or use product-over-sum with complex numbers.
+- **No real power** is used by a pure capacitor.
+
+## Common mistakes
+- Thinking X_C rises with frequency.
+- Forgetting the minus sign in −jX_C.
+
+> [!summary]- Key points from the book
 > - Capacitive reactance is the opposition that a capacitor offers to alternating current due to its phase-shifted storage and release of energy in its electric field. Reactance is symbolized by the capital letter “X” and is measured in ohms just like resistance (R).
 > - Capacitive reactance can be calculated using this formula: XC = 1/(2πfC)
 > - Capacitive reactance decreases with increasing frequency. In other words, the higher the frequency, the less it opposes (the more it “conducts”) the AC flow of electrons.

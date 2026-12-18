@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Safety instrumented system
+An independent system that brings a process to a safe state.
+
+### SIL
+Safety integrity level, a measure of risk reduction.
+
+### Intrinsic safety
+A protection method limiting energy below ignition level.
+
+### Proof test
+A periodic test to reveal hidden failures in a safety function.

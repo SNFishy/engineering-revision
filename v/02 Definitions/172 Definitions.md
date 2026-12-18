@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Closed-loop control
+Control using feedback from the process.
+
+### Proportional band
+The percentage change in PV that drives the output through 100%.
+
+### Integral action
+Control action proportional to the accumulated error.
+
+### Derivative action
+Control action proportional to the rate of change of error.

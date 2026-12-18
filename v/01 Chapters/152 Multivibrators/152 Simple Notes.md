@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 152})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Multivibrators are circuits with two states: bistables (latches and flip-flops) store a bit, monostables give one timed pulse, and astables oscillate continuously as clocks.
+
+## The big ideas
+- **Bistable**: two stable states; SR latch, D latch, JK and D flip-flops.
+- **SR latch**: S sets, R resets; S = R = 1 is not allowed (for NOR type).
+- **D flip-flop**: copies D to Q on the clock edge; edge-triggered.
+- **JK flip-flop**: J = K = 1 toggles; no invalid state. **T flip-flop** toggles.
+- **Monostable**: one stable state; a trigger gives a pulse of fixed width (e.g. 555, t = 1.1RC).
+- **Astable**: no stable state; free-running clock (555, f ≈ 1.44/((R₁ + 2R₂)C)).
+
+## Common mistakes
+- Using S = R = 1 on an SR latch.
+- Mixing level-triggered latches and edge-triggered flip-flops.
+
+> [!summary]- Key points from the book
 > - A bistable multivibrator is one with two stable output states.
 > - In a bistable multivibrator, the condition of Q=1 and not-Q=0 is defined as set. A condition of Q=0 and not-Q=1 is conversely defined as reset. If Q and not-Q happen to be forced to the same state (both 0 or both 1), that state is referred to as invalid.
 > - In an S-R latch, activation of the S input sets the circuit, while activation of the R input resets the circuit. If both S and R inputs are activated simultaneously, the circuit will be in an invalid condition.

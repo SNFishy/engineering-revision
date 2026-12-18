@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### FDM
+Fused deposition modelling, a material extrusion process.
+
+### SLA
+Stereolithography, curing resin with a UV laser.
+
+### Powder bed fusion
+Fusing regions of a powder bed with a laser or electron beam.
+
+### Directed energy deposition
+Melting material as it is deposited by a focused energy source.

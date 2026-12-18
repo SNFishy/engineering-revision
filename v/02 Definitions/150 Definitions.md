@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Karnaugh map
+A grid representation of a truth table used for logic simplification.
+
+### Gray code
+A binary sequence in which successive values differ by one bit.
+
+### Don't-care
+An output that can be treated as 0 or 1.

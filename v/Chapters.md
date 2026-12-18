@@ -28,7 +28,7 @@ await dv.view("_Scripts/chapters", {"parts": [["⚙️ Mechanical & Aerospace ·
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/cards", {"items": [["All Definitions", "📖", "Every definition"], ["All Equations", "🧮", "Every formula"], ["Derivation Index", "✍️", "53 derivations and methods"], ["Glossary", "🔤", "1394 terms A–Z"], ["Sources", "📚", "The 16 textbooks and their licences"]]})
+await dv.view("_Scripts/cards", {"items": [["All Definitions", "📖", "Every definition"], ["All Equations", "🧮", "Every formula"], ["Derivation Index", "✍️", "53 derivations and methods"], ["Glossary", "🔤", "1663 terms A–Z"], ["Sources", "📚", "The 16 textbooks and their licences"]]})
 ```
 
 > [!pagefoot]

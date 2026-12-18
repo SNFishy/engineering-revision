@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Correlation coefficient
+A measure of linear association, from −1 to +1.
+
+### Least-squares line
+The line minimising the sum of squared residuals.
+
+### Residual
+The difference between an observed and a predicted value.
+
+### Coefficient of determination
+r², the proportion of variation explained.

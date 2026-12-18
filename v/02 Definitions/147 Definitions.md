@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Relay
+An electrically operated switch using a coil and contacts.
+
+### Contactor
+A large relay for switching power circuits.
+
+### Flyback diode
+A diode across an inductive load that absorbs the turn-off spike.

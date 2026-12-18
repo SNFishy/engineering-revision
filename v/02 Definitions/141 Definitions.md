@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Operational amplifier
+A high-gain differential amplifier usually used with feedback.
+
+### Negative feedback
+Feeding part of the output back to oppose the input.
+
+### Slew rate
+The maximum rate of change of an op-amp's output.
+
+### Comparator
+A circuit that compares two voltages and outputs high or low.

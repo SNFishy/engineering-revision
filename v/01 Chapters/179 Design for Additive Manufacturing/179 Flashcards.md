@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 179 · Design for Additive Manufacturing · Flashcards
 
 > [!lede]
-> 0 flashcards for chapter 179. Rate each card and it comes back when it is due.
+> 10 flashcards for chapter 179. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -28,6 +28,22 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## DfAM
+#flashcards/oc/ch179/dfam
+Above roughly what angle do overhangs need supports?::About 45° from vertical.
+Why does build orientation matter?::It affects strength, supports, surface finish and time.
+What is topology optimisation?::Software removing material where stresses are low.
+What is part consolidation?::Combining several parts into one printed part.
+Why add escape holes in powder parts?::To remove unfused powder from internal cavities.
+What are lattice structures good for?::Light weight, stiffness and energy absorption.
+
+## Definitions
+#flashcards/oc/ch179/definitions
+Define: DfAM::Design for additive manufacturing.
+Define: Topology optimisation::Computational design that places material only where needed.
+Define: Lattice structure::A repeating cellular structure.
+Define: Support structure::Temporary material that holds overhangs during a build.
 
 > [!pagefoot]
 > [[179 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

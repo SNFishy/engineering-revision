@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### DfAM
+Design for additive manufacturing.
+
+### Topology optimisation
+Computational design that places material only where needed.
+
+### Lattice structure
+A repeating cellular structure.
+
+### Support structure
+Temporary material that holds overhangs during a build.

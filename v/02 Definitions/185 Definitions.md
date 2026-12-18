@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Mean
+The sum of values divided by the number of values.
+
+### Median
+The middle value of ordered data.
+
+### Standard deviation
+A measure of the typical distance of values from the mean.
+
+### Interquartile range
+The range of the middle 50% of data, Q3 − Q1.
+
+### z-score
+The number of standard deviations a value is from the mean.

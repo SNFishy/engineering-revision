@@ -37,7 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 130})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Power factor is the ratio of real power to apparent power, cos φ, and a low power factor (usually from inductive loads like motors) means more current for the same useful power, which correction capacitors fix.
+
+## The big ideas
+- **Real power** P (watts) does work. **Reactive power** Q (VAR) sloshes back and forth. **Apparent power** S (VA) = VI.
+- **Power triangle**: S² = P² + Q²; power factor = P/S = cos φ.
+- **Lagging PF** from inductive loads; **leading** from capacitive.
+- **Low PF** costs: higher current, bigger cables, more losses, and utility charges.
+- **Correction**: add capacitors in parallel to cancel inductive VARs: Q_C = P(tan φ₁ − tan φ₂).
+
+## Common mistakes
+- Adding P and Q arithmetically for S.
+- Putting correction capacitors in series.
+
+> [!summary]- Key points from the book
 > - In a purely resistive circuit, all circuit power is dissipated by the resistor(s). Voltage and current are in phase with each other.
 > - In a purely reactive circuit, no circuit power is dissipated by the load(s). Rather, power is alternately absorbed from and returned to the AC source. Voltage and current are 90o out of phase with each other.
 > - In a circuit consisting of resistance and reactance mixed, there will be more power dissipated by the load(s) than returned, but some power will definitely be dissipated and some will merely be absorbed and returned. Voltage and current in such a circuit will be out of phase by a value somewhere between 0o and 90o.

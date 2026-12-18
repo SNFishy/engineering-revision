@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 135})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Semiconductors like silicon conduct between conductors and insulators, and doping them with impurities makes n-type (extra electrons) or p-type (holes) material whose junction is the basis of every diode and transistor.
+
+## The big ideas
+- **Silicon** has 4 valence electrons in a crystal lattice.
+- **Doping**: pentavalent atoms (phosphorus) give n-type with free electrons; trivalent (boron) give p-type with holes.
+- **Majority carriers**: electrons in n-type, holes in p-type.
+- **PN junction**: carriers diffuse across, leaving a depletion region with a built-in voltage (~0.7 V for silicon).
+- **Forward bias** shrinks the depletion region and conducts; **reverse bias** widens it and blocks.
+- **Temperature** raises intrinsic conduction.
+
+## Common mistakes
+- Thinking p-type is positively charged overall (it is neutral).
+- Mixing up which dopant gives which type.
+
+> [!summary]- Key points from the book
 > - Electrons in atoms exist in “clouds” of distributed probability, not as discrete chunks of matter orbiting the nucleus like tiny satellites, as common illustrations of atoms show.
 > - The Principal Quantum Number (n) describes the basic level or shell that an electron resides in. The larger this number, the greater radius the electron cloud has from the atom’s nucleus, and the greater that electron’s energy. Principal quantum numbers are whole numbers (positive integers).
 > - The Angular Momentum Quantum Number (l) describes the shape of the electron cloud within a particular shell or level, and is often known as the “subshell.” There are as many subshells (electron cloud shapes) in any given shell as that shell’s principal quantum number. Angular momentum quantum numbers are positive integers beginning at zero and ending at one less than the principal quantum number (n-1).

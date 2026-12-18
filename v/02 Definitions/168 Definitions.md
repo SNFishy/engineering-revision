@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Hydrostatic level
+Level inferred from liquid pressure.
+
+### Displacer
+A float-like body whose apparent weight changes with level.
+
+### Time of flight
+The travel time of a pulse to a surface and back.

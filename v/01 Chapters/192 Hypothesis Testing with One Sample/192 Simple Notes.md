@@ -37,8 +37,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 192})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[192 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> A hypothesis test checks a claim about a population by assuming the null hypothesis and asking how unusual the sample is, rejecting H₀ if the p-value is below the significance level α.
+
+## The big ideas
+- **H₀** (no effect, equality) vs **Hₐ** (the claim being tested: <, > or ≠).
+- **Test statistic**: z or t = (x̄ − μ₀)/(SE).
+- **p-value**: probability of results at least this extreme if H₀ is true.
+- **Decision**: reject H₀ if p < α (often 0.05).
+- **Errors**: Type I (reject a true H₀, probability α), Type II (fail to reject a false H₀, probability β). **Power** = 1 − β.
+- **One- vs two-tailed** tests.
+
+## Common mistakes
+- Saying "accept H₀" instead of "fail to reject H₀".
+- Treating the p-value as the probability H₀ is true.
 
 > [!pagefoot]
 > [[192 Source Notes|← Source notes]] [[192 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

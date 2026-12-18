@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Additive manufacturing
+Building parts by joining material layer upon layer.
+
+### Slicing
+Converting a 3D model into layers and machine instructions.
+
+### STL
+A triangle-mesh file format commonly used for AM.
+
+### Anisotropy
+Properties that differ with direction.

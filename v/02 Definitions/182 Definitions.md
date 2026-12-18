@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Digital thread
+The linked flow of data through a product's life cycle.
+
+### Digital twin
+A virtual model synchronised with a physical object.
+
+### 3MF
+An AM file format storing rich part data.

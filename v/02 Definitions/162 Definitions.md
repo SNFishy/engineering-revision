@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Motor starter
+A contactor with overload protection for starting motors.
+
+### Overload relay
+A device that trips a motor on sustained over-current.
+
+### Fail-safe design
+Design so that failures produce a safe state.

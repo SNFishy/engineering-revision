@@ -37,8 +37,19 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 182})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[182 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> The digital thread links every piece of data about a part, from CAD and simulation through slicing, build logs and inspection, so the part is traceable and the process can improve.
+
+## The big ideas
+- **Data chain**: design → simulation → build file → machine logs → inspection → service.
+- **File formats**: STL (mesh only) vs 3MF/STEP (richer data).
+- **Digital twin**: a virtual model updated with real data.
+- **Simulation** predicts distortion and stresses before printing.
+- **Cybersecurity and IP**: build files must be protected from tampering and theft.
+
+## Common mistakes
+- Losing design intent by passing only an STL.
+- Ignoring the risk of altered build files.
 
 > [!pagefoot]
 > [[182 Source Notes|← Source notes]] [[182 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

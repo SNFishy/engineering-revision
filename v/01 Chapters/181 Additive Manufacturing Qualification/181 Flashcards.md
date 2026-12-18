@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 181 · Additive Manufacturing Qualification · Flashcards
 
 > [!lede]
-> 0 flashcards for chapter 181. Rate each card and it comes back when it is due.
+> 8 flashcards for chapter 181. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -28,6 +28,20 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## Qualification
+#flashcards/oc/ch181/qualification
+What do IQ, OQ and PQ stand for?::Installation, operational and performance qualification.
+What are witness coupons?::Test specimens built alongside parts to check properties.
+Which NDT method finds internal porosity in complex AM parts?::CT (computed tomography) scanning.
+Why lock parameters after qualification?::So every build matches the qualified process.
+What is in-situ monitoring?::Sensors watching the build as it happens.
+
+## Definitions
+#flashcards/oc/ch181/definitions
+Define: Qualification::Demonstrating that a process consistently makes acceptable parts.
+Define: Witness coupon::A test specimen built alongside production parts.
+Define: NDT::Non-destructive testing.
 
 > [!pagefoot]
 > [[181 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

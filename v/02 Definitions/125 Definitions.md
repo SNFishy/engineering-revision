@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Resonance
+The condition where inductive and capacitive reactances are equal.
+
+### Tank circuit
+A parallel LC circuit that stores energy and has maximum impedance at resonance.
+
+### Bandwidth
+The range of frequencies between the half-power points.

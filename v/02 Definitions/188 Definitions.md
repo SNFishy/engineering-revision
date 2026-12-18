@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Probability density function
+A curve whose area over an interval gives the probability.
+
+### Uniform distribution
+A distribution where every value in an interval is equally likely.
+
+### Exponential distribution
+The distribution of waiting times between random events.

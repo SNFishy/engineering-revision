@@ -31,3 +31,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Population
+The entire group of interest.
+
+### Sample
+A subset of the population that is measured.
+
+### Parameter
+A numerical summary of a population.
+
+### Statistic
+A numerical summary of a sample.
+
+### Bias
+A systematic error that makes results unrepresentative.

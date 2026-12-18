@@ -31,3 +31,12 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Sequential logic
+Logic whose output depends on present inputs and past states.
+
+### Synchronous counter
+A counter whose flip-flops share a common clock.
+
+### Modulus
+The number of distinct states a counter goes through.

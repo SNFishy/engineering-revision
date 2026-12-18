@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### ADC
+Analogue-to-digital converter.
+
+### DAC
+Digital-to-analogue converter.
+
+### Resolution
+The smallest change a converter can represent, V_ref/2ⁿ.
+
+### Aliasing
+False low frequencies from sampling too slowly.

@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 180 · Certification · Flashcards
 
 > [!lede]
-> 0 flashcards for chapter 180. Rate each card and it comes back when it is due.
+> 9 flashcards for chapter 180. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -28,6 +28,21 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## Certification
+#flashcards/oc/ch180/certification
+What is certification?::Formal regulatory approval that a product meets requirements.
+Which agency certifies civil aircraft parts in the US?::The FAA.
+Which agency regulates medical devices in the US?::The FDA.
+Name two standards bodies for AM.::ASTM and ISO (also SAE, ASME, AWS).
+Why does part criticality matter?::More critical parts need more rigorous evidence.
+Why is traceability important?::So every part's material, machine and settings can be traced if a problem appears.
+
+## Definitions
+#flashcards/oc/ch180/definitions
+Define: Certification::Regulatory approval that a product meets its requirements.
+Define: Traceability::Recording the history of materials, processes and inspections for each part.
+Define: Part criticality::How serious the consequences of a part failing would be.
 
 > [!pagefoot]
 > [[180 Practice Questions|Practice questions →]] [[00 Home|⌂ Home]]

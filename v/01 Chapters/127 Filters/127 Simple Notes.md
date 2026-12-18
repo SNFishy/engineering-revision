@@ -37,7 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 127})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Filters use the frequency-dependence of capacitors and inductors to pass some frequencies and block others: low-pass, high-pass, band-pass and band-stop, each with a cutoff where output falls to 70.7%.
+
+## The big ideas
+- **Low-pass**: passes low frequencies (series R, shunt C). **High-pass**: passes high frequencies (series C, shunt R).
+- **Cutoff frequency** for RC: f_c = 1/(2πRC); for RL: f_c = R/(2πL). Output is −3 dB (70.7%) there.
+- **Band-pass** passes a band around a centre frequency; **band-stop (notch)** blocks one.
+- **Resonant filters** use series or parallel LC circuits.
+- **Roll-off**: a first-order filter falls 20 dB per decade beyond cutoff.
+
+## Common mistakes
+- Swapping the R and C positions for low-pass and high-pass.
+- Thinking the output is zero at the cutoff frequency.
+
+> [!summary]- Key points from the book
 > - A filter is an AC circuit that separates some frequencies from others within mixed-frequency signals.
 > - Audio equalizers and crossover networks are two well-known applications of filter circuits.
 > - A Bode plot is a graph plotting waveform amplitude or phase on one axis and frequency on the other.

@@ -37,7 +37,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 141})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> An op-amp is a very high-gain differential amplifier, and with negative feedback its gain is set only by resistors, so it can build inverting and non-inverting amplifiers, summers, integrators and comparators.
+
+## The big ideas
+- **Ideal op-amp**: infinite gain and input impedance, zero output impedance.
+- **Golden rules with negative feedback**: inputs draw no current; output does whatever makes V+ = V−.
+- **Inverting amplifier**: A = −R_f/R_in.
+- **Non-inverting amplifier**: A = 1 + R_f/R_in. **Voltage follower**: A = 1.
+- **Summing amplifier**, **integrator** (capacitor in feedback), **differentiator**.
+- **Comparator** (no feedback): output saturates high or low.
+- **Limits**: slew rate, bandwidth (gain-bandwidth product), output can't exceed supply rails.
+
+## Common mistakes
+- Forgetting the 1 + in the non-inverting gain.
+- Applying the golden rules to a comparator with no feedback.
+
+> [!summary]- Key points from the book
 > - A ”shorthand” symbol for an electronic amplifier is a triangle, the wide end signifying the input side and the narrow end signifying the output. Power supply lines are often omitted in the drawing for simplicity.
 > - To facilitate true AC output from an amplifier, we can use what is called a split or dual power supply, with two DC voltage sources connected in series with the middle point grounded, giving a positive voltage to ground (+V) and a negative voltage to ground (-V). Split power supplies like this are frequently used in differential amplifier circuits.
 > - Most amplifiers have one input and one output. Differential amplifiers have two inputs and one output, the output signal being proportional to the difference in signals between the two inputs.

@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Random variable
+A numerical outcome of a random process.
+
+### Binomial distribution
+The number of successes in n independent trials with probability p.
+
+### Poisson distribution
+The number of events in an interval with constant average rate.
+
+### Expected value
+The long-run average of a random variable.

@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 168})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Continuous level measurement finds how much liquid or solid is in a vessel using floats, hydrostatic pressure, displacers, radar, ultrasonic, capacitance or nuclear methods, each with limits for foam, density and vapour.
+
+## The big ideas
+- **Hydrostatic**: h = P/(ρg); needs known density; DP for pressurised tanks.
+- **Displacer**: buoyancy force changes with level (Archimedes).
+- **Ultrasonic and radar**: time-of-flight from above; radar handles vapour better.
+- **Guided wave radar** follows a probe; good for interfaces.
+- **Capacitance probes** sense the change in dielectric.
+- **Nuclear gauges** for difficult materials, through the vessel wall.
+
+## Common mistakes
+- Ignoring density changes with hydrostatic methods.
+- Using ultrasonic where foam or vapour scatters the sound.
+
+> [!summary]- Key points from the book
 > - Definition of pressure: P = F A (pressure is the amount of force applied over a specified area by a fluid.
 > - Pascal’s principle: changes in fluid pressure are transmitted evenly throughout an enclosed fluid volume. Relevant to pressure measurement, as fluid pressure in all parts of an enclosed system will experience the same changes in pressure.
 > - Hydrostatic pressure: fluids having substantial weight generate pressure proportional to their density and to their vertical height (P = γh and P = ρgh). Relevant to pressure oﬀsets generated in vertical spans of impulse or capillary tubing, causing a pressure instrument to register more or less pressure than that at the process vessel connection.

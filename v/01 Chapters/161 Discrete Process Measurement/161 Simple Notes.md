@@ -37,7 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 161})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Discrete instruments are switches that change state when a process variable crosses a set limit, such as pressure, level, temperature, flow and proximity switches, and their "normal" state is the unactuated one.
+
+## The big ideas
+- **Normal status**: NO or NC as drawn at low/no stimulus, not in the running state.
+- **Deadband** (differential) prevents chatter around the trip point.
+- **Proximity switches**: inductive (metal), capacitive (any material), ultrasonic, optical.
+- **Sinking vs sourcing** (NPN vs PNP) transistor outputs must match the input card.
+- **Uses**: alarms, interlocks, shutdown systems.
+
+## Common mistakes
+- Assuming "normally closed" means closed during normal operation.
+- Wiring a sourcing sensor to a sourcing input.
+
+> [!summary]- Key points from the book
 > - “Normal” switch status: the “normal” status of a switch contact as defined by the manufacturer is its resting condition (minimum stimulus).
 > - Sourcing versus sinking: whether the electronic device in question is outputting (conventional flow) current or inputting current. Relevant to the proper connection of electronic switches (especially proximity switches).
 > - Deadband and hysteresis: the diﬀerence in response with the independent variable increasing versus decreasing. Usually caused by friction in a mechanism. Relevant to the “trip” settings of process switches: the value at which a switch changes state when its stimulus increases is not the same value it changes state when its stimulus decreases.

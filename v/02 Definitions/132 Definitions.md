@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Synchronous speed
+The speed of the rotating magnetic field, 120f/P.
+
+### Slip
+The fractional difference between synchronous and rotor speed.
+
+### Induction motor
+An AC motor whose rotor current is induced by the stator field.
+
+### Synchronous motor
+An AC motor that runs exactly at synchronous speed.

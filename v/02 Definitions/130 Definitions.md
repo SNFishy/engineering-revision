@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Real power
+Power that does useful work, in watts.
+
+### Reactive power
+Power that flows back and forth in reactances, in VAR.
+
+### Apparent power
+The product of RMS voltage and current, in VA.
+
+### Power factor
+The ratio of real to apparent power.

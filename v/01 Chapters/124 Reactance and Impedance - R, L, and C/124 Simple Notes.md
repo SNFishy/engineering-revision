@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 124})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Real AC circuits mix resistance, inductance and capacitance, and you solve them by writing every part as a complex impedance and using the same series, parallel, Ohm and Kirchhoff rules as DC.
+
+## The big ideas
+- **Impedances**: R, +jX_L, −jX_C.
+- **Series**: add impedances. Net reactance X = X_L − X_C.
+- **Parallel**: add admittances, or use Z₁Z₂/(Z₁ + Z₂).
+- **Phase angle** of the circuit: θ = tan⁻¹(X/R). Positive means inductive (current lags); negative means capacitive (current leads).
+- **Ohm's law** works with phasors: V = IZ.
+- **Kirchhoff's laws** hold when voltages and currents are added as phasors.
+
+## Common mistakes
+- Adding voltage magnitudes around a loop instead of phasors.
+- Forgetting that L and C reactances partly cancel.
+
+> [!summary]- Key points from the book
 > - Impedances of any kind add in series: ZT otal = Z1 + Z2 + . . . Zn
 > - Although impedances add in series, the total impedance for a circuit containing both inductance and capacitance may be less than one or more of the individual impedances, because series inductive and capacitive impedances tend to cancel each other out. This may lead to voltage drops across components exceeding the supply voltage!
 > - All rules and laws of DC circuits apply to AC circuits, so long as values are expressed in complex form rather than scalar. The only exception to this principle is the calculation of power, which is very different for AC.

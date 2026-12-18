@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Calibration
+Comparing an instrument with a standard and adjusting it.
+
+### Zero error
+A constant offset in the output.
+
+### Span error
+An incorrect slope of output against input.
+
+### Hysteresis
+A difference between rising and falling readings.

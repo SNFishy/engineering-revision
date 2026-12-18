@@ -37,8 +37,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 184})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[184 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> Statistics collects, organises and interprets data, and good conclusions depend on taking a representative sample of the population with a sound sampling method.
+
+## The big ideas
+- **Population** (everyone) vs **sample** (the ones measured); **parameter** vs **statistic**.
+- **Data types**: qualitative (categorical) and quantitative (discrete or continuous).
+- **Sampling methods**: simple random, stratified, cluster, systematic, convenience (biased).
+- **Bias** from poor sampling, non-response or leading questions.
+- **Experiments** assign treatments; **observational studies** don't, so they can't prove cause.
+- **Frequency tables** and relative frequency summarise data.
+
+## Common mistakes
+- Treating a convenience sample as representative.
+- Concluding causation from an observational study.
 
 > [!pagefoot]
 > [[184 Source Notes|← Source notes]] [[184 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

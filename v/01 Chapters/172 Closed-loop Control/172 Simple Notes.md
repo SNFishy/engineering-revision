@@ -37,7 +37,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 172})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Closed-loop control measures the process, compares it with the setpoint and adjusts the output to cut the error, using on/off control or proportional, integral and derivative (PID) action.
+
+## The big ideas
+- **Error** = SP − PV (or the reverse for reverse-acting).
+- **Direct vs reverse action**: does the output rise or fall when PV rises?
+- **On/off control** cycles with a deadband; simple but oscillates.
+- **P**: output ∝ error; leaves offset. Gain = 100/proportional band.
+- **I**: removes offset by acting on accumulated error; too much causes oscillation; watch reset windup.
+- **D**: acts on rate of change; anticipates; amplifies noise.
+- **Open loop** has no feedback.
+
+## Common mistakes
+- Choosing the wrong controller action so the loop runs away.
+- Using derivative on a noisy flow signal.
+
+> [!summary]- Key points from the book
 > - Linear equations: any function represented by a straight line on a graph may be represented symbolically by the slope-intercept formula y = mx + b. Relevant to proportional control algorithms.
 > - Zero shift: any shift in the oﬀset of an instrument is fundamentally additive, being represented by the “intercept” (b) variable of the slope-intercept linear formula y = mx + b. Relevant to controller tuning: adjusting the “bias” of a loop controller always adds to or subtracts from its output signal.
 > - Span shift: any shift in the gain of an instrument is fundamentally multiplicative, being represented by the “slope” (m) variable of the slope-intercept linear formula y = mx + b. Relevant to controller tuning: adjusting the “gain” of a loop controller always multiplies or divides the response of its output for a given input change.

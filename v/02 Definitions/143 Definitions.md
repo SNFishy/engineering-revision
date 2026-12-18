@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Bit
+A binary digit, 0 or 1.
+
+### Byte
+A group of 8 bits.
+
+### Hexadecimal
+Base-16 notation using 0–9 and A–F.
+
+### BCD
+Binary-coded decimal.

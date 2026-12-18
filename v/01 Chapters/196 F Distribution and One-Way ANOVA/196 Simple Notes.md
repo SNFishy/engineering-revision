@@ -37,8 +37,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 196})
 ```
 
-> [!info] Coming soon
-> Simple notes for this chapter are being written. Read the [[196 Source Notes|source notes]] for now.
+> [!oneline] In one sentence
+> The F distribution compares variances, and one-way ANOVA uses it to test whether three or more group means are equal by comparing variation between groups with variation within groups.
+
+## The big ideas
+- **F = MS_between / MS_within**; large F suggests the means differ.
+- **H₀**: all group means equal; **Hₐ**: at least one differs.
+- **Degrees of freedom**: k − 1 between groups, N − k within.
+- **Assumptions**: independent samples, roughly normal groups, equal variances.
+- **Why not many t-tests?** They inflate the Type I error rate.
+- **F-test for two variances**: F = s₁²/s₂².
+
+## Common mistakes
+- Concluding which mean differs from ANOVA alone (needs a post-hoc test).
+- Running many pairwise t-tests instead.
 
 > [!pagefoot]
 > [[196 Source Notes|← Source notes]] [[196 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

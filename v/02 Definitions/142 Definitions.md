@@ -31,3 +31,15 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {"kind": "Definitions", "chapter": true})
 ```
+
+### Linear regulator
+A regulator that drops excess voltage across a pass transistor.
+
+### Switching regulator
+A regulator that switches rapidly and stores energy in an inductor.
+
+### Oscillator
+A circuit that generates a repeating waveform using positive feedback.
+
+### Decoupling capacitor
+A capacitor placed close to a chip to smooth its supply.

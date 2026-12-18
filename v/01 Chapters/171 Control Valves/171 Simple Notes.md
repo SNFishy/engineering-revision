@@ -37,7 +37,22 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 171})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Control valves are the usual final control element: an actuator moves a plug to vary flow, chosen for fail-safe action, the right flow characteristic and size (Cv), with a positioner to place it accurately.
+
+## The big ideas
+- **Body types**: globe (precise throttling), ball, butterfly, diaphragm.
+- **Actuators**: pneumatic diaphragm (most common), piston, electric.
+- **Fail-safe**: air-to-open (fail closed) or air-to-close (fail open), chosen for safety.
+- **Characteristics**: quick opening, linear, equal percentage.
+- **Sizing**: Q = Cv√(ΔP/G); Cv is gallons per minute of water at 1 psi drop.
+- **Positioners** fix friction and stiction; **cavitation** and **flashing** damage trims.
+
+## Common mistakes
+- Choosing fail action without thinking about process safety.
+- Oversizing the valve so it controls near its seat.
+
+> [!summary]- Key points from the book
 > - Definition of pressure: P = F A (pressure is the amount of force applied over a specified area by a fluid. Relevant to fluid-powered valve actuators: the amount of force developed by an actuator is proportional to the fluid pressure applied to it and the area of its piston or diaphragm.
 > - Pascal’s principle: changes in fluid pressure are transmitted evenly throughout an enclosed fluid volume. Relevant to fluid-powered valve actuators.
 > - Fluid seals: accomplished by maintaining tight contact between solid surfaces. Relevant to control valve plug and seat design, where even seating force is critical to maintaining tight shut-oﬀ. Also relevant to valve packing design.

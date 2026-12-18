@@ -37,7 +37,21 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {"chapter": 149})
 ```
 
-> [!summary] Key points from the book
+> [!oneline] In one sentence
+> Boolean algebra is the maths of logic: with a few rules and De Morgan's theorems you can simplify a logic expression so the circuit needs fewer gates.
+
+## The big ideas
+- **Notation**: AB is AND, A + B is OR, A̅ is NOT.
+- **Identities**: A + 0 = A, A·1 = A, A + 1 = 1, A·0 = 0, A + A = A, A·A̅ = 0, A + A̅ = 1.
+- **Absorption**: A + AB = A; A + A̅B = A + B.
+- **De Morgan**: (AB)̅ = A̅ + B̅ and (A + B)̅ = A̅·B̅ ("break the bar, change the sign").
+- **Sum of products (SOP)** comes straight from a truth table.
+
+## Common mistakes
+- Breaking a bar without changing AND to OR.
+- Treating + as arithmetic (1 + 1 = 1 in Boolean).
+
+> [!summary]- Key points from the book
 > - Boolean addition is equivalent to the OR logic function, as well as parallel switch contacts.
 > - Boolean multiplication is equivalent to the AND logic function, as well as series switch contacts.
 > - Boolean complementation is equivalent to the NOT logic function, as well as normallyclosed relay contacts.
