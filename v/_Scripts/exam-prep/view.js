@@ -6,13 +6,25 @@
 const EP_FILE = "_Data/exam-prep.json";
 const EP_REDOS = 5;
 const EP_MODULES = [
-  { code: "G1", name: "Mechanical & Aerospace · ch 1–11", short: "1–11", icon: "⚙️", color: "#60a5fa", ch: [1, 11] },
-  { code: "G2", name: "Civil & Structural · ch 12–20", short: "12–20", icon: "🏗️", color: "#34d399", ch: [12, 20] },
-  { code: "G3", name: "Electrical & Electronics · ch 21–36", short: "21–36", icon: "⚡", color: "#f472b6", ch: [21, 36] },
-  { code: "G4", name: "Robotics · ch 37–49", short: "37–49", icon: "🤖", color: "#fb923c", ch: [37, 49] },
-  { code: "G5", name: "CAD · ch 50–78", short: "50–78", icon: "📐", color: "#a78bfa", ch: [50, 78] },
+  { code: "G1", k: "mech", name: "Mechanical & Aerospace · ch 1–11", short: "Mechanical", icon: "⚙️", color: "#60a5fa", ch: [1, 11] },
+  { code: "G2", k: "civil", name: "Civil & Structural · ch 12–20", short: "Civil", icon: "🏗️", color: "#34d399", ch: [12, 20] },
+  { code: "G3", k: "elec", name: "Electrical & Electronics · ch 21–36", short: "Electrical", icon: "⚡", color: "#f472b6", ch: [21, 36] },
+  { code: "G4", k: "robo", name: "Robotics · ch 37–49", short: "Robotics", icon: "🤖", color: "#fb923c", ch: [37, 49] },
+  { code: "G5", k: "cad", name: "CAD · ch 50–78", short: "CAD", icon: "📐", color: "#a78bfa", ch: [50, 78] },
+  { code: "G6", k: "statics", name: "Statics & Mechanics · ch 79–88", short: "Statics", icon: "🧱", color: "#f59e0b", ch: [79, 88] },
+  { code: "G7", k: "thermo", name: "Thermofluids · ch 89–93", short: "Thermofluids", icon: "🔥", color: "#ef4444", ch: [89, 93] },
+  { code: "G8", k: "aero", name: "Aerodynamics & Flight · ch 94–102", short: "Aerodynamics", icon: "✈️", color: "#38bdf8", ch: [94, 102] },
+  { code: "G9", k: "airframe", name: "Airframe & Aircraft Systems · ch 103–119", short: "Airframe", icon: "🛩️", color: "#22d3ee", ch: [103, 119] },
+  { code: "G10", k: "ac", name: "AC Power & Machines · ch 120–133", short: "AC Power", icon: "🔌", color: "#eab308", ch: [120, 133] },
+  { code: "G11", k: "semi", name: "Electronics · ch 134–142", short: "Electronics", icon: "💡", color: "#14b8a6", ch: [134, 142] },
+  { code: "G12", k: "digital", name: "Digital & Logic · ch 143–158", short: "Digital", icon: "🔢", color: "#6366f1", ch: [143, 158] },
+  { code: "G13", k: "inst", name: "Instrumentation & Control · ch 159–175", short: "Instrumentation", icon: "🎛️", color: "#ec4899", ch: [159, 175] },
+  { code: "G14", k: "mfg", name: "Additive Manufacturing · ch 176–183", short: "Additive Mfg", icon: "🏭", color: "#84cc16", ch: [176, 183] },
+  { code: "G15", k: "stats", name: "Engineering Statistics · ch 184–196", short: "Statistics", icon: "📈", color: "#8b5cf6", ch: [184, 196] },
   { code: "SYN", name: "University-style papers", short: "Synoptic", icon: "🧩", color: "#a99bff" },
 ];
+// the app's own branch icons (emoji fonts differ between systems)
+const epIc = (m, big) => (typeof window !== "undefined" && window.OCG && m.k) ? (big ? OCG.br(m.k, 16, "oc-gi-s") : OCG.icon(OCG.BR[m.k][0], 14)) : m.icon;
 const epEsc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 // Papers per group from _Data/papers.json. Row key = paper path (scores are stored under it).
@@ -36,7 +48,7 @@ const epBtns = (p, label, icon) => typeof window !== "undefined" && window.ocOpe
 function epRenderPapers(rowsBy, data, tab, fixed) {
   const R = data.papers || {};
   const mods = EP_MODULES.filter(m => (fixed ? m.code === fixed : tab === "all" ? rowsBy[m.code].length : m.code === tab));
-  const tabs = fixed ? [] : [{ id: "all", label: "All papers", icon: "🗂️", c: "#a99bff" }].concat(EP_MODULES.filter(m => rowsBy[m.code].length).map(m => ({ id: m.code, label: m.short, icon: m.icon, c: m.color })));
+  const tabs = fixed ? [] : [{ id: "all", label: "All papers", icon: (typeof window !== "undefined" && window.OCG) ? OCG.icon("i-grid", 14) : "🗂️", c: "#a99bff" }].concat(EP_MODULES.filter(m => rowsBy[m.code].length).map(m => ({ id: m.code, label: m.short, icon: epIc(m), c: m.color })));
   const c = fixed || tab !== "all" ? (EP_MODULES.find(m => m.code === (fixed || tab)) || {}).color || "#a99bff" : "#a99bff";
   let n = 0, done = 0, sat = 0, scores = [];
   for (const m of mods) for (const r of rowsBy[m.code]) { n++; const t = R[r.key] || {}; const k = Object.keys(t).length; done += k; if (k) sat++; for (const i in t) { const v = epScoreNum(t[i].s); if (v != null) scores.push(v); } }
@@ -48,7 +60,7 @@ function epRenderPapers(rowsBy, data, tab, fixed) {
     <div class="ep-hint">Click a box when you finish a go at the paper, then type your mark in it (like 62% or 47/60). Click the tick again to clear it.</div></div>`;
   for (const m of mods) {
     const rows = rowsBy[m.code];
-    h += `<div class="ep-mod" style="--c:${m.color}"><div class="ep-mod-head"><span class="ep-mod-ic">${m.icon}</span><div><div class="ep-mod-name">${epEsc(m.name)}</div><div class="ep-mod-sub">${rows.length} paper${rows.length === 1 ? "" : "s"}</div></div>
+    h += `<div class="ep-mod" style="--c:${m.color}"><div class="ep-mod-head"><span class="ep-mod-ic">${epIc(m, true)}</span><div><div class="ep-mod-name">${epEsc(m.name)}</div><div class="ep-mod-sub">${rows.length} paper${rows.length === 1 ? "" : "s"}</div></div>
       <div class="ep-cols">${Array.from({ length: EP_REDOS }, (_, i) => `<span>Redo ${i + 1}</span>`).join("")}<span>Best</span></div></div>`;
     if (!rows.length) h += `<div class="ep-empty">No papers in this group yet. Run the builder again.</div>`;
     for (const r of rows) {
