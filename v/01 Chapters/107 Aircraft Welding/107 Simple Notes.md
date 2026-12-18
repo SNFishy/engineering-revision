@@ -53,5 +53,26 @@ await dv.view("_Scripts/recall", {"chapter": 107})
 - Using an oxidising flame on steel, which burns the metal.
 - Welding heat-treated parts without restoring the heat treatment.
 
+## Welding in aircraft
+Welding joins metals by melting them together, usually with a filler metal. In aircraft, welding is used for steel tube fuselages, engine mounts, exhaust systems and some fittings. Because welding changes the metal's properties, it is only allowed where the manufacturer's data permits, and some heat-treated parts must never be welded.
+
+## Welding processes
+- **Oxy-acetylene (gas) welding** uses a flame from burning acetylene with oxygen. It is versatile, good for thin steel tube, and also used for brazing and cutting.
+- **Shielded metal arc welding** (stick welding) uses an electric arc and a flux-coated electrode. It is common in heavy fabrication but less used for aircraft.
+- **Gas tungsten arc welding (TIG)** uses a tungsten electrode and an inert gas (argon or helium) to shield the weld. It gives precise, clean welds and is the preferred process for aircraft steel, stainless steel, aluminium, magnesium and titanium.
+- **Gas metal arc welding (MIG)** feeds a wire electrode continuously; it is fast and used in industry.
+
+## Flames and settings
+In gas welding, the mixture of oxygen and acetylene sets the flame type. A **neutral flame** (equal amounts) is used for most welding. A **carburising** flame (excess acetylene) is used for some alloys and hard-facing. An **oxidising** flame (excess oxygen) is used for brazing some metals but would burn steel.
+
+## What makes a good weld
+A good weld has full **penetration** through the joint, a smooth, even bead, gradual blending into the base metal and no cracks, porosity, undercut or inclusions. The weld should be slightly built up above the surface for strength. The heat-affected zone around the weld changes the metal's properties, so heat input is kept controlled.
+
+## Joint types
+Common joints are **butt**, **lap**, **tee**, **corner** and **edge** joints. Steel tube clusters on fuselages use **fishmouth** cuts and **rosette** welds (plug welds through drilled holes) to join tubes strongly.
+
+## Safety
+Welding produces intense light (including UV), heat, fumes and fire risk. Eye protection with the correct filter shade, protective clothing, ventilation and fire precautions are essential. Gas cylinders must be secured upright, and fuel tanks must never be welded unless they are fully purged, because fuel vapour can explode.
+
 > [!pagefoot]
 > [[107 Source Notes|← Source notes]] [[107 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

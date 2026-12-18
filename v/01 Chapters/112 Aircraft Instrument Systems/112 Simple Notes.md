@@ -53,5 +53,27 @@ await dv.view("_Scripts/recall", {"chapter": 112})
 - Thinking the altimeter uses pitot pressure.
 - Mixing up variation (Earth's field) and deviation (aircraft's own field).
 
+## What instruments do
+Instruments tell the pilot about the aircraft's state: speed, altitude, attitude, heading and engine condition. They are grouped into flight instruments, engine instruments and navigation instruments. Modern aircraft display this information on screens (glass cockpits), but the principles behind the measurements are the same.
+
+## Pitot-static instruments
+Three key instruments use air pressure:
+- The **airspeed indicator** compares **pitot pressure** (total pressure from a forward-facing tube) with **static pressure**; the difference is dynamic pressure, which depends on speed.
+- The **altimeter** measures static pressure, which falls with height, and converts it to altitude using a standard atmosphere model. The pilot sets the local pressure so it reads correctly.
+- The **vertical speed indicator** measures how fast static pressure is changing.
+Blocked pitot or static ports cause dangerous errors, so they are heated and inspected, and systems are leak-tested.
+
+## Gyroscopic instruments
+Gyroscopes resist changes in their orientation (**rigidity in space**) and respond to forces at 90° to where they are applied (**precession**). The **attitude indicator** uses a gyro to show pitch and bank, the **heading indicator** shows direction, and the **turn coordinator** shows rate of turn. Older gyros are driven by vacuum or electric motors; modern systems use solid-state **AHRS** (attitude and heading reference systems).
+
+## Engine instruments
+Engine instruments measure temperatures (with **thermocouples** for EGT and CHT, and resistance sensors for oil temperature), pressures (with Bourdon tubes or electronic transducers), engine speed (tachometers) and fuel flow and quantity. These help pilots operate engines within limits and spot problems early.
+
+## Compasses
+The **magnetic compass** is a simple backup but suffers from errors: **deviation** from the aircraft's own magnetic fields (recorded on a compass correction card after a **compass swing**), **variation** between magnetic and true north, and turning and acceleration errors.
+
+## Maintenance
+Instruments must be handled carefully, as many are delicate. Repairs to instruments are usually done by approved instrument shops; technicians remove, install, check and leak-test systems. Instrument markings (green arcs for normal range, red lines for limits) must match the aircraft's limitations.
+
 > [!pagefoot]
 > [[112 Source Notes|← Source notes]] [[112 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

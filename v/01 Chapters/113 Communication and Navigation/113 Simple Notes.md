@@ -54,5 +54,27 @@ await dv.view("_Scripts/recall", {"chapter": 113})
 - Expecting VHF radios to work beyond line of sight.
 - Confusing DME slant range with ground distance.
 
+## Radio basics
+Radios transmit information using **electromagnetic waves**. The signal is carried by a **carrier wave** whose amplitude (AM) or frequency (FM) is varied. Aviation voice communication uses **VHF AM** between 118 and 137 MHz, which travels in roughly straight lines, so range depends on altitude. **HF** radios are used for long-range oceanic communication because their signals bounce off the ionosphere.
+
+## Antennas
+Every radio needs an **antenna** of the right type and size for its frequency. Antennas must be mounted on a good ground plane, have the correct orientation, be well bonded and use proper coaxial cables. Many radio problems are caused by antenna and cable faults rather than the radio itself.
+
+## Navigation systems
+- **VOR** stations broadcast signals that let aircraft determine their bearing from the station.
+- **DME** measures distance to a station by timing replies to radio pulses.
+- **ILS** (instrument landing system) guides aircraft on approach with a **localiser** for left–right alignment and a **glideslope** for vertical guidance.
+- **GPS** (GNSS) calculates position from satellite signals, and with augmentation (such as WAAS) is accurate enough for precision approaches.
+- **ADF** points to non-directional beacons, though it is being phased out.
+
+## Surveillance
+A **transponder** replies to secondary surveillance radar, giving air traffic control an identity code and altitude. **ADS-B** broadcasts the aircraft's GPS position, speed and identity, letting ATC and other aircraft see it. **TCAS** uses transponder signals to warn of nearby traffic and advise avoiding manoeuvres.
+
+## Other systems
+**ELTs** (emergency locator transmitters) send distress signals after a crash. **Weather radar** shows precipitation ahead. **Autopilots** use sensors and servos to fly the aircraft, following navigation signals.
+
+## Installation and checks
+Avionics installations must follow approved data, protect equipment from heat and vibration, and avoid interference between systems. After installation, systems are tested on the ground with test sets and verified in flight where needed.
+
 > [!pagefoot]
 > [[113 Source Notes|← Source notes]] [[113 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

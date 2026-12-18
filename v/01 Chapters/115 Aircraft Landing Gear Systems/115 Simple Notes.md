@@ -53,5 +53,23 @@ await dv.view("_Scripts/recall", {"chapter": 115})
 - Checking tyre pressure straight after landing while hot.
 - Servicing an oleo strut without following the extension/pressure chart.
 
+## What landing gear does
+Landing gear supports the aircraft on the ground, absorbs landing shocks, allows steering and braking, and on many aircraft retracts to reduce drag in flight. Arrangements include **tricycle** (nosewheel) gear, which is stable and easy to handle, and **conventional** (tailwheel) gear, which is lighter and suits rough fields but tends to ground-loop.
+
+## Shock absorption
+Landing gear must absorb the energy of landing. **Spring steel** legs flex; **bungee** cords stretch; but most aircraft use **oleo-pneumatic struts**, which contain hydraulic fluid and compressed nitrogen. On landing, fluid is forced through an orifice, converting energy into heat (damping), while the nitrogen acts as a spring that supports the aircraft. Struts must be serviced with the correct fluid level and gas pressure, measured by strut extension.
+
+## Retraction systems
+Retractable gear is moved by hydraulic, electric or mechanical systems. It needs **uplocks** and **downlocks** to hold it in position, **position indicators** (often three green lights when down and locked), warning horns if the throttle is closed with the gear up, and **squat switches** (weight-on-wheels switches) that prevent retraction on the ground. An **emergency extension** system (gravity free-fall, a hand pump or compressed gas) is provided in case the normal system fails.
+
+## Steering
+Aircraft are steered on the ground by nosewheel steering linked to the rudder pedals, by a tiller on larger aircraft, or by differential braking. **Shimmy dampers** stop the nosewheel from oscillating violently.
+
+## Wheels, tyres and brakes
+Aircraft wheels are usually split (two halves bolted together) for tyre fitting. **Tyres** must be at the correct pressure, checked cold, because under-inflation causes overheating and failure. Wheels have **fusible plugs** that melt and release pressure if the brakes overheat, preventing explosions. Brakes are usually disc brakes, hydraulically operated, with carbon discs on large aircraft. **Anti-skid** systems prevent wheels from locking.
+
+## Inspection
+Gear inspection includes checking for cracks, corrosion, leaks, wear in bushings, tyre condition and brake wear (often shown by wear pins). Gear swings (retraction tests) are done with the aircraft on jacks to check that the gear retracts and extends correctly and that indications and warnings work.
+
 > [!pagefoot]
 > [[115 Source Notes|← Source notes]] [[115 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]

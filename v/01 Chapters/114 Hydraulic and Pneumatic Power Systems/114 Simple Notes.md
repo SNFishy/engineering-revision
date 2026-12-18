@@ -53,5 +53,27 @@ await dv.view("_Scripts/recall", {"chapter": 114})
 - Mixing Skydrol and mineral fluid, which destroys seals.
 - Forgetting to check accumulator precharge with the system depressurised.
 
+## Why use hydraulics
+Hydraulic systems use liquid under pressure to move things: landing gear, flaps, brakes, flight controls and doors. Because liquids are almost incompressible, hydraulics give precise, powerful movement in a small, light package. By **Pascal's law**, pressure in a confined liquid acts equally in all directions, so a small pump can generate large forces at actuators: force = pressure × piston area.
+
+*Worked example.* A system at 3,000 psi acting on a piston of 4 in² produces 12,000 lb of force.
+
+## Main components
+- **Reservoir**: stores fluid and allows for expansion; often pressurised to prevent pump cavitation.
+- **Pump**: engine-driven or electric; usually a variable-displacement piston pump that maintains constant pressure.
+- **Filters**: keep fluid clean, since contamination is the main cause of hydraulic failures.
+- **Accumulator**: stores fluid under pressure (using a gas charge, usually nitrogen) to smooth pressure surges and provide emergency power.
+- **Valves**: selector valves direct fluid to actuators; relief valves protect against over-pressure; check valves allow flow in one direction; priority valves give critical systems first access.
+- **Actuators**: cylinders for linear motion and motors for rotation.
+
+## Hydraulic fluids
+Fluids include mineral-based (red), phosphate ester (purple, fire-resistant, used in airliners) and synthetic hydrocarbon types. They are **not interchangeable**: mixing them or using the wrong one damages seals. Seals are matched to the fluid, and phosphate ester fluid is harmful to skin and eyes, so protection is needed.
+
+## Pneumatic systems
+Pneumatic systems use compressed air or nitrogen. They are used for emergency landing gear extension, brakes, de-icing boots and engine starting (with bleed air from turbines). Air is compressible, so pneumatic systems are springier than hydraulics but lighter and have no fluid to leak.
+
+## Maintenance
+Maintenance includes checking fluid level and condition, changing filters, checking accumulator pre-charge, inspecting lines for leaks and chafing, and bleeding air out of systems. Before working on hydraulic systems, pressure must be released, because stored pressure can drive actuators unexpectedly or cause injection injuries from tiny leaks.
+
 > [!pagefoot]
 > [[114 Source Notes|← Source notes]] [[114 Flashcards|Flashcards →]] [[00 Home|⌂ Home]]
