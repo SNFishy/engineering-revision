@@ -183,7 +183,7 @@ def past_papers(B, qbank):
     for p in out:
         rows.setdefault(p["field"], []).append(f"| [[{PP_DIR}/{p['code']} Past Paper\\|{p['code']} · {p['title']}]] | {p['marks']} | {', '.join(map(str, p['chapters']))} | [[{PP_DIR}/{p['code']} Mark Scheme\\|Mark scheme]] |")
     tabl = "\n\n".join(f"## {icon} {fname}\n| Paper | Marks | Chapters | Mark scheme |\n|---|---|---|---|\n" + "\n".join(rows.get(f, [])) for f, fname, book, icon in B.FIELDS)
-    s = "\n\n".join([B.fm(cssclasses=["oc-wide", "oc-site"], tags=["oc/exam-prep"]), B.site("Exam Prep"), B.back([["00 Home", "⌂ Home"], ["Exam Prep", "Exams"], [None, "Past Papers"]]),
+    s = "\n\n".join([B.fm(cssclasses=["oc-wide", "oc-site", "oc-pplist"], tags=["oc/exam-prep"]), B.site("Exam Prep"), B.back([["00 Home", "⌂ Home"], ["Exam Prep", "Exams"], [None, "Past Papers"]]),
                      "> [!subnav]\n> " + B.EXAMS_SUB("Past Papers"), "# Past Papers", f"> [!lede]\n> {len(out)} full papers written for this course, each with a full mark scheme",
                      B.callout("about", "How this page works", "Each field has eight full papers. Section A is multiple choice; Section B is structured questions across eight chapters of that field. Every paper is timed and auto-marked against its mark scheme; you can change any mark or mark it yourself. One-chapter papers are on each chapter's **Paper** tab, and longer [[University Papers]] have model answers.", "-"),
                      B.dvjs("exam-prep", {"papers": "all", "src": "past"}), tabl, B.pagefoot(["[[Exam Prep|← Exam Prep]]"])])

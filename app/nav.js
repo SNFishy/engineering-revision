@@ -244,3 +244,30 @@
   addEventListener("resize", () => { apply(); if (docked()) close(); });
   document.addEventListener("keydown", e => { if (e.key === "Escape") close(); });
 })();
+
+/* Branch headings: swap the branch emoji in "## ⚙️ Mechanical …" style headings for the app's own branch icon,
+   so they look the same on every system (Windows emoji fonts drew some as blanks or arrows). */
+(function () {
+  const M = { "⚙": "mech", "🏗": "civil", "⚡": "elec", "🤖": "robo", "📐": "cad", "🧱": "statics", "🔥": "thermo", "✈": "aero",
+    "🛩": "airframe", "🔌": "ac", "💡": "semi", "🔢": "digital", "🎛": "inst", "🏭": "mfg", "📈": "stats" };
+  function fix(root) {
+    if (!window.OCG || !OCG.br) return;
+    (root || document).querySelectorAll(".oc-site h2:not([data-brh]), .oc-site h3:not([data-brh])").forEach(h => {
+      h.setAttribute("data-brh", "1");
+      const tn = [...h.childNodes].find(n => n.nodeType === 3 && n.textContent.trim()) ;
+      if (!tn) return;
+      const m = tn.textContent.match(/^\s*(\S+?)\uFE0F?\s+/u);
+      if (!m) return;
+      const k = M[m[1].replace(/\uFE0F/g, "")];
+      if (!k) return;
+      tn.textContent = tn.textContent.slice(m[0].length);
+      const s = document.createElement("span");
+      s.innerHTML = OCG.br(k, 15, "oc-gi-s oc-gi-h");
+      h.insertBefore(s.firstChild, tn);
+      h.classList.add("oc-brh");
+    });
+  }
+  let t = 0;
+  new MutationObserver(() => { clearTimeout(t); t = setTimeout(fix, 60); }).observe(document.documentElement, { childList: true, subtree: true });
+  fix();
+})();
