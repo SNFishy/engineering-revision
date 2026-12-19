@@ -59,7 +59,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP27 Past 
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
 | 13 (a) | correct method / substitution ✓ <br> 0.3128 ✓ | 2 | AO2.8 | ALLOW answers within 1%. w = 0.46×0.68×/sin -91°/ = 0.3128. Maximum at θ2 = ±90°, zero at 0° or 180°. |
-| 13 (b) | correct method / substitution ✓ <br> -0.09452 m/s ✓ | 2 | AO2.8 | ALLOW answers within 1%. J = [[-0.973, -0.095], [0.828, 0.491]]; ẏ = -0.0945 m/s |
+| 13 (b) | correct method / substitution ✓ <br> -0.09452 m/s ✓ | 2 | AO2.8 | ALLOW answers within 1%. J = [ [-0.973, -0.095], [0.828, 0.491]]; ẏ = -0.0945 m/s |
 | 13 (c) | correct method / substitution ✓ <br> 3.275 N·m ✓ | 2 | AO2.8 | ALLOW answers within 1%. τ = Jᵀ F → τ~2~ = 3.275 N·m |
 
 ### Question 14

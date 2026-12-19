@@ -54,11 +54,23 @@ def _count(folder, name, pat):
         return 0
 
 
+MATRIX = re.compile(r"\[\[(?=[^\[\]\n]*\],\s*\[)")
+
+
+def unlink_matrices(text):
+    """Matrices written row by row, e.g. [[R, p], [0, 1]], would be read as wiki links: put a space
+    after the first bracket outside code blocks so they show as text."""
+    parts = re.split(r"(```.*?```)", text, flags=re.S)
+    return "".join(x if x.startswith("```") else MATRIX.sub("[ [", x) for x in parts)
+
+
 def write(rel, text):
     p = os.path.join(V, rel)
     os.makedirs(os.path.dirname(p), exist_ok=True)
     if isinstance(text, (dict, list)):
         text = json.dumps(text, ensure_ascii=False, separators=(",", ":"))
+    elif rel.endswith(".md"):
+        text = unlink_matrices(text)
     with open(p, "w", encoding="utf-8") as f:
         f.write(text)
     written[rel] = True

@@ -37,7 +37,7 @@ Inverse of a rotation matrix?::Its transpose, Rᵀ.
 Subscript cancellation rule?::R_ab R_bc = R_ac.
 Pre-multiplying by a rotation means rotating about?::The fixed (space) frame axes.
 Post-multiplying by a rotation means rotating about?::The body frame axes.
-Planar rotation matrix?::[[cos θ, −sin θ], [sin θ, cos θ]].
+Planar rotation matrix?::[ [cos θ, −sin θ], [sin θ, cos θ]].
 What is [ω]?::The 3×3 skew-symmetric matrix with [ω]x = ω × x.
 Space angular velocity from R?::[ω_s] = Ṙ Rᵀ.
 Body angular velocity from R?::[ω_b] = Rᵀ Ṙ.
@@ -47,8 +47,8 @@ Number of dof of SO(3)?::3.
 
 ## Transforms
 #flashcards/oc/ch39/transforms
-Homogeneous transform structure?::T = [[R, p], [0, 1]], a 4×4 matrix.
-Inverse of T?::[[Rᵀ, −Rᵀp], [0, 1]].
+Homogeneous transform structure?::T = [ [R, p], [0, 1]], a 4×4 matrix.
+Inverse of T?::[ [Rᵀ, −Rᵀp], [0, 1]].
 Group of homogeneous transforms?::SE(3), the special Euclidean group.
 Dof of SE(3)?::6.
 What does T_sb represent?::The pose of frame {b} relative to {s}.

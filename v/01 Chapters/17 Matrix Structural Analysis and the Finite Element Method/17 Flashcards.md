@@ -39,7 +39,7 @@ Why solve [K]{D}={F} by elimination rather than inversion?::Far fewer operations
 ## Direct stiffness
 #flashcards/oc/ch17/direct-stiffness
 What are the unknowns in the direct stiffness method?::Joint (nodal) displacements.
-Local stiffness matrix of a truss element?::(AE/L)[[1, −1], [−1, 1]].
+Local stiffness matrix of a truss element?::(AE/L)[ [1, −1], [−1, 1]].
 How many DOFs does a 2D truss element have?::Four (u, v at each end).
 How many DOFs does a 2D frame element have?::Six (u, v, θ at each end).
 What is c in the truss global stiffness?::cos θ of the member angle.

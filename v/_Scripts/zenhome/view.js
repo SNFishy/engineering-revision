@@ -42,7 +42,7 @@ if (typeof dv !== "undefined") {
   const ring = (p, col) => { const r = 19, c = 2 * Math.PI * r; p = Math.max(0, Math.min(1, p || 0)); return `<svg class="zh-ring" viewBox="0 0 48 48"><circle cx="24" cy="24" r="${r}" class="zh-ring-bg"/><circle cx="24" cy="24" r="${r}" stroke="${col}" stroke-dasharray="${(c * p).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 24 24)"/><text x="24" y="27.5">${Math.round(p * 100)}%</text></svg>`; };
   const dailyN = today.filter(a => a.k === "daily").length, chToday = today.filter(a => Number(a.c) === curN).length;
   const plan = [
-    { g: "g-cards", p: 0, t: "Spaced review", s: due ? `${due} cards · ${Math.max(2, Math.round(due * 0.3))} min` : "Nothing due · learn new cards", path: "Spaced Review", v: due ? Math.min(1, today.filter(a => a.k === "srs" || a.k === "cards").length / due) : 1 },
+    { g: "g-cards", p: 0, t: "Spaced review", s: due ? `${due} cards · ${Math.max(2, Math.round(due * 0.3))} min` : "Nothing due · all caught up", path: "Spaced Review", v: due ? Math.min(1, today.filter(a => a.k === "srs" || a.k === "cards").length / due) : 1 },
     { g: "n-prac", p: 4, t: "Daily 10", s: "Mixed questions · 8 min", path: "Daily 10", v: Math.min(1, dailyN / 10) },
     { g: "g-doc", p: 2, t: `Practise: ${C.title}`, s: `${F.name || "Questions"} · 15 min`, path: chPath(curN, "Practice Questions"), v: Math.min(1, chToday / 15) },
   ];

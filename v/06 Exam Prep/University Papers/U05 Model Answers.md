@@ -51,7 +51,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/University Papers/U05 
 ### Question 17 · Chapter 17: Matrix Structural Analysis and the Finite Element Method
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 17 (a) | Assembled reduced K = [[300, −100], [−100, 100]] ✓ <br> u₂ = 600/200 = 3 mm ✓ <br> u₃ = u₂ + 600/100 = 9 mm ✓ | 3 | AO2.8 |  |
+| 17 (a) | Assembled reduced K = [ [300, −100], [−100, 100]] ✓ <br> u₂ = 600/200 = 3 mm ✓ <br> u₃ = u₂ + 600/100 = 9 mm ✓ | 3 | AO2.8 |  |
 | 17 (b) | k = AE/L = 1000×200e3/2000 = 100 kN/mm ✓ <br> u₂ = 40/100 = 0.4 mm ✓ <br> σ = 40e3/1000 = 40 MPa ✓ | 3 | AO2.8 |  |
 | 17 (c) | correct method / substitution ✓ <br> 0.9701 ✓ | 2 | AO2.8 | ALLOW answers within 1%. L = 4.123 m; c = Δx/L = 0.9701, s = Δy/L = -0.2425 |
 

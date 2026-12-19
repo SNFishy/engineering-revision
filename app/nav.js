@@ -205,7 +205,8 @@
     if (!host || host.querySelector(":scope > #oc-top")) return;
     const t = document.createElement("div"); t.id = "oc-top";
     const n = name();
-    t.innerHTML = `<a class="oc-top-menu" href="#" data-topics aria-label="Topics">${I("n-more", 22)}</a>` +
+    t.innerHTML = `<a class="oc-top-brand internal-link" data-href="00 Home" href="#/00 Home" aria-label="EngRev home"><i>⚙</i><b>EngRev</b></a>` +
+      `<a class="oc-top-menu" href="#" data-topics aria-label="Topics">${I("n-more", 22)}</a>` +
       `<a class="oc-top-search internal-link" data-href="Search" href="#/Search">${I("i-search", 18)}<span>Search chapters, equations, terms…</span><kbd>Ctrl K</kbd></a>` +
       `<div class="oc-fs"><button class="oc-fs-b" aria-haspopup="true" title="Switch branch"></button><div class="oc-fs-menu" role="menu"></div></div><div class="oc-top-grow"></div>` +
       `<button class="oc-top-btn oc-theme" title="Light or dark" aria-label="Switch light or dark">${I(isDark() ? "i-sun" : "i-moon", 20)}</button>` +

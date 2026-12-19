@@ -131,7 +131,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/University Papers/U12 
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
 | 27 (a) | correct method / substitution ✓ <br> 0.2428 ✓ | 2 | AO2.8 | ALLOW answers within 1%. det J = L1L2 sin θ2 = 0.2428. Zero at θ2 = 0° or 180° (singular). |
-| 27 (b) | correct method / substitution ✓ <br> 0.4506 m/s ✓ | 2 | AO2.8 | ALLOW answers within 1%. J = [[-0.687, -0.216], [0.865, 0.36]]; ẋ = 0.4506 m/s |
+| 27 (b) | correct method / substitution ✓ <br> 0.4506 m/s ✓ | 2 | AO2.8 | ALLOW answers within 1%. J = [ [-0.687, -0.216], [0.865, 0.36]]; ẋ = 0.4506 m/s |
 | 27 (c) | correct method / substitution ✓ <br> -5.213 N·m ✓ | 2 | AO2.8 | ALLOW answers within 1%. τ = Jᵀ F → τ~2~ = -5.213 N·m |
 
 ## Section C · Extension model answers
