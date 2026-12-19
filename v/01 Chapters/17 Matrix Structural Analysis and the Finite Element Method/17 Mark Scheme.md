@@ -54,7 +54,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/17 Matrix Structural An
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
 | 16 (a) | k = AE/L = 1000×200e3/2000 = 100 kN/mm ✓ <br> u₂ = 40/100 = 0.4 mm ✓ <br> σ = 40e3/1000 = 40 MPa ✓ | 3 | AO2.8 |  |
-| 16 (b) | Assembled reduced K = [[300, −100], [−100, 100]] ✓ <br> u₂ = 600/200 = 3 mm ✓ <br> u₃ = u₂ + 600/100 = 9 mm ✓ | 3 | AO2.8 |  |
+| 16 (b) | Assembled reduced K = [ [300, −100], [−100, 100]] ✓ <br> u₂ = 600/200 = 3 mm ✓ <br> u₃ = u₂ + 600/100 = 9 mm ✓ | 3 | AO2.8 |  |
 
 ### Question 17
 | Question | Answer | Marks | AO | Guidance |

@@ -23,7 +23,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Look Up", 
 > |---|---|
 > | Rotation matrix | RᵀR = I, det R = 1, R⁻¹ = Rᵀ |
 > | Composition | R_ac = R_ab R_bc, T_ac = T_ab T_bc |
-> | Transform | T = [[R, p], [0, 1]], T⁻¹ = [[Rᵀ, −Rᵀp], [0, 1]] |
+> | Transform | T = [ [R, p], [0, 1]], T⁻¹ = [ [Rᵀ, −Rᵀp], [0, 1]] |
 > | Rodrigues | e^{[ω̂]θ} = I + sinθ[ω̂] + (1 − cosθ)[ω̂]² |
 > | Angular velocity | [ω_s] = ṘRᵀ, [ω_b] = RᵀṘ |
 > | Twist / wrench | V = (ω, v), F = (m, f), power = VᵀF |

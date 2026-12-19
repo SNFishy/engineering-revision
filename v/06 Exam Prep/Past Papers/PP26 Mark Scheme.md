@@ -59,7 +59,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP26 Past 
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
 | 13 (a) | R(1,0,0) = (0, 1, 0) ✓ <br> p_s = (0, 1, 0) + (1, 2, 0) = (1, 3, 0) ✓ | 2 | AO2.8 |  |
-| 13 (b) | R = [[0.866, −0.5, 0], [0.5, 0.866, 0], [0, 0, 1]] ✓ <br> R(2,0,0) = (1.732, 1.0, 0) ✓ | 2 | AO2.8 |  |
+| 13 (b) | R = [ [0.866, −0.5, 0], [0.5, 0.866, 0], [0, 0, 1]] ✓ <br> R(2,0,0) = (1.732, 1.0, 0) ✓ | 2 | AO2.8 |  |
 | 13 (c) | correct method / substitution ✓ <br> -2.268 ✓ | 2 | AO2.8 | ALLOW answers within 1%. p~A~ = R p~B~ + t = (-2.268, -3) |
 
 ### Question 14
@@ -74,7 +74,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP26 Past 
 |---|---|---|---|---|
 | 15 (a) | correct method / substitution ✓ <br> 0.2428 ✓ | 2 | AO2.8 | ALLOW answers within 1%. det J = L1L2 sin θ2 = 0.2428. Zero at θ2 = 0° or 180° (singular). |
 | 15 (b) | correct method / substitution ✓ <br> -9.785 N·m ✓ | 2 | AO2.8 | ALLOW answers within 1%. τ = Jᵀ F → τ~2~ = -9.785 N·m |
-| 15 (c) | correct method / substitution ✓ <br> -0.03587 m/s ✓ | 2 | AO2.8 | ALLOW answers within 1%. J = [[-0.469, -0.246], [1.201, 0.677]]; ẋ = -0.0359 m/s |
+| 15 (c) | correct method / substitution ✓ <br> -0.03587 m/s ✓ | 2 | AO2.8 | ALLOW answers within 1%. J = [ [-0.469, -0.246], [1.201, 0.677]]; ẋ = -0.0359 m/s |
 
 ### Question 16
 | Question | Answer | Marks | AO | Guidance |

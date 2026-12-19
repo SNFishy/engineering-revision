@@ -82,7 +82,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> The inverse of T = [[R, p], [0, 1]] has translation part:
+<span class="xq">4</span> The inverse of T = [ [R, p], [0, 1]] has translation part:
 
 > [!mcq|c2]
 > - **A** −p

@@ -80,7 +80,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP09 Past 
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
 | 16 (a) | k = AE/L = 1000×200e3/2000 = 100 kN/mm ✓ <br> u₂ = 40/100 = 0.4 mm ✓ <br> σ = 40e3/1000 = 40 MPa ✓ | 3 | AO2.8 |  |
-| 16 (b) | Assembled reduced K = [[300, −100], [−100, 100]] ✓ <br> u₂ = 600/200 = 3 mm ✓ <br> u₃ = u₂ + 600/100 = 9 mm ✓ | 3 | AO2.8 |  |
+| 16 (b) | Assembled reduced K = [ [300, −100], [−100, 100]] ✓ <br> u₂ = 600/200 = 3 mm ✓ <br> u₃ = u₂ + 600/100 = 9 mm ✓ | 3 | AO2.8 |  |
 | 16 (c) | correct method / substitution ✓ <br> 103.9 kN·m ✓ | 2 | AO2.8 | ALLOW answers within 1%. M = 4EIθ/L = 104 kN·m. The far end gets half of this (2EIθ/L), the carry-over. |
 
 ### Question 17

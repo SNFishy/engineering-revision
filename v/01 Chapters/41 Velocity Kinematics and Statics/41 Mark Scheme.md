@@ -53,8 +53,8 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/41 Velocity Kinematics 
 ### Question 16
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 16 (a) | J = [[−1, −1], [1, 0]] ✓ <br> ẋ = −1 − 1 = −2 m/s ✓ <br> ẏ = 1 + 0 = 1 m/s ✓ | 3 | AO2.8 |  |
-| 16 (b) | τ = JᵀF = [[−1, 1], [−1, 0]](0, 10) ✓ <br> τ = (10, 0) N·m ✓ | 2 | AO2.8 |  |
+| 16 (a) | J = [ [−1, −1], [1, 0]] ✓ <br> ẋ = −1 − 1 = −2 m/s ✓ <br> ẏ = 1 + 0 = 1 m/s ✓ | 3 | AO2.8 |  |
+| 16 (b) | τ = JᵀF = [ [−1, 1], [−1, 0]](0, 10) ✓ <br> τ = (10, 0) N·m ✓ | 2 | AO2.8 |  |
 
 ### Question 17
 | Question | Answer | Marks | AO | Guidance |

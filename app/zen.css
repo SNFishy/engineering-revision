@@ -260,3 +260,14 @@ html body.oc-zen .oc-site .callout[data-callout="pagefoot"] .callout-content a:l
 .oc-site.oc-pplist table th:nth-child(4) { width: 16%; }
 /* Exam papers: answer options sit on the page, not inside a shadowed card (the card's shadow left a ghost smudge on Windows) */
 html body.oc-zen .oc-site.oc-exam .markdown-preview-sizer .callout[data-callout="mcq"] { background: transparent !important; box-shadow: none !important; border: 0 !important; }
+
+/* phone top bar: app name first, like OrgChem, Maths and AstroPhys; the branch switcher shrinks to its icon */
+.oc-top-brand { display: none !important; }
+@media (max-width: 900px) {
+  #oc-top .oc-top-brand { display: inline-flex !important; align-items: center; gap: 6px; flex: none; margin-right: auto; font: 800 19px/1 var(--font-interface); color: var(--z-text) !important; text-decoration: none; }
+  #oc-top .oc-top-brand i { font-style: normal; color: #6c5ce7; font-size: 18px; }
+  #oc-top .oc-fs { flex: none !important; }
+  #oc-top .oc-fs-b > span:not(.oc-gi), #oc-top .oc-fs-b > svg:last-child { display: none !important; }
+  #oc-top .oc-fs-b { padding: 0 !important; width: 44px; justify-content: center; }
+  #oc-top .oc-top-grow { display: none; }
+}

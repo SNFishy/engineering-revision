@@ -65,9 +65,9 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP25 Past 
 ### Question 14
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 14 (a) | J = [[−1, −1], [1, 0]] ✓ <br> ẋ = −1 − 1 = −2 m/s ✓ <br> ẏ = 1 + 0 = 1 m/s ✓ | 3 | AO2.8 |  |
-| 14 (b) | τ = JᵀF = [[−1, 1], [−1, 0]](0, 10) ✓ <br> τ = (10, 0) N·m ✓ | 2 | AO2.8 |  |
-| 14 (c) | correct method / substitution ✓ <br> 0.4506 m/s ✓ | 2 | AO2.8 | ALLOW answers within 1%. J = [[-0.687, -0.216], [0.865, 0.36]]; ẋ = 0.4506 m/s |
+| 14 (a) | J = [ [−1, −1], [1, 0]] ✓ <br> ẋ = −1 − 1 = −2 m/s ✓ <br> ẏ = 1 + 0 = 1 m/s ✓ | 3 | AO2.8 |  |
+| 14 (b) | τ = JᵀF = [ [−1, 1], [−1, 0]](0, 10) ✓ <br> τ = (10, 0) N·m ✓ | 2 | AO2.8 |  |
+| 14 (c) | correct method / substitution ✓ <br> 0.4506 m/s ✓ | 2 | AO2.8 | ALLOW answers within 1%. J = [ [-0.687, -0.216], [0.865, 0.36]]; ẋ = 0.4506 m/s |
 
 ### Question 15
 | Question | Answer | Marks | AO | Guidance |

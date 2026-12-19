@@ -13,7 +13,11 @@ if (typeof dv !== "undefined") {
   const ocAct = async (k, s, c) => { let a = []; try { if (await ad.exists("_Data/activity.json")) a = JSON.parse(await ad.read("_Data/activity.json")); } catch (e) {} a.push({ t: Date.now(), k, s, c }); await ad.write("_Data/activity.json", JSON.stringify(a.slice(-20000))); };
   const load = async () => { try { if (await ad.exists(ET_RES)) return JSON.parse(await ad.read(ET_RES)); } catch (e) {} return {}; };
   const save = async d => { if (!(await ad.exists("_Data"))) await ad.mkdir("_Data"); await ad.write(ET_RES, JSON.stringify(d)); };
-  const FIELDS = { mech: ["⚙️", "Mechanical & Aerospace"], civil: ["🏗️", "Civil & Structural"], elec: ["⚡", "Electrical & Electronics"], robo: ["🤖", "Robotics & Prototyping"], cad: ["📐", "CAD"] };
+  const FIELDS = { mech: ["⚙️", "Mechanical & Aerospace"], civil: ["🏗️", "Civil & Structural"], elec: ["⚡", "Electrical & Electronics"], robo: ["🤖", "Robotics & Prototyping"], cad: ["📐", "CAD"],
+    statics: ["🧱", "Statics & Mechanics"], thermo: ["🔥", "Thermofluids"], aero: ["✈️", "Aerodynamics & Flight"], airframe: ["🛩️", "Airframe & Aircraft Systems"], ac: ["🔌", "AC Power & Machines"],
+    semi: ["💡", "Electronics"], digital: ["🔢", "Digital & Logic"], inst: ["🎛️", "Instrumentation & Control"], mfg: ["🏭", "Additive Manufacturing"], stats: ["📈", "Engineering Statistics"] };
+  // any branch added later still works: fall back to a plain icon and its key
+  const FI = f => FIELDS[f] || ["📘", String(f || "Other")];
   let list = T.all;
   if (inp.ids) list = inp.ids.map(id => T.byId[id]).filter(Boolean);
   else if (inp.field) list = list.filter(t => t.field === inp.field);
@@ -38,7 +42,7 @@ if (typeof dv !== "undefined") {
     if (fields.length > 1) {
       for (const f of ["all", ...fields]) {
         const b = bar.createEl("button", { cls: "ot-chip" + (fFilter === f ? " is-on" : "") });
-        b.innerHTML = f === "all" ? `All <span>${list.length}</span>` : `${FIELDS[f][0]} ${FIELDS[f][1].split(" ")[0]} <span>${list.filter(t => t.field === f).length}</span>`;
+        b.innerHTML = f === "all" ? `All <span>${list.length}</span>` : `${FI(f)[0]} ${FI(f)[1].split(" ")[0]} <span>${list.filter(t => t.field === f).length}</span>`;
         b.onclick = () => { fFilter = f; localStorage.setItem("er-et-f", f); drawPicker(); };
       }
     }
@@ -55,7 +59,7 @@ if (typeof dv !== "undefined") {
       for (const t of shown()) {
         const r = res[t.id], m = mastery(t);
         const el = tiles.createDiv({ cls: "et-tile" });
-        el.innerHTML = `<div class="et-tile-h"><span class="et-ic">${FIELDS[t.field][0]}</span><b>${esc(t.name)}</b></div><div class="et-tile-d">${esc(t.desc || "")}</div>
+        el.innerHTML = `<div class="et-tile-h"><span class="et-ic">${FI(t.field)[0]}</span><b>${esc(t.name)}</b></div><div class="et-tile-d">${esc(t.desc || "")}</div>
           <div class="et-tile-f"><div class="et-meter"><i style="width:${Math.round(m * 100)}%"></i></div><span>${r ? `${r.ok}/${r.n}` : "new"}</span></div>`;
         el.onclick = () => run([t], t.name);
       }

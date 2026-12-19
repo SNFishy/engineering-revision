@@ -51,7 +51,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/University Papers/U10 
 ### Question 17 · Chapter 39: Rigid-Body Motions
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 17 (a) | R = [[0.866, −0.5, 0], [0.5, 0.866, 0], [0, 0, 1]] ✓ <br> R(2,0,0) = (1.732, 1.0, 0) ✓ | 2 | AO2.8 |  |
+| 17 (a) | R = [ [0.866, −0.5, 0], [0.5, 0.866, 0], [0, 0, 1]] ✓ <br> R(2,0,0) = (1.732, 1.0, 0) ✓ | 2 | AO2.8 |  |
 | 17 (b) | R(1,0,0) = (0, 1, 0) ✓ <br> p_s = (0, 1, 0) + (1, 2, 0) = (1, 3, 0) ✓ | 2 | AO2.8 |  |
 | 17 (c) | correct method / substitution ✓ <br> -30 ✓ | 2 | AO2.8 | ALLOW answers within 1%. Planar rotations add: -34 + 4 = -30° → -30° |
 | 17 (d) | correct method / substitution ✓ <br> -2.414 ✓ | 2 | AO2.8 | ALLOW answers within 1%. p~A~ = R p~B~ + t = (5, -2.414) |
@@ -99,10 +99,10 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/University Papers/U10 
 ### Question 23 · Chapter 41: Velocity Kinematics and Statics
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 23 (a) | τ = JᵀF = [[−1, 1], [−1, 0]](0, 10) ✓ <br> τ = (10, 0) N·m ✓ | 2 | AO2.8 |  |
-| 23 (b) | J = [[−1, −1], [1, 0]] ✓ <br> ẋ = −1 − 1 = −2 m/s ✓ <br> ẏ = 1 + 0 = 1 m/s ✓ | 3 | AO2.8 |  |
-| 23 (c) | correct method / substitution ✓ <br> 0.3463 m/s ✓ | 2 | AO2.8 | ALLOW answers within 1%. J = [[-0.214, 0.524], [0.846, 0.367]]; ẋ = 0.3463 m/s |
-| 23 (d) | correct method / substitution ✓ <br> -0.03587 m/s ✓ | 2 | AO2.8 | ALLOW answers within 1%. J = [[-0.469, -0.246], [1.201, 0.677]]; ẋ = -0.0359 m/s |
+| 23 (a) | τ = JᵀF = [ [−1, 1], [−1, 0]](0, 10) ✓ <br> τ = (10, 0) N·m ✓ | 2 | AO2.8 |  |
+| 23 (b) | J = [ [−1, −1], [1, 0]] ✓ <br> ẋ = −1 − 1 = −2 m/s ✓ <br> ẏ = 1 + 0 = 1 m/s ✓ | 3 | AO2.8 |  |
+| 23 (c) | correct method / substitution ✓ <br> 0.3463 m/s ✓ | 2 | AO2.8 | ALLOW answers within 1%. J = [ [-0.214, 0.524], [0.846, 0.367]]; ẋ = 0.3463 m/s |
+| 23 (d) | correct method / substitution ✓ <br> -0.03587 m/s ✓ | 2 | AO2.8 | ALLOW answers within 1%. J = [ [-0.469, -0.246], [1.201, 0.677]]; ẋ = -0.0359 m/s |
 
 ### Question 24 · Chapter 39: Rigid-Body Motions
 | Question | Answer | Marks | AO | Guidance |

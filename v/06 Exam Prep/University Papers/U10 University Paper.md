@@ -129,7 +129,7 @@ You should spend a maximum of 20 minutes on this section. Each of the 16 questio
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">9</span> The inverse of T = [[R, p], [0, 1]] has translation part: <span class="xch">Ch 39</span>
+<span class="xq">9</span> The inverse of T = [ [R, p], [0, 1]] has translation part: <span class="xch">Ch 39</span>
 
 > [!mcq|c2]
 > - **A** −p

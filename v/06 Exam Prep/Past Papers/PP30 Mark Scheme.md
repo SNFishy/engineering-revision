@@ -65,9 +65,9 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP30 Past 
 ### Question 14
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 14 (a) | correct method / substitution ✓ <br> -0.2758 m/s ✓ | 2 | AO2.8 | ALLOW answers within 1%. J = [[-0.567, -0.032], [-0.337, -0.609]]; ẏ = -0.2758 m/s |
-| 14 (b) | correct method / substitution ✓ <br> 0.08731 m/s ✓ | 2 | AO2.8 | ALLOW answers within 1%. J = [[-0.888, -0.576], [0.178, 0.071]]; ẏ = 0.0873 m/s |
-| 14 (c) | correct method / substitution ✓ <br> 0.2092 m/s ✓ | 2 | AO2.8 | ALLOW answers within 1%. J = [[-1.348, -0.432], [-0.004, -0.084]]; ẋ = 0.2092 m/s |
+| 14 (a) | correct method / substitution ✓ <br> -0.2758 m/s ✓ | 2 | AO2.8 | ALLOW answers within 1%. J = [ [-0.567, -0.032], [-0.337, -0.609]]; ẏ = -0.2758 m/s |
+| 14 (b) | correct method / substitution ✓ <br> 0.08731 m/s ✓ | 2 | AO2.8 | ALLOW answers within 1%. J = [ [-0.888, -0.576], [0.178, 0.071]]; ẏ = 0.0873 m/s |
+| 14 (c) | correct method / substitution ✓ <br> 0.2092 m/s ✓ | 2 | AO2.8 | ALLOW answers within 1%. J = [ [-1.348, -0.432], [-0.004, -0.084]]; ẋ = 0.2092 m/s |
 
 ### Question 15
 | Question | Answer | Marks | AO | Guidance |
