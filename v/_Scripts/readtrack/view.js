@@ -98,7 +98,7 @@ if (typeof dv !== "undefined") {
       if (!secs.includes(id)) return;
       let b = t.querySelector(".rt-secbtn");
       if (!b) { b = document.createElement("button"); b.className = "rt-secbtn"; t.appendChild(b); b.onclick = async e => { e.preventDefault(); e.stopPropagation(); await setSecs([id], !cache[id]); await decorate(); await draw(); }; }
-      const on = !!cache[id]; b.classList.toggle("is-on", on); b.textContent = on ? "✓ Read" : "Mark read"; t.parentElement.classList.toggle("rt-done", on);
+      const on = !!cache[id]; b.classList.toggle("is-on", on); const say = on ? "✓ Read" : "Mark read"; if (b.textContent !== say) b.textContent = say; /* writing it every time would wake the observer below, forever */ t.parentElement.classList.toggle("rt-done", on);
     });
     if (page === "Simple") host().querySelectorAll("h2").forEach(h => {
       if (h.closest(".rt, .callout")) return;
@@ -106,7 +106,7 @@ if (typeof dv !== "undefined") {
       if (!secs.includes(id)) return;
       let b = h.querySelector(".rt-secbtn");
       if (!b) { b = document.createElement("button"); b.className = "rt-secbtn rt-h2btn"; h.appendChild(b); b.onclick = async e => { e.preventDefault(); e.stopPropagation(); await setSecs([id], !cache[id]); await decorate(); await draw(); }; }
-      const on = !!cache[id]; b.classList.toggle("is-on", on); b.textContent = on ? "✓ Read" : "Mark read"; h.classList.toggle("rt-done", on);
+      const on = !!cache[id]; b.classList.toggle("is-on", on); const say = on ? "✓ Read" : "Mark read"; if (b.textContent !== say) b.textContent = say; /* writing it every time would wake the observer below, forever */ h.classList.toggle("rt-done", on);
     });
   };
   await draw();
